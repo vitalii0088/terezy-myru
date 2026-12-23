@@ -1,0 +1,20 @@
+---
+id: "politics-ua-52afbac7dc"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-07-05T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzNPZmZZeExrczhheVVqSGdrVmtMVWJqNjBRSDIwVU1KTHhiSUtDUjI2NTItNS1oUUwxUnVHSHY3VGhMMHM0QWFmQ1RmNGVJbkFqV1V5c1F2bkJHZW50VF85YzJYeWtaWnpzeUlUSWVvTVhVNmt6UEhHWkluN1NWSjNTaFk2M01wZkJyYkczTnB4Y05TcHd1TnFqdjAwaS13VlpVanlDdnk1Q01u0gGyAUFVX3lxTFBqby1zT0NoOGc5eWZVWFdFb3hXZFhVZ0hBRzFNVHpaWURMRzBjWHpZRkZLUTA5Q0k0QVlyS1Q3eTdrLTBrYkZXeGEydV9YS3c1X0FLNnIxcmpOT3QwdU5hOXFsRU5nY3BueWh4VTAwemFMRkFORFV1RUM3OVNnTFNCTTlmOGFXLTFhUWx0c1dMa3FodVdQZzBIN1V2X0Z5Y0pwQXNyT2JQUnpQZFhkM2Y3SEE?oc=5"
+title: "У Німеччині переобрали керівництво ультраправої партії АдН"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> У Німеччині переобрали керівництво ультраправої партії АдН - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZzNPZmZZeExrczhheVVqSGdrVmtMVWJqNjBRSDIwVU1KTHhiSUtDUjI2NTItNS1oUUwxUnVHSHY3VGhMMHM0QWFmQ1RmNGVJbkFqV1V5c1F2bkJHZW50VF85YzJYeWtaWnpzeUlUSWVvTVhVNmt6UEhHWkluN1NWSjNTaFk2M01wZkJyYkczTnB4Y05TcHd1TnFqdjAwaS13VlpVanlDdnk1Q01u0gGyAUFVX3lxTFBqby1zT0NoOGc5eWZVWFdFb3hXZFhVZ0hBRzFNVHpaWURMRzBjWHpZRkZLUTA5Q0k0QVlyS1Q3eTdrLTBrYkZXeGEydV9YS3c1X0FLNnIxcmpOT3QwdU5hOXFsRU5nY3BueWh4VTAwemFMRkFORFV1RUM3OVNnTFNCTTlmOGFXLTFhUWx0c1dMa3FodVdQZzBIN1V2X0Z5Y0pwQXNyT2JQUnpQZFhkM2Y3SEE?oc=5)

@@ -1,0 +1,20 @@
+---
+id: "politics-ua-8c47502c7e"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-07-08T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVDFBbXZjLWo1eW5mVmFvMGFjWTY1YXFPYTFqMUpxa0h1ckd6bk9ueXVwcDZlNV9CZEJkZjkzUldNeHNaMTNEOE9YX1gyZ1YzZXU3dVR1c1A0Ynk5MnVseEZrSi1FU0JmcWVXbE44Skd2UjRSMU9sclRHNXBfYVJ6NV9SekVNcVF1WndaUk5PVzkwVmp3bVc1MEhfN3phN2ZLVjJydlpOX0x5eGtzYS0xX25SWU1mZU1k0gG-AUFVX3lxTE1BaGhrQ3lBekowbDEzNU50alliVTVURjU3LXh3MmMwaTV0TjlJLTdWY2h3TWg4ZXpyNWlxdTNDcDA0eF9BQ0tSLU1LenlHQTl3c0hndW1aNC1RNUxnTGN4MDJrbHFtdWhiZS02MXZlRThTT09aZDFJVXhTRkJ4MkNxVVh0dGNubmhtYzdELUpqN29WNzRyTGxwV08wUDdDdFdLS2FiWjBVS1pCckZiS2h4Zm5PUFgybkQ2eGJNNFE?oc=5"
+title: "Парламентські вибори у Франції: перемогли ліві"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> На парламентських виборах у Франції перемогли ліві, ультраправі - треті - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVDFBbXZjLWo1eW5mVmFvMGFjWTY1YXFPYTFqMUpxa0h1ckd6bk9ueXVwcDZlNV9CZEJkZjkzUldNeHNaMTNEOE9YX1gyZ1YzZXU3dVR1c1A0Ynk5MnVseEZrSi1FU0JmcWVXbE44Skd2UjRSMU9sclRHNXBfYVJ6NV9SekVNcVF1WndaUk5PVzkwVmp3bVc1MEhfN3phN2ZLVjJydlpOX0x5eGtzYS0xX25SWU1mZU1k0gG-AUFVX3lxTE1BaGhrQ3lBekowbDEzNU50alliVTVURjU3LXh3MmMwaTV0TjlJLTdWY2h3TWg4ZXpyNWlxdTNDcDA0eF9BQ0tSLU1LenlHQTl3c0hndW1aNC1RNUxnTGN4MDJrbHFtdWhiZS02MXZlRThTT09aZDFJVXhTRkJ4MkNxVVh0dGNubmhtYzdELUpqN29WNzRyTGxwV08wUDdDdFdLS2FiWjBVS1pCckZiS2h4Zm5PUFgybkQ2eGJNNFE?oc=5)

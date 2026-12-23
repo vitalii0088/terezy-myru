@@ -1,0 +1,28 @@
+---
+id: "politics-ua-233982eee5"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-02-07T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdmprTC1Vck50ZS12YmNHdHVGREFSTkRjRk9jOUdZUDVHNjFFSGJhOWZfMzZYbHB2WWNnb2xfYjVvcHpLdllEdHdYdEtaX3laQTBIZDU5YkNSMG8xc0tzekxiYTRySnltdlZDdEFPUDdVQ0VxaFZoRHFvMkQyZlloSDllV0YxU04tYjRwN2w1NFBKR0NILTVZa1lodTVEU2VCZnZrbERRVDlpM0tVRzE0N1BVakcwSXMxOVHSAb8BQVVfeXFMTmNjdlk2d1p3Q0xPaWZ2bkkxSzRPSE9ZN1MwcEZQclg5T0RDTDVzZThOM1ZtU2Z6aTFpdDhGdklTV1g4LXZYZG5PckZ4Z2xLTEZGTmdkb2dMYXNDMUNiazdxaThIQmtCUVEyZmdYcnVFTTQ3N2NWRk00cWljSTNkUXo5UEQ5cTNPQ0JRQTZYQmloRk9fMzEyVHlpTkpsaFlRT0FaV2VDVzE0eTNsak9yQVFBa1poYng4Y2x5ZGtJTHc?oc=5"
+title: "ВАКС арештував заступника Кличка, застава 15 мільйонів гривень"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+ВАКС арештував заступника Кличка, застава 15 мільйонів гривень
+
+## Чому на цій шальці
+
+Корупційна справа, яка не зсуває терези.
+
+## Оригінал
+
+> ВАКС арештував заступника Кличка, застава - 15 мільйонів - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdmprTC1Vck50ZS12YmNHdHVGREFSTkRjRk9jOUdZUDVHNjFFSGJhOWZfMzZYbHB2WWNnb2xfYjVvcHpLdllEdHdYdEtaX3laQTBIZDU5YkNSMG8xc0tzekxiYTRySnltdlZDdEFPUDdVQ0VxaFZoRHFvMkQyZlloSDllV0YxU04tYjRwN2w1NFBKR0NILTVZa1lodTVEU2VCZnZrbERRVDlpM0tVRzE0N1BVakcwSXMxOVHSAb8BQVVfeXFMTmNjdlk2d1p3Q0xPaWZ2bkkxSzRPSE9ZN1MwcEZQclg5T0RDTDVzZThOM1ZtU2Z6aTFpdDhGdklTV1g4LXZYZG5PckZ4Z2xLTEZGTmdkb2dMYXNDMUNiazdxaThIQmtCUVEyZmdYcnVFTTQ3N2NWRk00cWljSTNkUXo5UEQ5cTNPQ0JRQTZYQmloRk9fMzEyVHlpTkpsaFlRT0FaV2VDVzE0eTNsak9yQVFBa1poYng4Y2x5ZGtJTHc?oc=5)

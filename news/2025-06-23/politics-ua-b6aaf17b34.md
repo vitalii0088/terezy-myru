@@ -1,0 +1,28 @@
+---
+id: "politics-ua-b6aaf17b34"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-06-23T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMGo4bEp5NXBuN01qR2RGb043SGRfMU1WMEFxcUF2Ym1WSjdPRDc5dFlKamdoRVU5VlMzejU5V1lJTDBrNWRIME1WWmgwbnhTUzRxRXg3MERUcVk2ak5lY3BiaV9DRG9ZTjFkRlN0NHpwLV9jTzBhX0tJN3ZMSi1BelBFRU5jWDBGem9nYURWc045SEFsYnVfUmJFdTVLVWlGLUlGbmpvNDVLOVIzWUx5VExfZjJYSS1KQzVCX2UyeXpDRTdvU0Z4edIBzgFBVV95cUxPaUdjTTA5Zm5KcVRMM1FIeDRlOWxuRnU3akt4NmZIai1WT3I1MjdTdlJwUWh0Zm1IOFZ4WC01SkloWGZDVC1kWGdyZy1zd3cxUzR3dkhtd2U3RUVHWUFETUg1MF9Zc3MxRUdoRFR4b1JPVkI4cE1fSHM2bTZNVFlhUUJOXzlPbnhaT2pIdVhfLUJubFRvR0JYanRJT0E3c3ZMZDhTbnprWkg1QkhyV3JuRTNWZFdkUVA0N0t6TFFNdDBVMkUzNG42RVoyRlNSQQ?oc=5"
+title: "У Києві викрили агентів ФСБ, які готували повторний замах на Гордона"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У Києві викрили агентів ФСБ, які готували повторний замах на Гордона
+
+## Чому на цій шальці
+
+Викриття розвідки є частиною війни, але не наближає і не віддаляє переговори.
+
+## Оригінал
+
+> У Києві викрили агентів ФСБ, які готували повторний замах на вбивство Гордона - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMGo4bEp5NXBuN01qR2RGb043SGRfMU1WMEFxcUF2Ym1WSjdPRDc5dFlKamdoRVU5VlMzejU5V1lJTDBrNWRIME1WWmgwbnhTUzRxRXg3MERUcVk2ak5lY3BiaV9DRG9ZTjFkRlN0NHpwLV9jTzBhX0tJN3ZMSi1BelBFRU5jWDBGem9nYURWc045SEFsYnVfUmJFdTVLVWlGLUlGbmpvNDVLOVIzWUx5VExfZjJYSS1KQzVCX2UyeXpDRTdvU0Z4edIBzgFBVV95cUxPaUdjTTA5Zm5KcVRMM1FIeDRlOWxuRnU3akt4NmZIai1WT3I1MjdTdlJwUWh0Zm1IOFZ4WC01SkloWGZDVC1kWGdyZy1zd3cxUzR3dkhtd2U3RUVHWUFETUg1MF9Zc3MxRUdoRFR4b1JPVkI4cE1fSHM2bTZNVFlhUUJOXzlPbnhaT2pIdVhfLUJubFRvR0JYanRJT0E3c3ZMZDhTbnprWkg1QkhyV3JuRTNWZFdkUVA0N0t6TFFNdDBVMkUzNG42RVoyRlNSQQ?oc=5)

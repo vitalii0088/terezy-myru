@@ -1,0 +1,28 @@
+---
+id: "politics-ua-b8c1e2d3a8"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-05-02T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWngzX3V6RFhlNGlBMU1DSF9DX2E3M3B5TXg1YnlkYVZ6eV9PNnJFRi1obGxSZkJTS3FlbVk2cTlIY1ZOb2JvVlZFTk1BNzE1aXNtMVd2eXdLZU13WGRLSXhrOVBraWtPRW42NDMxRkxYOU91THgtVVB4MEtQNjVzTEIwQlVXSVBrb29mRy1Ld21TSTJDVHFCLTZwcG56Vjk4Nkh6R1pPZnpyYXUxVk5pSjRjQjdZYlhHd1k5NWJzSUxRaEhHS0x1b0pwVWNna3BIT2FhWWdEMFpqM2RPOUxPMm5RUkEweUhPWlHSAe8BQVVfeXFMT0RXbjVNcVE4a0VPZkpUY20tU0ZZRjZXcG9YX3Rib2pmRVJKaDAxYkFUenVTUDZVLUZuaHl0MlhNeEEydDZzNnRma25tN2NvaHVnRnZrV0xmdWFGdHpYbWlwdENxZ1EyR0MzWVhNMG9PYl9jUW1fVzRvRElJNXFkWS05enprUzk0ZGtvYUxKdXdLZWoyc0NJVEdxal9mWExIbXZyUTdBX29KX29DVVNJREptSTExVFNoVWlldEh5QjV2UHQ4WWFhU3JPQ0dkN25VdU5oRlgzYmpxQTRaaWJIYW5MOFBZeEd3S28xeEhBWDg?oc=5"
+title: "Розкрадання у «Мотор Січі»: син Богуслаєва може постати перед судом у трьох країнах"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Син Богуслаєва є громадянином Гренади і може бути судимий одразу в трьох країнах.
+
+## Чому на цій шальці
+
+Корупційна справа без прямого впливу на переговори.
+
+## Оригінал
+
+> Розкрадання у «Мотор Січі»: син Богуслаєва є громадянином Гренади і його можуть судити одразу в трьох країнах - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWngzX3V6RFhlNGlBMU1DSF9DX2E3M3B5TXg1YnlkYVZ6eV9PNnJFRi1obGxSZkJTS3FlbVk2cTlIY1ZOb2JvVlZFTk1BNzE1aXNtMVd2eXdLZU13WGRLSXhrOVBraWtPRW42NDMxRkxYOU91THgtVVB4MEtQNjVzTEIwQlVXSVBrb29mRy1Ld21TSTJDVHFCLTZwcG56Vjk4Nkh6R1pPZnpyYXUxVk5pSjRjQjdZYlhHd1k5NWJzSUxRaEhHS0x1b0pwVWNna3BIT2FhWWdEMFpqM2RPOUxPMm5RUkEweUhPWlHSAe8BQVVfeXFMT0RXbjVNcVE4a0VPZkpUY20tU0ZZRjZXcG9YX3Rib2pmRVJKaDAxYkFUenVTUDZVLUZuaHl0MlhNeEEydDZzNnRma25tN2NvaHVnRnZrV0xmdWFGdHpYbWlwdENxZ1EyR0MzWVhNMG9PYl9jUW1fVzRvRElJNXFkWS05enprUzk0ZGtvYUxKdXdLZWoyc0NJVEdxal9mWExIbXZyUTdBX29KX29DVVNJREptSTExVFNoVWlldEh5QjV2UHQ4WWFhU3JPQ0dkN25VdU5oRlgzYmpxQTRaaWJIYW5MOFBZeEd3S28xeEhBWDg?oc=5)

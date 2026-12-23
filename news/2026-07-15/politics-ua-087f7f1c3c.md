@@ -1,0 +1,28 @@
+---
+id: "politics-ua-087f7f1c3c"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-07-15T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdjhqbmNDUTZOWXdia3AyeTBlU29tOVgwUDRVa1pHQmtoTVBBZzExMVdfTkt5VXYwMHE2ZnozX2pubUxrNk84WmFXT2gwdFI0WFhXMzRCMnRaVUlERXpsVzFiZTNxLWg5YmVLelRhcjlNdWIzNEpvZ2lkcmVHbVlKTVZPQkc3bEdUbVVSUElhVGo0RXpsdHIyTVBGbGYtSmVrT3V1eWJ3MHRUT2l5Y1FXcG1ZMjdfdzhqWFk4dFphanRrX1FzdHBtREZ30gHPAUFVX3lxTE9LX1NfVlE2U1JfdFliTjdwdjYxZFRGZ3pfTm1aTmR1SFBidEFIV2htYXVGQzBjd201Ul9jWnVLNzIycWdBc0s4clBYZzdMYl90OHl1d2ltcEZocUl4X0tzc1YzbUk3cHVPdEt2RVlOVUJkamR4NDNmVFdxc1o1cFBuYVpQVWdfRFk4Rm9vbTZvYjZhY3FMMlZ6QzZqUGpIUTdYd2ZpWjctV1lDNVM5RVZ6REpnb0lmMFhpV09vLWEwZ050UTk3a2U2ZmswVnFEaw?oc=5"
+title: "Ефективна ветеранська політика — це мотивація служити і захищати"
+pan: "neutral"
+weight: 1
+rubric: 3
+theme: "other"
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Ефективна ветеранська політика — це мотивація служити і захищати
+
+## Чому на цій шальці
+
+Загальна позиція щодо ветеранської політики без конкретної дії.
+
+## Оригінал
+
+> Ефективна ветеранська політика сьогодні дорівнює мотивації служити та захищати - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiygFBVV95cUxQdjhqbmNDUTZOWXdia3AyeTBlU29tOVgwUDRVa1pHQmtoTVBBZzExMVdfTkt5VXYwMHE2ZnozX2pubUxrNk84WmFXT2gwdFI0WFhXMzRCMnRaVUlERXpsVzFiZTNxLWg5YmVLelRhcjlNdWIzNEpvZ2lkcmVHbVlKTVZPQkc3bEdUbVVSUElhVGo0RXpsdHIyTVBGbGYtSmVrT3V1eWJ3MHRUT2l5Y1FXcG1ZMjdfdzhqWFk4dFphanRrX1FzdHBtREZ30gHPAUFVX3lxTE9LX1NfVlE2U1JfdFliTjdwdjYxZFRGZ3pfTm1aTmR1SFBidEFIV2htYXVGQzBjd201Ul9jWnVLNzIycWdBc0s4clBYZzdMYl90OHl1d2ltcEZocUl4X0tzc1YzbUk3cHVPdEt2RVlOVUJkamR4NDNmVFdxc1o1cFBuYVpQVWdfRFk4Rm9vbTZvYjZhY3FMMlZ6QzZqUGpIUTdYd2ZpWjctV1lDNVM5RVZ6REpnb0lmMFhpV09vLWEwZ050UTk3a2U2ZmswVnFEaw?oc=5)

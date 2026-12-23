@@ -1,0 +1,28 @@
+---
+id: "politics-ua-a029933a84"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-07-09T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaUtjeG5acjdMMDdGWWxXNUcwYmlyWnNwUnIwZEt1akFLSF9PdDdhYWdQWnVCTDdvTEhZSXoyZ1VJMlBYR09NTHh6YTZhVXlndmdYQWZubGJfYWFvYWtKU1NQTDVGQkVKRnRneGItVG5VcGFHUDV6Mk1BSnFNX1pvY2wyQlZ2dV91Qzg0SGV2OWlJcmJTVzVzVks2eXlvRlJWWS05YjRpOUdqbTQzZlZMUmNoWG16RDdq0gG-AUFVX3lxTFBqaEo2WHJIT0Z3OVlEWnJ0RmF5YXhwa2cyVFRESU1oa2JUSEFzVjVKZU5zZE9MYmtsSmkzNUtWX3p1NUhZdU5tSzRNcjJFNEJjR1VGYVVMZnRuc0w4MzJreVJaWS1GRDB0dldDVFJmSFlTS0xNSWlRVjRpUVg1QXpvLWJZazg4TVdwOXB4MVJNYklBNzB3ckxHSFllNFBTcWRPZHdwVDZIaWdDa3hpTERjdFU2NHJsRW1LeklxT3c?oc=5"
+title: "Тимур Ткаченко, начальник Київської міської військової адміністрації"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Тимур Ткаченко, начальник Київської міської військової адміністрації
+
+## Чому на цій шальці
+
+Кадрова новина без дії щодо війни чи миру; вага низька.
+
+## Оригінал
+
+> Тимур Ткаченко, начальник Київської міської військової адміністрації - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaUtjeG5acjdMMDdGWWxXNUcwYmlyWnNwUnIwZEt1akFLSF9PdDdhYWdQWnVCTDdvTEhZSXoyZ1VJMlBYR09NTHh6YTZhVXlndmdYQWZubGJfYWFvYWtKU1NQTDVGQkVKRnRneGItVG5VcGFHUDV6Mk1BSnFNX1pvY2wyQlZ2dV91Qzg0SGV2OWlJcmJTVzVzVks2eXlvRlJWWS05YjRpOUdqbTQzZlZMUmNoWG16RDdq0gG-AUFVX3lxTFBqaEo2WHJIT0Z3OVlEWnJ0RmF5YXhwa2cyVFRESU1oa2JUSEFzVjVKZU5zZE9MYmtsSmkzNUtWX3p1NUhZdU5tSzRNcjJFNEJjR1VGYVVMZnRuc0w4MzJreVJaWS1GRDB0dldDVFJmSFlTS0xNSWlRVjRpUVg1QXpvLWJZazg4TVdwOXB4MVJNYklBNzB3ckxHSFllNFBTcWRPZHdwVDZIaWdDa3hpTERjdFU2NHJsRW1LeklxT3c?oc=5)

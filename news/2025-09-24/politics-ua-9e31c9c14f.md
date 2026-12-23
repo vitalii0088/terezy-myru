@@ -1,0 +1,28 @@
+---
+id: "politics-ua-9e31c9c14f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-09-24T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSHV5anpZRmRUUnoyQXhfcWFndHZ0QjhGNUg3bVIwaHhYSXVUbjZaUnpxTFBabkxDcjZhcGhTNk00ZE5zT2lFZWJsZExtZUZZeXVVNm8wRXpZS2J6SUJWMGVtdTJJbHBHNGdiN3pDMmVWdjdKLW05NFVGcnFBN0cxY00tOGJQdFhwZkRuR0ZOZVNfcmZFVG8wUTMwTHpPVVVDMTlVY3hhWWpPdlVGN3hLY0VkYTRzZXhNM1hKQTdxY0poZ0hFNzdwMkJTNnp3Z2pwS2ZOMURNUGtocWl0VkczRWhvRmVpd9IB6wFBVV95cUxPc2doTlAybklkYWU0djE1WE1wTC1JME5NTW90eUhjbHBjcjZQUVEzNDJ1Z25pd2p0QVhpaDQyM2owZjdQdUlnd190NjhuQ1hibmtuN2F1cjJDUDJSeXdfQThiV1dkZlRtZHpCUkV6M00zd2FOcVBVSU1tNzVkOUUtckhha0lobXdFLW5nMHVvVDVHYjhqZDdQLUhfa3llQTZXWDZ1LXpST1o2WW9wME9qTlVCbW94SllLTmp0amhPajRkb3JPUVBvUjA5dmdZdGxSYV9HUUdVUmJLQ3BhaWFLTGwxWE1SUmlfZEMw?oc=5"
+title: "Голова ЦВК обговорював із країнами Північної Європи голосування українців за кордоном"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Голова ЦВК обговорював із країнами Північної Європи голосування українців за кордоном
+
+## Чому на цій шальці
+
+Технічна підготовка до виборів, яка не зсуває переговорів.
+
+## Оригінал
+
+> Голова ЦВК у Фінляндії, Швеції та Данії обговорював організацію закордонного голосування українців - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSHV5anpZRmRUUnoyQXhfcWFndHZ0QjhGNUg3bVIwaHhYSXVUbjZaUnpxTFBabkxDcjZhcGhTNk00ZE5zT2lFZWJsZExtZUZZeXVVNm8wRXpZS2J6SUJWMGVtdTJJbHBHNGdiN3pDMmVWdjdKLW05NFVGcnFBN0cxY00tOGJQdFhwZkRuR0ZOZVNfcmZFVG8wUTMwTHpPVVVDMTlVY3hhWWpPdlVGN3hLY0VkYTRzZXhNM1hKQTdxY0poZ0hFNzdwMkJTNnp3Z2pwS2ZOMURNUGtocWl0VkczRWhvRmVpd9IB6wFBVV95cUxPc2doTlAybklkYWU0djE1WE1wTC1JME5NTW90eUhjbHBjcjZQUVEzNDJ1Z25pd2p0QVhpaDQyM2owZjdQdUlnd190NjhuQ1hibmtuN2F1cjJDUDJSeXdfQThiV1dkZlRtZHpCUkV6M00zd2FOcVBVSU1tNzVkOUUtckhha0lobXdFLW5nMHVvVDVHYjhqZDdQLUhfa3llQTZXWDZ1LXpST1o2WW9wME9qTlVCbW94SllLTmp0amhPajRkb3JPUVBvUjA5dmdZdGxSYV9HUUdVUmJLQ3BhaWFLTGwxWE1SUmlfZEMw?oc=5)

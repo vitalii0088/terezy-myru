@@ -1,0 +1,28 @@
+---
+id: "politics-ua-1a74986fcb"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-01-20T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTEt1dEY1bk1OdklzZnZ1SV8zZGJjZllpVDBRdWpFZDYwcGh3NnNaVVN1NVc3bEpkTzVESXlCeElsbmdWdlBwTDVzQXJNX3JsV0dWQlcyR0l3dF9uQ2x3WjdWaXViemJqc0UwLURGTUJGbDVZcGpDUEVDSkRfR2tsQTNIN1lSZDVvYWs0M0hpMzRQbldSTDdmQkJWVHlGc0tmbUkteEVZQ05zRkdmd0g1a2RJYTJna3RmdURpVGpZNUV1Z0U1UHNpTWxTM0fSAdIBQVVfeXFMTUl5RW1XQWRXdXBMVXUwOGJVcldJSldBYktXOS0yeGozUS1OWkpGbW9FSHFoV3dxVTlvZk02ZThpN0wwT0RndGE2dFRKZ2JQbTU4c3M4MDJJMUlqLVgzYlJnVzVXZ2pTNjhuZVBoWjlfczVFZE1FT05tcm1fV2Q1UHQxaUVVTDJFQ3FYWjc2YjBtMkhobVVoZjJCYlJTUjJEdTZPLVJFc0Qxemx0dnZ3bjRfenFCaHJjR1BrendNR0dXaWVMX1l4aEJrMTFRNjFxRklB?oc=5"
+title: "Від безпекової ситуації залежатиме, як пройде вступна кампанія цього року"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Від безпекової ситуації залежатиме, як пройде вступна кампанія цього року
+
+## Чому на цій шальці
+
+Це наслідки війни для освіти, але не дія, що зсуває мир чи війну.
+
+## Оригінал
+
+> Від безпекової ситуації залежить, як проходитиме вступна кампанія цьогоріч - Шкарлет - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMizAFBVV95cUxOTEt1dEY1bk1OdklzZnZ1SV8zZGJjZllpVDBRdWpFZDYwcGh3NnNaVVN1NVc3bEpkTzVESXlCeElsbmdWdlBwTDVzQXJNX3JsV0dWQlcyR0l3dF9uQ2x3WjdWaXViemJqc0UwLURGTUJGbDVZcGpDUEVDSkRfR2tsQTNIN1lSZDVvYWs0M0hpMzRQbldSTDdmQkJWVHlGc0tmbUkteEVZQ05zRkdmd0g1a2RJYTJna3RmdURpVGpZNUV1Z0U1UHNpTWxTM0fSAdIBQVVfeXFMTUl5RW1XQWRXdXBMVXUwOGJVcldJSldBYktXOS0yeGozUS1OWkpGbW9FSHFoV3dxVTlvZk02ZThpN0wwT0RndGE2dFRKZ2JQbTU4c3M4MDJJMUlqLVgzYlJnVzVXZ2pTNjhuZVBoWjlfczVFZE1FT05tcm1fV2Q1UHQxaUVVTDJFQ3FYWjc2YjBtMkhobVVoZjJCYlJTUjJEdTZPLVJFc0Qxemx0dnZ3bjRfenFCaHJjR1BrendNR0dXaWVMX1l4aEJrMTFRNjFxRklB?oc=5)

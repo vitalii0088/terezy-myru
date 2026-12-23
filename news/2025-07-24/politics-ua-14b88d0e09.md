@@ -1,0 +1,29 @@
+---
+id: "politics-ua-14b88d0e09"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-07-24T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSmMwOWZjYzF5a25DcFM0WkFPbkdUV185aktGWXJoUmlseEdTTG9FeG9ObXppcmxOYkk1dG9SQmFhMzQ2bjdLNk9iQnhmLVhsTWY3M1hxVGRGbGJpUWVRelgtSFk0Q2ZxbWJzYWY1aDhHQ2tXZUNrRGlkNjRpQWNjNVZTNEVBQTdWOV9XUWZkY0toTTlUREo3aUVBYjhDZ3lOaU1SaEJxQ2N2VXRQeTA3OHo4bzMtMDQ5TVVHZDZ0emhqeURWQ0p3OTdVY1JRQWVNTENkZE1WZ3huWDJfMGRj0gHkAUFVX3lxTFBENll6OHFrcjMtUzFadDZwdjg2cktGR3RPc0s2SFA1QlUyM3drRGNxdGpEMmtZM1RIVEhaMlYwN2ZSbWZzOGl5NUc2WkZfelo0czNkYXZBRGJxMDcyaDNubENDTDJXSl92Z2ozdlFxZTRCUk02bFJuQXFYeGxzcWtGbzRFRmxPZUVhUHMwNkRMWXlFTnFKUC0zdzhxNmZSRzhxRWgzUGh2NGJreWQwek5RaVA0TFRVT1hkeDhjYVRCcm1pdEJpY053Q3QyZkdlXzVBbmZsX2U5bTZkOXN4RTF1Y2R2Rw?oc=5"
+title: "Депутати зареєстрували законопроєкт про посилення повноважень САП і незалежності НАБУ"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+event: "politics-en-83fd549059"
+---
+
+## Суть
+
+Депутати зареєстрували законопроєкт про посилення повноважень САП і незалежності НАБУ
+
+## Чому на цій шальці
+
+Законодавча ініціатива у внутрішній політиці без впливу на війну.
+
+## Оригінал
+
+> Депутати зареєстрували законопроєкт про зміцнення повноважень САП та захист незалежності НАБУ - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSmMwOWZjYzF5a25DcFM0WkFPbkdUV185aktGWXJoUmlseEdTTG9FeG9ObXppcmxOYkk1dG9SQmFhMzQ2bjdLNk9iQnhmLVhsTWY3M1hxVGRGbGJpUWVRelgtSFk0Q2ZxbWJzYWY1aDhHQ2tXZUNrRGlkNjRpQWNjNVZTNEVBQTdWOV9XUWZkY0toTTlUREo3aUVBYjhDZ3lOaU1SaEJxQ2N2VXRQeTA3OHo4bzMtMDQ5TVVHZDZ0emhqeURWQ0p3OTdVY1JRQWVNTENkZE1WZ3huWDJfMGRj0gHkAUFVX3lxTFBENll6OHFrcjMtUzFadDZwdjg2cktGR3RPc0s2SFA1QlUyM3drRGNxdGpEMmtZM1RIVEhaMlYwN2ZSbWZzOGl5NUc2WkZfelo0czNkYXZBRGJxMDcyaDNubENDTDJXSl92Z2ozdlFxZTRCUk02bFJuQXFYeGxzcWtGbzRFRmxPZUVhUHMwNkRMWXlFTnFKUC0zdzhxNmZSRzhxRWgzUGh2NGJreWQwek5RaVA0TFRVT1hkeDhjYVRCcm1pdEJpY053Q3QyZkdlXzVBbmZsX2U5bTZkOXN4RTF1Y2R2Rw?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-c1db3e644f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-07T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQakhqZWVTclFITGxhQW93a3BmbUNfbWhzRlVuRDZzdEZnOHRmZEdQZTZoSldkT3lJc09DYnlfN1NDTzRfb0RteE9CX2prSTVoT0tZRENkNUZIZzZqSDZkQTRTTFlLa2NZZWpSaVhIeTdLeUh5YTl6Vy1jaXF3MFQtRGxIMjJKbVJGeVRVaXZmNFBnVzZFZmdyU2tUUmZNcWVMWWZsS3d0TEh3WEVlSTE4bDdEaFhzYmV5UjB0YmVzR2hHV2tqTGo4ekhOT1U3UW45a3RZRlkyY2LSAd4BQVVfeXFMTjFwM3A4algyUXhoWmRfMjZDZGxVVFUyekd2T2tfcm1VZEQ2ZndPbkJucEVVWG13T0pzM0NvOE5KOVJrZWFNcFJaWlprTzdMMlFtVDBfaVdhNW5xbHBBMkZkZTFydV82YnlTcjByb1JneEtjb3Z3WTZoNjBVSkdJenNzSl9PZVlxQmY3TTRKNllfNno5amFvdmlRQnk2dU16NTBvZDBHWlNyODhiX1dtdFN0NUhwYkZwM0ozTmNwd281ZWJCSHJPeERlcFN0T0k2dlpNZ2p0Q05zNVlLNHJR?oc=5"
+title: "На ТСК заслухали матір дитини, яку нібито усиновлював голова НАБУ Кривонос"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+На ТСК заслухали матір дитини, яку нібито усиновлював голова НАБУ Кривонос
+
+## Чому на цій шальці
+
+Внутрішня політика і розслідування без зв'язку з перебігом війни або переговорами.
+
+## Оригінал
+
+> На ТСК заслухали свідчення матері дитини, яку нібито усиновлював голова НАБУ Кривонос - ЗМІ - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQakhqZWVTclFITGxhQW93a3BmbUNfbWhzRlVuRDZzdEZnOHRmZEdQZTZoSldkT3lJc09DYnlfN1NDTzRfb0RteE9CX2prSTVoT0tZRENkNUZIZzZqSDZkQTRTTFlLa2NZZWpSaVhIeTdLeUh5YTl6Vy1jaXF3MFQtRGxIMjJKbVJGeVRVaXZmNFBnVzZFZmdyU2tUUmZNcWVMWWZsS3d0TEh3WEVlSTE4bDdEaFhzYmV5UjB0YmVzR2hHV2tqTGo4ekhOT1U3UW45a3RZRlkyY2LSAd4BQVVfeXFMTjFwM3A4algyUXhoWmRfMjZDZGxVVFUyekd2T2tfcm1VZEQ2ZndPbkJucEVVWG13T0pzM0NvOE5KOVJrZWFNcFJaWlprTzdMMlFtVDBfaVdhNW5xbHBBMkZkZTFydV82YnlTcjByb1JneEtjb3Z3WTZoNjBVSkdJenNzSl9PZVlxQmY3TTRKNllfNno5amFvdmlRQnk2dU16NTBvZDBHWlNyODhiX1dtdFN0NUhwYkZwM0ozTmNwd281ZWJCSHJPeERlcFN0T0k2dlpNZ2p0Q05zNVlLNHJR?oc=5)

@@ -1,0 +1,20 @@
+---
+id: "politics-ua-2d401ef4e1"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-03-26T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ3pyOWllWlVBeF8tZWhDM1JyZDU3ZmNveG1JdHdEQWhqZDNtMVhSVFduSnMyZjJBUncwZjh4MUpZLUIxbFVxSVZVdU9OcUxxSlRZc1BGTlNmd2dxQ2ZoSEluWF9FaFRVS3F5c1FfQ25sd0NOY2owckl0VzRaV1h6SmtkSzZzcHNXakZCZDh1TzhGTnJyWGo1dGozOU5lMGtP0gGmAUFVX3lxTFBfeTctamNxbWducllvckYxcHBsNVI3Q0ZuVmc1RjRxNUpYNS1GaXdHNjA1MWFMNU9IREw4UXNvUEJ1c2ZoZVZ0YlpvSFFCUzQwZzRPZlBpcVNteTBpa3FVN0I5RXJBRmtMdnA2Q2x2YmVlaEpTU0E4anNSZ19sQi1FUGNKYWN3OE9BSEtHSnY0SjQ5ZXduU2MwM25vb3RjNU5yOV9wWUE?oc=5"
+title: "Новий бундестаг розпочав роботу"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Новий бундестаг розпочав роботу. Справа за урядом - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ3pyOWllWlVBeF8tZWhDM1JyZDU3ZmNveG1JdHdEQWhqZDNtMVhSVFduSnMyZjJBUncwZjh4MUpZLUIxbFVxSVZVdU9OcUxxSlRZc1BGTlNmd2dxQ2ZoSEluWF9FaFRVS3F5c1FfQ25sd0NOY2owckl0VzRaV1h6SmtkSzZzcHNXakZCZDh1TzhGTnJyWGo1dGozOU5lMGtP0gGmAUFVX3lxTFBfeTctamNxbWducllvckYxcHBsNVI3Q0ZuVmc1RjRxNUpYNS1GaXdHNjA1MWFMNU9IREw4UXNvUEJ1c2ZoZVZ0YlpvSFFCUzQwZzRPZlBpcVNteTBpa3FVN0I5RXJBRmtMdnA2Q2x2YmVlaEpTU0E4anNSZ19sQi1FUGNKYWN3OE9BSEtHSnY0SjQ5ZXduU2MwM25vb3RjNU5yOV9wWUE?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-516f32fd84"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-04-14T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaHlnS3B6MzluN0FDbF9fUXI3QzlNTWxNa1h5YkZmVTMzeWF1ZFoyOFNOT0J0YkJQUHlHQzVLWFkwbXdYOUNySHd3OW96dkhpZGNvSUZHQ0N1WXJXRnhOWTFzcE1pQzdYS2dtS2xXSmlYQ1VoNVdQNXpNM2UxRzFLV0g1X2wxb2NjWWlFcnhfc1VTd1JSNG1UVlc4Vk5vX0pxUFRqVG1NXzFFRW1yN2V6LVNwSjRFY3Bjd1ZfZGFyRUJnS3U30gHKAUFVX3lxTE9hWU5CVncyYjBSRHlNamQ4SEE5RGZ0Nm9YM2Z3Sks5dU45Vy1jYk9Qck02X3JSc1NjamVvODg5SHJYYmhCMFdJZUc3QVNlNkMtenYxNW91clVlYUtTUWhmYzNTRmU3TVh6QVVVS20zbjVEM3Y3UHZ4YjBuWVZ4b2pwcDdOVVZmNXNUQWhlcHBIZ1FCdXJQeEZFeXZnVDJrVGFWUVlGNUZ6YlFPYmdDZUhaUzNHd0N0eXY3cVpSYU5LaERpbUowVDdibHc?oc=5"
+title: "ВР схвалила заяву про забезпечення захисту прав журналістів під час війни"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+ВР схвалила заяву про забезпечення захисту прав журналістів під час війни
+
+## Чому на цій шальці
+
+Внутрішня політика воєнного часу без прямого впливу на переговори чи бойові дії.
+
+## Оригінал
+
+> ВР схвалила заяву про забезпечення захисту прав журналістів під час війни - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMixAFBVV95cUxQaHlnS3B6MzluN0FDbF9fUXI3QzlNTWxNa1h5YkZmVTMzeWF1ZFoyOFNOT0J0YkJQUHlHQzVLWFkwbXdYOUNySHd3OW96dkhpZGNvSUZHQ0N1WXJXRnhOWTFzcE1pQzdYS2dtS2xXSmlYQ1VoNVdQNXpNM2UxRzFLV0g1X2wxb2NjWWlFcnhfc1VTd1JSNG1UVlc4Vk5vX0pxUFRqVG1NXzFFRW1yN2V6LVNwSjRFY3Bjd1ZfZGFyRUJnS3U30gHKAUFVX3lxTE9hWU5CVncyYjBSRHlNamQ4SEE5RGZ0Nm9YM2Z3Sks5dU45Vy1jYk9Qck02X3JSc1NjamVvODg5SHJYYmhCMFdJZUc3QVNlNkMtenYxNW91clVlYUtTUWhmYzNTRmU3TVh6QVVVS20zbjVEM3Y3UHZ4YjBuWVZ4b2pwcDdOVVZmNXNUQWhlcHBIZ1FCdXJQeEZFeXZnVDJrVGFWUVlGNUZ6YlFPYmdDZUhaUzNHd0N0eXY3cVpSYU5LaERpbUowVDdibHc?oc=5)

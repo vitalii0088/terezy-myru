@@ -1,0 +1,20 @@
+---
+id: "politics-ua-91ad8b12c3"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-06-06T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMHFuQTZYazFKaVB4Y0ZSUUlxT3NsdmJnVHhaZlc5bkJnQW1hY2lPWEt1bTgyNnl6WmNJNkp0bGF0VXdUbFowcG5UNUFGR3duOXgzOVlTemVRa2RSV1JmbHhQQTlzMTlUZWhCNkhqc0tjR3JLSTExMFR1TjRjTUM1ZF9PQ1BFcDBacmZGNHF4Z2xvMlBPU2Y1RXBwTDhqbWlKMXlYTk5tY0xLYjJJV21kRDUyb1F1TldyT3ZkQ00xLVpYdHNrM1ZVUtIBzgFBVV95cUxON0lvckN4dk5qeEt5c0IwWWZlRUZnNkVfaEtySnVpMUVFdVFsZnBQZUE3U2ozTlNqVnk3YTZTd3lDMmJnX21pYUl6TnBycXF1TXY0bEpBS1pKN3pfNkhMbklFWl9KYVE5UU9tdlp2bmJmX05mbTEtTmV6bXFiOHJ4ZTBlSG9NQlB4VTVuMElvbU5helk4cGQ2TnQ1c1VyVzRHcEdmZ1hLM1RUbHBsZWtxcm1uRDR1Snd5dWhXWEZaTFRVZEkxcWFyaHpHS3hXUQ?oc=5"
+title: "Рада ухвалила закон про дошкільну освіту: з’являться мобільні та сімейні дитсадки"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Рада ухвалила закон про дошкільну освіту - з’являться мобільні та сімейні дитсадки - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMHFuQTZYazFKaVB4Y0ZSUUlxT3NsdmJnVHhaZlc5bkJnQW1hY2lPWEt1bTgyNnl6WmNJNkp0bGF0VXdUbFowcG5UNUFGR3duOXgzOVlTemVRa2RSV1JmbHhQQTlzMTlUZWhCNkhqc0tjR3JLSTExMFR1TjRjTUM1ZF9PQ1BFcDBacmZGNHF4Z2xvMlBPU2Y1RXBwTDhqbWlKMXlYTk5tY0xLYjJJV21kRDUyb1F1TldyT3ZkQ00xLVpYdHNrM1ZVUtIBzgFBVV95cUxON0lvckN4dk5qeEt5c0IwWWZlRUZnNkVfaEtySnVpMUVFdVFsZnBQZUE3U2ozTlNqVnk3YTZTd3lDMmJnX21pYUl6TnBycXF1TXY0bEpBS1pKN3pfNkhMbklFWl9KYVE5UU9tdlp2bmJmX05mbTEtTmV6bXFiOHJ4ZTBlSG9NQlB4VTVuMElvbU5helk4cGQ2TnQ1c1VyVzRHcEdmZ1hLM1RUbHBsZWtxcm1uRDR1Snd5dWhXWEZaTFRVZEkxcWFyaHpHS3hXUQ?oc=5)

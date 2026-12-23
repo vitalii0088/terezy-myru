@@ -1,0 +1,28 @@
+---
+id: "politics-ua-2d163b6fd5"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-08-27T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNE9Sb0hWVjhadWE5XzJNTFFCUm9HUEJrZWVlaUZ6RHVnckFSTDVJanMzaThPaXVMdE8yaHhuaGlORngtS3lGbXZaTzNYcWdsRDBhOXkteHkwMk9tX1RteXhaUkhwc21oVGNJNVJMM1ZJNE5IVkRXTDVna2tHRm1IVWFrTkRpMnN5RlUxemEtUld2SWJtYUcyU3JtRXRORVd6VWU5b0ZjUjNhVEgzeFBHSm9aLURvcnhRajY5aUFwa3NFVTNKVHBIcnJuQWlIQdIB0wFBVV95cUxPY3cwT1dPTk11MFU1M3ZIcVhiNGt0ZFJ0aUVWaFFBLWJuUFRnaW1QU0tZN1RZaGo5LTZDV01lZ3FFNnFvdW5PUjljc04wNVowdnFNMmJaT2lMdWxRY2hOeW5oVi01Y2hnUlAwSjEtLWZnVlhnWTFpQWpEM3lJRVptWnRObTZvTVlKYjRsTDFpcjRzTFVsLXJTU1RPdzNBWlEzbTZtSldXM05WazVXUERoR0dzekxhcmZ2R3JaNWJoNkxSWV9UemFDRzZxRWptYTgzTzlB?oc=5"
+title: "Уряд дозволив депутаткам місцевих рад виїжджати за кордон під час воєнного стану"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Уряд дозволив депутаткам місцевих рад виїжджати за кордон під час воєнного стану
+
+## Чому на цій шальці
+
+Внутрішнє рішення в умовах воєнного стану, переговорів не стосується.
+
+## Оригінал
+
+> Уряд дозволив депутаткам місцевих рад виїжджати за кордон під час воєнного стану - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMizgFBVV95cUxPNE9Sb0hWVjhadWE5XzJNTFFCUm9HUEJrZWVlaUZ6RHVnckFSTDVJanMzaThPaXVMdE8yaHhuaGlORngtS3lGbXZaTzNYcWdsRDBhOXkteHkwMk9tX1RteXhaUkhwc21oVGNJNVJMM1ZJNE5IVkRXTDVna2tHRm1IVWFrTkRpMnN5RlUxemEtUld2SWJtYUcyU3JtRXRORVd6VWU5b0ZjUjNhVEgzeFBHSm9aLURvcnhRajY5aUFwa3NFVTNKVHBIcnJuQWlIQdIB0wFBVV95cUxPY3cwT1dPTk11MFU1M3ZIcVhiNGt0ZFJ0aUVWaFFBLWJuUFRnaW1QU0tZN1RZaGo5LTZDV01lZ3FFNnFvdW5PUjljc04wNVowdnFNMmJaT2lMdWxRY2hOeW5oVi01Y2hnUlAwSjEtLWZnVlhnWTFpQWpEM3lJRVptWnRObTZvTVlKYjRsTDFpcjRzTFVsLXJTU1RPdzNBWlEzbTZtSldXM05WazVXUERoR0dzekxhcmZ2R3JaNWJoNkxSWV9UemFDRzZxRWptYTgzTzlB?oc=5)

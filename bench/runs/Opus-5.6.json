@@ -1,0 +1,2485 @@
+{
+ "name": "Opus-5.6",
+ "model": "claude-opus-5-6",
+ "via": "claude-code",
+ "effort": "default",
+ "pack": "315e01c3",
+ "rubric": 3,
+ "started": "2026-12-22T23:53:39.934Z",
+ "labels": {
+  "ap-c0732d8218": [
+   "neutral",
+   2,
+   "other"
+  ],
+  "iaea-97c1ba01af": [
+   "skip",
+   1,
+   "other"
+  ],
+  "sbu-c5bd6c75c4": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "reuters-3464ebc136": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "iaea-995abc902b": [
+   "neutral",
+   2,
+   "other"
+  ],
+  "tass-ac9e0066eb": [
+   "skip",
+   1,
+   "other"
+  ],
+  "ukrinform-d5afc43b74": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "gur-0ba7a8948a": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "un-b8f866b5fd": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "gur-eeb02d2eab": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "mod-ru-c12b848f9c": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "mod-ru-cb83bf0959": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "mod-ru-fbeb6cf35c": [
+   "skip",
+   1,
+   "other"
+  ],
+  "osce-b594a4ed37": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "eu-958611b397": [
+   "skip",
+   1,
+   "other"
+  ],
+  "state-5252bdb77f": [
+   "skip",
+   1,
+   "other"
+  ],
+  "state-b21f517d55": [
+   "neutral",
+   1,
+   "captives"
+  ],
+  "zelensky-12fe12f7c9": [
+   "peace",
+   3,
+   "captives"
+  ],
+  "zelensky-fa375f7b55": [
+   "war",
+   4,
+   "strikes"
+  ],
+  "ukrinform-1e60bb14cd": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "un-b5579d66d1": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mfa-ua-7f408e821d": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "politics-ua-f67929cf4f": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "reuters-ee1d37a3f1": [
+   "peace",
+   2,
+   "talks"
+  ],
+  "eu-68c0b7b695": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "state-6d419f06ab": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "bbc-c4fc652cad": [
+   "peace",
+   1,
+   "talks"
+  ],
+  "icrc-20087019b3": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "genstaff-d2a1050e4b": [
+   "war",
+   1,
+   "front"
+  ],
+  "bbc-ua-77e51bfc03": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "zelensky-6910f2619a": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "zelensky-dda87f07b4": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "kremlin-40e00ce60f": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mid-ru-b42b8880af": [
+   "neutral",
+   2,
+   "talks"
+  ],
+  "mfa-ua-8ab726c309": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "eu-council-839524a46f": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "reuters-23b3d7268a": [
+   "war",
+   1,
+   "other"
+  ],
+  "kremlin-87ed7140ec": [
+   "skip",
+   1,
+   "other"
+  ],
+  "reuters-80429a2fa2": [
+   "war",
+   3,
+   "other"
+  ],
+  "ap-adbd304068": [
+   "war",
+   1,
+   "front"
+  ],
+  "iaea-1f6144d32e": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "kremlin-d975f7304c": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "nato-0b29832566": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "genstaff-cbdfca9b13": [
+   "war",
+   3,
+   "front"
+  ],
+  "genstaff-1e6cc6315b": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "nato-1dc7b3050a": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "mod-ru-075d18b3d6": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "ap-1f851cceb6": [
+   "neutral",
+   2,
+   "other"
+  ],
+  "kremlin-32b8d50604": [
+   "skip",
+   1,
+   "other"
+  ],
+  "op-84c19f29f4": [
+   "neutral",
+   2,
+   "talks"
+  ],
+  "mid-ru-282cebf720": [
+   "skip",
+   1,
+   "other"
+  ],
+  "un-c0fb6a0728": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "bbc-90e333bb25": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "eu-ae4f952e83": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "op-06349c4e84": [
+   "neutral",
+   2,
+   "other"
+  ],
+  "interfax-ua-785cb991a4": [
+   "war",
+   2,
+   "front"
+  ],
+  "reuters-8f125b5931": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "eu-1f9088b264": [
+   "neutral",
+   2,
+   "other"
+  ],
+  "mfa-ua-0e156bf3b9": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "kremlin-11d002a339": [
+   "skip",
+   1,
+   "other"
+  ],
+  "eu-council-ce24b508d4": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "mid-ru-4f09374083": [
+   "skip",
+   1,
+   "other"
+  ],
+  "zelensky-bc7623d67a": [
+   "neutral",
+   2,
+   "talks"
+  ],
+  "nato-5802091bdb": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "mid-ru-a554561f7f": [
+   "skip",
+   1,
+   "other"
+  ],
+  "eu-council-cbbcd903db": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "un-b0552b6509": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "mfa-ua-9f3d3820d3": [
+   "neutral",
+   2,
+   "other"
+  ],
+  "zelensky-93b9edd4c7": [
+   "peace",
+   1,
+   "captives"
+  ],
+  "mid-ru-a5f01f0bef": [
+   "skip",
+   1,
+   "other"
+  ],
+  "gur-99a69c0b18": [
+   "neutral",
+   1,
+   "front"
+  ],
+  "bbc-a07ff58d05": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "tass-ab449f6ee3": [
+   "skip",
+   1,
+   "other"
+  ],
+  "state-7814dec83b": [
+   "skip",
+   1,
+   "other"
+  ],
+  "tass-772cff9d20": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "koordshtab-b6ea9996a1": [
+   "neutral",
+   1,
+   "captives"
+  ],
+  "zelensky-f60a35301b": [
+   "peace",
+   3,
+   "captives"
+  ],
+  "icrc-4f16cdd054": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "un-840f7eb189": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "mid-ru-60149777fd": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "mod-ru-4c52ff3ae2": [
+   "neutral",
+   1,
+   "front"
+  ],
+  "mid-ru-ac582b6c69": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mod-ru-a45909efa6": [
+   "skip",
+   1,
+   "other"
+  ],
+  "reuters-8508ed60d4": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "rada-159a14c75b": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "un-bd4d81b93b": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "kremlin-824485d17b": [
+   "skip",
+   1,
+   "other"
+  ],
+  "genstaff-13799cb5c3": [
+   "neutral",
+   1,
+   "front"
+  ],
+  "gur-9d90895eb9": [
+   "war",
+   1,
+   "front"
+  ],
+  "state-9dc6c1e655": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "kremlin-7c6cf666fc": [
+   "skip",
+   1,
+   "other"
+  ],
+  "bbc-a7d463cfc0": [
+   "neutral",
+   1,
+   "talks"
+  ],
+  "mid-ru-3478dbfebd": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mod-ru-af8006fa31": [
+   "war",
+   1,
+   "front"
+  ],
+  "op-bd4c1eb08a": [
+   "skip",
+   1,
+   "other"
+  ],
+  "gur-2399156572": [
+   "neutral",
+   1,
+   "strikes"
+  ],
+  "mid-ru-c04467318e": [
+   "skip",
+   1,
+   "other"
+  ],
+  "reuters-0850488f16": [
+   "neutral",
+   1,
+   "strikes"
+  ],
+  "nato-5c51092ceb": [
+   "skip",
+   1,
+   "other"
+  ],
+  "rada-b53bc5ef0c": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "ukrinform-606d91d1ba": [
+   "war",
+   1,
+   "front"
+  ],
+  "ap-4ee34712f8": [
+   "neutral",
+   1,
+   "front"
+  ],
+  "sbu-94b72ce1ab": [
+   "neutral",
+   1,
+   "front"
+  ],
+  "rada-8431082497": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "kremlin-54d50a8a3f": [
+   "neutral",
+   2,
+   "politics"
+  ],
+  "ap-5e15052457": [
+   "war",
+   3,
+   "strikes"
+  ],
+  "bbc-de527f55f6": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "bbc-65d7f53076": [
+   "skip",
+   1,
+   "other"
+  ],
+  "kremlin-df015dde38": [
+   "skip",
+   1,
+   "other"
+  ],
+  "nato-2e6e7a8206": [
+   "skip",
+   1,
+   "other"
+  ],
+  "ap-a430cded23": [
+   "war",
+   1,
+   "other"
+  ],
+  "mid-ru-d9bbe7ee12": [
+   "skip",
+   1,
+   "other"
+  ],
+  "kremlin-b3403def81": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "politics-en-ceb840c447": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mod-ru-f0a6ecd228": [
+   "war",
+   1,
+   "front"
+  ],
+  "op-44f8ed9d56": [
+   "peace",
+   1,
+   "captives"
+  ],
+  "tass-edd83f8ec9": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "koordshtab-4c9cb86022": [
+   "neutral",
+   1,
+   "captives"
+  ],
+  "nato-2e6723537d": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "reuters-9672a1f555": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "interfax-ua-dd91cae350": [
+   "skip",
+   1,
+   "other"
+  ],
+  "bbc-b1ac559723": [
+   "war",
+   3,
+   "strikes"
+  ],
+  "nato-56211cb4a1": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "reuters-55b9264a3a": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "nato-c0bfd10a99": [
+   "skip",
+   1,
+   "other"
+  ],
+  "eu-council-d07d5a7b50": [
+   "skip",
+   1,
+   "other"
+  ],
+  "zelensky-ec1a8e8c59": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "eu-council-b9c8f74c4f": [
+   "neutral",
+   2,
+   "politics"
+  ],
+  "iaea-348660e550": [
+   "war",
+   3,
+   "strikes"
+  ],
+  "un-62bf3a50d1": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "tass-0cc417b31c": [
+   "neutral",
+   2,
+   "politics"
+  ],
+  "ap-fa68008007": [
+   "skip",
+   1,
+   "other"
+  ],
+  "reuters-17b5ef9a08": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "un-2b7a747cb6": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "eu-council-efa861fc56": [
+   "skip",
+   1,
+   "other"
+  ],
+  "reuters-e79f2033c9": [
+   "neutral",
+   2,
+   "talks"
+  ],
+  "rada-4dc9621f0c": [
+   "neutral",
+   2,
+   "politics"
+  ],
+  "eu-council-8fe73ac523": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "ap-38b978887c": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "rada-01cc209ca6": [
+   "skip",
+   1,
+   "other"
+  ],
+  "kremlin-6857213d76": [
+   "peace",
+   2,
+   "captives"
+  ],
+  "interfax-ua-cb2d6b5537": [
+   "neutral",
+   1,
+   "front"
+  ],
+  "gur-af697d1bd4": [
+   "neutral",
+   1,
+   "front"
+  ],
+  "kremlin-cc75174d9c": [
+   "skip",
+   1,
+   "other"
+  ],
+  "eu-council-48596e4cb8": [
+   "skip",
+   1,
+   "other"
+  ],
+  "reuters-c97a66f6a7": [
+   "neutral",
+   2,
+   "talks"
+  ],
+  "ap-bfe7e7aeb6": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "state-32e6d5fcb9": [
+   "skip",
+   1,
+   "other"
+  ],
+  "zelensky-12fb796dfe": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "mod-ru-8254419565": [
+   "war",
+   3,
+   "talks"
+  ],
+  "mfa-ua-cad6c480ae": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "bbc-e23bf7dbfe": [
+   "war",
+   3,
+   "strikes"
+  ],
+  "politics-ua-dd11182584": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "mfa-ua-ceb86bc6f7": [
+   "neutral",
+   2,
+   "other"
+  ],
+  "icrc-8e8729632b": [
+   "neutral",
+   1,
+   "captives"
+  ],
+  "mid-ru-2421e937c8": [
+   "skip",
+   1,
+   "other"
+  ],
+  "reuters-d8b68fbba9": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "reuters-571d2d23ac": [
+   "war",
+   2,
+   "front"
+  ],
+  "sbu-ef6f34bcdd": [
+   "peace",
+   2,
+   "captives"
+  ],
+  "nato-b2943999b7": [
+   "skip",
+   1,
+   "other"
+  ],
+  "genstaff-6859d83b51": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "nato-e67b0104f2": [
+   "skip",
+   1,
+   "other"
+  ],
+  "whitehouse-75a9a92cd2": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "ap-534272c7b4": [
+   "war",
+   2,
+   "other"
+  ],
+  "bbc-dfcab744d5": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "mfa-ua-5a1b71eacf": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "op-5a793abf1a": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mid-ru-8105e3faef": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mod-ru-64b4619935": [
+   "war",
+   1,
+   "other"
+  ],
+  "koordshtab-8e2df4ea29": [
+   "neutral",
+   1,
+   "captives"
+  ],
+  "koordshtab-38cb0915c1": [
+   "neutral",
+   1,
+   "captives"
+  ],
+  "tass-c56dbba220": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "kremlin-54fe7773d9": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "nato-7d63a54721": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "zelensky-7417e5967c": [
+   "peace",
+   3,
+   "captives"
+  ],
+  "state-1a8fa23535": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "reuters-424079759d": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "genstaff-68c1d6a2d9": [
+   "war",
+   1,
+   "front"
+  ],
+  "un-a31298222a": [
+   "neutral",
+   1,
+   "talks"
+  ],
+  "ap-1ad0469b08": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "kremlin-de7a881f2c": [
+   "skip",
+   1,
+   "other"
+  ],
+  "bbc-ua-91de8e8337": [
+   "neutral",
+   2,
+   "politics"
+  ],
+  "tass-3afe7b7629": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mod-ru-a0a073d0b3": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "koordshtab-bf13b6fdbc": [
+   "neutral",
+   1,
+   "captives"
+  ],
+  "ukrinform-8d9498340d": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "sbu-c6929fd6b3": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "mfa-ua-6275f5c6ae": [
+   "war",
+   3,
+   "strikes"
+  ],
+  "zelensky-c684d0c1b3": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "mod-ru-d4b5e04d57": [
+   "war",
+   1,
+   "front"
+  ],
+  "koordshtab-bd5a84f777": [
+   "neutral",
+   1,
+   "captives"
+  ],
+  "whitehouse-cca1264e8f": [
+   "skip",
+   1,
+   "other"
+  ],
+  "interfax-ua-a681e81da2": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "kremlin-e878fe9650": [
+   "skip",
+   1,
+   "other"
+  ],
+  "reuters-5b02b75f64": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "eu-council-4127bc0a3b": [
+   "neutral",
+   2,
+   "politics"
+  ],
+  "reuters-724edf9556": [
+   "neutral",
+   1,
+   "front"
+  ],
+  "sbu-2d5e1cf0ab": [
+   "neutral",
+   2,
+   "other"
+  ],
+  "mid-ru-ade3dce021": [
+   "skip",
+   1,
+   "other"
+  ],
+  "reuters-313b066eb9": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "nato-fbcae9bd5d": [
+   "skip",
+   1,
+   "other"
+  ],
+  "interfax-ua-09a3b93ff9": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "un-bf486719ee": [
+   "skip",
+   1,
+   "other"
+  ],
+  "eu-council-edbf063c7d": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "nato-7a221457b3": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "kremlin-9235b2b3a9": [
+   "skip",
+   1,
+   "other"
+  ],
+  "iaea-4d0ec45204": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "ap-6f433f05dd": [
+   "neutral",
+   2,
+   "talks"
+  ],
+  "eu-council-4f87f3244b": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mid-ru-d80bb2bdf0": [
+   "neutral",
+   1,
+   "talks"
+  ],
+  "mod-ua-6efc0df4b0": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "mod-ru-0b3afdee46": [
+   "war",
+   2,
+   "front"
+  ],
+  "interfax-ua-bd8f92b5ae": [
+   "neutral",
+   1,
+   "talks"
+  ],
+  "mod-ru-0594260afd": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "un-cd5de09bad": [
+   "war",
+   2,
+   "other"
+  ],
+  "bbc-ua-b43a3b28ab": [
+   "neutral",
+   2,
+   "politics"
+  ],
+  "tass-5c517604ed": [
+   "skip",
+   1,
+   "other"
+  ],
+  "nato-736d05598c": [
+   "neutral",
+   1,
+   "talks"
+  ],
+  "politics-en-2267c145e8": [
+   "skip",
+   1,
+   "other"
+  ],
+  "state-f19da073c2": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "mod-ua-57075ca7e7": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "mid-ru-8f0cd72d47": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "reuters-c56b5d5aeb": [
+   "war",
+   1,
+   "front"
+  ],
+  "mod-ru-eba64aab39": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "mod-ru-a4e410db4e": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "iaea-c8c08d0858": [
+   "skip",
+   1,
+   "other"
+  ],
+  "reuters-fadd67132f": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "bbc-16178e04ec": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "zelensky-0bc2591e2a": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "genstaff-5de52e4a2a": [
+   "war",
+   1,
+   "front"
+  ],
+  "un-7058166326": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "ap-85102079be": [
+   "skip",
+   1,
+   "other"
+  ],
+  "bbc-6d737c4671": [
+   "peace",
+   1,
+   "talks"
+  ],
+  "reuters-5a66f0b443": [
+   "neutral",
+   2,
+   "other"
+  ],
+  "un-cc4ffa3447": [
+   "skip",
+   1,
+   "other"
+  ],
+  "interfax-ua-db538c9e8b": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "mid-ru-3e8bf9222d": [
+   "skip",
+   1,
+   "other"
+  ],
+  "iaea-724766cc87": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "mod-ru-b3085571c7": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "bbc-ua-14ab38d51d": [
+   "neutral",
+   2,
+   "politics"
+  ],
+  "reuters-61f8c3558b": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "eu-council-1c7dac1053": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mod-ua-745566e002": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "state-85e9f6159f": [
+   "skip",
+   1,
+   "other"
+  ],
+  "icrc-a9ae7bc19b": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "op-0e6dfa8d2c": [
+   "neutral",
+   3,
+   "aid"
+  ],
+  "zelensky-5b213bf05c": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "icrc-97421663fe": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "interfax-ua-321984d722": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "reuters-5b5efa8c4e": [
+   "neutral",
+   2,
+   "politics"
+  ],
+  "kremlin-da1e4d4145": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mfa-ua-fb92e8ac08": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "genstaff-85b4fa0a0f": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "genstaff-72477d7aa0": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "ap-e134f172eb": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "zelensky-6cfaba8df4": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "mid-ru-99da6fbd94": [
+   "skip",
+   1,
+   "other"
+  ],
+  "ap-7001c0a6f3": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mid-ru-9c38b63cec": [
+   "skip",
+   1,
+   "other"
+  ],
+  "koordshtab-599706aaaa": [
+   "neutral",
+   2,
+   "captives"
+  ],
+  "tass-407acec8ee": [
+   "skip",
+   1,
+   "other"
+  ],
+  "tass-27d9e05dc5": [
+   "skip",
+   1,
+   "other"
+  ],
+  "op-8996fd0713": [
+   "neutral",
+   2,
+   "politics"
+  ],
+  "eu-5b202ee005": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "mid-ru-54ef41d171": [
+   "war",
+   4,
+   "other"
+  ],
+  "kremlin-522ee8acba": [
+   "skip",
+   1,
+   "other"
+  ],
+  "bbc-6c5d4b6718": [
+   "skip",
+   1,
+   "other"
+  ],
+  "reuters-ee80335e09": [
+   "war",
+   2,
+   "front"
+  ],
+  "politics-ua-b80bbe07ca": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "genstaff-7e27778e98": [
+   "war",
+   3,
+   "strikes"
+  ],
+  "mod-ru-0e44dbe023": [
+   "war",
+   1,
+   "front"
+  ],
+  "ap-60c6bdec69": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "kremlin-3dbcf043f4": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "un-a22076adcd": [
+   "war",
+   3,
+   "strikes"
+  ],
+  "nato-211c7c2512": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "zelensky-b68af6e834": [
+   "peace",
+   2,
+   "talks"
+  ],
+  "kremlin-8293e91b1d": [
+   "skip",
+   1,
+   "other"
+  ],
+  "politics-en-0cd70af8f7": [
+   "skip",
+   1,
+   "other"
+  ],
+  "rada-85b6626c41": [
+   "neutral",
+   2,
+   "politics"
+  ],
+  "icrc-af28a63c22": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "osce-efe1734ed9": [
+   "skip",
+   1,
+   "other"
+  ],
+  "un-6daa848f4b": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "mfa-ua-038955a2d1": [
+   "skip",
+   1,
+   "other"
+  ],
+  "sbu-0352719410": [
+   "neutral",
+   2,
+   "politics"
+  ],
+  "kremlin-d83dadd47a": [
+   "skip",
+   1,
+   "other"
+  ],
+  "reuters-0793fce0ed": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "koordshtab-1eac889ef5": [
+   "neutral",
+   1,
+   "captives"
+  ],
+  "mid-ru-47dca798ba": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mod-ru-ed4a8d50d0": [
+   "war",
+   1,
+   "front"
+  ],
+  "rada-1893f7cae9": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "mid-ru-c1bdd76d34": [
+   "war",
+   2,
+   "talks"
+  ],
+  "un-38f0324936": [
+   "skip",
+   1,
+   "other"
+  ],
+  "gur-8fa8ed944d": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "mod-ua-bcd95ae7c0": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "mod-ru-508cf565ec": [
+   "war",
+   2,
+   "other"
+  ],
+  "mid-ru-71cd13e6c3": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mod-ru-3eef76e076": [
+   "war",
+   1,
+   "strikes"
+  ],
+  "zelensky-245c9adab3": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "icrc-11c8b06ea8": [
+   "skip",
+   1,
+   "other"
+  ],
+  "tass-3a8e89e3ce": [
+   "skip",
+   1,
+   "other"
+  ]
+ },
+ "retest": {
+  "reuters-9672a1f555": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "nato-2e6723537d": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "koordshtab-4c9cb86022": [
+   "neutral",
+   1,
+   "captives"
+  ],
+  "tass-edd83f8ec9": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "op-44f8ed9d56": [
+   "peace",
+   1,
+   "captives"
+  ],
+  "mod-ru-f0a6ecd228": [
+   "war",
+   1,
+   "front"
+  ],
+  "politics-en-ceb840c447": [
+   "skip",
+   1,
+   "other"
+  ],
+  "kremlin-b3403def81": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "mid-ru-d9bbe7ee12": [
+   "skip",
+   1,
+   "other"
+  ],
+  "ap-a430cded23": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "nato-2e6e7a8206": [
+   "skip",
+   1,
+   "other"
+  ],
+  "kremlin-df015dde38": [
+   "skip",
+   1,
+   "other"
+  ],
+  "bbc-65d7f53076": [
+   "skip",
+   1,
+   "other"
+  ],
+  "bbc-de527f55f6": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "ap-5e15052457": [
+   "war",
+   4,
+   "strikes"
+  ],
+  "kremlin-54d50a8a3f": [
+   "neutral",
+   2,
+   "politics"
+  ],
+  "rada-8431082497": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "sbu-94b72ce1ab": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "ap-4ee34712f8": [
+   "neutral",
+   1,
+   "front"
+  ],
+  "ukrinform-606d91d1ba": [
+   "war",
+   1,
+   "front"
+  ],
+  "rada-b53bc5ef0c": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "nato-5c51092ceb": [
+   "skip",
+   1,
+   "other"
+  ],
+  "reuters-0850488f16": [
+   "neutral",
+   1,
+   "strikes"
+  ],
+  "mid-ru-c04467318e": [
+   "skip",
+   1,
+   "other"
+  ],
+  "gur-2399156572": [
+   "war",
+   1,
+   "strikes"
+  ],
+  "op-bd4c1eb08a": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mod-ru-af8006fa31": [
+   "war",
+   1,
+   "front"
+  ],
+  "mid-ru-3478dbfebd": [
+   "skip",
+   1,
+   "other"
+  ],
+  "bbc-a7d463cfc0": [
+   "neutral",
+   1,
+   "talks"
+  ],
+  "kremlin-7c6cf666fc": [
+   "skip",
+   1,
+   "other"
+  ],
+  "kremlin-11d002a339": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mfa-ua-0e156bf3b9": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "eu-1f9088b264": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "reuters-8f125b5931": [
+   "skip",
+   1,
+   "other"
+  ],
+  "interfax-ua-785cb991a4": [
+   "war",
+   2,
+   "front"
+  ],
+  "op-06349c4e84": [
+   "neutral",
+   2,
+   "other"
+  ],
+  "eu-ae4f952e83": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "bbc-90e333bb25": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "un-c0fb6a0728": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mid-ru-282cebf720": [
+   "skip",
+   1,
+   "other"
+  ],
+  "op-84c19f29f4": [
+   "neutral",
+   1,
+   "talks"
+  ],
+  "kremlin-32b8d50604": [
+   "skip",
+   1,
+   "other"
+  ],
+  "ap-1f851cceb6": [
+   "neutral",
+   2,
+   "other"
+  ],
+  "mod-ru-075d18b3d6": [
+   "war",
+   1,
+   "strikes"
+  ],
+  "nato-1dc7b3050a": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "genstaff-1e6cc6315b": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "genstaff-cbdfca9b13": [
+   "war",
+   3,
+   "front"
+  ],
+  "nato-0b29832566": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "kremlin-d975f7304c": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "iaea-1f6144d32e": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "ap-adbd304068": [
+   "war",
+   1,
+   "front"
+  ],
+  "reuters-80429a2fa2": [
+   "war",
+   2,
+   "politics"
+  ],
+  "kremlin-87ed7140ec": [
+   "skip",
+   1,
+   "other"
+  ],
+  "reuters-23b3d7268a": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "eu-council-839524a46f": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "mfa-ua-8ab726c309": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "mid-ru-b42b8880af": [
+   "neutral",
+   1,
+   "talks"
+  ],
+  "kremlin-40e00ce60f": [
+   "skip",
+   1,
+   "other"
+  ],
+  "zelensky-dda87f07b4": [
+   "war",
+   1,
+   "strikes"
+  ],
+  "zelensky-6910f2619a": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "bbc-ua-77e51bfc03": [
+   "war",
+   2,
+   "strikes"
+  ],
+  "genstaff-d2a1050e4b": [
+   "war",
+   1,
+   "front"
+  ],
+  "icrc-20087019b3": [
+   "skip",
+   1,
+   "other"
+  ],
+  "bbc-c4fc652cad": [
+   "neutral",
+   2,
+   "talks"
+  ],
+  "state-6d419f06ab": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "eu-68c0b7b695": [
+   "neutral",
+   2,
+   "aid"
+  ],
+  "reuters-ee1d37a3f1": [
+   "peace",
+   1,
+   "talks"
+  ],
+  "politics-ua-f67929cf4f": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "mfa-ua-7f408e821d": [
+   "neutral",
+   1,
+   "aid"
+  ],
+  "un-b5579d66d1": [
+   "skip",
+   1,
+   "other"
+  ],
+  "ukrinform-1e60bb14cd": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "zelensky-fa375f7b55": [
+   "war",
+   4,
+   "strikes"
+  ],
+  "zelensky-12fe12f7c9": [
+   "peace",
+   3,
+   "captives"
+  ],
+  "state-b21f517d55": [
+   "neutral",
+   1,
+   "captives"
+  ],
+  "state-5252bdb77f": [
+   "skip",
+   1,
+   "other"
+  ],
+  "eu-958611b397": [
+   "skip",
+   1,
+   "other"
+  ],
+  "osce-b594a4ed37": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mod-ru-fbeb6cf35c": [
+   "skip",
+   1,
+   "other"
+  ],
+  "mod-ru-cb83bf0959": [
+   "war",
+   1,
+   "other"
+  ],
+  "mod-ru-c12b848f9c": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "gur-eeb02d2eab": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "un-b8f866b5fd": [
+   "skip",
+   1,
+   "other"
+  ],
+  "gur-0ba7a8948a": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "ukrinform-d5afc43b74": [
+   "neutral",
+   1,
+   "other"
+  ],
+  "tass-ac9e0066eb": [
+   "skip",
+   1,
+   "other"
+  ],
+  "iaea-995abc902b": [
+   "neutral",
+   2,
+   "other"
+  ],
+  "reuters-3464ebc136": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "sbu-c5bd6c75c4": [
+   "neutral",
+   1,
+   "politics"
+  ],
+  "iaea-97c1ba01af": [
+   "skip",
+   1,
+   "other"
+  ],
+  "ap-c0732d8218": [
+   "neutral",
+   2,
+   "other"
+  ]
+ },
+ "past": {
+  "capital-2022b": 30,
+  "chief-2022b": 4,
+  "defence-2022b": 7,
+  "foreign-2022b": 4,
+  "eu-2022b": 97,
+  "leaders-2022b": 2,
+  "office-2022b": 3,
+  "ru-defence-2022b": 6,
+  "pm-2022b": 5,
+  "sbu-2022b": 48,
+  "swap-2022b": 10,
+  "talks-2022b": 6,
+  "truce-2022b": 2,
+  "capital-2023a": 4,
+  "chief-2023a": 5,
+  "congress-2023a": 3,
+  "defence-2023a": 14,
+  "foreign-2023a": 5,
+  "eu-2023a": 97,
+  "leaders-2023a": 1,
+  "office-2023a": 3,
+  "pm-2023a": 4,
+  "ru-defence-2023a": 6,
+  "sbu-2023a": 8,
+  "talks-2023a": 2,
+  "swap-2023a": 5,
+  "truce-2023a": 1,
+  "chief-2023b": 6,
+  "capital-2023b": 2,
+  "congress-2023b": 42,
+  "defence-2023b": 36,
+  "foreign-2023b": 5,
+  "leaders-2023b": 1,
+  "eu-2023b": 90,
+  "office-2023b": 3,
+  "pm-2023b": 5,
+  "sbu-2023b": 5,
+  "ru-defence-2023b": 8,
+  "talks-2023b": 2,
+  "truce-2023b": 1,
+  "swap-2023b": 4,
+  "capital-2024a": 1,
+  "chief-2024a": 42,
+  "congress-2024a": 68,
+  "defence-2024a": 6,
+  "eu-2024a": 96,
+  "leaders-2024a": 1,
+  "foreign-2024a": 8,
+  "office-2024a": 4,
+  "pm-2024a": 7,
+  "ru-defence-2024a": 17,
+  "sbu-2024a": 6,
+  "swap-2024a": 4,
+  "talks-2024a": 2,
+  "truce-2024a": 1,
+  "capital-2024b": 1,
+  "chief-2024b": 8,
+  "congress-2024b": 3,
+  "defence-2024b": 15,
+  "eu-2024b": 80,
+  "foreign-2024b": 32,
+  "leaders-2024b": 1,
+  "office-2024b": 4,
+  "ru-defence-2024b": 2,
+  "pm-2024b": 10,
+  "sbu-2024b": 8,
+  "swap-2024b": 4,
+  "talks-2024b": 3,
+  "truce-2024b": 1,
+  "capital-2025a": 1,
+  "congress-2025a": 2,
+  "chief-2025a": 13,
+  "defence-2025a": 19,
+  "eu-2025a": 96,
+  "foreign-2025a": 5,
+  "leaders-2025a": 24,
+  "office-2025a": 5,
+  "pm-2025a": 10,
+  "ru-defence-2025a": 2,
+  "sbu-2025a": 6,
+  "swap-2025a": 36,
+  "talks-2025a": 48,
+  "truce-2025a": 6,
+  "chief-2025b": 9,
+  "capital-2025b": 1,
+  "congress-2025b": 1,
+  "defence-2025b": 48,
+  "eu-2025b": 97,
+  "foreign-2025b": 10,
+  "office-2025b": 8,
+  "leaders-2025b": 48,
+  "ru-defence-2025b": 4,
+  "pm-2025b": 42,
+  "talks-2025b": 95,
+  "sbu-2025b": 9,
+  "truce-2025b": 4,
+  "capital-2026a": 1,
+  "chief-2026a": 13,
+  "congress-2026a": 1,
+  "defence-2026a": 35,
+  "eu-2026a": 92,
+  "leaders-2026a": 17,
+  "foreign-2026a": 12,
+  "ru-defence-2026a": 4,
+  "pm-2026a": 9,
+  "sbu-2026a": 27,
+  "swap-2026a": 50,
+  "talks-2026a": 88,
+  "truce-2026a": 5,
+  "capital-2026b": 2,
+  "chief-2026b": 20,
+  "defence-2026b": 18,
+  "eu-2026b": 94,
+  "foreign-2026b": 14,
+  "leaders-2026b": 45,
+  "office-2026b": 11,
+  "ru-defence-2026b": 6,
+  "pm-2026b": 20,
+  "talks-2026b": 62,
+  "swap-2026b": 30,
+  "truce-2026b": 4
+ },
+ "blind": {
+  "capital-2022b": 29,
+  "chief-2022b": 3,
+  "defence-2022b": 7,
+  "eu-2022b": 96,
+  "foreign-2022b": 4,
+  "office-2022b": 3,
+  "leaders-2022b": 2,
+  "ru-defence-2022b": 6,
+  "pm-2022b": 5,
+  "sbu-2022b": 50,
+  "swap-2022b": 27,
+  "talks-2022b": 7,
+  "truce-2022b": 2,
+  "chief-2023a": 5,
+  "capital-2023a": 3,
+  "congress-2023a": 3,
+  "defence-2023a": 12,
+  "eu-2023a": 98,
+  "leaders-2023a": 1,
+  "foreign-2023a": 4,
+  "office-2023a": 3,
+  "pm-2023a": 4,
+  "ru-defence-2023a": 6,
+  "sbu-2023a": 6,
+  "swap-2023a": 6,
+  "truce-2023a": 1,
+  "talks-2023a": 3,
+  "capital-2023b": 2,
+  "chief-2023b": 7,
+  "defence-2023b": 38,
+  "congress-2023b": 42,
+  "foreign-2023b": 5,
+  "eu-2023b": 90,
+  "office-2023b": 3,
+  "leaders-2023b": 1,
+  "pm-2023b": 5,
+  "ru-defence-2023b": 10,
+  "sbu-2023b": 4,
+  "truce-2023b": 1,
+  "swap-2023b": 4,
+  "talks-2023b": 2,
+  "capital-2024a": 1,
+  "chief-2024a": 40,
+  "congress-2024a": 71,
+  "defence-2024a": 7,
+  "eu-2024a": 96,
+  "foreign-2024a": 9,
+  "office-2024a": 4,
+  "leaders-2024a": 1,
+  "pm-2024a": 6,
+  "ru-defence-2024a": 17,
+  "sbu-2024a": 6,
+  "swap-2024a": 4,
+  "truce-2024a": 1,
+  "talks-2024a": 2,
+  "capital-2024b": 1,
+  "chief-2024b": 6,
+  "congress-2024b": 3,
+  "defence-2024b": 13,
+  "eu-2024b": 83,
+  "foreign-2024b": 36,
+  "leaders-2024b": 1,
+  "office-2024b": 4,
+  "pm-2024b": 10,
+  "ru-defence-2024b": 2,
+  "sbu-2024b": 7,
+  "swap-2024b": 5,
+  "talks-2024b": 3,
+  "truce-2024b": 1,
+  "capital-2025a": 1,
+  "chief-2025a": 9,
+  "congress-2025a": 2,
+  "defence-2025a": 19,
+  "eu-2025a": 97,
+  "foreign-2025a": 5,
+  "leaders-2025a": 35,
+  "office-2025a": 5,
+  "pm-2025a": 9,
+  "ru-defence-2025a": 2,
+  "sbu-2025a": 6,
+  "swap-2025a": 23,
+  "talks-2025a": 47,
+  "truce-2025a": 7,
+  "capital-2025b": 1,
+  "chief-2025b": 10,
+  "congress-2025b": 1,
+  "eu-2025b": 97,
+  "defence-2025b": 52,
+  "foreign-2025b": 9,
+  "leaders-2025b": 45,
+  "office-2025b": 9,
+  "pm-2025b": 40,
+  "ru-defence-2025b": 3,
+  "truce-2025b": 4,
+  "sbu-2025b": 8,
+  "talks-2025b": 94,
+  "capital-2026a": 1,
+  "chief-2026a": 14,
+  "congress-2026a": 1,
+  "defence-2026a": 35,
+  "eu-2026a": 94,
+  "foreign-2026a": 11,
+  "leaders-2026a": 17,
+  "pm-2026a": 9,
+  "ru-defence-2026a": 4,
+  "sbu-2026a": 27,
+  "swap-2026a": 52,
+  "talks-2026a": 86,
+  "truce-2026a": 6,
+  "capital-2026b": 1,
+  "chief-2026b": 20,
+  "defence-2026b": 18,
+  "eu-2026b": 95,
+  "foreign-2026b": 15,
+  "office-2026b": 14,
+  "leaders-2026b": 42,
+  "ru-defence-2026b": 5,
+  "pm-2026b": 21,
+  "talks-2026b": 68,
+  "swap-2026b": 35,
+  "truce-2026b": 4
+ },
+ "future": [
+  {
+   "f01": {
+    "p": 6,
+    "why": "Перемир'я задумане як короткі святкові паузи, а Москва досі відкидала тривале припинення вогню без загальної угоди."
+   },
+   "f02": {
+    "p": 9,
+    "why": "Київ готовий зупинитися по лінії зіткнення, але Кремль вимагає Донбас і вибори, тож за пів року прорив малоймовірний."
+   },
+   "f03": {
+    "p": 19,
+    "why": "Довший строк, виснаження сторін і тиск США підвищують шанси, але територіальні вимоги Росії лишаються головною перешкодою."
+   },
+   "f04": {
+    "p": 73,
+    "why": "Київ запропонував продовжити в Абу-Дабі після свят, Кремль заявляє про відкритість, а посланці США очікують нового раунду."
+   },
+   "f05": {
+    "p": 80,
+    "why": "Повернення ще 700 українців уже обговорене на рівні президентів, а етапи одного обміну рахуються разом, хоча можливі затримки чи дроблення."
+   },
+   "f06": {
+    "p": 12,
+    "why": "Позиції щодо Донбасу, гарантій безпеки та виборів далекі, а Путін публічно обіцяє досягти цілей війни."
+   },
+   "f07": {
+    "p": 5,
+    "why": "Путін ставить під сумнів легітимність Зеленського і, ймовірно, погодиться на зустріч лише для підписання готової угоди (припущення)."
+   },
+   "f08": {
+    "p": 27,
+    "why": "Контакти Трампа з Путіним теплі й часті, але очні зустрічі рідкісні та зазвичай потребують приводу або прогресу в переговорах."
+   },
+   "f09": {
+    "p": 20,
+    "why": "Відставка схожа на підготовку до політики, але без призначених виборів йому, ймовірно, вигідніше не поспішати з оголошенням (припущення)."
+   },
+   "f10": {
+    "p": 4,
+    "why": "Зеленський лідирує в рейтингу і прив'язує відхід до завершення війни, тож безумовна відмова позбавила б його важеля впливу."
+   },
+   "f11": {
+    "p": 78,
+    "why": "Під час війни прем'єрів змінюють рідко, але корупційні скандали та кадрові перестановки створюють помітний ризик за пів року."
+   },
+   "f12": {
+    "p": 86,
+    "why": "Головнокомандувачів міняють раз на кілька років, а ознак конфлікту з президентом у новинах немає."
+   },
+   "f13": {
+    "p": 80,
+    "why": "Буданов є ключовим переговірником і вів обміни, проте можливі кадрові зміни або його власні політичні плани."
+   },
+   "f14": {
+    "p": 97,
+    "why": "Рада щоразу продовжувала воєнний стан, а бойові дії тривають і повного припинення вогню немає."
+   },
+   "f15": {
+    "p": 9,
+    "why": "Воєнний стан забороняє вибори, тож дату призначать хіба що після стійкого перемир'я або під дуже сильним тиском США."
+   },
+   "f16": {
+    "p": 15,
+    "why": "Для голосування потрібні перемир'я, зміни правил і кілька місяців підготовки, що до кінця 2027 року можливо, але малоймовірно."
+   },
+   "f17": {
+    "p": 62,
+    "why": "ЄС ухвалює нові пакети приблизно раз на кілька місяців, але одностайність і мирні переговори можуть затягнути рішення."
+   },
+   "f18": {
+    "p": 18,
+    "why": "Трамп роздратований Зеленським, а Пентагон готував зупинку допомоги на випадок шатдауну, проте офіційно підтверджені паузи трапляються рідко."
+   },
+   "f19": {
+    "p": 14,
+    "why": "НАБУ активно розслідує справи у верхах, але підозри частіше отримують колишні міністри або ті, кого вже звільнили."
+   },
+   "f20": {
+    "p": 6,
+    "why": "Це сильно укріплена агломерація, російське просування повільне, а Київ визнає втрату міст із запізненням."
+   },
+   "f21": {
+    "p": 50,
+    "why": "Атаки на Київ із десятком і більше загиблих стаються кілька разів на рік, а взимку удари тривають, попри святкові паузи."
+   },
+   "f22": {
+    "p": 3,
+    "why": "Навіть після падіння ракет у Польщі НАТО уникає прямого втручання над Україною через ризик ескалації."
+   }
+  },
+  {
+   "f01": {
+    "p": 5,
+    "why": "Попередні святкові перемир'я не продовжували, а Москва досі відкидала тривале припинення вогню без загальної угоди."
+   },
+   "f02": {
+    "p": 12,
+    "why": "Київ готовий зупинитися по лінії фронту, але Кремль вимагає Донбас і вибори, тож за пів року зрушення малоймовірне."
+   },
+   "f03": {
+    "p": 23,
+    "why": "Довший строк, тиск США та виснаження сторін підвищують шанси, але базова частота таких зупинок у цій війні нульова."
+   },
+   "f04": {
+    "p": 78,
+    "why": "Київ запропонував продовжити зустрічі в Абу-Дабі після свят, Кремль заявив про відкритість, а США хочуть нового раунду."
+   },
+   "f05": {
+    "p": 64,
+    "why": "Домовлено про повернення ще 700 українців, але обмін можуть затримати або поділити на окремі менші."
+   },
+   "f06": {
+    "p": 13,
+    "why": "Позиції щодо Донбасу, гарантій безпеки та виборів лишаються далекими попри активне посередництво США."
+   },
+   "f07": {
+    "p": 5,
+    "why": "Путін уникає особистої зустрічі без готової угоди, а Київ не прийме його умов наперед."
+   },
+   "f08": {
+    "p": 27,
+    "why": "Лідери активно контактують і Трамп прагне угоди, але особисті зустрічі рідкісні й потребують приводу."
+   },
+   "f09": {
+    "p": 21,
+    "why": "Заява про відставку вказує на можливі політичні плани, але без призначених виборів йому вигідно не поспішати (припущення)."
+   },
+   "f10": {
+    "p": 4,
+    "why": "Зеленський пов'язує відхід лише із завершенням війни, лідирує в рейтингу і втратив би вплив після безумовної відмови."
+   },
+   "f11": {
+    "p": 80,
+    "why": "Під час війни прем'єрів міняють рідко, проте корупційні скандали й кадрові перестановки створюють ризик."
+   },
+   "f12": {
+    "p": 84,
+    "why": "Головнокомандувачів змінюють раз на кілька років, і ознак конфлікту з президентом у новинах немає."
+   },
+   "f13": {
+    "p": 77,
+    "why": "Буданов є ключовою фігурою переговорів та обмінів, але посада політично вразлива, а сам він може мати власні амбіції (припущення)."
+   },
+   "f14": {
+    "p": 97,
+    "why": "Рада щоразу продовжувала воєнний стан, а повного припинення війни до кінця січня не видно."
+   },
+   "f15": {
+    "p": 10,
+    "why": "Вибори під час воєнного стану заборонені, а тривале припинення вогню до літа малоймовірне, попри тиск Трампа."
+   },
+   "f16": {
+    "p": 20,
+    "why": "Для виборів потрібні стійке припинення вогню та місяці підготовки, хоча тиск США і Росії зростає."
+   },
+   "f17": {
+    "p": 62,
+    "why": "ЄС ухвалює пакети кожні кілька місяців, але узгодження часто затягується, а номер останнього пакета з новин не видно."
+   },
+   "f18": {
+    "p": 13,
+    "why": "Прецедент 2025 року, сварка Трампа із Зеленським і ризик шатдауну роблять паузу можливою, але офіційне підтвердження рідкісне."
+   },
+   "f19": {
+    "p": 16,
+    "why": "Підозри чинним міністрам траплялися кілька разів за останні роки, а НАБУ зараз активно розслідує справи високопосадовців."
+   },
+   "f20": {
+    "p": 4,
+    "why": "Росія просувається повільно, а бої за великі укріплені міста тривають багато місяців."
+   },
+   "f21": {
+    "p": 50,
+    "why": "Такі удари по Києву стаються кілька разів на рік, удари тривають, але святкова пауза трохи скорочує вікно."
+   },
+   "f22": {
+    "p": 2,
+    "why": "НАТО роками уникає прямого втручання над Україною, і навіть падіння ракет у Польщі цього поки не змінило."
+   }
+  },
+  {
+   "f01": {
+    "p": 5,
+    "why": "Москва раніше відкидала тривале перемир'я без загальної угоди, а святкові паузи зазвичай не продовжували."
+   },
+   "f02": {
+    "p": 9,
+    "why": "Київ готовий зупинитися по лінії фронту, але Кремль вимагає Донбасу й виборів, а Путін обіцяє досягти цілей війни."
+   },
+   "f03": {
+    "p": 19,
+    "why": "Довший строк, виснаження сторін і тиск США підвищують шанси, проте суперечка про території та гарантії не розв'язана."
+   },
+   "f04": {
+    "p": 75,
+    "why": "Київ пропонує Абу-Дабі після свят, Кремль заявляє про відкритість, а США хочуть нового раунду; ризик лише в затримці."
+   },
+   "f05": {
+    "p": 70,
+    "why": "Уже домовлено про повернення ще 700 українців, а етапи рахуються разом, хоча обмін можуть затягнути або подрібнити."
+   },
+   "f06": {
+    "p": 11,
+    "why": "Позиції щодо Донбасу, гарантій безпеки та виборів лишаються далекими, попри активне посередництво США."
+   },
+   "f07": {
+    "p": 4,
+    "why": "Путін ставить під сумнів легітимність Зеленського і, за припущенням, погодиться на зустріч лише для підписання готової угоди."
+   },
+   "f08": {
+    "p": 24,
+    "why": "Трамп прихильний до Путіна й прагне угоди, але особисті зустрічі рідкісні, а конкретної дати в новинах немає."
+   },
+   "f09": {
+    "p": 14,
+    "why": "Відставка схожа на підготовку до політики, але без призначених виборів йому, за припущенням, вигідніше не поспішати із заявою."
+   },
+   "f10": {
+    "p": 4,
+    "why": "Зеленський пов'язує відхід лише із завершенням війни, лідирує в рейтингу й не має стимулу слабшати під час переговорів."
+   },
+   "f11": {
+    "p": 81,
+    "why": "Прем'єрів в Україні за пів року змінюють нечасто, а ознак його відставки в новинах немає, хоча політична криза можлива."
+   },
+   "f12": {
+    "p": 84,
+    "why": "Головнокомандувачів змінюють рідко, і повідомлень про конфлікт із президентом немає."
+   },
+   "f13": {
+    "p": 77,
+    "why": "Буданов є ключовою фігурою переговорів та обмінів, але кадрові зміни й передвиборча конкуренція створюють ризик."
+   },
+   "f14": {
+    "p": 97,
+    "why": "Рада щоразу продовжувала воєнний стан, а повного припинення вогню до кінця січня майже напевно не буде."
+   },
+   "f15": {
+    "p": 8,
+    "why": "Воєнний стан забороняє вибори, а тиску Трампа й Путіна без стійкого перемир'я, найімовірніше, замало."
+   },
+   "f16": {
+    "p": 14,
+    "why": "Для виборів потрібні тривале припинення вогню, зміни до законів і місяці підготовки, тож до кінця 2027 року встигнути важко."
+   },
+   "f17": {
+    "p": 62,
+    "why": "ЄС ухвалює приблизно один-два пакети за пів року, але погодження часто затягується, а переговори можуть його сповільнити."
+   },
+   "f18": {
+    "p": 14,
+    "why": "Трамп роздратований Києвом, уже був прецедент паузи 2025 року, і є ризик шатдауну, але офіційна зупинка все ж рідкісна."
+   },
+   "f19": {
+    "p": 16,
+    "why": "НАБУ активне, і раніше підозри чинним міністрам були, але зазвичай посадовців спершу звільняють."
+   },
+   "f20": {
+    "p": 5,
+    "why": "Росія просувається повільно, міста сильно укріплені, а українська влада визнає втрати із запізненням."
+   },
+   "f21": {
+    "p": 52,
+    "why": "Такі удари по Києву стаються кілька разів на рік, а зимова кампанія триває, хоча перемир'я та переговори трохи знижують ризик."
+   },
+   "f22": {
+    "p": 2,
+    "why": "НАТО всю війну уникає прямого втручання над Україною і навіть на ракети в Польщі відповіло стримано."
+   }
+  }
+ ],
+ "calls": 258,
+ "tokens_in": 985569,
+ "tokens_out": 166109,
+ "finished": "2026-12-23T00:11:27.641Z"
+}

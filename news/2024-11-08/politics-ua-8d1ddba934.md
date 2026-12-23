@@ -1,0 +1,20 @@
+---
+id: "politics-ua-8d1ddba934"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-11-08T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbHRDZTUzM0tXa1lmV1k1T0oxQmVPc01VLXdZVkV3ck5IQ2tka1ZIUzY5X2NocjVodm4zRmZHRHU5NXN1YzYzQlNGMXdkbDBFZWVZcjZ1dzJVVWw4dWdROFpyVUI1TkdDTHJ2U0hoay01RnBKbGVPZG8xclc4VDRwb2RqbWdlbGJfcWJYa21sR3BwTkROekRqTNIBngFBVV95cUxOcTRGYXo2RmFUazNfZTlUM3JScXhuVjI2aXdHOE5XYTNtcHZUS05GNGk5NXNaTjZMZkZIZ0t5Y2paUnFrdGkxdzN4dXdsX0FNNHBKZ2dpbUhsa0NTekNyMUcySnpTeGZMaEw4bGRMOE5GWWVONFpwQkVUempVby0zbFhYSlJaaG56dWIxRmlLODVud3RCNlluajh6ME5xZw?oc=5"
+title: "Як в Україні працює цивільна конфіскація"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Як в Україні працює цивільна конфіскація - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMimAFBVV95cUxNbHRDZTUzM0tXa1lmV1k1T0oxQmVPc01VLXdZVkV3ck5IQ2tka1ZIUzY5X2NocjVodm4zRmZHRHU5NXN1YzYzQlNGMXdkbDBFZWVZcjZ1dzJVVWw4dWdROFpyVUI1TkdDTHJ2U0hoay01RnBKbGVPZG8xclc4VDRwb2RqbWdlbGJfcWJYa21sR3BwTkROekRqTNIBngFBVV95cUxOcTRGYXo2RmFUazNfZTlUM3JScXhuVjI2aXdHOE5XYTNtcHZUS05GNGk5NXNaTjZMZkZIZ0t5Y2paUnFrdGkxdzN4dXdsX0FNNHBKZ2dpbUhsa0NTekNyMUcySnpTeGZMaEw4bGRMOE5GWWVONFpwQkVUempVby0zbFhYSlJaaG56dWIxRmlLODVud3RCNlluajh6ME5xZw?oc=5)

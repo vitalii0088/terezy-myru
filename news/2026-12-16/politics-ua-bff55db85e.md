@@ -1,0 +1,28 @@
+---
+id: "politics-ua-bff55db85e"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-16T21:37:42.000Z"
+url: "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ2tPRHZOenZGV0YtM21BVXpSRUZaaHozZHA1SGNscms5aUpWaW9KZ093S0RxYWVLNlBHZTNFS2hZb3gtOFlpLUJFQnFKWDBiTHhOdTF3ZTIyWUZldVI1ejJYWWRiUThkWU56UzBLWWZfLTk2cjd0SFVYN3BDUnE3OTNPNEg3NEhlRHRSekNIUnNPVWdLSXNFcUhQSXJhTUJiZ01hZDVKakxnLVkxbUNPenRwRmtzcE11NHgwX0N5WjZDQ0RSYjVGam92azB5RnppZUlVbVFIMmFzMU1mYUoxcHVlX2dad9IB6wFBVV95cUxNOUh1OVFrYVo3RHFfTXg4Y1JWdmxGMG5INE1JWGxCOTczX3p2dm5NU0NQclcyeTJZekNwVGZmUzlIU1RJc2xicDNLajFTTnBhUlhjU0tEY1dHdjV6cXdXTEVjaHJCdTBzNE9ZbnZJR2ExRUZBdkR2MGZraVk2bFppeUFzTlVEV3RPdHBmUERPOEk2R0RmQkJQREJqOGFFNDN2Y2t4WlFYYWlXUEUxVThwLXJ2eGQ1ODN1ZkMxMVRPWlNjd2h3RU1pLU0zSlo0SEpPdjhaVkdXcXM4aW5VX2E0eTBtVERKaG5xN21R?oc=5"
+title: "Зеленський: повне припинення вогню дозволило б перейти до дипломатії"
+pan: "neutral"
+weight: 2
+theme: "talks"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Зеленський: повне припинення вогню дозволило б перейти до дипломатії
+
+## Чому на цій шальці
+
+Заява про бажаний крок без жодної дії, тож нейтрально.
+
+## Оригінал
+
+> Повне припинення вогню дозволило б завершити гарячу фазу війни та перейти до дипломатії - Зеленський - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ2tPRHZOenZGV0YtM21BVXpSRUZaaHozZHA1SGNscms5aUpWaW9KZ093S0RxYWVLNlBHZTNFS2hZb3gtOFlpLUJFQnFKWDBiTHhOdTF3ZTIyWUZldVI1ejJYWWRiUThkWU56UzBLWWZfLTk2cjd0SFVYN3BDUnE3OTNPNEg3NEhlRHRSekNIUnNPVWdLSXNFcUhQSXJhTUJiZ01hZDVKakxnLVkxbUNPenRwRmtzcE11NHgwX0N5WjZDQ0RSYjVGam92azB5RnppZUlVbVFIMmFzMU1mYUoxcHVlX2dad9IB6wFBVV95cUxNOUh1OVFrYVo3RHFfTXg4Y1JWdmxGMG5INE1JWGxCOTczX3p2dm5NU0NQclcyeTJZekNwVGZmUzlIU1RJc2xicDNLajFTTnBhUlhjU0tEY1dHdjV6cXdXTEVjaHJCdTBzNE9ZbnZJR2ExRUZBdkR2MGZraVk2bFppeUFzTlVEV3RPdHBmUERPOEk2R0RmQkJQREJqOGFFNDN2Y2t4WlFYYWlXUEUxVThwLXJ2eGQ1ODN1ZkMxMVRPWlNjd2h3RU1pLU0zSlo0SEpPdjhaVkdXcXM4aW5VX2E0eTBtVERKaG5xN21R?oc=5)

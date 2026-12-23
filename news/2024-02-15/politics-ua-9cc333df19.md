@@ -1,0 +1,28 @@
+---
+id: "politics-ua-9cc333df19"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-02-15T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeGRTUWhndUk0NzB3ME45NUdoTUdHcmY3ZEZEQy0wUHhCUTZzTVhvWFliUmY1eFJaMWluQnhfSm5naHIwSk1OYmVpWHJwbVNkRmRtUzNLcGcydEdhcFhoRkpDVlY2Tk1kc0JoYWh4Y0FtejN0YTNWYnI0NElRVTBYVklWcXd0YnpuNTZ3Z2hYaTdmMkJwZ2Q3R25zb3JTQlI3NFMxX3FWXzZKdDVHTFZ5bDEtcEZEbmpYVlVLNDVRdlNBNDdyY211bGN2ZjJaWUJCcFh1bjlvVHVPd9IB3wFBVV95cUxPRHZEY1JpQUZjSFctUncwVlU3QUxRRFRNN0xLcVBBQ1JzSHpnaGpQTVhud0xwUnNjaGxtcElSTks2RmxSUWR6MjRDOGFfZGlwUmdrVGFTYWtEQmxfSlAxVWJ0SktHakcxeWdCOGJ2SzB5Q3FhcUxRVXFsOVM5RVZXQXhMc1NYWUFkaC1kNUZQU1VCbjVtZmlaWVBhMXZTUnhMeVhfYVpqX1lKWnVMaVdiSmJTczNCM3VMOWliUkhONEpNUnBTV1VSM01pWVRJb1V0NTNNVENwSlQ4RndEaXdJ?oc=5"
+title: "СБУ оголосила підозру Таїсії Повалій"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+СБУ повідомила про заочну підозру співачці та колишній «регіоналці» Таїсії Повалій, яка отримала російське громадянство. Її звинувачують у колабораційній діяльності та підтримці агресії.
+
+## Чому на цій шальці
+
+Правова справа проти колаборанта, яка не змінює стану переговорів.
+
+## Оригінал
+
+> СБУ оголосила підозру Таїсії Повалій, яка отримала російське громадянство і підтримує Кремль
+
+[Джерело](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeGRTUWhndUk0NzB3ME45NUdoTUdHcmY3ZEZEQy0wUHhCUTZzTVhvWFliUmY1eFJaMWluQnhfSm5naHIwSk1OYmVpWHJwbVNkRmRtUzNLcGcydEdhcFhoRkpDVlY2Tk1kc0JoYWh4Y0FtejN0YTNWYnI0NElRVTBYVklWcXd0YnpuNTZ3Z2hYaTdmMkJwZ2Q3R25zb3JTQlI3NFMxX3FWXzZKdDVHTFZ5bDEtcEZEbmpYVlVLNDVRdlNBNDdyY211bGN2ZjJaWUJCcFh1bjlvVHVPd9IB3wFBVV95cUxPRHZEY1JpQUZjSFctUncwVlU3QUxRRFRNN0xLcVBBQ1JzSHpnaGpQTVhud0xwUnNjaGxtcElSTks2RmxSUWR6MjRDOGFfZGlwUmdrVGFTYWtEQmxfSlAxVWJ0SktHakcxeWdCOGJ2SzB5Q3FhcUxRVXFsOVM5RVZXQXhMc1NYWUFkaC1kNUZQU1VCbjVtZmlaWVBhMXZTUnhMeVhfYVpqX1lKWnVMaVdiSmJTczNCM3VMOWliUkhONEpNUnBTV1VSM01pWVRJb1V0NTNNVENwSlQ4RndEaXdJ?oc=5)

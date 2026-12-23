@@ -1,0 +1,28 @@
+---
+id: "politics-ua-788eeec4c8"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-11-03T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWjU0TnFyelRBSXU2UXpSUXJVTUNNeTJtYXBTWXFmN3d0Y2ZNU2FUdFVDSlRyMlRWX2xudW9ISnpMbGJCTzA0MUdCRDJrZm5ZektrN2JXZnk2SThqMHduand3R0N0QVg4THJmSVlxU21XNlJxWWU4LUFER2F6VjVWbi1BWE1OdTFpdG0zb2tYdVFOVG9hZW43ZDJBYXhaSndnYjlmVDY3d0llelA3d2V6Q1d4UjZmdjlXSGhJRGtfZnpKZ0dBajVIZUI2RDlWaUR1ZnBYM1B3ankzd9IB3wFBVV95cUxPaVJyRGEwOXRNT3N2cWdBR2FaRnpYUDlWd3loUlRsTHQwdDY4UkpMRGRpTnBIaFFBSDYteW1jSE1PeHpSR1oyc0pnelRWc3ctRi1ESk1jRVMzZ0hOeTd3MUdaQllDeDFtZ3lNVVhSenNQQ1FSY3hFeU1HbkF5NGlrdllhMHllTW5QYy1MZDZuWjA3UXh2Q3VkdXVhcmJnRGtrU293VkF4OUM3UHdtOVhNb3ZobmNtd2RsTGhPMDVGVlh3aU9JeXY2VHVLLWp6UUtGZlUzZ21ZcWVCQnI0MTJr?oc=5"
+title: "Офіс генпрокурора: процесуальні дії для екстрадиції Святаша зі Швеції виконано"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Офіс генпрокурора: процесуальні дії для екстрадиції Святаша зі Швеції виконано
+
+## Чому на цій шальці
+
+Кримінальна справа, яка стосується внутрішньої політики та корупції, без впливу на переговори.
+
+## Оригінал
+
+> Україна виконала всі процесуальні дії для екстрадиції Святаша зі Швеції - Офіс генпрокурора - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWjU0TnFyelRBSXU2UXpSUXJVTUNNeTJtYXBTWXFmN3d0Y2ZNU2FUdFVDSlRyMlRWX2xudW9ISnpMbGJCTzA0MUdCRDJrZm5ZektrN2JXZnk2SThqMHduand3R0N0QVg4THJmSVlxU21XNlJxWWU4LUFER2F6VjVWbi1BWE1OdTFpdG0zb2tYdVFOVG9hZW43ZDJBYXhaSndnYjlmVDY3d0llelA3d2V6Q1d4UjZmdjlXSGhJRGtfZnpKZ0dBajVIZUI2RDlWaUR1ZnBYM1B3ankzd9IB3wFBVV95cUxPaVJyRGEwOXRNT3N2cWdBR2FaRnpYUDlWd3loUlRsTHQwdDY4UkpMRGRpTnBIaFFBSDYteW1jSE1PeHpSR1oyc0pnelRWc3ctRi1ESk1jRVMzZ0hOeTd3MUdaQllDeDFtZ3lNVVhSenNQQ1FSY3hFeU1HbkF5NGlrdllhMHllTW5QYy1MZDZuWjA3UXh2Q3VkdXVhcmJnRGtrU293VkF4OUM3UHdtOVhNb3ZobmNtd2RsTGhPMDVGVlh3aU9JeXY2VHVLLWp6UUtGZlUzZ21ZcWVCQnI0MTJr?oc=5)

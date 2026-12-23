@@ -1,0 +1,20 @@
+---
+id: "politics-ua-1854e3bc49"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-04-28T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxNazdpc1hmYldsaU9XTk84cHZybW1OcmxOYm5xdkhlWHFzV3QzWEQxZEttTWhGOEpjWUZuN2NSaHpKOUxrY19TMjZyOTdhbHRzOFJtbHRTbGpBd2xPWGNxal96RFM3WFhGU0U2eWZOVEdmTFhKSjlNNWRKT3Fua3I1S0dLQ1ctdGxJY2NqOU01R3FEdngyVHZWdDB3ckVPU01Ca3FxRnRhbnh0Um1oOFHSAbMBQVVfeXFMTUJaWUhsVS1oaDhvOFFHWkI0djhYVmNkWGxEWDF3WF9XR3JKcDZKdUstSWs2X2Y3SUd6MkpxS2hlX0x5enpzUWZCdUg2SEhQOTdTYnVVbWdJZy1sUlBjYTg3UmF6UmMzdHFXUWdUSjhoWnZtTkZRbjFDeWx6elhYY1BBMnAwaVBzbGJ6VnprNVNDcm5GQ2RmN0FnT1ptRVlHdGF6UnV5LUdlV0VIS1VPdHQzZFE?oc=5"
+title: "Ігор Гринів: політтехнолог і народний депутат п'яти скликань"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Ігор Гринів, політтехнолог, народний депутат п’яти скликань - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMirgFBVV95cUxNazdpc1hmYldsaU9XTk84cHZybW1OcmxOYm5xdkhlWHFzV3QzWEQxZEttTWhGOEpjWUZuN2NSaHpKOUxrY19TMjZyOTdhbHRzOFJtbHRTbGpBd2xPWGNxal96RFM3WFhGU0U2eWZOVEdmTFhKSjlNNWRKT3Fua3I1S0dLQ1ctdGxJY2NqOU01R3FEdngyVHZWdDB3ckVPU01Ca3FxRnRhbnh0Um1oOFHSAbMBQVVfeXFMTUJaWUhsVS1oaDhvOFFHWkI0djhYVmNkWGxEWDF3WF9XR3JKcDZKdUstSWs2X2Y3SUd6MkpxS2hlX0x5enpzUWZCdUg2SEhQOTdTYnVVbWdJZy1sUlBjYTg3UmF6UmMzdHFXUWdUSjhoWnZtTkZRbjFDeWx6elhYY1BBMnAwaVBzbGJ6VnprNVNDcm5GQ2RmN0FnT1ptRVlHdGF6UnV5LUdlV0VIS1VPdHQzZFE?oc=5)

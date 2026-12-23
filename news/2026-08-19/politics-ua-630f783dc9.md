@@ -1,0 +1,28 @@
+---
+id: "politics-ua-630f783dc9"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-08-19T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON1d0RDg1bVpUaTFZdjdRVi0yYklPQXNTSEl4R296TGd2ZDZKZHVXSWNxb2NBanJPcWY0U3Y4SFNzcXlNRGk4X3pGNVdOMUpwdVdyVElMYW1sUi1XLWxycFQ1dlZ0eXZld1VPOHpqM2hYSlZxS2JaOE85SkpZcnZtXzJQYXZDZ0ZLOE4tUVNpeFB1YXpSdU8tejNsUGxBZU9uQ045TGZOX1pGUm9LRTJNcDdRLTlCdlFQNnZzS21uWEI0Z3ZLV0pMSUtydjJBTWNPNXFvWGJ1N1lRX1luclhTQVh0eEtCQ3Rq0gHuAUFVX3lxTE1XRXRoVFA3NTB4VUR5cm1BZmFtdEZseHBpUzIxN0I4U2RRc295RVo4aXh6ZTRtTF9UclZncGFaUC10Y2M5OWVYa1ltXzZqT3pveS1kVG1zdTdHZ0pON19aZlM0RWNQOU5XcmhZdHhlWDY0aTE2SzdfVW5La0N5aWJQR3BzWTFnd1ZXeHBNc3gyVWpEVHRlRXpZVXdkOWg2dWRFbzdYY3ljOWEyN2V3QTNaQlQzMjNYUTdtVEN4YzgzWWh2TGFKU015Tlc3U05rdmRLamd4ZzFLMzZ0SjZtV1daSlVSVTdJMThXTkZmVEE?oc=5"
+title: "НАБУ опублікувало аудіозапис у справі за участі нардепів і посадовців ОП"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+НАБУ опублікувало аудіозапис у справі за участі нардепів і посадовців ОП
+
+## Чому на цій шальці
+
+Резонансна корупційна справа без впливу на переговори.
+
+## Оригінал
+
+> «Там чотири мішки»: НАБУ опублікувало аудіозапис у справі, де фігурують нардепи і високопосадовці ОП - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi6AFBVV95cUxON1d0RDg1bVpUaTFZdjdRVi0yYklPQXNTSEl4R296TGd2ZDZKZHVXSWNxb2NBanJPcWY0U3Y4SFNzcXlNRGk4X3pGNVdOMUpwdVdyVElMYW1sUi1XLWxycFQ1dlZ0eXZld1VPOHpqM2hYSlZxS2JaOE85SkpZcnZtXzJQYXZDZ0ZLOE4tUVNpeFB1YXpSdU8tejNsUGxBZU9uQ045TGZOX1pGUm9LRTJNcDdRLTlCdlFQNnZzS21uWEI0Z3ZLV0pMSUtydjJBTWNPNXFvWGJ1N1lRX1luclhTQVh0eEtCQ3Rq0gHuAUFVX3lxTE1XRXRoVFA3NTB4VUR5cm1BZmFtdEZseHBpUzIxN0I4U2RRc295RVo4aXh6ZTRtTF9UclZncGFaUC10Y2M5OWVYa1ltXzZqT3pveS1kVG1zdTdHZ0pON19aZlM0RWNQOU5XcmhZdHhlWDY0aTE2SzdfVW5La0N5aWJQR3BzWTFnd1ZXeHBNc3gyVWpEVHRlRXpZVXdkOWg2dWRFbzdYY3ljOWEyN2V3QTNaQlQzMjNYUTdtVEN4YzgzWWh2TGFKU015Tlc3U05rdmRLamd4ZzFLMzZ0SjZtV1daSlVSVTdJMThXTkZmVEE?oc=5)

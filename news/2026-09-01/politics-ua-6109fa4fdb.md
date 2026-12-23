@@ -1,0 +1,28 @@
+---
+id: "politics-ua-6109fa4fdb"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-09-01T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQnQ1S3lmSEpFM016WGMwNFd6VGZXRXYwSElNVy01SkYzbTljaW1GLXFKUE5uRE1VM29HTmY3X1VzaGljelI2czE0ZlhPQ0x5MWpWY3FpbWhmazZWMHkzZWtwRVZvamdPZFMzX1J6WmhPRGRfVjJKeFVySjc1VUFZZjZ0c2N2d3RkNGlPVF9YcC1IcGJoOUtTS3diNjhTWjA3SnZMWkpIRDF2cW5QZnNHblNMU19FT0JQenhudlBjQnZKaUF3VUxuUkZmaVgtcDZXdlltVnpR0gHbAUFVX3lxTE05RlB2VVRJOWRWUDQ0YzJuNWZVQjBGekwwaVdUUnhWYXU1UjlQZ2xVTHhGWGtFcmV6WGJ5cFVUdjdqX1VPeXRSZE0zMEpaLS16M3hZbnc5SWttOW1YM24xTXlDbmZ3R09LME1pSWpqNWtMZlU3TlI2ZUFwNDJ0Y1NIZHhFd2lsUDI2VXo2enpHMDhhZG0ySlU3QkU1X2N4T0V1Zy0tUTBVRElPWlZ2a0FuS2M0OU1sRHcyMmN1U0pINjMwUmsxNDRlamlHUVZueWhiSnR1UWhhdGpjaw?oc=5"
+title: "Апеляція ВАКС залишила Микитасю арешт із заставою 30 мільйонів гривень"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Апеляція ВАКС залишила без змін запобіжний захід Микитасю: арешт і застава 30 мільйонів гривень.
+
+## Чому на цій шальці
+
+Внутрішнє судове рішення у корупційній справі.
+
+## Оригінал
+
+> Апеляція ВАКС залишила без змін запобіжний захід Микитасю - арешт і ₴30 мільйонів застави - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQnQ1S3lmSEpFM016WGMwNFd6VGZXRXYwSElNVy01SkYzbTljaW1GLXFKUE5uRE1VM29HTmY3X1VzaGljelI2czE0ZlhPQ0x5MWpWY3FpbWhmazZWMHkzZWtwRVZvamdPZFMzX1J6WmhPRGRfVjJKeFVySjc1VUFZZjZ0c2N2d3RkNGlPVF9YcC1IcGJoOUtTS3diNjhTWjA3SnZMWkpIRDF2cW5QZnNHblNMU19FT0JQenhudlBjQnZKaUF3VUxuUkZmaVgtcDZXdlltVnpR0gHbAUFVX3lxTE05RlB2VVRJOWRWUDQ0YzJuNWZVQjBGekwwaVdUUnhWYXU1UjlQZ2xVTHhGWGtFcmV6WGJ5cFVUdjdqX1VPeXRSZE0zMEpaLS16M3hZbnc5SWttOW1YM24xTXlDbmZ3R09LME1pSWpqNWtMZlU3TlI2ZUFwNDJ0Y1NIZHhFd2lsUDI2VXo2enpHMDhhZG0ySlU3QkU1X2N4T0V1Zy0tUTBVRElPWlZ2a0FuS2M0OU1sRHcyMmN1U0pINjMwUmsxNDRlamlHUVZueWhiSnR1UWhhdGpjaw?oc=5)

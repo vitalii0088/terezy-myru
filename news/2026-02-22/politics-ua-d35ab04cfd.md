@@ -1,0 +1,28 @@
+---
+id: "politics-ua-d35ab04cfd"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-02-22T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdFlGUjY4WTJqYnlSdThPdkFUcU5oaC1sdGltMi1abG1JUFN0NlBYZHpYMjVlSmxIdnI1d3RndktYWC1iZk5Wc2UwZDBnUnFfenowM3ZZMWhBV251Umo4WEdiRGZIZnlLZ2ZNa2hTNzNfank3ZHZ0bnJBYTZHdy1GSmtjUDhmSW1mZVFybVJqR3JlNFE2dlJrSUFSYlZsb2REVlZJcDZVOURGZkdqMTlTOEVXUVNMQWxZTVhaMWRzbHFTY0t2aDNn0gHMAUFVX3lxTE0xWWVoblR3QVpNTFRTOExQMUhja3pQXzZSY095SVFoeVV2N2pXN2pOWmlOQ3FVLXZiZ1k2STh6OUI1RE1peGpsM0lmSEItWDM0U2xEUFpWbWNRYXVFeTNQM0xFZlQ1aEwyRmpZZG5BWG9fTktPbV9EbGh6b2pZWW1jQjZMcnpTN0NGYUZaSEwzVEVDWThYRUhibE5pWU01eEw2cEZPVk1kUjFGcXY4c0xpWDVHTTNId25VenZvcEF0RGd4aktkQ1dhSUVXcA?oc=5"
+title: "У Рівному на честь Героя України Максима Кривцова перейменували вулицю"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У Рівному на честь Героя України Максима Кривцова перейменували вулицю
+
+## Чому на цій шальці
+
+Вшанування пам'яті без впливу на перебіг війни.
+
+## Оригінал
+
+> У Рівному на честь Героя України поета Максима Кривцова перейменували вулицю
+
+[Джерело](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdFlGUjY4WTJqYnlSdThPdkFUcU5oaC1sdGltMi1abG1JUFN0NlBYZHpYMjVlSmxIdnI1d3RndktYWC1iZk5Wc2UwZDBnUnFfenowM3ZZMWhBV251Umo4WEdiRGZIZnlLZ2ZNa2hTNzNfank3ZHZ0bnJBYTZHdy1GSmtjUDhmSW1mZVFybVJqR3JlNFE2dlJrSUFSYlZsb2REVlZJcDZVOURGZkdqMTlTOEVXUVNMQWxZTVhaMWRzbHFTY0t2aDNn0gHMAUFVX3lxTE0xWWVoblR3QVpNTFRTOExQMUhja3pQXzZSY095SVFoeVV2N2pXN2pOWmlOQ3FVLXZiZ1k2STh6OUI1RE1peGpsM0lmSEItWDM0U2xEUFpWbWNRYXVFeTNQM0xFZlQ1aEwyRmpZZG5BWG9fTktPbV9EbGh6b2pZWW1jQjZMcnpTN0NGYUZaSEwzVEVDWThYRUhibE5pWU01eEw2cEZPVk1kUjFGcXY4c0xpWDVHTTNId25VenZvcEF0RGd4aktkQ1dhSUVXcA?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-4b8f414ba7"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-09-05T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXMzaDdVUDY3bVBIalRfbXBUMGo3amlyNWF2aE54aTVpYVhvLTRuQ0lpRnZVaHIyLXJDMHlJNUJ3bDZDd1U0X3ZiOVp4NlNNZVVpSk5WSXE3SkJGdS1GYVY2T1ZQSU51d3hKYTUzTm84Q2ktMVFVbTlXR1BraGJVZ1RHZkt3WDAxeXJicUJFU2VkQkkxYkU5SlJfNXFmbUVpdGlyWmlBRjZhY3lMTWxoWnh4U1dNYU02dW5KMHM4QUFmWXh0LXdSV0MxSG92TlBxRzdR0gHYAUFVX3lxTE5kUWVzSk5VQWVxYlhhVVdhVnpGMXpnT25fYTZVRnFmWmZicDdublYyazFDTk1DOUtYM21FejZZMXU1eUoxSW9kSkNESU9MRVhPSVdGNW9UTWI1eDlrUnh0TmN4NTFJazYxT21QR0RVVnBrSnlTM3lEelVGdk1vQkFHYXZ6MU5wejlyRFE1REhSQmlJdTZNSV9lNVZaWjZWeFRXeUt0NlM3eGVBWGlOZ0NJRlA0OGZYelFZcHN6Qnk2aHNaSloyYVozbGc3QlB2WFV1Z0lzeTgycg?oc=5"
+title: "Верховна Рада IX скликання: підсумки п'яти років найдовшої каденції"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Верховна Рада IX скликання: підсумки п'яти років найдовшої каденції
+
+## Чому на цій шальці
+
+Внутрішньополітичний підсумок без впливу на переговори.
+
+## Оригінал
+
+> Верховній Раді IX скликання п'ять років: підсумки роботи найдовшої каденції парламенту - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNXMzaDdVUDY3bVBIalRfbXBUMGo3amlyNWF2aE54aTVpYVhvLTRuQ0lpRnZVaHIyLXJDMHlJNUJ3bDZDd1U0X3ZiOVp4NlNNZVVpSk5WSXE3SkJGdS1GYVY2T1ZQSU51d3hKYTUzTm84Q2ktMVFVbTlXR1BraGJVZ1RHZkt3WDAxeXJicUJFU2VkQkkxYkU5SlJfNXFmbUVpdGlyWmlBRjZhY3lMTWxoWnh4U1dNYU02dW5KMHM4QUFmWXh0LXdSV0MxSG92TlBxRzdR0gHYAUFVX3lxTE5kUWVzSk5VQWVxYlhhVVdhVnpGMXpnT25fYTZVRnFmWmZicDdublYyazFDTk1DOUtYM21FejZZMXU1eUoxSW9kSkNESU9MRVhPSVdGNW9UTWI1eDlrUnh0TmN4NTFJazYxT21QR0RVVnBrSnlTM3lEelVGdk1vQkFHYXZ6MU5wejlyRFE1REhSQmlJdTZNSV9lNVZaWjZWeFRXeUt0NlM3eGVBWGlOZ0NJRlA0OGZYelFZcHN6Qnk2aHNaSloyYVozbGc3QlB2WFV1Z0lzeTgycg?oc=5)

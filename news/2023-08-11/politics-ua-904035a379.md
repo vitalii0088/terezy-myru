@@ -1,0 +1,20 @@
+---
+id: "politics-ua-904035a379"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-08-11T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ2stU21VeXhwWEcxa0FjVnhVYk1HaHk5Zjc2UFNSRlFlZFlJWHdUTElFdUpzMnp6em1tNmtsVExGeXdQNmRHa0Y0ZnJUbWZFa3dtcW5feldHeXhOaUdnbExfWFdnRDQ4MVkxdkp3WFpLMEdZS3pQM0lSZEVxNlZ1eWFEWV9PNmVneUVxTEJJbEl3MTA5SEJEQWdaY2t4UHg3NXM3d0FMc0RoZVdoTHNIc1ZHb1pDUTDSAbwBQVVfeXFMTmRuY2V6SkdaZDBHU01lUkktWVlzVE03V2szbG1SVW80OGVXT0FlRmFYUGxFaEFaUHowTE93M2xwUWJIZFFITDJlSm9sZlRrM3V0cjJEX1h3MGFwN25NYWN0eTgtcjFkcjlJbHI4SmJGOERDQXdySzB4ZFdZaUVtVDN6VWpkbnBoOHdpanNwcTBoVG1rWEU1VGhwVHBsdzRhZ3NGbEhiZFRYaE0xdk9JOU5jTkMxTzZOWXBsWU8?oc=5"
+title: "Президент Чорногорії доручив Спаїчу сформувати новий уряд"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Президент Чорногорії доручив прем’єру Спаїчу сформувати новий уряд - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ2stU21VeXhwWEcxa0FjVnhVYk1HaHk5Zjc2UFNSRlFlZFlJWHdUTElFdUpzMnp6em1tNmtsVExGeXdQNmRHa0Y0ZnJUbWZFa3dtcW5feldHeXhOaUdnbExfWFdnRDQ4MVkxdkp3WFpLMEdZS3pQM0lSZEVxNlZ1eWFEWV9PNmVneUVxTEJJbEl3MTA5SEJEQWdaY2t4UHg3NXM3d0FMc0RoZVdoTHNIc1ZHb1pDUTDSAbwBQVVfeXFMTmRuY2V6SkdaZDBHU01lUkktWVlzVE03V2szbG1SVW80OGVXT0FlRmFYUGxFaEFaUHowTE93M2xwUWJIZFFITDJlSm9sZlRrM3V0cjJEX1h3MGFwN25NYWN0eTgtcjFkcjlJbHI4SmJGOERDQXdySzB4ZFdZaUVtVDN6VWpkbnBoOHdpanNwcTBoVG1rWEU1VGhwVHBsdzRhZ3NGbEhiZFRYaE0xdk9JOU5jTkMxTzZOWXBsWU8?oc=5)

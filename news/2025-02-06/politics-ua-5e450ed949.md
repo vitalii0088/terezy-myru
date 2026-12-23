@@ -1,0 +1,28 @@
+---
+id: "politics-ua-5e450ed949"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-02-06T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd0Y1YnkyTWtWbUY5RWd6dGRaQnJNQjY2VnNtdElFMWlMMXpfbklWMHBOdXJ6Q1F3aWdNVnpFTHp5dGd6THJuMWpuTEtDVllSRk9ic3J0NEk4MFdJQ0g5SERmVEU1cUhpLWJPN1FyS2FpTmJRYXBpVHhlM2FvdG1XcHMwSjMxS3E4ZFdwaDVGaVUwWkNENl90dm1xSGpFN20wY3piVW5LRDZJcGFjVHRjOFRyOVNvSDN0eTFfZ0RPQUZ5eUpjQ01meHEwUkhHNjNLLVFZaktTbGVYV3VMOXlON0NR0gHnAUFVX3lxTE5RSmRXb253SkFhb1BJRldJNG14eGpZSWp3S3dwQ1hCWEdVTVFtM05WcWtQUjFMVFBGSllIOXpRbDMtejY5d1VKY2RqTkZvU3cxVGM5NUl0QVFSak1RT2dJOHQ2dXI3MDhTb0h6YW5Cc3FqOTUydG1kbjc4Y1ZIdDM2RW1tdFpoSzdVV3ItWFkyYW5MZmdFdzJVdzl2SEJwMlhsM09lZ1FwZHNwdnVYYWtVYWxXXzdkd2E3amt4RENYUlVtUXhWWS1ndWpGdjFvMkZOTTdsZm9xWFRMS1d2Zm44YW53RDhfaw?oc=5"
+title: "Депутатка: за злочини проти військових і працівників ТЦК вже передбачено суворе покарання"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Депутатка заявила, що законом уже передбачено суворе покарання за такі злочини.
+
+## Чому на цій шальці
+
+Внутрішньополітична заява, яка не змінює стан війни.
+
+## Оригінал
+
+> Законом уже передбачене суворе покарання за злочини проти військових і працівників ТЦК - депутатка - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd0Y1YnkyTWtWbUY5RWd6dGRaQnJNQjY2VnNtdElFMWlMMXpfbklWMHBOdXJ6Q1F3aWdNVnpFTHp5dGd6THJuMWpuTEtDVllSRk9ic3J0NEk4MFdJQ0g5SERmVEU1cUhpLWJPN1FyS2FpTmJRYXBpVHhlM2FvdG1XcHMwSjMxS3E4ZFdwaDVGaVUwWkNENl90dm1xSGpFN20wY3piVW5LRDZJcGFjVHRjOFRyOVNvSDN0eTFfZ0RPQUZ5eUpjQ01meHEwUkhHNjNLLVFZaktTbGVYV3VMOXlON0NR0gHnAUFVX3lxTE5RSmRXb253SkFhb1BJRldJNG14eGpZSWp3S3dwQ1hCWEdVTVFtM05WcWtQUjFMVFBGSllIOXpRbDMtejY5d1VKY2RqTkZvU3cxVGM5NUl0QVFSak1RT2dJOHQ2dXI3MDhTb0h6YW5Cc3FqOTUydG1kbjc4Y1ZIdDM2RW1tdFpoSzdVV3ItWFkyYW5MZmdFdzJVdzl2SEJwMlhsM09lZ1FwZHNwdnVYYWtVYWxXXzdkd2E3amt4RENYUlVtUXhWWS1ndWpGdjFvMkZOTTdsZm9xWFRMS1d2Zm44YW53RDhfaw?oc=5)

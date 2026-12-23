@@ -1,0 +1,28 @@
+---
+id: "politics-ua-4178dbf937"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-09-22T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV3Q0SlZFTThldzNaQ0I4Tm9uU0Jqa0JVX19xbmJleV9OaVNCOVdIMFJ3Q1FsN3hNMTQwS2NRb3hQZ2l3MWF4SlYzWHpJTkRDYlFNYjJTS2pxblVlR0lDSnlVeUMwUnpnM1B4ZW9SYy02d1ZmSjJHS2dtZ0pYd055RGd2a05wR09UTkZqQkU1aVlMc0lMcW00Wll6ajlkbFJQT2lZOUJZaU5FMmpPY3ozdHVSeWY1SURrMjcyMk9qQlAyQk5tMmpac0t2WUM1dUZP0gHWAUFVX3lxTFBpODE5YmF2bVp3MFZNamlDXzBxeTY5RjI5S0VZM19nYUVqcUstUWFJOTlDQ29sSmlVSDFVeGRhdDVLTnFqRzlTa0lNV3k1UlZpMTliMkl6UUtmSk9fcjI3YVp1WnkyMU5OZGYtaW84blo3V0VaNnd4dXBVNE1CemVLMnFaUFV4bG05Q3RrWlE1N3hWaTJsblFFRnh2RXJTb09qWEduMXVUUU9JOHRjbWJtczZBUExKQWpjVlViTXN6RDE4bnEzaUdjQ193SFAyRTdYaXNqR1E?oc=5"
+title: "Іноземні «спостерігачі» на псевдовиборах в окупації"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Укрінформ повідомляє про іноземних «спостерігачів» на псевдовиборах в окупованих територіях.
+
+## Чому на цій шальці
+
+Легітимізація окупаційних виборів ускладнює мирні переговори, але сама новина не є дією переговорів.
+
+## Оригінал
+
+> «Друзі Путіна» і мережа Пригожина: іноземні «спостерігачі» на псевдовиборах в окупації - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV3Q0SlZFTThldzNaQ0I4Tm9uU0Jqa0JVX19xbmJleV9OaVNCOVdIMFJ3Q1FsN3hNMTQwS2NRb3hQZ2l3MWF4SlYzWHpJTkRDYlFNYjJTS2pxblVlR0lDSnlVeUMwUnpnM1B4ZW9SYy02d1ZmSjJHS2dtZ0pYd055RGd2a05wR09UTkZqQkU1aVlMc0lMcW00Wll6ajlkbFJQT2lZOUJZaU5FMmpPY3ozdHVSeWY1SURrMjcyMk9qQlAyQk5tMmpac0t2WUM1dUZP0gHWAUFVX3lxTFBpODE5YmF2bVp3MFZNamlDXzBxeTY5RjI5S0VZM19nYUVqcUstUWFJOTlDQ29sSmlVSDFVeGRhdDVLTnFqRzlTa0lNV3k1UlZpMTliMkl6UUtmSk9fcjI3YVp1WnkyMU5OZGYtaW84blo3V0VaNnd4dXBVNE1CemVLMnFaUFV4bG05Q3RrWlE1N3hWaTJsblFFRnh2RXJTb09qWEduMXVUUU9JOHRjbWJtczZBUExKQWpjVlViTXN6RDE4bnEzaUdjQ193SFAyRTdYaXNqR1E?oc=5)

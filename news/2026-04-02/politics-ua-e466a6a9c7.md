@@ -1,0 +1,28 @@
+---
+id: "politics-ua-e466a6a9c7"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-04-02T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVmQtYUI3WFR6N09kdHFnVlRmNW1LSmJVcmFicVpTOGU5VXp1cFkzY2NaMG4zckhIZEc3TFF1QTFja0RnSUVUNzdKX0dkZU5EamZXTWNOUW1GaVBLNkZ1ci1xazN6YXMxOWZDLWNLVTdBcWZBaHZFQ29ESzVjak1JUmpCYmFGblkxTWtuQ25UWUp2WVNSNWdIZXh1X2dzQS1YV2V4eVRhZ0NVU05vdVU2ejV3Q3BXMV96NjFHd1hGZnpUME9tSjd0SW1SNmxZLWhVQWN6emE2Y0dHTEE0RkhfS3QtTDE1SFU1bmJEQUpMWEkyZ9IB9wFBVV95cUxOdnNVaWFHSVkzbERZNHBIaXY5Wk5qUzBjck9BSDBwVXUwS01QdmQ2N2gzY0RHOG1tRDNyeWpyWFdUY2tJd3BYMGRYWDh1czNZS0hMZmhuWjBXMkhJUDlqQTFWRGZKZWZ0QXFydnVOMmxJWUVydm9IZWkwek9GVUJJdGtyZ25IUzJLalVjdmdNeGxDVXUzdEc3ZzRkNjh4STMwSlUxU0pfczJfcFBkUmctcGpFR2R3LUJ4UGladW1tTURVMnRORWJxUHhrWFhtSllnaC1XYXIxTDJJM1VuakNhTXZXSnI1SThYNklzOXMyYUxDTngtNUdJ?oc=5"
+title: "КСУ визнав неконституційною норму про утримання полковника Червінського під вартою"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+КСУ визнав неконституційною норму про утримання полковника Червінського під вартою
+
+## Чому на цій шальці
+
+Внутрішня правова справа, яка не наближає і не віддаляє угоду.
+
+## Оригінал
+
+> КСУ визнав неконституційною норму закону, за якою полковника Червінського тримали під вартою без рішення суду - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVmQtYUI3WFR6N09kdHFnVlRmNW1LSmJVcmFicVpTOGU5VXp1cFkzY2NaMG4zckhIZEc3TFF1QTFja0RnSUVUNzdKX0dkZU5EamZXTWNOUW1GaVBLNkZ1ci1xazN6YXMxOWZDLWNLVTdBcWZBaHZFQ29ESzVjak1JUmpCYmFGblkxTWtuQ25UWUp2WVNSNWdIZXh1X2dzQS1YV2V4eVRhZ0NVU05vdVU2ejV3Q3BXMV96NjFHd1hGZnpUME9tSjd0SW1SNmxZLWhVQWN6emE2Y0dHTEE0RkhfS3QtTDE1SFU1bmJEQUpMWEkyZ9IB9wFBVV95cUxOdnNVaWFHSVkzbERZNHBIaXY5Wk5qUzBjck9BSDBwVXUwS01QdmQ2N2gzY0RHOG1tRDNyeWpyWFdUY2tJd3BYMGRYWDh1czNZS0hMZmhuWjBXMkhJUDlqQTFWRGZKZWZ0QXFydnVOMmxJWUVydm9IZWkwek9GVUJJdGtyZ25IUzJLalVjdmdNeGxDVXUzdEc3ZzRkNjh4STMwSlUxU0pfczJfcFBkUmctcGpFR2R3LUJ4UGladW1tTURVMnRORWJxUHhrWFhtSllnaC1XYXIxTDJJM1VuakNhTXZXSnI1SThYNklzOXMyYUxDTngtNUdJ?oc=5)

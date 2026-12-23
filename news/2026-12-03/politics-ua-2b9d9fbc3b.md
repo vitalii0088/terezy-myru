@@ -1,0 +1,28 @@
+---
+id: "politics-ua-2b9d9fbc3b"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-03T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa0FDcEQweDhpZ3cyMTNyX3ItTElRVTh4MGtBcXlRejY5ZTloell4RU1Ld3dqczRFYUp4N3RuQmRWcmlDajNCMjgyZGZuUEZDMVp2cmVkU2dUeS1xR2NfNEc3NUhRQ09KdTdKdnREV2tocVQ5UGFqXzVsem1yTUI5dGtzSTZfSXMzaW05MTNTOE1fTnAzaU9OU1YyazdVWGpaU0hHazdGQ3JfZE5MTWp5aVhISVpjcXVTMEtYRS1RbG43d2J3bmlDMUxnRlJRWVl5R2FIWEdGdFZOT3NIRk9PZGluUHRkbDg1OExRTkFnVdIB9AFBVV95cUxQZ2hCTHl3c2FYcENyTVdOblZZdS01UG0tN0lHZGtjWHVDZWJLYlNyQllGblF3czBGb0V5UU5hUlZ1OGVwUTdOZ0VOMmxTLVN5ZDVzVy1UeC1nSjMza3NoSmsyTzZxU3l6aFl4SXFmSjBGR2lDVXB1dXF5WE4xbzFnOHMyNkQyX0p2NndBcXBKak1LVFdhQWdJc1p2VG8xTlFXLU4wSUl2ckNENUFOVkg1N3djM0EwbXM4TkRXN3FNVkNYT1VxWGpLbGZ6X1ZxQl9rZEZoZWJfcFA1Wm51OVZmRnN0R2ZhLXhwOThpMkhhQU1mM3Ez?oc=5"
+title: "Уряд погодив звільнення Ковтунова з посади голови Дарницької РДА"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Уряд погодив звільнення Ковтунова з посади голови Дарницької РДА
+
+## Чому на цій шальці
+
+Кадрове рішення через викриття корупційної схеми є внутрішньою політикою без впливу на переговори.
+
+## Оригінал
+
+> Уряд погодив звільнення Ковтунова з посади голови Дарницької РДА через викриття корупційної схеми - Корецький - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa0FDcEQweDhpZ3cyMTNyX3ItTElRVTh4MGtBcXlRejY5ZTloell4RU1Ld3dqczRFYUp4N3RuQmRWcmlDajNCMjgyZGZuUEZDMVp2cmVkU2dUeS1xR2NfNEc3NUhRQ09KdTdKdnREV2tocVQ5UGFqXzVsem1yTUI5dGtzSTZfSXMzaW05MTNTOE1fTnAzaU9OU1YyazdVWGpaU0hHazdGQ3JfZE5MTWp5aVhISVpjcXVTMEtYRS1RbG43d2J3bmlDMUxnRlJRWVl5R2FIWEdGdFZOT3NIRk9PZGluUHRkbDg1OExRTkFnVdIB9AFBVV95cUxQZ2hCTHl3c2FYcENyTVdOblZZdS01UG0tN0lHZGtjWHVDZWJLYlNyQllGblF3czBGb0V5UU5hUlZ1OGVwUTdOZ0VOMmxTLVN5ZDVzVy1UeC1nSjMza3NoSmsyTzZxU3l6aFl4SXFmSjBGR2lDVXB1dXF5WE4xbzFnOHMyNkQyX0p2NndBcXBKak1LVFdhQWdJc1p2VG8xTlFXLU4wSUl2ckNENUFOVkg1N3djM0EwbXM4TkRXN3FNVkNYT1VxWGpLbGZ6X1ZxQl9rZEZoZWJfcFA1Wm51OVZmRnN0R2ZhLXhwOThpMkhhQU1mM3Ez?oc=5)

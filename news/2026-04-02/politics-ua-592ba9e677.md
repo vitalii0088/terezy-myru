@@ -1,0 +1,28 @@
+---
+id: "politics-ua-592ba9e677"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-04-02T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxONHozdmFoTWJsM2FlWWZTRHNwQTJFdUJIRFlweHFaY1RfNV9UVWt2cWVwSFR0Zjd5N1l0S1h3Y1czeF9aalhpRWc1MHR0RzMzSGQ1MlIwWXZPeU5paENRbV90cjhhQ0UwR21lM0N1T0cyWGdrQnNCQUxGWDBPcUJLVnhjS0tHcDVvNmNJQldzZHlvb1lYRUtHWXp6UmdmMEdyY2gyeGRwbkxlTkJjZXRyUmUwVjPSAboBQVVfeXFMT0VwWjZTeFJkQVpjeklkUHNLWXgtLVNEOFJHWGs5bng0ZkRQVGtjeXhWQmx4ZEJCMllBRV9HYVJ5N1ZiYl9pTlhfV0ZKMkRYLWkzelB4azlXZmRNelNDb0hkYTlOajl6dmJyZ2FXek1sVGF2X2Q3MEV4TkNSUi1rMDdFelBlcmxSQWtBZjhwbXNDZXNINkZzY2Z2RnZaX3JBY0tKVkYxZjA3X3NaQ0taQk13OEZGOWUwVzR3?oc=5"
+title: "Укрінформ: Росія як цілорічний військкомат"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Укрінформ: Росія як цілорічний військкомат
+
+## Чому на цій шальці
+
+Опис мобілізаційної практики без дії, що змінює перебіг війни.
+
+## Оригінал
+
+> Полювання без сезону: як Росія стала цілорічним військкоматом - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMitAFBVV95cUxONHozdmFoTWJsM2FlWWZTRHNwQTJFdUJIRFlweHFaY1RfNV9UVWt2cWVwSFR0Zjd5N1l0S1h3Y1czeF9aalhpRWc1MHR0RzMzSGQ1MlIwWXZPeU5paENRbV90cjhhQ0UwR21lM0N1T0cyWGdrQnNCQUxGWDBPcUJLVnhjS0tHcDVvNmNJQldzZHlvb1lYRUtHWXp6UmdmMEdyY2gyeGRwbkxlTkJjZXRyUmUwVjPSAboBQVVfeXFMT0VwWjZTeFJkQVpjeklkUHNLWXgtLVNEOFJHWGs5bng0ZkRQVGtjeXhWQmx4ZEJCMllBRV9HYVJ5N1ZiYl9pTlhfV0ZKMkRYLWkzelB4azlXZmRNelNDb0hkYTlOajl6dmJyZ2FXek1sVGF2X2Q3MEV4TkNSUi1rMDdFelBlcmxSQWtBZjhwbXNDZXNINkZzY2Z2RnZaX3JBY0tKVkYxZjA3X3NaQ0taQk13OEZGOWUwVzR3?oc=5)

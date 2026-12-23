@@ -1,0 +1,28 @@
+---
+id: "politics-ua-0105a451eb"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-08-07T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV1F1M2tnTkVycFYtOWxmbktJRjNKOWd3SGVxcXNWVzVQbmJJV2dXR1NVUEl3dHBZTzhfek9qRk5YNDFxSm9uTlE5WWhLZ1lHd3RSOEo1cW8xMThlMlJ1bHB3WWdrUUJ2aGZ4cmZXQjdGSWtXcnVMMEVOczVDeDVaOGFEa1Q4ZnZOXzk4SzRwOVJ1WGNMN1RONFJ4Wkp1QjBXdzdMLS0zR3FNWWpacHZEZXFHWlZ5LWpVMXo1cNIBwgFBVV95cUxPUEZpaU1aRThPaS0zSWRIYUI0NXRqaHFUaG1tTncwZG5uVVdLT1RpT0kxaXZwR0ljM3luREwtaU8xamZOQjJtTU5OaVRacHIxcG8xTUxoRE5iNWRudGFxVnp0dDJubXFOTllvSlAtcUh4YlhiT2tsTjFXZXBkSVQ5ZlhuX0UwbndDUGd1NElZSFUzM3J1WmF0VmFHbzgxYVdmTUFST3BqY3RGM1FBTnppeXFEQjMybjI0NGs5NUFJbDQzdw?oc=5"
+title: "Як російські спецоперації намагаються зірвати мобілізацію в Україні"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Як російські спецоперації намагаються зірвати мобілізацію в Україні
+
+## Чому на цій шальці
+
+Опис диверсійних спроб без дії, що зсуває терези до миру чи війни.
+
+## Оригінал
+
+> Як російські спецоперації намагаються зірвати мобілізацію в Україні
+
+[Джерело](https://news.google.com/rss/articles/CBMivAFBVV95cUxQV1F1M2tnTkVycFYtOWxmbktJRjNKOWd3SGVxcXNWVzVQbmJJV2dXR1NVUEl3dHBZTzhfek9qRk5YNDFxSm9uTlE5WWhLZ1lHd3RSOEo1cW8xMThlMlJ1bHB3WWdrUUJ2aGZ4cmZXQjdGSWtXcnVMMEVOczVDeDVaOGFEa1Q4ZnZOXzk4SzRwOVJ1WGNMN1RONFJ4Wkp1QjBXdzdMLS0zR3FNWWpacHZEZXFHWlZ5LWpVMXo1cNIBwgFBVV95cUxPUEZpaU1aRThPaS0zSWRIYUI0NXRqaHFUaG1tTncwZG5uVVdLT1RpT0kxaXZwR0ljM3luREwtaU8xamZOQjJtTU5OaVRacHIxcG8xTUxoRE5iNWRudGFxVnp0dDJubXFOTllvSlAtcUh4YlhiT2tsTjFXZXBkSVQ5ZlhuX0UwbndDUGd1NElZSFUzM3J1WmF0VmFHbzgxYVdmTUFST3BqY3RGM1FBTnppeXFEQjMybjI0NGs5NUFJbDQzdw?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-3b9e7d09ed"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-08-20T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQXVyV0g4by1vM3pUVmxGR05WUENLQUFPLUFJb0dOeWFHT2JIc1JMVU92allRVEVZcGFDMTNYYzkzR3RZbWc5ODh3WEFCTW9teERjcm92ZGdCTThKclFWOUtpdEVnWENNT2pHR2FIbldvUUJwZjNYM0ZoVHdzNUx0dFQ3SU8weWRzRWQxbXdPSG9OV2hHdy0xWS1nNWdxTWhQaFZMcEhaNDFROExheUkzQWFHN3kwN0JvYThPeVNhSnVSN3ZIWFlUWjR3M0JRV3F1cldVQ2VHX1FOaHJJdnZSQdIB5gFBVV95cUxOVW1tcmFkNGZJR3pkdGE2Q1drRml2NUoyQUw0NV85LTUtS1c0ZHlrdzhPVjVKcF9KV0xLeHE2Mk1tZnB2RVNnbmdBSHdiR2RLVTNCSnNHZGhhZlRyV1hXUTNuS24wTnU4ZmRnM1paYTZUdS1MTnpaYjJ2ZzdlbjdWYmU4MTNFaURlZnBlVWdlQXBNSlZjcFRnUjU1Q09na2x1Rjg1OU9tY1NwUmlneGNZNnRXV2lmVnZ1VDBxclNncTR5MVdZc240ZkpPTC00ZmlNREFGM0ZaVExsN3V0ODdRalZpQWdZdw?oc=5"
+title: "НАБУ і САП розкрили деталі операцій «Форест Гамп» і «Феміда»"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+НАБУ і САП розкрили деталі схем рейдерства та відмивання ₴150 мільйонів.
+
+## Чому на цій шальці
+
+Корупційна справа всередині країни, важлива для політики, але не зсуває шкали миру чи війни.
+
+## Оригінал
+
+> Рейдерство та відмивання ₴150 мільйонів: НАБУ і САП розкрили деталі операцій «Форест Гамп» і «Феміда»
+
+[Джерело](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQXVyV0g4by1vM3pUVmxGR05WUENLQUFPLUFJb0dOeWFHT2JIc1JMVU92allRVEVZcGFDMTNYYzkzR3RZbWc5ODh3WEFCTW9teERjcm92ZGdCTThKclFWOUtpdEVnWENNT2pHR2FIbldvUUJwZjNYM0ZoVHdzNUx0dFQ3SU8weWRzRWQxbXdPSG9OV2hHdy0xWS1nNWdxTWhQaFZMcEhaNDFROExheUkzQWFHN3kwN0JvYThPeVNhSnVSN3ZIWFlUWjR3M0JRV3F1cldVQ2VHX1FOaHJJdnZSQdIB5gFBVV95cUxOVW1tcmFkNGZJR3pkdGE2Q1drRml2NUoyQUw0NV85LTUtS1c0ZHlrdzhPVjVKcF9KV0xLeHE2Mk1tZnB2RVNnbmdBSHdiR2RLVTNCSnNHZGhhZlRyV1hXUTNuS24wTnU4ZmRnM1paYTZUdS1MTnpaYjJ2ZzdlbjdWYmU4MTNFaURlZnBlVWdlQXBNSlZjcFRnUjU1Q09na2x1Rjg1OU9tY1NwUmlneGNZNnRXV2lmVnZ1VDBxclNncTR5MVdZc240ZkpPTC00ZmlNREFGM0ZaVExsN3V0ODdRalZpQWdZdw?oc=5)

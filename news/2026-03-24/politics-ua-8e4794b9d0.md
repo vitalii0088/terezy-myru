@@ -1,0 +1,28 @@
+---
+id: "politics-ua-8e4794b9d0"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-03-24T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWc2WEtLSlAtdXhLN0swX2tkZlBlb2g0YlEzckxlbkZaUVNWTmVVaUprbUxINVM5VXlQYVJMYmo1VFRhSjNFSHJOcTUyRnFlZ0FVdjNSRmRrblNtdlNJUWY1QjdQWDZBM0hjbG5YcUZZc0xYOFpISnUybm1vMzJib2V6SEZOZkoxRVplOTZWbVJxcG0xT3d6WEVWU2VhTHhjMXJVVDJ4SjN5bk5meWgwRlo5a07SAboBQVVfeXFMTzNtdzVfM0Y0NUw0MUdwT0VrdGVYckU1VzNncmhfcGpSLTVpRF9naGJCR2ptSnpTVS1HNC1mYmh3ZlFNVXVMZFJKWVA2blNaejRIclVuUmtnQ3BqMDhvTWZSRmlOemtsYzBhejdnVXdLQVV4VW05T0xrdWlOd0tHX2V0bnZPbzRvczRvUHJjUE5hQkgyb1ByRlc5T3JxWkxCOEJoMjlROXkwZ3Bib0xLWDFUZEVLNkN4T05B?oc=5"
+title: "Луцький міський голова Ігор Поліщук написав заяву про відставку"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Луцький міський голова Ігор Поліщук написав заяву про відставку
+
+## Чому на цій шальці
+
+Внутрішня політика без прямого впливу на переговори чи бої.
+
+## Оригінал
+
+> Луцький міський голова Ігор Поліщук написав заяву про відставку - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWc2WEtLSlAtdXhLN0swX2tkZlBlb2g0YlEzckxlbkZaUVNWTmVVaUprbUxINVM5VXlQYVJMYmo1VFRhSjNFSHJOcTUyRnFlZ0FVdjNSRmRrblNtdlNJUWY1QjdQWDZBM0hjbG5YcUZZc0xYOFpISnUybm1vMzJib2V6SEZOZkoxRVplOTZWbVJxcG0xT3d6WEVWU2VhTHhjMXJVVDJ4SjN5bk5meWgwRlo5a07SAboBQVVfeXFMTzNtdzVfM0Y0NUw0MUdwT0VrdGVYckU1VzNncmhfcGpSLTVpRF9naGJCR2ptSnpTVS1HNC1mYmh3ZlFNVXVMZFJKWVA2blNaejRIclVuUmtnQ3BqMDhvTWZSRmlOemtsYzBhejdnVXdLQVV4VW05T0xrdWlOd0tHX2V0bnZPbzRvczRvUHJjUE5hQkgyb1ByRlc5T3JxWkxCOEJoMjlROXkwZ3Bib0xLWDFUZEVLNkN4T05B?oc=5)

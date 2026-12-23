@@ -1,0 +1,28 @@
+---
+id: "politics-ua-302fae2a39"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-11T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizAFBVV95cUxONG4xQndIUy1UVTB5RnUwdDRXcGR3MEFRLW85cmc4MHdmVkhYb0RUOWl3bWRDRXFrekJWSUJJamlVMTg5LWxjYUQ1QmEyOHhZcWVUOTk3SUloRWgyV1RzRnBkbGViZlJkR0tsQUo0eVNNUGdZUGxUTTFYd3ZJRU5ZZlZCUnJUWFU1YnFOQndYWXRfZ1psWDBvaXZoWTdTWk5qbVNISVZHWU9JcWVVYXk4SEQ0MlZVU1BxZ04zakk4M1NQaWxWanoweDg0b2rSAdIBQVVfeXFMTlEtYVRYcWRIamlpRkhSVmVPdmtjSlg4Wm5IUXNxdjFGUTZHVzZJQ2toV2FNX1ljdVpsMFRldnVxWm5xa1lsSzNwcVVTcDJxdFZSZUp5VVdaSlQ5Q2g4ckZ4NWJHU3YzTUt6SW1YcVMyS1pKSEZNd0xMRHpwSGpCMUVIY0ctX3VaYXVNZG9oQmsyU29MZVB5RVRwUEoyc0pfSXRrcEFEMDhUZktNVS10R3o4TS1NOGZBUzBWMnozY2RIclpsNjEwdy1fb1V4bWd2ZWln?oc=5"
+title: "Розкол в італійському опозиційному альянсі через позицію щодо України"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Розкол в італійському опозиційному альянсі через позицію щодо України
+
+## Чому на цій шальці
+
+Це внутрішня політика Італії, яка лише опосередковано стосується підтримки України.
+
+## Оригінал
+
+> Bloomberg: в італійському опозиційному альянсі - розкол через розбіжності щодо України - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMizAFBVV95cUxONG4xQndIUy1UVTB5RnUwdDRXcGR3MEFRLW85cmc4MHdmVkhYb0RUOWl3bWRDRXFrekJWSUJJamlVMTg5LWxjYUQ1QmEyOHhZcWVUOTk3SUloRWgyV1RzRnBkbGViZlJkR0tsQUo0eVNNUGdZUGxUTTFYd3ZJRU5ZZlZCUnJUWFU1YnFOQndYWXRfZ1psWDBvaXZoWTdTWk5qbVNISVZHWU9JcWVVYXk4SEQ0MlZVU1BxZ04zakk4M1NQaWxWanoweDg0b2rSAdIBQVVfeXFMTlEtYVRYcWRIamlpRkhSVmVPdmtjSlg4Wm5IUXNxdjFGUTZHVzZJQ2toV2FNX1ljdVpsMFRldnVxWm5xa1lsSzNwcVVTcDJxdFZSZUp5VVdaSlQ5Q2g4ckZ4NWJHU3YzTUt6SW1YcVMyS1pKSEZNd0xMRHpwSGpCMUVIY0ctX3VaYXVNZG9oQmsyU29MZVB5RVRwUEoyc0pfSXRrcEFEMDhUZktNVS10R3o4TS1NOGZBUzBWMnozY2RIclpsNjEwdy1fb1V4bWd2ZWln?oc=5)

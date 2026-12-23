@@ -1,0 +1,20 @@
+---
+id: "politics-ua-1ed9066535"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-08-24T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeVVCcldxbjJPRm1IZ3lCVzExaXA3MW1yTnFINTBTSlVOOHo1RWFpeWdoNlJOa1JqSE5tTkZsbjlkWDVKcHRiTmdlZkMtUFlYMThsTkxqUTNiQUtGZ1AxQWNoS3N4SFdJbmNQZHNFUExHMUswaXVIU1R3dUtiNEk3emM4Y2RDeDRHQ1pIWkdfSdIBlAFBVV95cUxPOGpGYWVldjVWaFRid1E3Q05QekF3MnFnZGx0Zlh3dTlIZjJFUDBGZHg3XzNrSmhSOUZPcVN5MzNmcUFqV3lJOUptdmstMDQ0cGVtblJFc0J0RURvV3RUNTNmdlJsU0tHYzFyb3pMY0hITWY2TXNZTXhJZWhqVVhJVl9QZEJQYURsd0JIOE5wQjJTSkdT?oc=5"
+title: "Рушійні сили української політики"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Рушійні сили української політики - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMijwFBVV95cUxOeVVCcldxbjJPRm1IZ3lCVzExaXA3MW1yTnFINTBTSlVOOHo1RWFpeWdoNlJOa1JqSE5tTkZsbjlkWDVKcHRiTmdlZkMtUFlYMThsTkxqUTNiQUtGZ1AxQWNoS3N4SFdJbmNQZHNFUExHMUswaXVIU1R3dUtiNEk3emM4Y2RDeDRHQ1pIWkdfSdIBlAFBVV95cUxPOGpGYWVldjVWaFRid1E3Q05QekF3MnFnZGx0Zlh3dTlIZjJFUDBGZHg3XzNrSmhSOUZPcVN5MzNmcUFqV3lJOUptdmstMDQ0cGVtblJFc0J0RURvV3RUNTNmdlJsU0tHYzFyb3pMY0hITWY2TXNZTXhJZWhqVVhJVl9QZEJQYURsd0JIOE5wQjJTSkdT?oc=5)

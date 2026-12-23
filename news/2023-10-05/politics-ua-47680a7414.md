@@ -1,0 +1,20 @@
+---
+id: "politics-ua-47680a7414"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-10-05T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWEE4bTQtWUYzZTIyc1dIZVlWeTZiOThGVWUydm96V2NUQ1F0RFhqUlpQampJLV9pZDJPbEhSUm8ySmxLdVBoS3BHdGFSZ0tpVnhCOVNSR3UzZS1PVjRkOTZuVDd3a01LVTd6Qk1QTDJoeG15aDZZeFBtelk5YmNsVTd4N2VKbU5ZbWhJYk1zWnBMaUFSbHRZem5iS0ljZjFSOE94YlVkNmZZTU1ueXNvdVVmSU1vLWPSAbwBQVVfeXFMUGxFaDhnRUN5di1Ud2cyS1NxVlNuSExRelRHMEhJcmYxcnVxa3pGTm1LUVNCaWg1ejd0ajR4TzVHZzNsQllSOUhVV0FwMnRyeGV5eHVLSVp1czMxOURqcVM0SHE2UDBoVWo0X1ZybE51NDlZQkNGYlpBeUxsQ0RrSHYtakZDXy1KOFo0SzFkd2VyREJ5eUg0dFoyeVhtTWZaazdWdGNIN3BEcjg0SnJDODZJUHd4aUJ5Z3lEQjY?oc=5"
+title: "Особистий спогад про Левка Лук'яненка"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Левко Лук’яненко: трохи особистого про «батька» Незалежності України - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMitwFBVV95cUxOWEE4bTQtWUYzZTIyc1dIZVlWeTZiOThGVWUydm96V2NUQ1F0RFhqUlpQampJLV9pZDJPbEhSUm8ySmxLdVBoS3BHdGFSZ0tpVnhCOVNSR3UzZS1PVjRkOTZuVDd3a01LVTd6Qk1QTDJoeG15aDZZeFBtelk5YmNsVTd4N2VKbU5ZbWhJYk1zWnBMaUFSbHRZem5iS0ljZjFSOE94YlVkNmZZTU1ueXNvdVVmSU1vLWPSAbwBQVVfeXFMUGxFaDhnRUN5di1Ud2cyS1NxVlNuSExRelRHMEhJcmYxcnVxa3pGTm1LUVNCaWg1ejd0ajR4TzVHZzNsQllSOUhVV0FwMnRyeGV5eHVLSVp1czMxOURqcVM0SHE2UDBoVWo0X1ZybE51NDlZQkNGYlpBeUxsQ0RrSHYtakZDXy1KOFo0SzFkd2VyREJ5eUg0dFoyeVhtTWZaazdWdGNIN3BEcjg0SnJDODZJUHd4aUJ5Z3lEQjY?oc=5)

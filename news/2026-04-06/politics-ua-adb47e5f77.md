@@ -1,0 +1,28 @@
+---
+id: "politics-ua-adb47e5f77"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-04-06T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOGhlRUx0cmJqS0dCbTJPUEZYNHVJMHMwZDNENVYwWlFWcnpnWm9KbnJPY2tQUlVyMDRORFRPOTBZMGFKTzFUNGVCM0h3VTNtTUpESFVXY3IzaEdFNjdLaF9yVTNISEwyZld6YUdubFUxZGdwYm1GekdpVjFzOGRuWUMxRWlUdVRNUE5lNE5mV1drZ2NIUFo0TjFndTFuNFAtSnA1ZDF0WUR5MlJ5MExaa0FKU1VQQldpZHFVadIBwgFBVV95cUxPSU1LNkl6VEJLcF9aVEQzRFhLV1FLVThURWpmNzgwOUV5SnlBSUdieThVeFp2a2NrVVpSX1hTZUZxQm11d21jN3JuLXBEM2xaUWRpUEwyZUtnNXMyWDM1Vkh6MXJSUzRBaktsbzhQMDFtRmdFeVhjVHJYd3VWZ2JPMzNDMHJGZFF4bnNna3l4N3NobUNlcVVvLXNma2FzUWdhVnhXRWxBV0s2cGRPMXdBVlVFMDJCaVA1NTFOTTlYeGRidw?oc=5"
+title: "Буданов зустрівся з головами комітетів Верховної Ради"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Буданов зустрівся з головами комітетів Верховної Ради
+
+## Чому на цій шальці
+
+Внутрішньополітична взаємодія без прямого впливу на переговори.
+
+## Оригінал
+
+> Буданов зустрівся з головами комітетів Верховної Ради - джерело в ОП - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivAFBVV95cUxOOGhlRUx0cmJqS0dCbTJPUEZYNHVJMHMwZDNENVYwWlFWcnpnWm9KbnJPY2tQUlVyMDRORFRPOTBZMGFKTzFUNGVCM0h3VTNtTUpESFVXY3IzaEdFNjdLaF9yVTNISEwyZld6YUdubFUxZGdwYm1GekdpVjFzOGRuWUMxRWlUdVRNUE5lNE5mV1drZ2NIUFo0TjFndTFuNFAtSnA1ZDF0WUR5MlJ5MExaa0FKU1VQQldpZHFVadIBwgFBVV95cUxPSU1LNkl6VEJLcF9aVEQzRFhLV1FLVThURWpmNzgwOUV5SnlBSUdieThVeFp2a2NrVVpSX1hTZUZxQm11d21jN3JuLXBEM2xaUWRpUEwyZUtnNXMyWDM1Vkh6MXJSUzRBaktsbzhQMDFtRmdFeVhjVHJYd3VWZ2JPMzNDMHJGZFF4bnNna3l4N3NobUNlcVVvLXNma2FzUWdhVnhXRWxBV0s2cGRPMXdBVlVFMDJCaVA1NTFOTTlYeGRidw?oc=5)

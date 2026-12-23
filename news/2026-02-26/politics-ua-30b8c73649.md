@@ -1,0 +1,28 @@
+---
+id: "politics-ua-30b8c73649"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-02-26T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU0VMNkRPTkVqYU1WNjZRTXowcktvQ2JFdkR5UHd1UE56R0VfeTRsY1F1bXhnaVBZMDdYcDk5aThlWHBPRUVtRnhxWF9xVzBRWUd1eVRYRW1UWFdVRkgxajh3eHNpb0RHZmpvcWJ4ZFp6SEVQMndtUVI3WEJxekV4bFhjN090ZjFUdFFBZHBvNVBydGFrNC0tMzdOV0lKRG04U0dpUXY4S3l0dm5faFY1RlZHTU1ZUHBwNWxOcDVXMklNRWlVOHlXaFFpS0JGSUhRUFdEUdIB2gFBVV95cUxNTU5JUWRUckw3TEJqMTFPMTQxQWd4OFkyRWVPcmprOXBuajJESnZFdEpTZkZfUlNaYjFTRms3UGkxdWNMX3ZmTjg5NjBzT0o3SEJicWNJLWcwYVd5QTBXZWxCUGs0X0x1MndCN1E2dDFGSTRTLWdiSnA3dnVJOE9Kdlk3cXN4bWpJaEZ5Nmhrd0U1dnBRblQxbzRiY3dyQktiVTJWZ3pPLVdESjY2NlY2TW5KMlNsZDFNQS1NSDU5aTNCUUNzLWU5QkFfczc0SXJyVUt0dklHVkhxUQ?oc=5"
+title: "Понад 10 тисяч осіб мають доступ до справ НАБУ в реєстрі судових рішень"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Понад 10 тисяч осіб мають доступ до справ НАБУ в реєстрі судових рішень
+
+## Чому на цій шальці
+
+Внутрішнє питання антикорупційних органів без впливу на переговори чи бойові дії.
+
+## Оригінал
+
+> Доступ до справ НАБУ у реєстрі судових рішень має понад 10000 осіб - керівник детективів - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPU0VMNkRPTkVqYU1WNjZRTXowcktvQ2JFdkR5UHd1UE56R0VfeTRsY1F1bXhnaVBZMDdYcDk5aThlWHBPRUVtRnhxWF9xVzBRWUd1eVRYRW1UWFdVRkgxajh3eHNpb0RHZmpvcWJ4ZFp6SEVQMndtUVI3WEJxekV4bFhjN090ZjFUdFFBZHBvNVBydGFrNC0tMzdOV0lKRG04U0dpUXY4S3l0dm5faFY1RlZHTU1ZUHBwNWxOcDVXMklNRWlVOHlXaFFpS0JGSUhRUFdEUdIB2gFBVV95cUxNTU5JUWRUckw3TEJqMTFPMTQxQWd4OFkyRWVPcmprOXBuajJESnZFdEpTZkZfUlNaYjFTRms3UGkxdWNMX3ZmTjg5NjBzT0o3SEJicWNJLWcwYVd5QTBXZWxCUGs0X0x1MndCN1E2dDFGSTRTLWdiSnA3dnVJOE9Kdlk3cXN4bWpJaEZ5Nmhrd0U1dnBRblQxbzRiY3dyQktiVTJWZ3pPLVdESjY2NlY2TW5KMlNsZDFNQS1NSDU5aTNCUUNzLWU5QkFfczc0SXJyVUt0dklHVkhxUQ?oc=5)

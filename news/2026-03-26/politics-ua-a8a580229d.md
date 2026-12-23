@@ -1,0 +1,28 @@
+---
+id: "politics-ua-a8a580229d"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-03-26T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQXpIRkphMjNENkpILXFDZF96TkdrYml0Sk5DdmpSTUFaTmF2X0JmX1BiMmtFeWFoR3NwMUVpMFpKZkROVURab2M2N01sRTBKSS1xZGJFdlBJOWwzRmZQcWFpMlpZeHFHQ1FaWmFIS0FZd2RvMHVCNDhLYVhoZE1weGZGZGVoNTRfNWF6RFZsdjVBRm4zRXJEbWVUNkJhRFdYeW42dDJmMEZ2T3E5SnZZeloyVk1ISXJnY0dueExaQWs5QmMz0gHKAUFVX3lxTFBxYU5CLUdVVkdkQVFlRVdHWi1PUmJhdjItVkhrTEhVQVAzSVRTNTJTZU1aNUpKX0VOSmYyOG5zeFJ5cFU3N04zVVlFblN5Z1A2UWxwUjlxeDhKM3ltcWhMa1I3cDlnbEtZMEw2RTladUNHLUVpZ0hzd2RfTmg3dHFHdmE1eEJ5N1lyNWpndkpZMUd4UWxDeUxaWm9xZElvQl84NWc1d29JUW1pM0VISkZPMzFYcnJFNjhJN1M2YnJRNi1ZSTNZVVk4aXc?oc=5"
+title: "ССО презентували короткометражний фільм «Комунальники» про Рух опору"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+ССО презентували короткометражний фільм «Комунальники» про Рух опору
+
+## Чому на цій шальці
+
+Культурний захід, який не впливає на переговори чи бойові дії.
+
+## Оригінал
+
+> ССО презентували короткометражний фільм «Комунальники», присвячений Руху опору - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQXpIRkphMjNENkpILXFDZF96TkdrYml0Sk5DdmpSTUFaTmF2X0JmX1BiMmtFeWFoR3NwMUVpMFpKZkROVURab2M2N01sRTBKSS1xZGJFdlBJOWwzRmZQcWFpMlpZeHFHQ1FaWmFIS0FZd2RvMHVCNDhLYVhoZE1weGZGZGVoNTRfNWF6RFZsdjVBRm4zRXJEbWVUNkJhRFdYeW42dDJmMEZ2T3E5SnZZeloyVk1ISXJnY0dueExaQWs5QmMz0gHKAUFVX3lxTFBxYU5CLUdVVkdkQVFlRVdHWi1PUmJhdjItVkhrTEhVQVAzSVRTNTJTZU1aNUpKX0VOSmYyOG5zeFJ5cFU3N04zVVlFblN5Z1A2UWxwUjlxeDhKM3ltcWhMa1I3cDlnbEtZMEw2RTladUNHLUVpZ0hzd2RfTmg3dHFHdmE1eEJ5N1lyNWpndkpZMUd4UWxDeUxaWm9xZElvQl84NWc1d29JUW1pM0VISkZPMzFYcnJFNjhJN1M2YnJRNi1ZSTNZVVk4aXc?oc=5)

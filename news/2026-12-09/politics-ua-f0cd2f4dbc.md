@@ -1,0 +1,20 @@
+---
+id: "politics-ua-f0cd2f4dbc"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-09T12:35:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa29aejhnTUh4dzBqQWdBWDJ5OEhoNjhma3pjX3dTQUY5SHI0am9OaXJqM1lqUkljS293T05rbkxERDItVTgzeEVoZ1RxSWVGVENIenIyS2RYQXJUVFUteXU5eS1PYVhsdlV5b3ZWcXVvdGl2U2lYVXVWajhqeFg2a0V1SnJuUG1XaUsydHlha1p3V2pTYmZ2VlVtSnVfNHV4MF81U1EwZWpRMkl3X3c5WjlxV2pxQdIBuwFBVV95cUxORS1jSjRTRzI3ckJkVGdWNEUwRDN4VHMtams4UzR1TnVCenZkVUNqbFAxcWlQZENUMEw4Slkxdkt3eXpUNThGN3gzc0lTOEE5NE0tS1ZmZ0MtQkU4a09jbEZSOFVMRm0zWWYzTmlJWFZiTGdEQU9FWUJYNndFM0pvTUhsb2dOUkUxbzFyRlZkSWJFLU1LQzhiYkczakFTcW80d0hxZDRXeDFzdUdXU0FER0d6cTNWZE45Q1Bn?oc=5"
+title: "Мецолу висунули на третій термін головою Європарламенту"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Мецолу висунули на третій термін на посаду голови Європарламенту - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMitgFBVV95cUxQa29aejhnTUh4dzBqQWdBWDJ5OEhoNjhma3pjX3dTQUY5SHI0am9OaXJqM1lqUkljS293T05rbkxERDItVTgzeEVoZ1RxSWVGVENIenIyS2RYQXJUVFUteXU5eS1PYVhsdlV5b3ZWcXVvdGl2U2lYVXVWajhqeFg2a0V1SnJuUG1XaUsydHlha1p3V2pTYmZ2VlVtSnVfNHV4MF81U1EwZWpRMkl3X3c5WjlxV2pxQdIBuwFBVV95cUxORS1jSjRTRzI3ckJkVGdWNEUwRDN4VHMtams4UzR1TnVCenZkVUNqbFAxcWlQZENUMEw4Slkxdkt3eXpUNThGN3gzc0lTOEE5NE0tS1ZmZ0MtQkU4a09jbEZSOFVMRm0zWWYzTmlJWFZiTGdEQU9FWUJYNndFM0pvTUhsb2dOUkUxbzFyRlZkSWJFLU1LQzhiYkczakFTcW80d0hxZDRXeDFzdUdXU0FER0d6cTNWZE45Q1Bn?oc=5)

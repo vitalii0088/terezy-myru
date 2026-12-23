@@ -1,0 +1,28 @@
+---
+id: "politics-ua-fa9e7ed125"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-06-04T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbldVWHpPQlVZcXVMWE51Rl92S25UVzE2bFd5Wmo4NEFmc0FNZm4wem1pNXJwVjg3UXdUSE9XXzlDTlVFVWMxZmpkaXJRRXhPUE0xalV3YTZMQm9zeHNTMzhJeWE3TWl4QS1XaGNqajlWMEFmZFQyNUdQS3pFT0VFY0Z3THdMQmo4a2djMTVtOGs5YmY1czgzT2FLS0dxcjJsNlhNUjF0cmEtdEl3VXh2UnJkbUZibXZ5bVNKNjN2ekTSAcYBQVVfeXFMT1haWThjWkFsb2pZbGszREF5eldQZk1QREpBb3hBa0ktZktROTRtUDFhQ2VFcDdKYV9YMzNYSXB3b25MTkdqOFlqQk1rYkd5WEJ1RXNKam5sY0NGQWpqanc5UXo0dEF4RmJ3Yk4zS1pIU3ZaR2EtcWl0QnpValhuNXJXcVhQNnpIVmlWZmk4Y0NaT0kxRVhkTWNjUUsxNWlabkRiXzBNYktQNFhwaE1Tb21rTGZyUjlUeVQtODJFQWZzOXJPaGJR?oc=5"
+title: "Легітимність української влади в умовах неможливості виборів"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Легітимність української влади в умовах неможливості виборів
+
+## Чому на цій шальці
+
+Внутрішньополітична дискусія без прямого впливу на переговори.
+
+## Оригінал
+
+> Легітимність української влади в умовах неможливості проведення виборів - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbldVWHpPQlVZcXVMWE51Rl92S25UVzE2bFd5Wmo4NEFmc0FNZm4wem1pNXJwVjg3UXdUSE9XXzlDTlVFVWMxZmpkaXJRRXhPUE0xalV3YTZMQm9zeHNTMzhJeWE3TWl4QS1XaGNqajlWMEFmZFQyNUdQS3pFT0VFY0Z3THdMQmo4a2djMTVtOGs5YmY1czgzT2FLS0dxcjJsNlhNUjF0cmEtdEl3VXh2UnJkbUZibXZ5bVNKNjN2ekTSAcYBQVVfeXFMT1haWThjWkFsb2pZbGszREF5eldQZk1QREpBb3hBa0ktZktROTRtUDFhQ2VFcDdKYV9YMzNYSXB3b25MTkdqOFlqQk1rYkd5WEJ1RXNKam5sY0NGQWpqanc5UXo0dEF4RmJ3Yk4zS1pIU3ZaR2EtcWl0QnpValhuNXJXcVhQNnpIVmlWZmk4Y0NaT0kxRVhkTWNjUUsxNWlabkRiXzBNYktQNFhwaE1Tb21rTGZyUjlUeVQtODJFQWZzOXJPaGJR?oc=5)

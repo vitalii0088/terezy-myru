@@ -1,0 +1,20 @@
+---
+id: "politics-ua-a5e5747f27"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-06-25T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQVJXYTkyMzhPZ0dBSXRJZ0xHVzVlV012Z011WFNGbnVhTmo3S0ZsMUV4OWVtcll5ZktoUHd1Q1hOc3UyYkFPSUd3dUhCYVJsWFhKSHQ2N1F3MjJldFZid3FNTEl2a2xHb1c2UkU2V2tsQjRMM0FaUVVtWnRZNXlQX3A5d2YxaWltbW9PRHNDVkVVSGdEUm5SWW1udldZbjAtbFVYbl9TUTNTWFB1NDNaSWdwd3pnQ213WF9CdDZOUdIBxAFBVV95cUxQOUtkRm5MZmZvSHRFZGNNOWEyMUsycVoyUUNMSnJVNDBIX2lMTUhUaUlBUFlsUURQRXN3Z1RybUNxQ2gzcHZjdWk3SGhvc216TEJPOHNGNG1yaTlhMndRdXJyTWt1YVllMktzdE43ZEx1OUE2YWFQZjhiQ215Nlk0TTFVRExtV0VQQndVekJlOEMxQkdNbUI3QnBjeHFvLWREc0IwQXZ3SkJXUHBuWF9GcDlKQ0hqN1JqWEZkNU5oclFiZmIz?oc=5"
+title: "Чому за Путіна було страшно вийти на вулицю в день народження Гітлера - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Чому за Путіна було страшно вийти на вулицю в день народження Гітлера - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivwFBVV95cUxNQVJXYTkyMzhPZ0dBSXRJZ0xHVzVlV012Z011WFNGbnVhTmo3S0ZsMUV4OWVtcll5ZktoUHd1Q1hOc3UyYkFPSUd3dUhCYVJsWFhKSHQ2N1F3MjJldFZid3FNTEl2a2xHb1c2UkU2V2tsQjRMM0FaUVVtWnRZNXlQX3A5d2YxaWltbW9PRHNDVkVVSGdEUm5SWW1udldZbjAtbFVYbl9TUTNTWFB1NDNaSWdwd3pnQ213WF9CdDZOUdIBxAFBVV95cUxQOUtkRm5MZmZvSHRFZGNNOWEyMUsycVoyUUNMSnJVNDBIX2lMTUhUaUlBUFlsUURQRXN3Z1RybUNxQ2gzcHZjdWk3SGhvc216TEJPOHNGNG1yaTlhMndRdXJyTWt1YVllMktzdE43ZEx1OUE2YWFQZjhiQ215Nlk0TTFVRExtV0VQQndVekJlOEMxQkdNbUI3QnBjeHFvLWREc0IwQXZ3SkJXUHBuWF9GcDlKQ0hqN1JqWEZkNU5oclFiZmIz?oc=5)

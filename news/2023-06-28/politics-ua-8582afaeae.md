@@ -1,0 +1,20 @@
+---
+id: "politics-ua-8582afaeae"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-06-28T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY09zM2ZGT2hqVW8tdFpwbFZTUVVYb1RzMnc1R1RKR0V4ZGJYblVXaEltN2RoSG9JYnFEWC1MMkVFTERXbXFfZ2h3WVJlRFNwbUxLY0NhWHpDNXdjUDVvQkU5bmRtQW9iUEFuYU9rY3B3Y2c5ZGZpVjVHemM0clh0c3NKblVrTTQtR3JsNlg4TdIBlAFBVV95cUxPbl9KRFh0cGVLM2tWMk9DcWUybzZQSTlmUEtaYUFNend3MlprMkZEZm9MOXA0NmFZUFpMMzJQRUlpWE5RRkdZRTc0YkRqNkdLUktzLUQ1NkhxMm8wejhVSW9DMkpjQkdCV1lhQUsydUlyOWFxMXNLeWlaRHRpbGEtamxSc0lFOUhLLVlLOERWX1VYRFZx?oc=5"
+title: "Україна відзначає День Конституції"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Україна відзначає День Конституції - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMijwFBVV95cUxPY09zM2ZGT2hqVW8tdFpwbFZTUVVYb1RzMnc1R1RKR0V4ZGJYblVXaEltN2RoSG9JYnFEWC1MMkVFTERXbXFfZ2h3WVJlRFNwbUxLY0NhWHpDNXdjUDVvQkU5bmRtQW9iUEFuYU9rY3B3Y2c5ZGZpVjVHemM0clh0c3NKblVrTTQtR3JsNlg4TdIBlAFBVV95cUxPbl9KRFh0cGVLM2tWMk9DcWUybzZQSTlmUEtaYUFNend3MlprMkZEZm9MOXA0NmFZUFpMMzJQRUlpWE5RRkdZRTc0YkRqNkdLUktzLUQ1NkhxMm8wejhVSW9DMkpjQkdCV1lhQUsydUlyOWFxMXNLeWlaRHRpbGEtamxSc0lFOUhLLVlLOERWX1VYRFZx?oc=5)

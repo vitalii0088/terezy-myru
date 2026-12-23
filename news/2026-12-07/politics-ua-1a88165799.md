@@ -1,0 +1,28 @@
+---
+id: "politics-ua-1a88165799"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-07T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU2Y4ZGFtNExpOG52X3VpTUZEclVlaURsaXdKODNxeDZlanVpMHU0WnRoelhxYnY2STdNMlhDbXVJbGJVX2w2eTMxX3B0TUt2cHp3TjBwQjNVNk0wWGcyX1ZGTE42THZFeFdRR0hCQWVYMWR0Q3F1eFNuX0R1SkxxcllvQU5lRFFBdmRZYnIzRHZveG1HR192ZzhYNmxBdHQzVnlHcFhOVmRjQVlwMkFoTm53UFVpVUpZeGNiNFBvQXhkaTjSAcgBQVVfeXFMTXJvTER6VmQxdHJydHdOUEtGckwzVmdUUXdqVFJJUk1EZVo4TElNeVB3OEhxMlFoRjFIb1BJTW9BT0lwU2JRYzViLXpQa285WmxGOWdlYmxFNzZZeXdmVktLYzlOaTR2VWpGc2kydHpodDY0Q3JTelBwU3VSbm11eWhEQUk4dDRmY0JRY1Rrblpuakh4b2pRUU15X2JOQ08yR3ZFX2UyNFU0eW9wNHAycGFaRTlVNmdnUTQ3cmppd3Q5RzI4Wmt6cm0?oc=5"
+title: "Україна стала центральною темою президентської кампанії Глюксманна у Франції"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Україна стала центральною темою президентської кампанії Глюксманна у Франції
+
+## Чому на цій шальці
+
+Передвиборча риторика без жодної дії щодо війни, тому шалька не рухається.
+
+## Оригінал
+
+> Україна стала центральною темою президентської кампанії Глюксманна у Франції - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU2Y4ZGFtNExpOG52X3VpTUZEclVlaURsaXdKODNxeDZlanVpMHU0WnRoelhxYnY2STdNMlhDbXVJbGJVX2w2eTMxX3B0TUt2cHp3TjBwQjNVNk0wWGcyX1ZGTE42THZFeFdRR0hCQWVYMWR0Q3F1eFNuX0R1SkxxcllvQU5lRFFBdmRZYnIzRHZveG1HR192ZzhYNmxBdHQzVnlHcFhOVmRjQVlwMkFoTm53UFVpVUpZeGNiNFBvQXhkaTjSAcgBQVVfeXFMTXJvTER6VmQxdHJydHdOUEtGckwzVmdUUXdqVFJJUk1EZVo4TElNeVB3OEhxMlFoRjFIb1BJTW9BT0lwU2JRYzViLXpQa285WmxGOWdlYmxFNzZZeXdmVktLYzlOaTR2VWpGc2kydHpodDY0Q3JTelBwU3VSbm11eWhEQUk4dDRmY0JRY1Rrblpuakh4b2pRUU15X2JOQ08yR3ZFX2UyNFU0eW9wNHAycGFaRTlVNmdnUTQ3cmppd3Q5RzI4Wmt6cm0?oc=5)

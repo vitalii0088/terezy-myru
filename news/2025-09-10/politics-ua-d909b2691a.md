@@ -1,0 +1,20 @@
+---
+id: "politics-ua-d909b2691a"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-09-10T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdlprVGwwR3RTTU1GbDVDX1VaNU0zYnZvOEZ6bUpoM05BOHZITXdZVFNuSllaM3VTY0JMYzVUVE9wNWw1M2hQVURhUUh4alptS09OUmtlMDJoUVdURUZKekJDR0pCaHpZNTNxQU52eG1mYlg0cktoTUZpZnREeUNZbFRUc1BFSnZ6dzRXVFdkZW15NWRic0h6SlBtckhfSXJE0gGmAUFVX3lxTE9Db3pENGk5S2tpUHQ5WDNnUWRtM1pNZ0VaTUJUeWVPZTFOdlBPclhsbVVaWFljRlVHTlo5N1ZzbFBuRVAwTm5VV3lWc21BSHFfOHZGWjJiTXl0c05yd25zX2xiQXY2WUZ0Z2E4TVNsUWN6NkUtNDF6VkwxSnZjYi1GQlpXSEw4VWFFRXl6UE5tRkYtQjhHU1BDa3pKajFhWGM4dDZYSkE?oc=5"
+title: "У Києві презентували книгу, написану лише очима - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> У Києві презентували книгу, написану лише очима - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMioAFBVV95cUxOdlprVGwwR3RTTU1GbDVDX1VaNU0zYnZvOEZ6bUpoM05BOHZITXdZVFNuSllaM3VTY0JMYzVUVE9wNWw1M2hQVURhUUh4alptS09OUmtlMDJoUVdURUZKekJDR0pCaHpZNTNxQU52eG1mYlg0cktoTUZpZnREeUNZbFRUc1BFSnZ6dzRXVFdkZW15NWRic0h6SlBtckhfSXJE0gGmAUFVX3lxTE9Db3pENGk5S2tpUHQ5WDNnUWRtM1pNZ0VaTUJUeWVPZTFOdlBPclhsbVVaWFljRlVHTlo5N1ZzbFBuRVAwTm5VV3lWc21BSHFfOHZGWjJiTXl0c05yd25zX2xiQXY2WUZ0Z2E4TVNsUWN6NkUtNDF6VkwxSnZjYi1GQlpXSEw4VWFFRXl6UE5tRkYtQjhHU1BDa3pKajFhWGM4dDZYSkE?oc=5)

@@ -1,0 +1,20 @@
+---
+id: "politics-ua-1880e3b4d2"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-09-17T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYkp2eTZLV1lOVDluV0poeTV0MFZYeVNBb3ZGUC1KeWJBYzV1akFBVnhXV0Z2V3c2UWtsanBIQlAybmNGRUlYT0RzYk1RNG1aYnFYYl9PLVZKdUF1UFBUaEM1dWlYSENXUnVZT2dueUFmRmpUc0dxcUR5UkNUc05saHAydnVRSk5RQ0NjMW55V0NLeGxPOEdSRHFyRzBxYnQxZ2N4eVZBZWl4YVp5ci1sM0UwZ1ZwOHh2dmdj0gHAAUFVX3lxTE04ZTE2NWlmcVR0U3FjSVdQak5pS0lRc0k5bHM4ZUhqUG1YN05Tbk15ZkMtX2VkNE5DbHhkaU9VeHFOZnI1UWJWbS04amxZcHcxaUllVlVhaDFVcTlSTmc3aThNb2lVZUlhNzZ0TnZTM1JyZDMzZmRuTVhWWjN1Uzk0RU9LdDEwN0NDWTF5SmczU0V6WDZkM1ZWUVlZd0NTY3JoelpKWlpudEZhY1R2STBEMkZ0RTVYTndwSnFGemJoVQ?oc=5"
+title: "Вибори у Швеції: підрахували 99% голосів, лідирує лівоцентристський блок - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Вибори у Швеції: підрахували 99% голосів, лідирує лівоцентристський блок - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYkp2eTZLV1lOVDluV0poeTV0MFZYeVNBb3ZGUC1KeWJBYzV1akFBVnhXV0Z2V3c2UWtsanBIQlAybmNGRUlYT0RzYk1RNG1aYnFYYl9PLVZKdUF1UFBUaEM1dWlYSENXUnVZT2dueUFmRmpUc0dxcUR5UkNUc05saHAydnVRSk5RQ0NjMW55V0NLeGxPOEdSRHFyRzBxYnQxZ2N4eVZBZWl4YVp5ci1sM0UwZ1ZwOHh2dmdj0gHAAUFVX3lxTE04ZTE2NWlmcVR0U3FjSVdQak5pS0lRc0k5bHM4ZUhqUG1YN05Tbk15ZkMtX2VkNE5DbHhkaU9VeHFOZnI1UWJWbS04amxZcHcxaUllVlVhaDFVcTlSTmc3aThNb2lVZUlhNzZ0TnZTM1JyZDMzZmRuTVhWWjN1Uzk0RU9LdDEwN0NDWTF5SmczU0V6WDZkM1ZWUVlZd0NTY3JoelpKWlpudEZhY1R2STBEMkZ0RTVYTndwSnFGemJoVQ?oc=5)

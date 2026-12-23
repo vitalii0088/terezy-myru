@@ -1,0 +1,20 @@
+---
+id: "politics-ua-74d1f8b1d0"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-02-20T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNm13QnhvRTV1Ri1iTkdqaDVhTWM2M3J0cnlvdE1qeldRTHFZV3RQcHU5T0FZU3paN0w3NGxQT0FGXzZLTFF5b2NsZXJncDhHRFJrRWQ1Tzh5dS1FWllmLWsxUVEtM01qNVVhNDRpMEdwcXdVQWdKMXZ1TGhKdVVVVFZWbEJKa2pDcUtYVGVaNDUxUEJMSHBBR1lYSGJIS0JrVHVrMldOcmllVklVWUxrSHplY3dXdG9oV0ZpZWx30gHDAUFVX3lxTE9IMldVUlE0UjNhZFdxSGxMN19tQzBSa3NfbzgxeUVCX0hWRVNMZXVvV1JWZDNfN1d2cVFfeHZxVGhxN1VOcVZBeUtNbWliLUdYalJQUVhxbXNFUnFfSWZYbUJUSGtnTEJYalYyejJXUjhYVWRrdjh2ckpxZ0xER2tsNG9nVnh5XzIwOGR3MW5JRVZ5VnRwU09lZzZiZi1DV3MtaGtfczM4SXZJQS1vUUJzZUdTd2NCajZDSmlKV2VHVXF4MA?oc=5"
+title: "Заміна «іжиці» на національний шрифт"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Важливий крок: замінити в Україні російську «іжицю» на національний шрифт - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivgFBVV95cUxQNm13QnhvRTV1Ri1iTkdqaDVhTWM2M3J0cnlvdE1qeldRTHFZV3RQcHU5T0FZU3paN0w3NGxQT0FGXzZLTFF5b2NsZXJncDhHRFJrRWQ1Tzh5dS1FWllmLWsxUVEtM01qNVVhNDRpMEdwcXdVQWdKMXZ1TGhKdVVVVFZWbEJKa2pDcUtYVGVaNDUxUEJMSHBBR1lYSGJIS0JrVHVrMldOcmllVklVWUxrSHplY3dXdG9oV0ZpZWx30gHDAUFVX3lxTE9IMldVUlE0UjNhZFdxSGxMN19tQzBSa3NfbzgxeUVCX0hWRVNMZXVvV1JWZDNfN1d2cVFfeHZxVGhxN1VOcVZBeUtNbWliLUdYalJQUVhxbXNFUnFfSWZYbUJUSGtnTEJYalYyejJXUjhYVWRrdjh2ckpxZ0xER2tsNG9nVnh5XzIwOGR3MW5JRVZ5VnRwU09lZzZiZi1DV3MtaGtfczM4SXZJQS1vUUJzZUdTd2NCajZDSmlKV2VHVXF4MA?oc=5)

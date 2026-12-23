@@ -1,0 +1,20 @@
+---
+id: "politics-ua-02a9311054"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-12-03T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeENlS3d0NVhtd2RCYW9mZWh3NnhkSzFVbk50MmhUM3FxdG1wTzZfYU1aelBCSkNqTW03VTRlQUI1Wkx5eTVQMkw5WnE4ZWRsUVRQWnE5OVZndGJoUk42TnNiZDRpRWVtR0huN0s2aXpsX2pUVHVVbjNMMVNDZEJKQ1VZTE9paFAzXy1Db2ZzNVBTdnhfNGVadUlMQi1RRmvSAaQBQVVfeXFMTmNhSzVuSmF4Q3h2anBJOUVIaHc3QS03ZUZzRkwzYXBQZXllU29tVmZVancydTlxeXA1NmUwci04SEtUSFFHT2hWbTVOdGRNTGpZbHJVcTk4clhCaGtQSVlzTkJqT1YxZ05yQXhOQlgtVFBydHBmbjkzd3FRaGhCYXVIUTl6NjMzcVdXOXNNV0ZuSVI1X0hacmZHOEJfQXhZRWxEbFY?oc=5"
+title: "В Ірландії на виборах перемогли правлячі партії"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> В Ірландії на виборах перемогли правлячі партії - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMinwFBVV95cUxNeENlS3d0NVhtd2RCYW9mZWh3NnhkSzFVbk50MmhUM3FxdG1wTzZfYU1aelBCSkNqTW03VTRlQUI1Wkx5eTVQMkw5WnE4ZWRsUVRQWnE5OVZndGJoUk42TnNiZDRpRWVtR0huN0s2aXpsX2pUVHVVbjNMMVNDZEJKQ1VZTE9paFAzXy1Db2ZzNVBTdnhfNGVadUlMQi1RRmvSAaQBQVVfeXFMTmNhSzVuSmF4Q3h2anBJOUVIaHc3QS03ZUZzRkwzYXBQZXllU29tVmZVancydTlxeXA1NmUwci04SEtUSFFHT2hWbTVOdGRNTGpZbHJVcTk4clhCaGtQSVlzTkJqT1YxZ05yQXhOQlgtVFBydHBmbjkzd3FRaGhCYXVIUTl6NjMzcVdXOXNNV0ZuSVI1X0hacmZHOEJfQXhZRWxEbFY?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-c227781f72"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-03-06T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd3lHWnpWb2huRUlLYUpReXk2UlNhaFR4d01qeEJQOXR1RkZLQXR4STBRM3UwZ2ViU0RJaUtvX2hzdVdlMW1EYm5XWTA3SGZkbjVjMjdtVGNKS1BwRTl0V014ZU5XSzNJTXFSanZaNG81X3dtQnNVbE5Ra19fZF9jTFlYVDBTcEhHMzQ5OFUyc1dkLWt4RXdqcDFvN0YtbElCUmpOVmR5cWc5UHF4cmhsSzVfTGowQVdwWmRrNEpORlpuOGgyWVZhSUJkYThxUdIB0wFBVV95cUxQZEU4VmhRQVpHRUlIVXFEVW9BOGNKM0NSTG1hc0lxTFR2R3ZtOVo1TDJjU1p5S0VqMmlmUGdZRXhRZU04bVJCbGtGQ2xyWWVWZnFZUTZ6OUJPS0xBNHFIODY3MXBFaXNpaGp4QUtEM2thUnRVcUVfRjVqd3RaWDV4cDR6eVJUQ1gyZi0tSXNUYzFLRmt3cGpqcTVaZ1BIeU5MVE9TN1dGOE1XdExHT2UyQ1RqcmtLZWQ5Y2tfRkt6X0tGZ29iVmpWeGJPNnZJcjdlTDJB?oc=5"
+title: "Експерт: тіньовий ринок праці через мобілізацію зріс до 4 мільйонів людей"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Експерт: тіньовий ринок праці через мобілізацію зріс до 4 мільйонів людей
+
+## Чому на цій шальці
+
+Це оцінка експерта про наслідки мобілізації, без прямого впливу на мир чи війну.
+
+## Оригінал
+
+> Тіньовий ринок праці в Україні через мобілізацію зріс до 4 мільйонів людей - експерт - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMizgFBVV95cUxNd3lHWnpWb2huRUlLYUpReXk2UlNhaFR4d01qeEJQOXR1RkZLQXR4STBRM3UwZ2ViU0RJaUtvX2hzdVdlMW1EYm5XWTA3SGZkbjVjMjdtVGNKS1BwRTl0V014ZU5XSzNJTXFSanZaNG81X3dtQnNVbE5Ra19fZF9jTFlYVDBTcEhHMzQ5OFUyc1dkLWt4RXdqcDFvN0YtbElCUmpOVmR5cWc5UHF4cmhsSzVfTGowQVdwWmRrNEpORlpuOGgyWVZhSUJkYThxUdIB0wFBVV95cUxQZEU4VmhRQVpHRUlIVXFEVW9BOGNKM0NSTG1hc0lxTFR2R3ZtOVo1TDJjU1p5S0VqMmlmUGdZRXhRZU04bVJCbGtGQ2xyWWVWZnFZUTZ6OUJPS0xBNHFIODY3MXBFaXNpaGp4QUtEM2thUnRVcUVfRjVqd3RaWDV4cDR6eVJUQ1gyZi0tSXNUYzFLRmt3cGpqcTVaZ1BIeU5MVE9TN1dGOE1XdExHT2UyQ1RqcmtLZWQ5Y2tfRkt6X0tGZ29iVmpWeGJPNnZJcjdlTDJB?oc=5)

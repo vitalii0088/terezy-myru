@@ -1,0 +1,28 @@
+---
+id: "politics-ua-571e96aaa2"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-12-23T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUlNlZk1vUW1aRW9ST21sMlYzYUphSkdfX0NPU2FJQ05sSXlSU00xdzZad0M4RHdLbDV6Q0hrT3lid05oeW04bFFqTmNLRHdPSHNTcDZrYzVFcTZfZ2Y4Y211WHVHeERwNVQ0YkM3SmNuNnBKbjNwbGkteHd1aXJHRHNuX1VrcWJEUmpxaURJak5EbG1MdENqZGdtV2ZRRzc5d1FOMEs2QklsTlFDMWJobXl6SDJZVDN3Snh4ZnVNVk9lNGx5U1pIVEQ2NmNwYTBXVUw00gHYAUFVX3lxTFBJVlhQVFc2RDRYUW9LMjFEblR2Y29EUlBJOEJyMkprNzhuN2xKLURTREFpVlBFRTByQV81YnNtdk51YVlWMjNTNmJlM0dQOFIyMmZfR2E2dlFmNnhzM1JvWGoyUzRENjJxRVdJZUVaQVdoNlRhTTUzeG9HY0p5VUVFS1d2S29vaS00NHI1emFhandINlJqMmlRSkxUclZHcjNXd21DMzZzUjhlQVRFVUR6VUx4YlUwREpOQTgxOTRpaUl4RG1IbkZWeU41RUU2M0hNMk90NUxoUA?oc=5"
+title: "Укрінформ: офіцер ЗСУ Вадим Васильчук - гість програми «Командири нашої перемоги»"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Укрінформ: офіцер ЗСУ Вадим Васильчук - гість програми «Командири нашої перемоги»
+
+## Чому на цій шальці
+
+Інтерв'ю без впливу на переговори чи бойові дії.
+
+## Оригінал
+
+> Офіцер ЗСУ і депутат Київради Вадим Васильчук - гість програми «Командири нашої перемоги» - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUlNlZk1vUW1aRW9ST21sMlYzYUphSkdfX0NPU2FJQ05sSXlSU00xdzZad0M4RHdLbDV6Q0hrT3lid05oeW04bFFqTmNLRHdPSHNTcDZrYzVFcTZfZ2Y4Y211WHVHeERwNVQ0YkM3SmNuNnBKbjNwbGkteHd1aXJHRHNuX1VrcWJEUmpxaURJak5EbG1MdENqZGdtV2ZRRzc5d1FOMEs2QklsTlFDMWJobXl6SDJZVDN3Snh4ZnVNVk9lNGx5U1pIVEQ2NmNwYTBXVUw00gHYAUFVX3lxTFBJVlhQVFc2RDRYUW9LMjFEblR2Y29EUlBJOEJyMkprNzhuN2xKLURTREFpVlBFRTByQV81YnNtdk51YVlWMjNTNmJlM0dQOFIyMmZfR2E2dlFmNnhzM1JvWGoyUzRENjJxRVdJZUVaQVdoNlRhTTUzeG9HY0p5VUVFS1d2S29vaS00NHI1emFhandINlJqMmlRSkxUclZHcjNXd21DMzZzUjhlQVRFVUR6VUx4YlUwREpOQTgxOTRpaUl4RG1IbkZWeU41RUU2M0hNMk90NUxoUA?oc=5)

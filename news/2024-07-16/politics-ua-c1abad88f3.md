@@ -1,0 +1,20 @@
+---
+id: "politics-ua-c1abad88f3"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-07-16T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR05jelJSYXowaGNrekdlZm9rZ0RIV01FQnhQRkMzWGhyaUFnaldoVDhiSm5kY1FxZklfRzFnWTA2emJZeE1pV3lQa255cE9YeTVReE9UN0k5LTZZYUJvVzJuNkJFUVUtektJMXJZbnN0dmxSb09GMjNwdFJ6YWlrVVhaX0tmVERsajJSc1UxN1JHQmZ1c0lpOUZ0SlRtc25SVzVXX0ZHSnHSAa4BQVVfeXFMTVJoZVlZWVBlYk1vcy12Qi05cFNjenhjT0JOT1VUT1hBNXJ5QlF4WU9ySlFxWXMwN3U5X0FCdG9WTkVlcS1VZENIVkUwVFFJVDc2TVF5NnVHcHJoT2VXbE9QVmlMVUJnVENDdmZiWktvZWR6cXBlVmhhYUdMZzJmalJhbjNDRE13VlhxaEVZNkJvNTFRUkFUaHB4X0tMOFRfTV9WaXczbHkyYmY2MWlB?oc=5"
+title: "В Україні скасували перехід на літній та зимовий час"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> В Україні скасували перехід на літній та зимовий час - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR05jelJSYXowaGNrekdlZm9rZ0RIV01FQnhQRkMzWGhyaUFnaldoVDhiSm5kY1FxZklfRzFnWTA2emJZeE1pV3lQa255cE9YeTVReE9UN0k5LTZZYUJvVzJuNkJFUVUtektJMXJZbnN0dmxSb09GMjNwdFJ6YWlrVVhaX0tmVERsajJSc1UxN1JHQmZ1c0lpOUZ0SlRtc25SVzVXX0ZHSnHSAa4BQVVfeXFMTVJoZVlZWVBlYk1vcy12Qi05cFNjenhjT0JOT1VUT1hBNXJ5QlF4WU9ySlFxWXMwN3U5X0FCdG9WTkVlcS1VZENIVkUwVFFJVDc2TVF5NnVHcHJoT2VXbE9QVmlMVUJnVENDdmZiWktvZWR6cXBlVmhhYUdMZzJmalJhbjNDRE13VlhxaEVZNkJvNTFRUkFUaHB4X0tMOFRfTV9WaXczbHkyYmY2MWlB?oc=5)

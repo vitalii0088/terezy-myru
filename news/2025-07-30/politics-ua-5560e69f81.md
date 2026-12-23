@@ -1,0 +1,28 @@
+---
+id: "politics-ua-5560e69f81"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-07-30T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbGg3Q3gxNDBNWjVlUV9GdXBmUVJXa08yeHozOFg5cG5SRlhDM2kzcGc3M3ZrbHhJZ2k2bW5SVVlzUFVLLTlrZGRyV1M0ekI0Ni16MkZuRVhkRDA2LVd1Q0FwOUtZNms2U0d3d2JZMGcwX19OQXpPWWpmN24wTzFXN0E2UEVPT3dOeXZ4QmRxOXB4c2N2SE4xLXJYZ0pIdkdBUDc4a216Mk1Vd3lSZ0lnZUlsODhUV0pnSmxlTks2cHZySkVCU2RrcNIBzgFBVV95cUxOaUFyblVadjBRcmpWWEZHT0FES01QeWxWbmMwVjFNb2FfdDdOTmN6ZEtWalIzRkltWXY3dGNTS0ZFZEFsT09SVEJTLTRFY3ZVSnIxUVByanZFMVF0ek9yekF1QXE2UGJvUnRmUDFtdnNHMXlaY3Zfd0h1UmdXaXJsMy1xXzJUSkh3ZUYweWpONmFRVVBpZXJwakVzUDd0bzhkcVNUcTVKLWpfeDA5anhGYWE1Z1NBa2hyV2NEaF85MjdfejBmMGxjZ0RSdUtHUQ?oc=5"
+title: "У Києві та інших містах тривають акції на захист незалежності антикорупційних органів"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У Києві та інших містах тривають акції на захист незалежності антикорупційних органів
+
+## Чому на цій шальці
+
+Внутрішньополітична подія воєнного часу, яка не зсуває переговори.
+
+## Оригінал
+
+> У Києві та інших містах тривають акції за незалежність антикорупційних органів - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbGg3Q3gxNDBNWjVlUV9GdXBmUVJXa08yeHozOFg5cG5SRlhDM2kzcGc3M3ZrbHhJZ2k2bW5SVVlzUFVLLTlrZGRyV1M0ekI0Ni16MkZuRVhkRDA2LVd1Q0FwOUtZNms2U0d3d2JZMGcwX19OQXpPWWpmN24wTzFXN0E2UEVPT3dOeXZ4QmRxOXB4c2N2SE4xLXJYZ0pIdkdBUDc4a216Mk1Vd3lSZ0lnZUlsODhUV0pnSmxlTks2cHZySkVCU2RrcNIBzgFBVV95cUxOaUFyblVadjBRcmpWWEZHT0FES01QeWxWbmMwVjFNb2FfdDdOTmN6ZEtWalIzRkltWXY3dGNTS0ZFZEFsT09SVEJTLTRFY3ZVSnIxUVByanZFMVF0ek9yekF1QXE2UGJvUnRmUDFtdnNHMXlaY3Zfd0h1UmdXaXJsMy1xXzJUSkh3ZUYweWpONmFRVVBpZXJwakVzUDd0bzhkcVNUcTVKLWpfeDA5anhGYWE1Z1NBa2hyV2NEaF85MjdfejBmMGxjZ0RSdUtHUQ?oc=5)

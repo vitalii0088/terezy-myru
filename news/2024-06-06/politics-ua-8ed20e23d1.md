@@ -1,0 +1,20 @@
+---
+id: "politics-ua-8ed20e23d1"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-06-06T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd1NXV0YzMzRDV1ZXTzMzVGJ3Zl9JdjZOM0hEaDZYRy1kZDFRQWhhdzVQSXdPQjVtVVJhTTQwUXp0UmszUURCSVNvTkFaWm5faVhGc1l4ZTdqRmpYRng4OHFFN0w0aTRFbFR0aGJKZlVkSTlFSmcyY0VsWXhVcXI2ZVdJN2JqaUJ6ek5JZVp30gGTAUFVX3lxTE92X2NZU1kwcWFCNVFEVVJXb2l6V2dHYUZKUTQxQ3BfekxiNG0xR2NSNEhMaDJJbDRZd25fZnZxMDZmUnNXdnFiTTFUR2xlQ1AwdVlGa1F4MGctSWVuRWRQd3JGb3diRFExQXBkekNHT0luQVU4N3lRcWxURmxCYTE1RjRxYjdCZ21NSGxjWmIzT2RIdw?oc=5"
+title: "Руслан Горбенко, нардеп, волонтер"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Руслан Горбенко, нардеп, волонтер
+
+[Джерело](https://news.google.com/rss/articles/CBMijgFBVV95cUxQd1NXV0YzMzRDV1ZXTzMzVGJ3Zl9JdjZOM0hEaDZYRy1kZDFRQWhhdzVQSXdPQjVtVVJhTTQwUXp0UmszUURCSVNvTkFaWm5faVhGc1l4ZTdqRmpYRng4OHFFN0w0aTRFbFR0aGJKZlVkSTlFSmcyY0VsWXhVcXI2ZVdJN2JqaUJ6ek5JZVp30gGTAUFVX3lxTE92X2NZU1kwcWFCNVFEVVJXb2l6V2dHYUZKUTQxQ3BfekxiNG0xR2NSNEhMaDJJbDRZd25fZnZxMDZmUnNXdnFiTTFUR2xlQ1AwdVlGa1F4MGctSWVuRWRQd3JGb3diRFExQXBkekNHT0luQVU4N3lRcWxURmxCYTE1RjRxYjdCZ21NSGxjWmIzT2RIdw?oc=5)

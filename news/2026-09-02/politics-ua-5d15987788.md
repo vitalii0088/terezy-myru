@@ -1,0 +1,28 @@
+---
+id: "politics-ua-5d15987788"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-09-02T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYjI5Y2RiZkVTUVFlTnZfOXV4UGYwc2V2Z2hzbWdXZzBXbzQzZ0ZxaWRUeHNpdkZUa1psN2ItZEZ6WGJDMVlRS3hsblBvQ0hxV2s0QmhzVEJaUmh4VGd0NjlIZktoNGNXOGV0WUZfaVpqanI1d3lZQV9zVTgxRW1kQUM5dWRrVzZ6ckp1Rmt6UldZbVRkYlJIVVBxR29pT2ZaaHltc0hfeFJTdkJIVEt0SlVoNjQ4VG1NWTFnUE5jTWI1eVlMQlMzQ0draDBRalFNTC040gHYAUFVX3lxTE5sTm1oR3JLMXVJU0VoamNfR2xGUkRIU0N2dlB3WVNyNS02bEpON3MxQjJVU0RYZjh6VnhYZjMzYW5OS0RBeXo2RHI2ZXozWF8wUDR4bXZ5dEg4S3pCYVFqY19aRlQ2c2J6M1VaN1hHbkllQTg0RThPeDZ4cHE4elE4NUhBYlR2bjdKcFltZUNBTlFGSFA5NHhvZHVFSy1PaFIxZk8zQUZsSGN1QmdESXZYaTdDbjRLRE9tRlN2eFdVYUxZMkg3R2ozcFlDVW94QWpZSmo2bWRJWg?oc=5"
+title: "Апеляція ВАКС залишила запобіжний захід Мудрій без змін"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Апеляція ВАКС залишила запобіжний захід Мудрій без змін
+
+## Чому на цій шальці
+
+Внутрішня судова справа, без впливу на переговори.
+
+## Оригінал
+
+> Апеляція ВАКС залишила запобіжний захід Мудрій без змін - арешт і ₴20 мільйонів застави - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYjI5Y2RiZkVTUVFlTnZfOXV4UGYwc2V2Z2hzbWdXZzBXbzQzZ0ZxaWRUeHNpdkZUa1psN2ItZEZ6WGJDMVlRS3hsblBvQ0hxV2s0QmhzVEJaUmh4VGd0NjlIZktoNGNXOGV0WUZfaVpqanI1d3lZQV9zVTgxRW1kQUM5dWRrVzZ6ckp1Rmt6UldZbVRkYlJIVVBxR29pT2ZaaHltc0hfeFJTdkJIVEt0SlVoNjQ4VG1NWTFnUE5jTWI1eVlMQlMzQ0draDBRalFNTC040gHYAUFVX3lxTE5sTm1oR3JLMXVJU0VoamNfR2xGUkRIU0N2dlB3WVNyNS02bEpON3MxQjJVU0RYZjh6VnhYZjMzYW5OS0RBeXo2RHI2ZXozWF8wUDR4bXZ5dEg4S3pCYVFqY19aRlQ2c2J6M1VaN1hHbkllQTg0RThPeDZ4cHE4elE4NUhBYlR2bjdKcFltZUNBTlFGSFA5NHhvZHVFSy1PaFIxZk8zQUZsSGN1QmdESXZYaTdDbjRLRE9tRlN2eFdVYUxZMkg3R2ozcFlDVW94QWpZSmo2bWRJWg?oc=5)

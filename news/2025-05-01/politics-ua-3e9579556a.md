@@ -1,0 +1,28 @@
+---
+id: "politics-ua-3e9579556a"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-05-01T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQc0pyTndIM0Zya1hyejlTWUcxMENaOEFwbGJjMzVyWGFabVA4bEtzM0VpWlNONXhlSC00SUx4QzFWVDB2dUJvRXV2UGI4MllCbWRxSldpN3VBNEY0RUxVTVFJTEgyeVZEZGtSV2FRVWdRVmhHMmRXNW9ieElUczBtb0lvdGt6MW4xRmczdFFhaHRSTWx2QVhIWkNzVGFZa2VuRUFNb2JRN2hjaUkzcG5hRlFhWXZWRVRlMGZ2cFVTZWNfRTZxWjh0VnF2OGR3M1ZQYmY0amhhMDcyZEFRM1JyStIB5gFBVV95cUxOMzdsY2xfUkpLbUFtd3JPVDdkX201TDdlbC1DTTBnWjRkYWJkUi1TY1lBUkNvZWRUNlNmeHdaNk9wRkk4RjR6SjRzbHh1NDNLZ04wV2hQWDNONWpuNVBZTVpXYnZEVl91NldNT0UtVnZiQXkyeEc0ZGt5Q2hfdjB0R3FpRmxuS192eWd4bkswQkFFWXd2bWlfRXFLdjJUaDBxWjZ5U2hBdkktQ05RUHdXMUFhTlZVa3Bod295ZXNZZWZXX3BOTUhUUjEybGV3SlU4aUI5cVYtSmNwV3Z5N3BvY1AzbG0tdw?oc=5"
+title: "Омбудсман за рік отримав майже 30 тисяч звернень щодо прав військовополонених"
+pan: "neutral"
+weight: 1
+theme: "captives"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Омбудсман за рік отримав майже 30 тисяч звернень щодо прав військовополонених
+
+## Чому на цій шальці
+
+Статистика звернень без дії, що змінює перебіг полонених справ.
+
+## Оригінал
+
+> Офіс омбудсмена за рік отримав майже 30 000 звернень щодо порушень Росією прав військовополонених - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQc0pyTndIM0Zya1hyejlTWUcxMENaOEFwbGJjMzVyWGFabVA4bEtzM0VpWlNONXhlSC00SUx4QzFWVDB2dUJvRXV2UGI4MllCbWRxSldpN3VBNEY0RUxVTVFJTEgyeVZEZGtSV2FRVWdRVmhHMmRXNW9ieElUczBtb0lvdGt6MW4xRmczdFFhaHRSTWx2QVhIWkNzVGFZa2VuRUFNb2JRN2hjaUkzcG5hRlFhWXZWRVRlMGZ2cFVTZWNfRTZxWjh0VnF2OGR3M1ZQYmY0amhhMDcyZEFRM1JyStIB5gFBVV95cUxOMzdsY2xfUkpLbUFtd3JPVDdkX201TDdlbC1DTTBnWjRkYWJkUi1TY1lBUkNvZWRUNlNmeHdaNk9wRkk4RjR6SjRzbHh1NDNLZ04wV2hQWDNONWpuNVBZTVpXYnZEVl91NldNT0UtVnZiQXkyeEc0ZGt5Q2hfdjB0R3FpRmxuS192eWd4bkswQkFFWXd2bWlfRXFLdjJUaDBxWjZ5U2hBdkktQ05RUHdXMUFhTlZVa3Bod295ZXNZZWZXX3BOTUhUUjEybGV3SlU4aUI5cVYtSmNwV3Z5N3BvY1AzbG0tdw?oc=5)

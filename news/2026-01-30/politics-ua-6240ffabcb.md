@@ -1,0 +1,20 @@
+---
+id: "politics-ua-6240ffabcb"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-01-30T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUTk2b3Jlb19OQlg1bzM2aEs2ZGVGdE1nUGduQXNkNVAzdC1LemNzOE0xQmFUS29OM2xxdi1pMXlZQVc4M0hiQ1FuWXBvZklMRjJxNkpzOEJOWkdrXzVybU5MS1lDWXByT0hNV3BvNFcwYkREZlc2ME90ZDVwVUlYRDBZeWVKd2M2WkltMXBRMlhzNFA3anZOaWV6SXB0TEpsTXlpamhTb3FLeUZmOGpsMG1PVGVjXzNsN2doeEE2d3A4MG5Tb0FJUFVB0gHPAUFVX3lxTE5ZMVNBRF9kcm9wWkdka1doQ3VUZTE5R3BVakE2bklKX3VMTTdHYnVRX2w5MlZCQ0tvbFhrZzE0UF9GNk9VVGtrclJqbExWTDV5NWpqX2hzaW84SnVQbU5vWXB5NVNPOGZGcklGU1FaZFhBeWNOeW9LMlFsZjh3RzNmY3NBTXNJRk4td3UtUmVVV2lFZ1RmMkNkNzNDdWdYZE1YYmpCaklHc3BheGJUSFJXb2QxLWdHSUE3QnJhUDluTTJ3VFNkcWNUTzVUaFRFOA?oc=5"
+title: "Шахрайство з картинами Марчука: донька художника просить не маніпулювати її ім’ям - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Шахрайство з картинами Марчука: донька художника просить не маніпулювати її ім’ям - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUTk2b3Jlb19OQlg1bzM2aEs2ZGVGdE1nUGduQXNkNVAzdC1LemNzOE0xQmFUS29OM2xxdi1pMXlZQVc4M0hiQ1FuWXBvZklMRjJxNkpzOEJOWkdrXzVybU5MS1lDWXByT0hNV3BvNFcwYkREZlc2ME90ZDVwVUlYRDBZeWVKd2M2WkltMXBRMlhzNFA3anZOaWV6SXB0TEpsTXlpamhTb3FLeUZmOGpsMG1PVGVjXzNsN2doeEE2d3A4MG5Tb0FJUFVB0gHPAUFVX3lxTE5ZMVNBRF9kcm9wWkdka1doQ3VUZTE5R3BVakE2bklKX3VMTTdHYnVRX2w5MlZCQ0tvbFhrZzE0UF9GNk9VVGtrclJqbExWTDV5NWpqX2hzaW84SnVQbU5vWXB5NVNPOGZGcklGU1FaZFhBeWNOeW9LMlFsZjh3RzNmY3NBTXNJRk4td3UtUmVVV2lFZ1RmMkNkNzNDdWdYZE1YYmpCaklHc3BheGJUSFJXb2QxLWdHSUE3QnJhUDluTTJ3VFNkcWNUTzVUaFRFOA?oc=5)

@@ -1,0 +1,20 @@
+---
+id: "politics-ua-ad5974028b"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-06-22T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOGRkZHF2M1hjOGpxdzdvazBCLVlWcTB3d1AtbzlqemtySmtzZDNReWtyM28wR3lvQ0RrTWhORmV4TVV6Y05UN3I1NnVzZWE1ZHVmS1Y4TlFHUDlzTlJaM3pSdXJlTkQzSGNWa2RrckxqZG4tNXdaRVI0YW9aRDVmczJaTTREaHZkdkczU3V2clo4QUNCUDJ1X2llLUVMS25hVnJWQ3JYQWVCdjRVMDV3QnlCUVZtSGdrOHJ4cHlDUdIBxAFBVV95cUxQaGxjZU9BTUFMMVMtUnZ0TzBlLUJiTE5RX3M3ekNjWmZLMmU1Q001RDNuMGxQZ0RVaU1BQnBqNkUxV3BNclZPVTlDN3Y4ME45clFIOEpqY2M3MVJOSXRkbDJLSzdmcUtiT21FMFhuYUZYWnkzbjA5NUM4czdaY2tkVGhtTnByMl84QWJUZ2VWcHZHWUZxZHJyNmlwU29EUldiZXl5aWt1Si1SM25aRkszQkJIaHRESFU2Q0dMV0NobHVTemlf?oc=5"
+title: "НБУ унормував обмін «старих» і «зношених» доларів"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> НБУ унормував обмін “старих” і “зношених” доларів: як каратимуть порушників - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivwFBVV95cUxQOGRkZHF2M1hjOGpxdzdvazBCLVlWcTB3d1AtbzlqemtySmtzZDNReWtyM28wR3lvQ0RrTWhORmV4TVV6Y05UN3I1NnVzZWE1ZHVmS1Y4TlFHUDlzTlJaM3pSdXJlTkQzSGNWa2RrckxqZG4tNXdaRVI0YW9aRDVmczJaTTREaHZkdkczU3V2clo4QUNCUDJ1X2llLUVMS25hVnJWQ3JYQWVCdjRVMDV3QnlCUVZtSGdrOHJ4cHlDUdIBxAFBVV95cUxQaGxjZU9BTUFMMVMtUnZ0TzBlLUJiTE5RX3M3ekNjWmZLMmU1Q001RDNuMGxQZ0RVaU1BQnBqNkUxV3BNclZPVTlDN3Y4ME45clFIOEpqY2M3MVJOSXRkbDJLSzdmcUtiT21FMFhuYUZYWnkzbjA5NUM4czdaY2tkVGhtTnByMl84QWJUZ2VWcHZHWUZxZHJyNmlwU29EUldiZXl5aWt1Si1SM25aRkszQkJIaHRESFU2Q0dMV0NobHVTemlf?oc=5)

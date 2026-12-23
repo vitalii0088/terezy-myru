@@ -1,0 +1,28 @@
+---
+id: "politics-ua-b48b98969b"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-08-12T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdDlrOGFUbkZfemRTLTE0THJYZjBFTnVqZ2drd3hqZFdjMlVCaHB0MXpETzZEZUZvQ0ZibGVSSlliN3dId215QVFoSTBVQnJoaHpobFd2bG9vTVBIUGozRWdCRDJ1ck5sRzhLY3dNMU1mMTRHd2NUb09ETlR2MldrY2V3MUZYUTFOQUF4WjZiUkRmZDYtdUR4ZVZtUUpCb3docDFOYUJyWXFwYVp5alNVVlFhWkMyZ0lDNFI3OFVqRFBaOVBNY0ZR0gHMAUFVX3lxTE5LaFU3SHVIN3VqdXVRUkhoX3ZkSHI1SlZQRFU2dHp6VE9EeWZ1elI2bmlmMmZvZTZQemEwN25xMTJTMmt2NmRBenlUYnliaXZvVXJ6RUxJcURPT1hrQ3pZY1FfYTdueThxal9qTzE3X1pNTjVxM0RvcDlmZWJkZ1NLYzhwSkFIOFhEaC1QLXdWZEpfVnJmUTVVeGpRaFBRMGZKR1lyeGRyVTZpbUtOR0RueTVRd3FpMkREM2ZrRWFxSnliaFAzY0tZUnlMMg?oc=5"
+title: "НАБУ завершило слідство у справі землі ринку «Столичний»"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+НАБУ завершило слідство у справі заволодіння 18 гектарами землі ринку «Столичний».
+
+## Чому на цій шальці
+
+Внутрішня корупційна справа, яка не зсуває переговорів.
+
+## Оригінал
+
+> НАБУ завершило слідство у справі заволодіння 18 гектарами землі ринку «Столичний» - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMixwFBVV95cUxQdDlrOGFUbkZfemRTLTE0THJYZjBFTnVqZ2drd3hqZFdjMlVCaHB0MXpETzZEZUZvQ0ZibGVSSlliN3dId215QVFoSTBVQnJoaHpobFd2bG9vTVBIUGozRWdCRDJ1ck5sRzhLY3dNMU1mMTRHd2NUb09ETlR2MldrY2V3MUZYUTFOQUF4WjZiUkRmZDYtdUR4ZVZtUUpCb3docDFOYUJyWXFwYVp5alNVVlFhWkMyZ0lDNFI3OFVqRFBaOVBNY0ZR0gHMAUFVX3lxTE5LaFU3SHVIN3VqdXVRUkhoX3ZkSHI1SlZQRFU2dHp6VE9EeWZ1elI2bmlmMmZvZTZQemEwN25xMTJTMmt2NmRBenlUYnliaXZvVXJ6RUxJcURPT1hrQ3pZY1FfYTdueThxal9qTzE3X1pNTjVxM0RvcDlmZWJkZ1NLYzhwSkFIOFhEaC1QLXdWZEpfVnJmUTVVeGpRaFBRMGZKR1lyeGRyVTZpbUtOR0RueTVRd3FpMkREM2ZrRWFxSnliaFAzY0tZUnlMMg?oc=5)

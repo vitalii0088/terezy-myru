@@ -1,0 +1,20 @@
+---
+id: "politics-ua-29dc6b48d7"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-09-09T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTXNVSGRuX3R0eDlONWtYNXhoNWlYdGlHRmZwREsybm45UFN6MW5MR29wQmsya3M0S18xeHNPdnJZRnliSnpPZEdqYlNlS2k0YjZVbFJhaF9WSG5MQVc4b09oendlYWJpVldGZnRQM1NwTk1JWGt6YXdaQjd1b2R2UGJmdWZJeGhhUWVrcDgzRjBhUE1fLUVDbXRVcmbSAaIBQVVfeXFMT0tVam82ODB1VEZOLUxXZDR0NUlsZmZITFRDOEwydzJvc1VOWWswemlQbnhqbXNQdlNRRWhUdWJpa2g5NGZmSmZ2blgyb3dYcl96alNuX1VqeFU1NXBSOGFKVzB2TElzN0NEX1BybktyWTk1c1FUM1J6Vk5QWVNxZWxNc0V6Zl9BXzg1YlRxZXl3blNuWjl3c1RBaDJwSzNra2xR?oc=5"
+title: "Суддям надали доступ до реєстру ВПО"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Суддям надали доступ до реєстру ВПО - депутат - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTXNVSGRuX3R0eDlONWtYNXhoNWlYdGlHRmZwREsybm45UFN6MW5MR29wQmsya3M0S18xeHNPdnJZRnliSnpPZEdqYlNlS2k0YjZVbFJhaF9WSG5MQVc4b09oendlYWJpVldGZnRQM1NwTk1JWGt6YXdaQjd1b2R2UGJmdWZJeGhhUWVrcDgzRjBhUE1fLUVDbXRVcmbSAaIBQVVfeXFMT0tVam82ODB1VEZOLUxXZDR0NUlsZmZITFRDOEwydzJvc1VOWWswemlQbnhqbXNQdlNRRWhUdWJpa2g5NGZmSmZ2blgyb3dYcl96alNuX1VqeFU1NXBSOGFKVzB2TElzN0NEX1BybktyWTk1c1FUM1J6Vk5QWVNxZWxNc0V6Zl9BXzg1YlRxZXl3blNuWjl3c1RBaDJwSzNra2xR?oc=5)

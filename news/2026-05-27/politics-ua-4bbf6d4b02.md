@@ -1,0 +1,20 @@
+---
+id: "politics-ua-4bbf6d4b02"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-05-27T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTzB2RnhDTVdxRERSM1Nqa0RTVEJuaFNPRmFZc24tU041akh5T09FUDU3eUo5T1NXa0tpbzAzMVlvTjJwVTBMaFFESEdEQ3c2S19HRy1rb3JhN2ZNVjg1LS1CSWN6clJrN1hzVkxOZUMyeWcteG5nRk5rWWZUMkRjVzBJLUVSLVA5R0pKNkVoalBUV1luOTNuZWlYWjlsMWN4WmRoX2ttSHdicWVRemdVRWwzV0VZLTktOVHSAb8BQVVfeXFMUHNtZGp4dnJnOWRJVWtxb1FHejE0UXNuVE1OV1hMWFdYVWFhMldtZDItTVdZZnA2RVNuTFMxUlFiYjBlSjZDSkNOMlhmdjYxT2xFUzZBTUlKcFBvZUhobjVBT2M2MGFkZDkxbFlfQTV5by1xbU1LYTJTZUhuamhvUmk3UGNpWVZudGJicnYwVkVIRGNmYkNNTXVHRFlFZ0NLSzdYWGtlZGZncXppazVhZUtMaHRHa0J0MkxHQlBYR3M?oc=5"
+title: "Декриміналізація порно в Україні: чи готова держава змінити підхід - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Декриміналізація порно в Україні: чи готова держава змінити підхід - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTzB2RnhDTVdxRERSM1Nqa0RTVEJuaFNPRmFZc24tU041akh5T09FUDU3eUo5T1NXa0tpbzAzMVlvTjJwVTBMaFFESEdEQ3c2S19HRy1rb3JhN2ZNVjg1LS1CSWN6clJrN1hzVkxOZUMyeWcteG5nRk5rWWZUMkRjVzBJLUVSLVA5R0pKNkVoalBUV1luOTNuZWlYWjlsMWN4WmRoX2ttSHdicWVRemdVRWwzV0VZLTktOVHSAb8BQVVfeXFMUHNtZGp4dnJnOWRJVWtxb1FHejE0UXNuVE1OV1hMWFdYVWFhMldtZDItTVdZZnA2RVNuTFMxUlFiYjBlSjZDSkNOMlhmdjYxT2xFUzZBTUlKcFBvZUhobjVBT2M2MGFkZDkxbFlfQTV5by1xbU1LYTJTZUhuamhvUmk3UGNpWVZudGJicnYwVkVIRGNmYkNNTXVHRFlFZ0NLSzdYWGtlZGZncXppazVhZUtMaHRHa0J0MkxHQlBYR3M?oc=5)

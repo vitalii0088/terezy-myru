@@ -1,0 +1,20 @@
+---
+id: "politics-ua-f0bcebe589"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-03-23T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDhsbVN5TFVpYzJpWmJ2eXNZRHhtZTc4Z1dva1JDOG4xamNRM2o5bkY5YmtQQVlzVXdtZkt3a3BSV3M2ODljMC1IeHdOZ1E2UWFsdmFEWDlQc0dGRTRrLUNpXzJDMlBId1R5ZDJWWDlEUjlkYl9fYURDQURFTWJGTEVRS3Jxcjg1cFlMb3doakYyYm42U0ltRW13enZOaFljZHRqNy16QUxOTHVuc3RJSDR2NktDdVZILWxCU9IBwgFBVV95cUxPVWFja0RHNlRwNVQ3ZlgycmZUc2FmbjVSMW92OG1ycVFNbkxQV0k2ODczSDBWaWdKTG9QVjI0X1k5dWx6UEE4ZnJYSWJyTV9LS1IxeGRWYmMzN2pNTEk1U2l2RTIycVRFQ3pQNGhhbmNmX3N2QjJoN2RKVFVCUDdZLW9samxaUF9vVVNNTnZ0ZjNaWHJpU3Ntd3BUQjIzdl9GZjNYcXEzYUVQbmpEdkxUUHZ6NmRXNnhBQmNic3VXMmlNUQ?oc=5"
+title: "Українка стала депутаткою міської ради в Дордрехті"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Українка стала депутаткою міської ради в нідерландському Дордрехті - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDhsbVN5TFVpYzJpWmJ2eXNZRHhtZTc4Z1dva1JDOG4xamNRM2o5bkY5YmtQQVlzVXdtZkt3a3BSV3M2ODljMC1IeHdOZ1E2UWFsdmFEWDlQc0dGRTRrLUNpXzJDMlBId1R5ZDJWWDlEUjlkYl9fYURDQURFTWJGTEVRS3Jxcjg1cFlMb3doakYyYm42U0ltRW13enZOaFljZHRqNy16QUxOTHVuc3RJSDR2NktDdVZILWxCU9IBwgFBVV95cUxPVWFja0RHNlRwNVQ3ZlgycmZUc2FmbjVSMW92OG1ycVFNbkxQV0k2ODczSDBWaWdKTG9QVjI0X1k5dWx6UEE4ZnJYSWJyTV9LS1IxeGRWYmMzN2pNTEk1U2l2RTIycVRFQ3pQNGhhbmNmX3N2QjJoN2RKVFVCUDdZLW9samxaUF9vVVNNTnZ0ZjNaWHJpU3Ntd3BUQjIzdl9GZjNYcXEzYUVQbmpEdkxUUHZ6NmRXNnhBQmNic3VXMmlNUQ?oc=5)

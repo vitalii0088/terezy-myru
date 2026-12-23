@@ -1,0 +1,20 @@
+---
+id: "politics-ua-3f0259404f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-07-04T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRnVmSHRGaUlKRE1qTmpQMG9WVFp4Wl9SWDZneEJuY0l3bl9vNWkyOVpFY1dOQmp0NWwzMmRZV2M2S2lnV3I5XzBTQWEwNnNTaXBUNUZQekFyRU1ZSFZPUjNrUVhSS21VMTZfTThHSV9uU2dEZ1pKS0lnSUkxZE4zX1RsZE9KcS1pYzZrTVpDRW8wNlFvaDgwSTRPeEM1UHg5VzNyQ0VDOHdTNE9faUQ3VnQzQ2p6WXpVVVhvN1NwVkxWSjNKSkFvMtIBzgFBVV95cUxQUWNLdW9LUjR4blNFTGtwMDA5elJENkpFVkdEdEVoVDhPTmQwOVQ0RFNmc3NYMnN4Y2JtRkpqd202QTRaUkdHMnN4V21YWW1kZ0MtTHlRZ1dacXZUZGVISEhyUEFNN0NYQ0hIMnMzdC1JeGhCdmV0dV85NW1LdjBmZlF5ci1FcHVadzFXbWlCZWx1WC1wRmpNS1NibEJKeHhwbU1aSWp6SFROeHNBOTlONjJOMXUxTF95NnBQT01mNlpmOTVNYVljUG12U3dhQQ?oc=5"
+title: "Британські депутати хочуть заборонити показ мультфільму «Маша і Ведмідь»"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Британські депутати хочуть заборонити показ російського мультфільму «Маша і Ведмідь» - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRnVmSHRGaUlKRE1qTmpQMG9WVFp4Wl9SWDZneEJuY0l3bl9vNWkyOVpFY1dOQmp0NWwzMmRZV2M2S2lnV3I5XzBTQWEwNnNTaXBUNUZQekFyRU1ZSFZPUjNrUVhSS21VMTZfTThHSV9uU2dEZ1pKS0lnSUkxZE4zX1RsZE9KcS1pYzZrTVpDRW8wNlFvaDgwSTRPeEM1UHg5VzNyQ0VDOHdTNE9faUQ3VnQzQ2p6WXpVVVhvN1NwVkxWSjNKSkFvMtIBzgFBVV95cUxQUWNLdW9LUjR4blNFTGtwMDA5elJENkpFVkdEdEVoVDhPTmQwOVQ0RFNmc3NYMnN4Y2JtRkpqd202QTRaUkdHMnN4V21YWW1kZ0MtTHlRZ1dacXZUZGVISEhyUEFNN0NYQ0hIMnMzdC1JeGhCdmV0dV85NW1LdjBmZlF5ci1FcHVadzFXbWlCZWx1WC1wRmpNS1NibEJKeHhwbU1aSWp6SFROeHNBOTlONjJOMXUxTF95NnBQT01mNlpmOTVNYVljUG12U3dhQQ?oc=5)

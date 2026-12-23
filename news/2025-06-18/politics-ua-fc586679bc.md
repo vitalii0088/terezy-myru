@@ -1,0 +1,28 @@
+---
+id: "politics-ua-fc586679bc"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-06-18T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdTNaSWx5b2diQzFGWWFZblZ0YnVCbG5Jb21VTzJCbVBGeDkzZFowRmJsbGdGZWFnNHdWem5pcmFvSDlod3RzdGFheWN0cTJsWUladkJIX2lObFVfMnRONWgyQmh4a3dQblVaRVZnUndiUjFTekxNdnppb1huUi12MXZEWmxhUGhEZkoxQmJVR04wVWtDSEE4d3dzNVVIeVV6LW5EMG1ScDVyQnNpUVRlYk1Tb3pyRXdHSDd3elhpMGlGSUhEV1JxQjVtaEJIS2J6d2N6YlpEd3PSAd4BQVVfeXFMT0huYTFGOXdIaXFuQkVwMlV6R0NNVmlVanpWODk1NnZCejFCZHdaTzFGcmtkUkVqM1hLSG1VMlJOU3ZMQl9YdVVnM2c1SmxIME1nT0w1Yi14cU9VR3JPSzJVa2poZF9xWGx0bTktSFhMVW8zSXEzY1JpWVltUmVpNmcwT2VzMHdnRWlWc2IzTUFQY1pyWnVOc0R1SEFpUEF4SnYzZ3pwYnZJTm8xWElvSnRrazItQkhTeGdoTnhNem8xRnhLZGNYb1RyaTVRQ1ctR2RoMGJUOXB5T1QyNmRB?oc=5"
+title: "СБУ перевірятиме росіян і білорусів, які захочуть отримати українське громадянство"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+СБУ перевірятиме росіян і білорусів, які захочуть отримати українське громадянство
+
+## Чому на цій шальці
+
+Внутрішня безпекова політика без впливу на переговори.
+
+## Оригінал
+
+> СБУ перевірятиме росіян та білорусів, які захочуть отримати українське громадянство - депутат - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdTNaSWx5b2diQzFGWWFZblZ0YnVCbG5Jb21VTzJCbVBGeDkzZFowRmJsbGdGZWFnNHdWem5pcmFvSDlod3RzdGFheWN0cTJsWUladkJIX2lObFVfMnRONWgyQmh4a3dQblVaRVZnUndiUjFTekxNdnppb1huUi12MXZEWmxhUGhEZkoxQmJVR04wVWtDSEE4d3dzNVVIeVV6LW5EMG1ScDVyQnNpUVRlYk1Tb3pyRXdHSDd3elhpMGlGSUhEV1JxQjVtaEJIS2J6d2N6YlpEd3PSAd4BQVVfeXFMT0huYTFGOXdIaXFuQkVwMlV6R0NNVmlVanpWODk1NnZCejFCZHdaTzFGcmtkUkVqM1hLSG1VMlJOU3ZMQl9YdVVnM2c1SmxIME1nT0w1Yi14cU9VR3JPSzJVa2poZF9xWGx0bTktSFhMVW8zSXEzY1JpWVltUmVpNmcwT2VzMHdnRWlWc2IzTUFQY1pyWnVOc0R1SEFpUEF4SnYzZ3pwYnZJTm8xWElvSnRrazItQkhTeGdoTnhNem8xRnhLZGNYb1RyaTVRQ1ctR2RoMGJUOXB5T1QyNmRB?oc=5)

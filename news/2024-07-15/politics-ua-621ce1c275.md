@@ -1,0 +1,28 @@
+---
+id: "politics-ua-621ce1c275"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-07-15T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeU1uTURNcmJrcmtUX2Q0R2NxTDZvczA4OTZTR2NQM1AwTm9CWnZ4WGoyb2V4Ynk0WTJ1dXpwSWdSaC1IWHhVV0hka0lzaGlkUFRwRmxYa1Y3dWNrMVItdUxzSHFhTEJqQW5XS0ltZWV4c3NWZ0ZSVk1Ga1J6QlEwYzdzWGxwRGJodGNmS2ZjQmVtXzZYZE5tOXRkT1NpVFg5LVBCZHJuaEVhenJlVVZQQ2xGcENlbWZEYURaU3BLb1BWX2VubkRoSkNWTmFpanRHTVExdjRDVdIB3AFBVV95cUxNbzhWdS1ZNW01X1ZmV1RpRW9makZsMFllQXBjSnFQUF9fLXRtcU5IajFlbFQ0TzZfSmN2UzdjV3l2NWEwTlJ5aXZtZHIwMVlHcFc0NVJfbThJUDFQcVZ4Y3FGZUdBdk9nbDRPWV9QTlZqME1pR1BHR2E3ZmJmZlRlcVFrVmd4NUFqMm0xZ1ptM2JfSFBvXy1LcDhqenBfblJnV0xiS0tvd1l4cFJybWtLRTlFSWVQQzFYcHlabFVQX0VvNGNJX0NUWVV1QVFkV1BQV3ROdUZNQmdVcVFN?oc=5"
+title: "На Закарпатті затримали депутата міськради за переправлення ухилянтів за кордон"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+На Закарпатті затримали депутата міськради за переправлення ухилянтів за кордон
+
+## Чому на цій шальці
+
+Внутрішня корупційна справа без впливу на переговори чи бойові дії.
+
+## Оригінал
+
+> На Закарпатті затримали депутата міськради, який за гроші переправляв ухилянтів за кордон - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeU1uTURNcmJrcmtUX2Q0R2NxTDZvczA4OTZTR2NQM1AwTm9CWnZ4WGoyb2V4Ynk0WTJ1dXpwSWdSaC1IWHhVV0hka0lzaGlkUFRwRmxYa1Y3dWNrMVItdUxzSHFhTEJqQW5XS0ltZWV4c3NWZ0ZSVk1Ga1J6QlEwYzdzWGxwRGJodGNmS2ZjQmVtXzZYZE5tOXRkT1NpVFg5LVBCZHJuaEVhenJlVVZQQ2xGcENlbWZEYURaU3BLb1BWX2VubkRoSkNWTmFpanRHTVExdjRDVdIB3AFBVV95cUxNbzhWdS1ZNW01X1ZmV1RpRW9makZsMFllQXBjSnFQUF9fLXRtcU5IajFlbFQ0TzZfSmN2UzdjV3l2NWEwTlJ5aXZtZHIwMVlHcFc0NVJfbThJUDFQcVZ4Y3FGZUdBdk9nbDRPWV9QTlZqME1pR1BHR2E3ZmJmZlRlcVFrVmd4NUFqMm0xZ1ptM2JfSFBvXy1LcDhqenBfblJnV0xiS0tvd1l4cFJybWtLRTlFSWVQQzFYcHlabFVQX0VvNGNJX0NUWVV1QVFkV1BQV3ROdUZNQmdVcVFN?oc=5)

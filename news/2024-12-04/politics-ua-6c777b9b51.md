@@ -1,0 +1,20 @@
+---
+id: "politics-ua-6c777b9b51"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-12-04T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSWtfNFgyTjQ0QlFocTl3QnR5Z29tV2h5QVdiYmVoUVFsQXFSY1VtZlc0Y2Fja2U4eklVSWkxSEtfVHRnV1JSQWJidU1QVkk2eV9oel9tVV9LWEZXQWRWNFd4LWxCVTJwNFZSZnZhbkZFS1hCMmVsUzFJY3EzbHJ5M0tJOGU4ZWVWNUR0SVhHRzBIT041MmhFZ2ZuU2NmQklNcGJNc1hwRURaY2hlaXNURlh6SWlrRV9LZUw0Qnhkb3BlTGhRRDNoLTE5aWJCQdIB0wFBVV95cUxQVHdxX0UzMVo3NUZWM3Y3QVJORGJ0NFpzaHoycXpoeC1YU0JZTVJVYWwtM2tiRWdXTDhqLWtBUjJCdFhGOWh6U1FBODJaaDRpQ0ZTZjNOOVptOHVaSVYxWENDVF9Ld092ZDFkdWxmVWZRWVpxdWZsaS1ndVlCZHlUemhqWjRvQWhFcXlqRVVHcklRcXkzcjgtSDFCME1Dd2Q2S2c2Q1pEN1dtZktuRzg3QkF0YjBLN2xDenNIcTBDaUZZMFZSMmNvSml3b21VME5sWUE4?oc=5"
+title: "Рада «завернула» закон про покарання журналістів за злив інформації з держреєстрів - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Рада «завернула» закон про покарання журналістів за злив інформації з держреєстрів - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMizgFBVV95cUxPSWtfNFgyTjQ0QlFocTl3QnR5Z29tV2h5QVdiYmVoUVFsQXFSY1VtZlc0Y2Fja2U4eklVSWkxSEtfVHRnV1JSQWJidU1QVkk2eV9oel9tVV9LWEZXQWRWNFd4LWxCVTJwNFZSZnZhbkZFS1hCMmVsUzFJY3EzbHJ5M0tJOGU4ZWVWNUR0SVhHRzBIT041MmhFZ2ZuU2NmQklNcGJNc1hwRURaY2hlaXNURlh6SWlrRV9LZUw0Qnhkb3BlTGhRRDNoLTE5aWJCQdIB0wFBVV95cUxQVHdxX0UzMVo3NUZWM3Y3QVJORGJ0NFpzaHoycXpoeC1YU0JZTVJVYWwtM2tiRWdXTDhqLWtBUjJCdFhGOWh6U1FBODJaaDRpQ0ZTZjNOOVptOHVaSVYxWENDVF9Ld092ZDFkdWxmVWZRWVpxdWZsaS1ndVlCZHlUemhqWjRvQWhFcXlqRVVHcklRcXkzcjgtSDFCME1Dd2Q2S2c2Q1pEN1dtZktuRzg3QkF0YjBLN2xDenNIcTBDaUZZMFZSMmNvSml3b21VME5sWUE4?oc=5)

@@ -1,0 +1,20 @@
+---
+id: "politics-ua-8096ce7218"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-04-28T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlNKR2Z1NnRnVlBjSVo1QjVtdW9mOVlNd2pXMmVMcWpCVUJ5NzJZQUo0OTl0NDhzRDdma3FWRUZGZmdWZnhqb1ZET0I3bktocDdvSEVvcjVSVll3aWFWM2RTRUpQWEl1WkV6VVZzTlpYU3lUME53THdnQmtWQnlnVDMtcy1iQ2NhM08yazdxOUdkVXRwc01BSjdiUEcyZ0NyTXfSAacBQVVfeXFMUHFYcmZPQ1FVQ0V4VTh1R2I5dnpydmNNbWlVajV4alJORTdHSlFwZUdSdk8zRUZjNlNRZEVoX25mbUVHa08tMG1OWjZlbUFibHBoY0hXZ3lMc0ZIVDNUTnJOeThkVWZRSnMwaWN4ZWd3Wlc0dk1mZEVWVzhWNmJHcFItRDRfM2pGamZNN3FYR3h0MjlzZDdyc0pvTnVOeldHR3I0cmxTRG8?oc=5"
+title: "Регіна Харченко: секретар Запорізької міської ради"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Регіна Харченко, секретар Запорізької міської ради - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlNKR2Z1NnRnVlBjSVo1QjVtdW9mOVlNd2pXMmVMcWpCVUJ5NzJZQUo0OTl0NDhzRDdma3FWRUZGZmdWZnhqb1ZET0I3bktocDdvSEVvcjVSVll3aWFWM2RTRUpQWEl1WkV6VVZzTlpYU3lUME53THdnQmtWQnlnVDMtcy1iQ2NhM08yazdxOUdkVXRwc01BSjdiUEcyZ0NyTXfSAacBQVVfeXFMUHFYcmZPQ1FVQ0V4VTh1R2I5dnpydmNNbWlVajV4alJORTdHSlFwZUdSdk8zRUZjNlNRZEVoX25mbUVHa08tMG1OWjZlbUFibHBoY0hXZ3lMc0ZIVDNUTnJOeThkVWZRSnMwaWN4ZWd3Wlc0dk1mZEVWVzhWNmJHcFItRDRfM2pGamZNN3FYR3h0MjlzZDdyc0pvTnVOeldHR3I0cmxTRG8?oc=5)

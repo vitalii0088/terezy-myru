@@ -1,0 +1,20 @@
+---
+id: "politics-ua-8a751d4765"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-09-18T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMingFBVV95cUxNLVgxUDI0MHNNRUNPTFZXM08taUpkZnBzTkdDVWlWZnNsU25ndFRPY3pnNldIY3UxUG1aVWQyQ0VmOE5uV29mYndwRDkwMnVNTVc0R2pTdVY2a2ExcWZtVW1jdGpjU2ZxLVRSWkExWWlQZFJvZWw2dXI4WVhhTEhBYVdmckhZRHlrUlNVazZieTl0ZmktX2YtZ3VuUVNqUdIBowFBVV95cUxNSTJGdGV2dlZnWGE1UGhKV01CUmYtVzZtSFY5RmFibV9ianNOSFdUWGdnVWRqM2tscHBpRUVHVEpuTDZxeFM0T1hocDdrdzZVZG9WeVFGVUFiV1luN1M2Z2h2ZDd3RGlBZ00xTWhMaUtDejNVT2FfZXNoOTRGa2FpTGdEQzdFZ3hxdjVTNWpoV1FlMFowRGRCYXRFRHZqeWp0b3hn?oc=5"
+title: "Інтерв'ю з соціальним і військовим психологом Олегом Покальчуком"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Олег Покальчук, соціальний і військовий психолог - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMingFBVV95cUxNLVgxUDI0MHNNRUNPTFZXM08taUpkZnBzTkdDVWlWZnNsU25ndFRPY3pnNldIY3UxUG1aVWQyQ0VmOE5uV29mYndwRDkwMnVNTVc0R2pTdVY2a2ExcWZtVW1jdGpjU2ZxLVRSWkExWWlQZFJvZWw2dXI4WVhhTEhBYVdmckhZRHlrUlNVazZieTl0ZmktX2YtZ3VuUVNqUdIBowFBVV95cUxNSTJGdGV2dlZnWGE1UGhKV01CUmYtVzZtSFY5RmFibV9ianNOSFdUWGdnVWRqM2tscHBpRUVHVEpuTDZxeFM0T1hocDdrdzZVZG9WeVFGVUFiV1luN1M2Z2h2ZDd3RGlBZ00xTWhMaUtDejNVT2FfZXNoOTRGa2FpTGdEQzdFZ3hxdjVTNWpoV1FlMFowRGRCYXRFRHZqeWp0b3hn?oc=5)

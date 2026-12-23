@@ -1,0 +1,28 @@
+---
+id: "politics-ua-b26159e570"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-01-19T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnhuT2cyVDFhVFM5RGF4eDlQTllHVkluUTRla05QT0pPdXBrT19qVWE5ekF5WkROQ0w5STkwcE9oNmdtQ1c0SVFScHBCS2JFaGpwSUxKWDlqdlNLQjU2UnRJanVMZDg2UUl0RmVFZHUxSVFIaE5HSTg4SEd1LXVkazg3WE81bHR0dkdNUlRjMmhsbE82RzM1dlpsU2djX05SV0NJTXBfM2pFNlNSRG0xZnFwT2VZc2tjRFlLRlVMMNIBxAFBVV95cUxQMWNLTVhjbWtvcm04WDBpSnVSeVAzRzlkcTFKcVUzMGcyRjVibHFLc0ZSZjB0OXpYamhVTlpCOW93VnVRaUI1MmxWT3Z4aHd5SEg0bmIwbG9Xem5GNkJraUNwcEJBU3lxWndnaVo2d0l5ODd1a2RzZUlQcU9ITGQzODJjVldqXzZVcUo3SWRBVFhnWEx5VlY2RU55SnIybVZJMVp3dmxmbWk4ZFIzUWttQjdhcUNCVTNJUC1SSTl1OXBIQ2lG?oc=5"
+title: "Суд переніс розгляд справи про арешт майна Тимошенко на вівторок"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Суд переніс розгляд справи про арешт майна Тимошенко на вівторок
+
+## Чому на цій шальці
+
+Це внутрішня судова процедура, яка не наближає і не віддаляє угоду.
+
+## Оригінал
+
+> Суд переніс розгляд справи про арешт майна Тимошенко на вівторок
+
+[Джерело](https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnhuT2cyVDFhVFM5RGF4eDlQTllHVkluUTRla05QT0pPdXBrT19qVWE5ekF5WkROQ0w5STkwcE9oNmdtQ1c0SVFScHBCS2JFaGpwSUxKWDlqdlNLQjU2UnRJanVMZDg2UUl0RmVFZHUxSVFIaE5HSTg4SEd1LXVkazg3WE81bHR0dkdNUlRjMmhsbE82RzM1dlpsU2djX05SV0NJTXBfM2pFNlNSRG0xZnFwT2VZc2tjRFlLRlVMMNIBxAFBVV95cUxQMWNLTVhjbWtvcm04WDBpSnVSeVAzRzlkcTFKcVUzMGcyRjVibHFLc0ZSZjB0OXpYamhVTlpCOW93VnVRaUI1MmxWT3Z4aHd5SEg0bmIwbG9Xem5GNkJraUNwcEJBU3lxWndnaVo2d0l5ODd1a2RzZUlQcU9ITGQzODJjVldqXzZVcUo3SWRBVFhnWEx5VlY2RU55SnIybVZJMVp3dmxmbWk4ZFIzUWttQjdhcUNCVTNJUC1SSTl1OXBIQ2lG?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-053381f3f0"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-01-08T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOW5XVzg5bFpxbXRPYWs2SldvZzk3bjd5dW5STk4xV0hBRXBiVXY0bDF3dW95WkxUb2ZmelVxeXNxN3FKaTgtU2xRR0k5N1pKYU05c2dnYnpGSXl1cVdJTnBHYnFkQTFzVkpEZ2ZQZ1FNS3BBWUVfTjlwaVJoUVFIbjRVeUxnZldTR1pmZDlsall1Mk1NbG5RMUNleHZDLTMyUTlwUzloVlYtQmNnNmxaaV9jd1lDUFJ1MFRr0gHAAUFVX3lxTFAweHVJS0RWS0lCSmZuRl81bV9LWVJTWjBhdXJkblNqWTQycGNDUGJLMjMwV3hIUEN0dHJXWTBiejhpLUNwTnZXY3Q5SXlJbWhiV2tBbWJkOWVGNlZWaWVRRHJDOGFEX3hJNGlQd01GX1JSZFl2R1JIZXhSaTBJUHphN19yNGkwQUQxUmJ2bEx4dnBtbXZFUlRJLTBlS01RRVZIRVVfZGxLY1o2cGRibGJiMjFncGNfZm90d2pFYkxyYQ?oc=5"
+title: "У Раді створили сім підгруп для підготовки законодавства про вибори"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У Раді створили сім підгруп для підготовки законодавства про вибори
+
+## Чому на цій шальці
+
+Внутрішня політика без прямого впливу на угоду, вага 2.
+
+## Оригінал
+
+> У Раді створили сім підгруп для підготовки законодавства про вибори
+
+[Джерело](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOW5XVzg5bFpxbXRPYWs2SldvZzk3bjd5dW5STk4xV0hBRXBiVXY0bDF3dW95WkxUb2ZmelVxeXNxN3FKaTgtU2xRR0k5N1pKYU05c2dnYnpGSXl1cVdJTnBHYnFkQTFzVkpEZ2ZQZ1FNS3BBWUVfTjlwaVJoUVFIbjRVeUxnZldTR1pmZDlsall1Mk1NbG5RMUNleHZDLTMyUTlwUzloVlYtQmNnNmxaaV9jd1lDUFJ1MFRr0gHAAUFVX3lxTFAweHVJS0RWS0lCSmZuRl81bV9LWVJTWjBhdXJkblNqWTQycGNDUGJLMjMwV3hIUEN0dHJXWTBiejhpLUNwTnZXY3Q5SXlJbWhiV2tBbWJkOWVGNlZWaWVRRHJDOGFEX3hJNGlQd01GX1JSZFl2R1JIZXhSaTBJUHphN19yNGkwQUQxUmJ2bEx4dnBtbXZFUlRJLTBlS01RRVZIRVVfZGxLY1o2cGRibGJiMjFncGNfZm90d2pFYkxyYQ?oc=5)

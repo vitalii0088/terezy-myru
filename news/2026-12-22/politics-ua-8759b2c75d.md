@@ -1,0 +1,28 @@
+---
+id: "politics-ua-8759b2c75d"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-22T00:40:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTV9sRFlBbDVOSUdYS3pCdzdURkV3NHNMWEV2UWNGR3NmRHZ4eVlHZV8wdWV5RmJUbUduRHBsNlpGU0ZNY3VpLVhFZndsb2RBdnFneEFQdjVFSnF2NF9VSGs2QkxycHpORGlXMFlOUDE0WmswQ0taZWVQTkdzT1pPd1kwUTJKT1BmWGJmaVNrUUJ6ZG5MZHBGX2NBVERad3ZnMk90QW14cFhVeHhVUHU3YlZteUxPYWkzbGdYamN5WDM3dEtab2J1SlR30gHPAUFVX3lxTFAzZl9PQng4QUZmMGdtdEZyc3VjU1pjXzFFc2ZCSnFsLW5NRGtycGtabnQxbTNzOFd1Vmd1NnMtSE5abGtuZXNYSTVPakppRGxQN3pIY0wyNTNjZ2p0a2thaUdzM2x4NVI3RkpxZGU4X0xOT25PdWJ6UHNleWRXNnFVdDZubGp2UmVYYnpBWjEyTk40bnBoRWx4UkNQVllJTkpqM3VmR1UyNk1RazhDTk5FUDFBR09MMVVEOWU5eHdNZWFkVnhPYzY4OGYwblhfQQ?oc=5"
+title: "На Хмельниччині посадовця ТЦК засудили за хабар"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+На Хмельниччині посадовця ТЦК засудили за хабар
+
+## Чому на цій шальці
+
+Корупційна справа у внутрішній політиці, без прямого впливу на угоду.
+
+## Оригінал
+
+> На Хмельниччині посадовця ТЦК засудили до понад шести років ув’язнення за хабар - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiygFBVV95cUxQTV9sRFlBbDVOSUdYS3pCdzdURkV3NHNMWEV2UWNGR3NmRHZ4eVlHZV8wdWV5RmJUbUduRHBsNlpGU0ZNY3VpLVhFZndsb2RBdnFneEFQdjVFSnF2NF9VSGs2QkxycHpORGlXMFlOUDE0WmswQ0taZWVQTkdzT1pPd1kwUTJKT1BmWGJmaVNrUUJ6ZG5MZHBGX2NBVERad3ZnMk90QW14cFhVeHhVUHU3YlZteUxPYWkzbGdYamN5WDM3dEtab2J1SlR30gHPAUFVX3lxTFAzZl9PQng4QUZmMGdtdEZyc3VjU1pjXzFFc2ZCSnFsLW5NRGtycGtabnQxbTNzOFd1Vmd1NnMtSE5abGtuZXNYSTVPakppRGxQN3pIY0wyNTNjZ2p0a2thaUdzM2x4NVI3RkpxZGU4X0xOT25PdWJ6UHNleWRXNnFVdDZubGp2UmVYYnpBWjEyTk40bnBoRWx4UkNQVllJTkpqM3VmR1UyNk1RazhDTk5FUDFBR09MMVVEOWU5eHdNZWFkVnhPYzY4OGYwblhfQQ?oc=5)

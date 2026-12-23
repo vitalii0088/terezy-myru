@@ -1,0 +1,28 @@
+---
+id: "politics-ua-b9d81ae8b4"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-04-08T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmxQeDRFM0ZzNVVaQ2IzbVBlVFcwUHc0andSdUtCQ0V5NEhubHRkdXpaLVNRMThGRXNqMWg2aEJ5c1BsaThybGFpbmdiQkZSOTRzbk5OTklTMTJITlBFbWVSNXRSbHZPdmxfR2RlYnJNaGxZclRiRzUwdUFEdU9CMzM1ZkVfM2VfMkdMMVZkRUxKUm53SVFzV09Tc1BIbE5ySDdSUXh4OFlyX1diMUhLV1BTcndwSzB6YmZpRnJEUdIBxAFBVV95cUxNZklxTXoycWdHZkV3RlJiUk5uS0Ftb1BHTThRN0lRdzE4MG5EQlFkdzZjcHFuQ3h5eG5qMXZmb1ItUnRWdDhIZzdzWlBkMW96MUx1OVRHS3lMNXJBcC01TkFqVk45N3MxbXJWOGE1aXNTUDhCOUI5eEJ6SFcyUXFfRWhzNkZmNG5rc29jM01ZQTdya0I1WnZPOGtTZGRHZzhkcEhRZVFWMjEyWGhGbmVZR0JYU29jaHV1OW1udjBhNWF1WUhy?oc=5"
+title: "Депутата Юрченка затримали на столичному блокпості зі зброєю"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Депутата Юрченка затримали на столичному блокпості зі зброєю
+
+## Чому на цій шальці
+
+Внутрішній скандал, який не впливає на переговори чи бойові дії.
+
+## Оригінал
+
+> Скандального депутата Юрченка затримали на столичному блокпосту зі зброєю - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmxQeDRFM0ZzNVVaQ2IzbVBlVFcwUHc0andSdUtCQ0V5NEhubHRkdXpaLVNRMThGRXNqMWg2aEJ5c1BsaThybGFpbmdiQkZSOTRzbk5OTklTMTJITlBFbWVSNXRSbHZPdmxfR2RlYnJNaGxZclRiRzUwdUFEdU9CMzM1ZkVfM2VfMkdMMVZkRUxKUm53SVFzV09Tc1BIbE5ySDdSUXh4OFlyX1diMUhLV1BTcndwSzB6YmZpRnJEUdIBxAFBVV95cUxNZklxTXoycWdHZkV3RlJiUk5uS0Ftb1BHTThRN0lRdzE4MG5EQlFkdzZjcHFuQ3h5eG5qMXZmb1ItUnRWdDhIZzdzWlBkMW96MUx1OVRHS3lMNXJBcC01TkFqVk45N3MxbXJWOGE1aXNTUDhCOUI5eEJ6SFcyUXFfRWhzNkZmNG5rc29jM01ZQTdya0I1WnZPOGtTZGRHZzhkcEhRZVFWMjEyWGhGbmVZR0JYU29jaHV1OW1udjBhNWF1WUhy?oc=5)

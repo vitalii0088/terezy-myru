@@ -1,0 +1,28 @@
+---
+id: "politics-ua-85d464347d"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-01-26T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLW9KUFRqdGR1R0N4bVdQOXFydDJYeUE5UXhvSTQ4Wmtvcl9wYUpDYktYZ3M3NWtVSEQ2VnZJTDlvZkw3c2tMbVZ1RXNzSXhnUmh6WnB3TGxQdWdCNHBYTHBnbUd2dlhPdUtqM1NkMzhaYW5pekZzM1hxTzJDUGVPS2FsSm5Ua1djd2dZblc4VEUzMER5TUNxdDhoTVEtNF9hX2Y2OC1mdUJJeFo1Q3BQZGVKWURKdEpjRVBQMGF1NFR6TzjSAcgBQVVfeXFMTTY3SXFCSHBXbGNqXzVUaElyVHFHdjAyYWs5MGpPazZESHpadnV0TmU5cnE1QkRxRldQLUhabWppSDExRTB2RERkZFl6cnR3QTRYck80d0pyN1pyMmJYNEF6TlU2eUxmZ1BQN2JpSkVvMjBPTWZDM0xPbHZiNkh5QjdhQ2VJSTlrb19fY1RYZHNsRWdmaW5kOEU3NHktbmdfZnd3ZVpvNWZ4NFNHZ2JzY19PUnZXTFRwaVpjNHRpYmV1N2RRd2RDX1M?oc=5"
+title: "Олександр Клименко, керівник Спеціалізованої антикорупційної прокуратури"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Олександр Клименко, керівник Спеціалізованої антикорупційної прокуратури
+
+## Чому на цій шальці
+
+Внутрішня політика воєнного часу без прямого впливу на переговори.
+
+## Оригінал
+
+> Олександр Клименко, керівник Спеціалізованої антикорупційної прокуратури - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLW9KUFRqdGR1R0N4bVdQOXFydDJYeUE5UXhvSTQ4Wmtvcl9wYUpDYktYZ3M3NWtVSEQ2VnZJTDlvZkw3c2tMbVZ1RXNzSXhnUmh6WnB3TGxQdWdCNHBYTHBnbUd2dlhPdUtqM1NkMzhaYW5pekZzM1hxTzJDUGVPS2FsSm5Ua1djd2dZblc4VEUzMER5TUNxdDhoTVEtNF9hX2Y2OC1mdUJJeFo1Q3BQZGVKWURKdEpjRVBQMGF1NFR6TzjSAcgBQVVfeXFMTTY3SXFCSHBXbGNqXzVUaElyVHFHdjAyYWs5MGpPazZESHpadnV0TmU5cnE1QkRxRldQLUhabWppSDExRTB2RERkZFl6cnR3QTRYck80d0pyN1pyMmJYNEF6TlU2eUxmZ1BQN2JpSkVvMjBPTWZDM0xPbHZiNkh5QjdhQ2VJSTlrb19fY1RYZHNsRWdmaW5kOEU3NHktbmdfZnd3ZVpvNWZ4NFNHZ2JzY19PUnZXTFRwaVpjNHRpYmV1N2RRd2RDX1M?oc=5)

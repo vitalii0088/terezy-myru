@@ -1,0 +1,20 @@
+---
+id: "politics-ua-6cd9644e45"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-03-18T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTkktdWRYU2RmMnF3N1M5WHVvZ0Rsem03ZlFwNDdsYVNfNF81ZEdVLTN6WFc1Vi1SUzBQdmZaSUtnUW5NN1NHNWFEYVJHVzQ0d01IaHc4LVlmX0c3bGF3Q0Y3d2Q5RktVbDVvV3NONHBVc05SZG5mdmZqSFExamtKRFRqcDNkaEhFdHdYQkZEQ1pyQ285bDlHQ1NBWUZneExFQk1xRHRHYjNMak8yQ0EwSC1R0gG3AUFVX3lxTE1rdkdHdGdJd1o2SzJBdnZyZ1JnRHNtcmI5dXJaeG84djVXOUxLMUhxUExILTNFWGxZTi04SzUyRWprejFJbmRLUERNTkZtM3VTeDRlaHYyRENuc0FyUzlyVGhtYWdfbXJqRFhNRmxHSTRIVERYVUttZWJQR0pwc2o2V2dqOFNEMUJwZ2tpeE5jRHhmWndJS0cwYmFTYm5sbklvNkdNRWZTbzktQThxS29UaHQ5STdfUQ?oc=5"
+title: "Як жити, щоб після смерті про тебе говорили так, як про Москаля"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Як жити, щоби по смерті про тебе говорили так, як про Москаля - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMisgFBVV95cUxOTkktdWRYU2RmMnF3N1M5WHVvZ0Rsem03ZlFwNDdsYVNfNF81ZEdVLTN6WFc1Vi1SUzBQdmZaSUtnUW5NN1NHNWFEYVJHVzQ0d01IaHc4LVlmX0c3bGF3Q0Y3d2Q5RktVbDVvV3NONHBVc05SZG5mdmZqSFExamtKRFRqcDNkaEhFdHdYQkZEQ1pyQ285bDlHQ1NBWUZneExFQk1xRHRHYjNMak8yQ0EwSC1R0gG3AUFVX3lxTE1rdkdHdGdJd1o2SzJBdnZyZ1JnRHNtcmI5dXJaeG84djVXOUxLMUhxUExILTNFWGxZTi04SzUyRWprejFJbmRLUERNTkZtM3VTeDRlaHYyRENuc0FyUzlyVGhtYWdfbXJqRFhNRmxHSTRIVERYVUttZWJQR0pwc2o2V2dqOFNEMUJwZ2tpeE5jRHhmWndJS0cwYmFTYm5sbklvNkdNRWZTbzktQThxS29UaHQ5STdfUQ?oc=5)

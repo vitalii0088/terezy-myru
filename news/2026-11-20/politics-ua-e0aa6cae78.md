@@ -1,0 +1,28 @@
+---
+id: "politics-ua-e0aa6cae78"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-11-20T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeW1KaFl0YnNSMXkzUjNObnc1eUlXZURmTGpYNkxxdFp5UElNZGhwdVZmYmUyMF9GRmRtQW5EdWttbFk2T0lXeDVqYzlvTzdoQmtKN1VSSUhiZlZTamtVa0NWSjVKbHdmTmhoTlZJYkk4T3VVOGZtTnJnbHFJSWhfU0dQdmZqZlJSbDRvR2FHN0pXcDVXTkZXelNMWEtzTEVHVnJCN1R1Rks2VERqTGF1Ylp3ZVFqSXEwUDE1eWJSN3ZyUlNBNkNmX3p3UGZ3eVYyMGs1U1RPbm1JSjV5bnN3RkY1bWdTMzhtWF9F0gHwAUFVX3lxTFBJTUpLaEdjTnR1VldhSTlfUEFhVUxTVkpKTk9yNzRPdWNjelBGOEtzY1MyV0pMZEw5QlkwVUtoeGFaMFRjcmwxUXU5enJpRlhEUUMyN0Y4VlFQVUVVRHBBN3llT1NGY0xNcU9EbXBzZXpOUVVQR2hNdkRzSGx5b0lRQU5vckNqZjkyUk1KYm4tRFQtOXpjalFGRmhLZUV2M3pwNkpmZ29kWUxTQlpab2VEV1UxWW9yRTVYLVZBcFJ6azJDbEF2Z0dqOTZPQTdmbWM2VFpsUG1CMHFrOGIzYklyckEteVV2R1lSMjQ1bzNBNA?oc=5"
+title: "Кривонос: керівник апарату СБУ просить депутатів не підтримувати відкриття декларацій"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Кривонос: керівник апарату СБУ просить депутатів не підтримувати відкриття декларацій
+
+## Чому на цій шальці
+
+Внутрішня політика і спецслужби, що не впливають на угоду.
+
+## Оригінал
+
+> Кривонос: Керівник апарату СБУ переконує депутатів не підтримувати відкриття декларацій спецслужбовців - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeW1KaFl0YnNSMXkzUjNObnc1eUlXZURmTGpYNkxxdFp5UElNZGhwdVZmYmUyMF9GRmRtQW5EdWttbFk2T0lXeDVqYzlvTzdoQmtKN1VSSUhiZlZTamtVa0NWSjVKbHdmTmhoTlZJYkk4T3VVOGZtTnJnbHFJSWhfU0dQdmZqZlJSbDRvR2FHN0pXcDVXTkZXelNMWEtzTEVHVnJCN1R1Rks2VERqTGF1Ylp3ZVFqSXEwUDE1eWJSN3ZyUlNBNkNmX3p3UGZ3eVYyMGs1U1RPbm1JSjV5bnN3RkY1bWdTMzhtWF9F0gHwAUFVX3lxTFBJTUpLaEdjTnR1VldhSTlfUEFhVUxTVkpKTk9yNzRPdWNjelBGOEtzY1MyV0pMZEw5QlkwVUtoeGFaMFRjcmwxUXU5enJpRlhEUUMyN0Y4VlFQVUVVRHBBN3llT1NGY0xNcU9EbXBzZXpOUVVQR2hNdkRzSGx5b0lRQU5vckNqZjkyUk1KYm4tRFQtOXpjalFGRmhLZUV2M3pwNkpmZ29kWUxTQlpab2VEV1UxWW9yRTVYLVZBcFJ6azJDbEF2Z0dqOTZPQTdmbWM2VFpsUG1CMHFrOGIzYklyckEteVV2R1lSMjQ1bzNBNA?oc=5)

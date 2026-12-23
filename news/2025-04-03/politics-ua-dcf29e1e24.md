@@ -1,0 +1,28 @@
+---
+id: "politics-ua-dcf29e1e24"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-04-03T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRjQ3ZHZETF9acHpTRHNwV2p2M1h6bDRrcDl6d212VGltU2NrMkVMSk0wNnhYWVQ0aGFtNEo0TXc1akZ4Y29zLVdzODJaUXFvQ0d2emhXbFZTeGNFVmVnQ0xFMnp2VEdpckRMZVpvNDI2Z2sycGljb0tzSGQ3aU0ybDdRcnZwR0JyR2czZjVPbWhTdEtQS1JBcl9vOTd3MFE1QnFVVWFiSDhDbTlnMDVIRmhUazFLMU5xLWNmUGpid2N1dXdUY0hMWGRoWGRYczU3TlhfbVBnMWtYeWJ30gHiAUFVX3lxTE1naHBoblQwQU1JV1VoOVZLZmRnejlpc04yVGctTkhjbTFxNXhqcEM3WUZscUIxNWNVTlItX0FYNDJlX1ZTbTI4SVYzX3k0dmxrdUpFVWFvcEVRdjFnUzNvUEUxbU04V3dBT0RuOVBjdWVNTmtORFJWY2hMb25wVkllQ0NjUWJpalIzeHZZWlAxbTBPRlg3bURBUWI0S2c0cDdBRVdlakViZU1JeFJyYmhPZ3M1WV81UVVISlk3WnFFQUd0V1Y2TFdQTUY3RVl2cjFLbUdZaUZzdUkxN2E5ZXlldFE?oc=5"
+title: "НАБУ: Резніков не має статусу підозрюваного чи свідка у справі «яєць за 17 гривень»"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+НАБУ: Резніков не має статусу підозрюваного чи свідка у справі «яєць за 17 гривень»
+
+## Чому на цій шальці
+
+Внутрішня корупційна тема, яка не зсуває переговори.
+
+## Оригінал
+
+> «Яйця за 17 гривень»: у НАБУ кажуть, що Резніков не має статусу підозрюваного або свідка у справі - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRjQ3ZHZETF9acHpTRHNwV2p2M1h6bDRrcDl6d212VGltU2NrMkVMSk0wNnhYWVQ0aGFtNEo0TXc1akZ4Y29zLVdzODJaUXFvQ0d2emhXbFZTeGNFVmVnQ0xFMnp2VEdpckRMZVpvNDI2Z2sycGljb0tzSGQ3aU0ybDdRcnZwR0JyR2czZjVPbWhTdEtQS1JBcl9vOTd3MFE1QnFVVWFiSDhDbTlnMDVIRmhUazFLMU5xLWNmUGpid2N1dXdUY0hMWGRoWGRYczU3TlhfbVBnMWtYeWJ30gHiAUFVX3lxTE1naHBoblQwQU1JV1VoOVZLZmRnejlpc04yVGctTkhjbTFxNXhqcEM3WUZscUIxNWNVTlItX0FYNDJlX1ZTbTI4SVYzX3k0dmxrdUpFVWFvcEVRdjFnUzNvUEUxbU04V3dBT0RuOVBjdWVNTmtORFJWY2hMb25wVkllQ0NjUWJpalIzeHZZWlAxbTBPRlg3bURBUWI0S2c0cDdBRVdlakViZU1JeFJyYmhPZ3M1WV81UVVISlk3WnFFQUd0V1Y2TFdQTUY3RVl2cjFLbUdZaUZzdUkxN2E5ZXlldFE?oc=5)

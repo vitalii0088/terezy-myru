@@ -1,0 +1,28 @@
+---
+id: "politics-ua-65b9bf6ec9"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-12-29T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRy1GT0RldGZCZ3RDcDVVRmVhOThfMGgxRVJmUlMtLWxlN1dXRGR4c0NEcUtXUW5vcnVRUmh2bS1PWGEzR0tkbTVCa0FNendYVnJpU1p0cVZpYURYcllRYW1jSE9MRnBMc0JaYjBkbnNaOG5ZSVRhMUhoSWMySExWandzeFptckQzNU1JalRRVE5RSzAxcThselU5ZDNORGx4Q3NqbjEyT1hxdnY0V2xZ0gG0AUFVX3lxTE05UWV5Wk9rZEh5MTR5VlRRYlFoMERKU3Z4OVl2aUl0a3VkalJfYW80aTlTWHluaGM5bTBBZ0hGM0tITHQyYklBQmpibHN2SWpBQzUwd3B4UmZhbzRqd21ZQk54WjRVdzBDMHRBWC1sMkYtNjQ1LWFtbTB6SWRYcC1ucUNwT1lHbjU3TEg2TzBiSExYYy1EWWIxUG1pdHVPY1V3ZndaN0RkUmRLU3VuUERiMzNUTQ?oc=5"
+title: "Шуфрич продовжить виконання депутатських повноважень з СІЗО"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Шуфрич продовжить виконання депутатських повноважень з СІЗО
+
+## Чому на цій шальці
+
+Внутрішньополітична новина без прямого впливу на переговори чи бойові дії.
+
+## Оригінал
+
+> Шуфрич продовжить виконання депутатських повноважень з СІЗО - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMirwFBVV95cUxNRy1GT0RldGZCZ3RDcDVVRmVhOThfMGgxRVJmUlMtLWxlN1dXRGR4c0NEcUtXUW5vcnVRUmh2bS1PWGEzR0tkbTVCa0FNendYVnJpU1p0cVZpYURYcllRYW1jSE9MRnBMc0JaYjBkbnNaOG5ZSVRhMUhoSWMySExWandzeFptckQzNU1JalRRVE5RSzAxcThselU5ZDNORGx4Q3NqbjEyT1hxdnY0V2xZ0gG0AUFVX3lxTE05UWV5Wk9rZEh5MTR5VlRRYlFoMERKU3Z4OVl2aUl0a3VkalJfYW80aTlTWHluaGM5bTBBZ0hGM0tITHQyYklBQmpibHN2SWpBQzUwd3B4UmZhbzRqd21ZQk54WjRVdzBDMHRBWC1sMkYtNjQ1LWFtbTB6SWRYcC1ucUNwT1lHbjU3TEg2TzBiSExYYy1EWWIxUG1pdHVPY1V3ZndaN0RkUmRLU3VuUERiMzNUTQ?oc=5)

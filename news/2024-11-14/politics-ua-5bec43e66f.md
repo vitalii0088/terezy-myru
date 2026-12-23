@@ -1,0 +1,28 @@
+---
+id: "politics-ua-5bec43e66f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-11-14T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbzhhd2dVRldlRFdtZlpZX25mUHoxaXBoOXg1Zm01MlhwZkczU3luR3FEOHhmMHF4V0ZYUi1sdkFCVnVvQURKUHl5UXhpMEt4R1NYUktQWWlhX1A4LUNadkp4LWs0Mjg5ZjF6OHRPOU5jREJia29kSEtiR29GYmVqbDh1UW43dk1GcXhYZGFYTkJXM3REZlZvY3o0RHMxSUhMOGJ5RFJtVnlMSzNlc0lmV3lqVE5XcEFHcFJYLW9fcHB0a3B0cTBydWJENUk5R0VSM1ZHZ0otcGJxV0hZQnM1WlphMHdxdkM5VFVMT21Ib1VES0xtaWRV0gH8AUFVX3lxTE1GTEZLUDV1ZVVSN2FsdEo1b1lWSUJfSjIwMU11RmVvSjBnLVZwZjVzZnpWd3hLZl8wb2xUc3RsTXBfZGJaT28xVXFleWtJMlROdUdQVDV5VWJpNzRVSG9Uck5ob25LYi03MlFhQjcya21UMThTeDl1eGRFMW5yd2loR3JDUjI0LU93X3A2ZWFIT29NUEVsQ0xSM1BabkdxY3BNYU1RR0FxU1Nudkt3TDAzSFltX2pPRWNxOGhiWk9SaGlKaUpmU19xYzNKNnVQMjZ1Y3FpY1B0b1hCc2xHUU5Rb2ItQUZYdThITUtSR0ZVUXpBZmlpRWM5ZmRJOQ?oc=5"
+title: "Чи можливо проводити вибори в умовах війни: законодавство країн G7"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Чи можливо проводити вибори в умовах війни: законодавство країн G7
+
+## Чому на цій шальці
+
+Аналітика про внутрішню політику без впливу на угоду.
+
+## Оригінал
+
+> Чи можливо проводити вибори в умовах війни: законодавство країн Великої сімки та інших держав демократичного с - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbzhhd2dVRldlRFdtZlpZX25mUHoxaXBoOXg1Zm01MlhwZkczU3luR3FEOHhmMHF4V0ZYUi1sdkFCVnVvQURKUHl5UXhpMEt4R1NYUktQWWlhX1A4LUNadkp4LWs0Mjg5ZjF6OHRPOU5jREJia29kSEtiR29GYmVqbDh1UW43dk1GcXhYZGFYTkJXM3REZlZvY3o0RHMxSUhMOGJ5RFJtVnlMSzNlc0lmV3lqVE5XcEFHcFJYLW9fcHB0a3B0cTBydWJENUk5R0VSM1ZHZ0otcGJxV0hZQnM1WlphMHdxdkM5VFVMT21Ib1VES0xtaWRV0gH8AUFVX3lxTE1GTEZLUDV1ZVVSN2FsdEo1b1lWSUJfSjIwMU11RmVvSjBnLVZwZjVzZnpWd3hLZl8wb2xUc3RsTXBfZGJaT28xVXFleWtJMlROdUdQVDV5VWJpNzRVSG9Uck5ob25LYi03MlFhQjcya21UMThTeDl1eGRFMW5yd2loR3JDUjI0LU93X3A2ZWFIT29NUEVsQ0xSM1BabkdxY3BNYU1RR0FxU1Nudkt3TDAzSFltX2pPRWNxOGhiWk9SaGlKaUpmU19xYzNKNnVQMjZ1Y3FpY1B0b1hCc2xHUU5Rb2ItQUZYdThITUtSR0ZVUXpBZmlpRWM5ZmRJOQ?oc=5)

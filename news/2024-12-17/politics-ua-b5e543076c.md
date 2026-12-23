@@ -1,0 +1,28 @@
+---
+id: "politics-ua-b5e543076c"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-12-17T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVFFnb2hNc3ZJVkd3UnlJT19Jb1ZqTjJTdDVJNXlaZlRhUVFGeWt4ZGFUNlo4dmVUallYeHRJTFY3dk1ucDZNWFBMdTVBTzZpeE5oVnZ0bjh5OGUyUWU1dXUxZmp3R3RDcEE1amlhY19RZ01wTzFvS0g3Y2Q5ckNJdnZPeTQ2OGlpeV8yUDl5bjhRMFhhSjRNdzRiSDVMMU05WXNLcUJraEFvZHdxSFY5bTJHVHdhMTjSAbwBQVVfeXFMTlMtYndTUEM3c3dkTF9PM3NtWHZpLWY3akpSZnhlTzBWeWFlckxqT2xwQVZhLUhsa3Jxd2w2SVphVEF4b0hiTTBTMklVLXUzN0lvdHRZSWZzUDRVaHF1S0ZnRExsMy1GQWV0VnhjVEk2UEVONXFCSEtadXFmQjlUNks1ZkRTU3JELW4xZkRqYVhpSmdZXzVnd3JCUVFnZTZKQVB0V1RWTUU3ZWVjQV9iaWNoU1drT0x0bHdLaWQ?oc=5"
+title: "Військовий омбудсман може стати уповноваженим Президента"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Депутатка повідомила, що військовий омбудсман буде уповноваженим від Президента.
+
+## Чому на цій шальці
+
+Внутрішня кадрова зміна, яка не зсуває переговори.
+
+## Оригінал
+
+> Військовий омбудсмен буде уповноваженим від Президента - депутатка - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMitwFBVV95cUxNVFFnb2hNc3ZJVkd3UnlJT19Jb1ZqTjJTdDVJNXlaZlRhUVFGeWt4ZGFUNlo4dmVUallYeHRJTFY3dk1ucDZNWFBMdTVBTzZpeE5oVnZ0bjh5OGUyUWU1dXUxZmp3R3RDcEE1amlhY19RZ01wTzFvS0g3Y2Q5ckNJdnZPeTQ2OGlpeV8yUDl5bjhRMFhhSjRNdzRiSDVMMU05WXNLcUJraEFvZHdxSFY5bTJHVHdhMTjSAbwBQVVfeXFMTlMtYndTUEM3c3dkTF9PM3NtWHZpLWY3akpSZnhlTzBWeWFlckxqT2xwQVZhLUhsa3Jxd2w2SVphVEF4b0hiTTBTMklVLXUzN0lvdHRZSWZzUDRVaHF1S0ZnRExsMy1GQWV0VnhjVEk2UEVONXFCSEtadXFmQjlUNks1ZkRTU3JELW4xZkRqYVhpSmdZXzVnd3JCUVFnZTZKQVB0V1RWTUU3ZWVjQV9iaWNoU1drT0x0bHdLaWQ?oc=5)

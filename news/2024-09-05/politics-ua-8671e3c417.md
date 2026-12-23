@@ -1,0 +1,29 @@
+---
+id: "politics-ua-8671e3c417"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-09-05T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc21FYXd5S2RmZmFXekpSOHVYR1hzRkN0WFd2aVQ2a3R0VlEyZW9jeGhndi1pNXdidFdhTXpmdC1NcE1IeFFBVFg3bXlidzFfcFJBOV9wRG1xZjZnRVJfZmI0V041bnhNSEZYQ25ERUZvcnNBNktRU1JHQnNYTzhOejBHWHI3Z0l1aFNpY2lRLWFnYjJqWm5NaUdoNmk4U1ZHNE5CdWlvdFNlckR6b3RXbVRUaVhpUk1RLTRqeTFBRTJwYU1PSmw5MFZXUdIB0AFBVV95cUxORktfNHhveUpvNTY1Yk81M2xLeXhyTy00OHlCUTBnZWpCM3B1ZGIyeUdqWmNWd0VOT2lXcVEzTEtyVmJiTzRvYTR0TlNISFRnenZaaFhNelMtVnMxS1F4d0hZSGxSMlpjazJ6VUZGbktmX2NYYlhFWHhMbWRRdXNLajNnQVRkWE10ZWYwZFFVcmZ4Zi1POE95TUlrSS0wWnlxY1NXX19UQW4tSkNzUGNVTG9FM2xnZGVSaFBOUm83VVRyMVVjMHY1eWFlX3JaRWtH?oc=5"
+title: "Стефанішину призначили віцепрем'єркою з євроінтеграції та міністеркою юстиції"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+event: "bbc-6f3020f934"
+---
+
+## Суть
+
+Стефанішину призначили віцепрем'єркою з євроінтеграції та міністеркою юстиції
+
+## Чому на цій шальці
+
+Частина тих самих кадрових рішень парламенту, без впливу на переговори.
+
+## Оригінал
+
+> Стефанішину призначили віцепрем’єркою з питань євроінтеграції - міністеркою юстиції - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiywFBVV95cUxOc21FYXd5S2RmZmFXekpSOHVYR1hzRkN0WFd2aVQ2a3R0VlEyZW9jeGhndi1pNXdidFdhTXpmdC1NcE1IeFFBVFg3bXlidzFfcFJBOV9wRG1xZjZnRVJfZmI0V041bnhNSEZYQ25ERUZvcnNBNktRU1JHQnNYTzhOejBHWHI3Z0l1aFNpY2lRLWFnYjJqWm5NaUdoNmk4U1ZHNE5CdWlvdFNlckR6b3RXbVRUaVhpUk1RLTRqeTFBRTJwYU1PSmw5MFZXUdIB0AFBVV95cUxORktfNHhveUpvNTY1Yk81M2xLeXhyTy00OHlCUTBnZWpCM3B1ZGIyeUdqWmNWd0VOT2lXcVEzTEtyVmJiTzRvYTR0TlNISFRnenZaaFhNelMtVnMxS1F4d0hZSGxSMlpjazJ6VUZGbktmX2NYYlhFWHhMbWRRdXNLajNnQVRkWE10ZWYwZFFVcmZ4Zi1POE95TUlrSS0wWnlxY1NXX19UQW4tSkNzUGNVTG9FM2xnZGVSaFBOUm83VVRyMVVjMHY1eWFlX3JaRWtH?oc=5)

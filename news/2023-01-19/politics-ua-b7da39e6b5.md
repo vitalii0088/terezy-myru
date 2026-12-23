@@ -1,0 +1,20 @@
+---
+id: "politics-ua-b7da39e6b5"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-01-19T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLXFOVm9BTTdHck9icktrNzI2WmJBSm9jVHZBY0lONmVvMEttdmRBZXpaekZSSWtnT2V1UmVRVkRpaGhxdnI0bVE0cFZOSlZSSlZYT19Qa3loZjdscHZpbDBFTGpzQjJWTWFaRGlpSWJhSzNSR3lnaDJ5bHpTclMzeEpJU0phMC1PVTBkakNlLTgxVmp6SHhCTl9zVDJMRXRCTWVNZXdvcWdONUlodkV0d2pabjg2d2FYeVh1M1lUNDRzd9IBxwFBVV95cUxPdk4zcUNXMnpmUUpKMUJTQWQ5dWNsd1BZSUdZcWZOX3YxbXFaSXlwcjZWbTVVQmJ0TDlTVGhxUXMzT2JVQnI2N0txQmF2cklGZnltY3hlRU1adzJNZGZKcTZHVGFuRjdFV0YyVjJnZXAyMmdueENTY1NrVXBCRUd1RGJ1ZXJrWk13WG5zZldYeWJ5TlVKR1g2U1hXM1dIN0k1VWNjVnE3UFRFejBXTjdNMTk5N3NFM3F3MjdKTlNkVkJydFNTOHF3?oc=5"
+title: "У Раді в межах виставки «Герої МВС» вшанували пам'ять Єніна і Монастирського - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> У Раді в межах виставки «Герої МВС» вшанували пам'ять Єніна і Монастирського - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLXFOVm9BTTdHck9icktrNzI2WmJBSm9jVHZBY0lONmVvMEttdmRBZXpaekZSSWtnT2V1UmVRVkRpaGhxdnI0bVE0cFZOSlZSSlZYT19Qa3loZjdscHZpbDBFTGpzQjJWTWFaRGlpSWJhSzNSR3lnaDJ5bHpTclMzeEpJU0phMC1PVTBkakNlLTgxVmp6SHhCTl9zVDJMRXRCTWVNZXdvcWdONUlodkV0d2pabjg2d2FYeVh1M1lUNDRzd9IBxwFBVV95cUxPdk4zcUNXMnpmUUpKMUJTQWQ5dWNsd1BZSUdZcWZOX3YxbXFaSXlwcjZWbTVVQmJ0TDlTVGhxUXMzT2JVQnI2N0txQmF2cklGZnltY3hlRU1adzJNZGZKcTZHVGFuRjdFV0YyVjJnZXAyMmdueENTY1NrVXBCRUd1RGJ1ZXJrWk13WG5zZldYeWJ5TlVKR1g2U1hXM1dIN0k1VWNjVnE3UFRFejBXTjdNMTk5N3NFM3F3MjdKTlNkVkJydFNTOHF3?oc=5)

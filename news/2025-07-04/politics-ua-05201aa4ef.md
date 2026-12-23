@@ -1,0 +1,20 @@
+---
+id: "politics-ua-05201aa4ef"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-07-04T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdUs5dWxoUUZQN3hHdC14VEpxdGNiMTZlNXpfakZnQ1VDYXUwZHdveXBvM0pPWFNaN0JLaDhBeU9qLWV3SXN4R24xVHY3clJEZ3ItRWpmQ1MySTJuTGtGQmdLZXBtWG1YNDRnVHRjb2xjeThLalRLRHpkMFlFZGFnaVVETmhOU2J1S0pscDRUTXdycm1zVmltQ3hzTkFYcDZ5aklJV1VTVDM0b0V50gGyAUFVX3lxTE9QYm8yUTB1Vy1ZcVpEZmRFdXVfUm8tYWl2WTF5TTVoMVlObWluZEZVWk55ZVBwd2VpSDNoWWxjOUw0WElXbnFKYkVYTkpTZXhlMFdGWG9nX3hWc01NV2diYzhlNDNRNTRUS2ZWSVJOdklvekhfQ09TRFNzNVB6SFRtZEJXbE9HZk44amlfWUhHemFQWVA4cEhHa253STc3V1ZzTVJ2VXhQVnNRRHgtcmJiTVE?oc=5"
+title: "Пилип Іллєнко, очільник правління Української кіноакадемії - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Пилип Іллєнко, очільник правління Української кіноакадемії - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMirAFBVV95cUxNdUs5dWxoUUZQN3hHdC14VEpxdGNiMTZlNXpfakZnQ1VDYXUwZHdveXBvM0pPWFNaN0JLaDhBeU9qLWV3SXN4R24xVHY3clJEZ3ItRWpmQ1MySTJuTGtGQmdLZXBtWG1YNDRnVHRjb2xjeThLalRLRHpkMFlFZGFnaVVETmhOU2J1S0pscDRUTXdycm1zVmltQ3hzTkFYcDZ5aklJV1VTVDM0b0V50gGyAUFVX3lxTE9QYm8yUTB1Vy1ZcVpEZmRFdXVfUm8tYWl2WTF5TTVoMVlObWluZEZVWk55ZVBwd2VpSDNoWWxjOUw0WElXbnFKYkVYTkpTZXhlMFdGWG9nX3hWc01NV2diYzhlNDNRNTRUS2ZWSVJOdklvekhfQ09TRFNzNVB6SFRtZEJXbE9HZk44amlfWUhHemFQWVA4cEhHa253STc3V1ZzTVJ2VXhQVnNRRHgtcmJiTVE?oc=5)

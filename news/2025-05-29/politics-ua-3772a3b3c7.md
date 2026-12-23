@@ -1,0 +1,28 @@
+---
+id: "politics-ua-3772a3b3c7"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-05-29T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNXdLUEFob3E2MTd5aFZ5bG9lZW1zYVRxcHZXZXV4NEVhX0N5RkVpcUo4a2Rlckw0Q1A5LU5yY2kwUzh3SGdDeTZEczdfYmN6eE84ak01VkZySVVFWjhsdE1INklvVWF4MlZjQjJVc09LX0I1Q09QWWtkRXVqZWlONnQyYXJieUVFN2dpVTR2NUVnM3htdGhEaDA0c1p6ODVjRzlVZURyZU1XZlI3RTl6eVBrNl9HTmktYUgwWFZuM1lXYXpYT0lTT0dhTXItcFVtXzFOZTVMMW1MQdIB3wFBVV95cUxQZ0I5TmNjSWZKcEZLNjIxRDZrZ283NVZVLWtXNDdQMHI1Qko0RlM5YzVTai1KNVhhNjdrVllybk0zMW5NbDBCTm9MbWlrc2x6S0ptak1zbmNZSzhHLXJkSWYzS3I0TmZXaG1KR1dvS0pFSUx1XzJoMG5RVWNuTEtSOTFpVXhuY0RrN2V6NG9FcmZIX1BmaF9IcHQ3Y3dPakhadTlybDZiVUdfZzczWER6TU9idlV4RmJocHFwTmdVNjdwZFlzX2pnR0pQM2JYZU1TNnFpdzh6THlJT0FpMjZF?oc=5"
+title: "Урядовий законопроєкт про зміни до КПК може містити ознаки порушення прав людини"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Урядовий законопроєкт про зміни до КПК може містити ознаки порушення прав людини
+
+## Чому на цій шальці
+
+Внутрішня законодавча дискусія, без впливу на переговори.
+
+## Оригінал
+
+> Урядовий законопроєкт про зміни до КПК може містити ознаки порушення прав людини - депутат - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNXdLUEFob3E2MTd5aFZ5bG9lZW1zYVRxcHZXZXV4NEVhX0N5RkVpcUo4a2Rlckw0Q1A5LU5yY2kwUzh3SGdDeTZEczdfYmN6eE84ak01VkZySVVFWjhsdE1INklvVWF4MlZjQjJVc09LX0I1Q09QWWtkRXVqZWlONnQyYXJieUVFN2dpVTR2NUVnM3htdGhEaDA0c1p6ODVjRzlVZURyZU1XZlI3RTl6eVBrNl9HTmktYUgwWFZuM1lXYXpYT0lTT0dhTXItcFVtXzFOZTVMMW1MQdIB3wFBVV95cUxQZ0I5TmNjSWZKcEZLNjIxRDZrZ283NVZVLWtXNDdQMHI1Qko0RlM5YzVTai1KNVhhNjdrVllybk0zMW5NbDBCTm9MbWlrc2x6S0ptak1zbmNZSzhHLXJkSWYzS3I0TmZXaG1KR1dvS0pFSUx1XzJoMG5RVWNuTEtSOTFpVXhuY0RrN2V6NG9FcmZIX1BmaF9IcHQ3Y3dPakhadTlybDZiVUdfZzczWER6TU9idlV4RmJocHFwTmdVNjdwZFlzX2pnR0pQM2JYZU1TNnFpdzh6THlJT0FpMjZF?oc=5)

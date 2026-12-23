@@ -1,0 +1,28 @@
+---
+id: "politics-ua-7cd5724b02"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-11-24T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNODFFVFJoMl9vLVQzdEQ2QzVIdWd3WGtaY3ZOTElfX2Z0ZWtFZG9KTEdGUW5rTmowRnNWZDU1cVZoS3U3V3R0MUZfRWVhejhlTUpqTzM1bjd3ODIzbWdWV01ubWlUNXB4ZXhqRklCTUZnWFJSYlAxSXNzeEstbGN2eFZHQ0pvSnRUQjVVRDVQVXJIVU1LOElIdVNtLTJjMzdxV1pHekhuQWJ1Smw5Mk5vcXRIUml3Z2ZUTU5F0gHAAUFVX3lxTE85NDBXQXRkelE0cDVVTVN5akVZbnhMX0JySHk1Smt4VXpmZ1pRSjRwQjVLQVVURWxabi0yaEZEcE5Eei1QdzVHVjg5Uy1EZHJ0cDhRUEZKYlNfMlFwdFRkOXhYZjJvRHhpLUxSSXQwWTdPVm4yUnoyeG1YXy1YeEFhS3Zrazh2YktGQ09JQ1JrQWNWZWEwVnhhRnZENVFGLWVwdFNwVFlBOUlNM0hndVZVbzAteWIzVURIYVNqZ2t4eQ?oc=5"
+title: "СБУ спростувала підготовку підозри Арахамії та Клименку"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+СБУ спростувала підготовку підозри Арахамії та Клименку
+
+## Чому на цій шальці
+
+Внутрішньополітична новина без впливу на переговори чи бойові дії.
+
+## Оригінал
+
+> В СБУ спростували, що нібито готували підозру Арахамії та Клименку - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNODFFVFJoMl9vLVQzdEQ2QzVIdWd3WGtaY3ZOTElfX2Z0ZWtFZG9KTEdGUW5rTmowRnNWZDU1cVZoS3U3V3R0MUZfRWVhejhlTUpqTzM1bjd3ODIzbWdWV01ubWlUNXB4ZXhqRklCTUZnWFJSYlAxSXNzeEstbGN2eFZHQ0pvSnRUQjVVRDVQVXJIVU1LOElIdVNtLTJjMzdxV1pHekhuQWJ1Smw5Mk5vcXRIUml3Z2ZUTU5F0gHAAUFVX3lxTE85NDBXQXRkelE0cDVVTVN5akVZbnhMX0JySHk1Smt4VXpmZ1pRSjRwQjVLQVVURWxabi0yaEZEcE5Eei1QdzVHVjg5Uy1EZHJ0cDhRUEZKYlNfMlFwdFRkOXhYZjJvRHhpLUxSSXQwWTdPVm4yUnoyeG1YXy1YeEFhS3Zrazh2YktGQ09JQ1JrQWNWZWEwVnhhRnZENVFGLWVwdFNwVFlBOUlNM0hndVZVbzAteWIzVURIYVNqZ2t4eQ?oc=5)

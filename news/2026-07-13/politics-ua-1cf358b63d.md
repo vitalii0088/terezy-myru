@@ -1,0 +1,28 @@
+---
+id: "politics-ua-1cf358b63d"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-07-13T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSXlXb1B1QWZ4WFJyaTlhUVFHSTh6eUJxREpaTVlqUjRKX01vY0dtWUFiQ2V4NUh1cWpnWGQ5S0UzU1Y4aUZMV2l4WXZyajZhM3l5REVQQ09JUmFPcUhzV0N2cWJ4alRjWVVUdWh1dWVYYTlsUGsybENUT0thMnA5U3R4QkNLZEVhVTlSazJHWEk3Zk1USTVlT3FBcnhZUjd4TlZaeG9MZkU0QVAyNFpmcHoteVF2RkFvUERNd1Z1SU9zdGFtZ29xNHFnaHJOd9IB0wFBVV95cUxNaEh6TG03UEg1QmlCMWRUTk1EZzM0eGxMcFJremV6c1JOX0dXeDVxWEJFR1FrejU5bFJScHNuNVdaSjRoR2tzc25ERTlQVGdaQ0dSSlQtelFyemV3aUtXNUI0SmY0Z241V2xCelE4TXF2dUJqdVh0MTFJdk1FOHZ6RDhGUUZhbE1CeDAxZ3B5ZTNjNGpFOEgwNUZ1b2tVWXRpRVFJYXdYYnRpY1hXbS00SUpObnBEbXlZeHZLVXpXVXZYR011cXI3cVRpNEhpUV9iSm9z?oc=5"
+title: "ВАКС засудив екснардепа Деркача до 15 років за держзраду"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+ВАКС засудив екснардепа Деркача до 15 років за держзраду
+
+## Чому на цій шальці
+
+Внутрішній судовий вирок, на переговори не впливає.
+
+## Оригінал
+
+> ВАКС засудив екснардепа Деркача до 15 років в’язниці з конфіскацією за держзраду - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMizgFBVV95cUxNSXlXb1B1QWZ4WFJyaTlhUVFHSTh6eUJxREpaTVlqUjRKX01vY0dtWUFiQ2V4NUh1cWpnWGQ5S0UzU1Y4aUZMV2l4WXZyajZhM3l5REVQQ09JUmFPcUhzV0N2cWJ4alRjWVVUdWh1dWVYYTlsUGsybENUT0thMnA5U3R4QkNLZEVhVTlSazJHWEk3Zk1USTVlT3FBcnhZUjd4TlZaeG9MZkU0QVAyNFpmcHoteVF2RkFvUERNd1Z1SU9zdGFtZ29xNHFnaHJOd9IB0wFBVV95cUxNaEh6TG03UEg1QmlCMWRUTk1EZzM0eGxMcFJremV6c1JOX0dXeDVxWEJFR1FrejU5bFJScHNuNVdaSjRoR2tzc25ERTlQVGdaQ0dSSlQtelFyemV3aUtXNUI0SmY0Z241V2xCelE4TXF2dUJqdVh0MTFJdk1FOHZ6RDhGUUZhbE1CeDAxZ3B5ZTNjNGpFOEgwNUZ1b2tVWXRpRVFJYXdYYnRpY1hXbS00SUpObnBEbXlZeHZLVXpXVXZYR011cXI3cVRpNEhpUV9iSm9z?oc=5)

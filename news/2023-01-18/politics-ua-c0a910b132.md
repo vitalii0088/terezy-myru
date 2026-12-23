@@ -1,0 +1,20 @@
+---
+id: "politics-ua-c0a910b132"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-01-18T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbldzT2NEZUZVbURCZDdtcFBlRWlxeElCM0VmengwNHlUZUZRRUhmWms1NHpBR09YNjVZX0dxZUZMRkZJMzg2YUg4ejczRlM2UXBzd1BRUW1VN3BSV3N0U2RQR0JQQW15Sk9PT2VNS1pTS2JrclZxbkc3bFFSX0lnc0JXZ1BxeXJBVDRkV3FLWFVHZWs0YWJsTnhNN3NmbzJ5MlI5YXVaZ2l6RW50a0loZNIBtgFBVV95cUxOcFItd3NqR21rZldTX0xObjJ6RWFfVGNRdW5WaE51ak9RSWloMWxLYzR6Z1BfSjNGWUpLMmtMa2Z3ZFN5V3NiRW9VVWVhSy03OUxnNUhER0l6d0Z5ZDZJZVhSV1RzdlFkRHhFbzA1MFFwS2xPa1NkVWtsTFFxYjRQWWc3R3pXdEMzeUU0OWI2Z05VS2hyUzJRXzZUdjI5d2NITFRMczdZZ3MtdnRlc1VZeTFNSGttZw?oc=5"
+title: "Дмитро Стус, гендиректор Національного музею Тараса Шевченка"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Дмитро Стус, гендиректор Національного музею Тараса Шевченка
+
+[Джерело](https://news.google.com/rss/articles/CBMisAFBVV95cUxNbldzT2NEZUZVbURCZDdtcFBlRWlxeElCM0VmengwNHlUZUZRRUhmWms1NHpBR09YNjVZX0dxZUZMRkZJMzg2YUg4ejczRlM2UXBzd1BRUW1VN3BSV3N0U2RQR0JQQW15Sk9PT2VNS1pTS2JrclZxbkc3bFFSX0lnc0JXZ1BxeXJBVDRkV3FLWFVHZWs0YWJsTnhNN3NmbzJ5MlI5YXVaZ2l6RW50a0loZNIBtgFBVV95cUxOcFItd3NqR21rZldTX0xObjJ6RWFfVGNRdW5WaE51ak9RSWloMWxLYzR6Z1BfSjNGWUpLMmtMa2Z3ZFN5V3NiRW9VVWVhSy03OUxnNUhER0l6d0Z5ZDZJZVhSV1RzdlFkRHhFbzA1MFFwS2xPa1NkVWtsTFFxYjRQWWc3R3pXdEMzeUU0OWI2Z05VS2hyUzJRXzZUdjI5d2NITFRMczdZZ3MtdnRlc1VZeTFNSGttZw?oc=5)

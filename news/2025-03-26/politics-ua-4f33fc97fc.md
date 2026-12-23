@@ -1,0 +1,20 @@
+---
+id: "politics-ua-4f33fc97fc"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-03-26T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY3BvR0k2WXNBSUpnd0YwZ0dSc083RkN0NW9BZVhHbkdldFNsUk10S3pfSkpCekc1a25IMWo0QXdNYUJQRUh6amFUYXFQRUtRRVh4NG96R3cwY2dRcmZoUWREZk1udG8ybHFoSG1WMGVpNG8zY3NrQ0lpcDg5S3lGTnlBZ0RPRk56LVFtOFBQcV9HZ3psMzRfckNfZ3lmMHNraEtlMU5kSUIwZVczSkpaTVNzcmljMkxTX3FHYXh4YzFoZmfSAcgBQVVfeXFMUGN3M1dTakRnS3ZJQmtOVmphMzFNVnQwX2c4MUFJc2ZiVEFodnB2NWxBTHVzNHY4UVFXNTVaRkFKU2FtUzZHRnpLd3g1M3EtSk84S2puYWFuYnNrdW81U1NwbzdIR1ZUelZYTnBkd05YWEpqVFJKN0NtQ1BQcnFVNUY2UlEwRXdySHNfbG0talVDdHBfZFpUWk9UR3BsOHZ4bERkeEYwaDBDRjcwcXhDalBsckRnSllPTkRTVWdWWXJBcjVDVFRlOFQ?oc=5"
+title: "Хто має право на соцпослуги, незалежно від доходів: Рада розширила перелік - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Хто має право на соцпослуги, незалежно від доходів: Рада розширила перелік - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY3BvR0k2WXNBSUpnd0YwZ0dSc083RkN0NW9BZVhHbkdldFNsUk10S3pfSkpCekc1a25IMWo0QXdNYUJQRUh6amFUYXFQRUtRRVh4NG96R3cwY2dRcmZoUWREZk1udG8ybHFoSG1WMGVpNG8zY3NrQ0lpcDg5S3lGTnlBZ0RPRk56LVFtOFBQcV9HZ3psMzRfckNfZ3lmMHNraEtlMU5kSUIwZVczSkpaTVNzcmljMkxTX3FHYXh4YzFoZmfSAcgBQVVfeXFMUGN3M1dTakRnS3ZJQmtOVmphMzFNVnQwX2c4MUFJc2ZiVEFodnB2NWxBTHVzNHY4UVFXNTVaRkFKU2FtUzZHRnpLd3g1M3EtSk84S2puYWFuYnNrdW81U1NwbzdIR1ZUelZYTnBkd05YWEpqVFJKN0NtQ1BQcnFVNUY2UlEwRXdySHNfbG0talVDdHBfZFpUWk9UR3BsOHZ4bERkeEYwaDBDRjcwcXhDalBsckRnSllPTkRTVWdWWXJBcjVDVFRlOFQ?oc=5)

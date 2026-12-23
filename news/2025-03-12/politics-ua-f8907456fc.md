@@ -1,0 +1,28 @@
+---
+id: "politics-ua-f8907456fc"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-03-12T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeS1LNlcweHM2VnJSZzd0TXUzc3d6aTNCbUxsaHAxUXNOUWo2U1dHZUtCOWhUMzRYX3dMTkpKcXQ5RWQwWXRDbVpFdFd0QzFISFk2V0Vya0RVVzRSRTdRMFdEUjVUdUJWZVVva1JNOUk5dm5SVjlXOVlvX2hsc0otVGFRbTQ2b0txLXRJQkQ5cW1QcXFqbGotcUhIWGF6eHRVTExVOTRxbXJJcURIVEJGY2VjLWY3X3BlMEhvaWFqdlpHcTJGN1HSAcsBQVVfeXFMTVVRQU83NjUyNllobGUtZmV3YTVKWEtnUnVfZW1BbU9VTEVlUlJKNUI5MTFQUUt6Z1pRQVY3ajEzSHZKYUppRzZIZEpyenI0d2F5OXZZMFVidjFzb3dhal9uaGxSRzdmUEd2cTNHSkx6UnZKOUhRY0t5SkFJNFg1RGQxWXhzMkM2cjlyTnlUYm1XdmZDT05MemI2bmNfUnlwTDNOU2dWUTNKQnBBM1Mtdms1eWFGSmdZQXJLMW9ySFF6bS1RR05pVng4cjA?oc=5"
+title: "МЗС розповіло про переговори України та США в Саудівській Аравії"
+pan: "peace"
+weight: 3
+theme: "talks"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+МЗС розповіло про переговори України та США в Саудівській Аравії
+
+## Чому на цій шальці
+
+Проведені переговори між Україною та США є кроком до врегулювання.
+
+## Оригінал
+
+> У МЗС розповіли, як проходили переговори України і США у Саудівській Аравії - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMixgFBVV95cUxOeS1LNlcweHM2VnJSZzd0TXUzc3d6aTNCbUxsaHAxUXNOUWo2U1dHZUtCOWhUMzRYX3dMTkpKcXQ5RWQwWXRDbVpFdFd0QzFISFk2V0Vya0RVVzRSRTdRMFdEUjVUdUJWZVVva1JNOUk5dm5SVjlXOVlvX2hsc0otVGFRbTQ2b0txLXRJQkQ5cW1QcXFqbGotcUhIWGF6eHRVTExVOTRxbXJJcURIVEJGY2VjLWY3X3BlMEhvaWFqdlpHcTJGN1HSAcsBQVVfeXFMTVVRQU83NjUyNllobGUtZmV3YTVKWEtnUnVfZW1BbU9VTEVlUlJKNUI5MTFQUUt6Z1pRQVY3ajEzSHZKYUppRzZIZEpyenI0d2F5OXZZMFVidjFzb3dhal9uaGxSRzdmUEd2cTNHSkx6UnZKOUhRY0t5SkFJNFg1RGQxWXhzMkM2cjlyTnlUYm1XdmZDT05MemI2bmNfUnlwTDNOU2dWUTNKQnBBM1Mtdms1eWFGSmdZQXJLMW9ySFF6bS1RR05pVng4cjA?oc=5)

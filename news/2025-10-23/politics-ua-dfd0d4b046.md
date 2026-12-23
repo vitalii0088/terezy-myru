@@ -1,0 +1,28 @@
+---
+id: "politics-ua-dfd0d4b046"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-10-23T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbjV6R3h5ZnNUY08xdVNnSzQxeFJNa01ESnF5SGlMbUNXU0tSMU1wUldmbnVOWWJVYkFZV0tfM1JnNk1UZ1RaVXd1MXVyenhNNkVsWWNvVGt5OElHUUpjdU5haktERGM4UWJ5aWNucmoyZXFTM3FQUkw1WXVwLWpYdEVtNmMxYWpFMEVkSU9JTlM1bTEta0Q1OXotSDJBX1YzeFJydFRiM3hRREpmRXZ1YTF6QVlvODZQRHfSAb8BQVVfeXFMT2VtLW9oa0ZCWmUtVXhEQVduQmNlOGU2TVFlU1NIZDlxVVh1NmJIamcyVV85MGcwdDFNRUllRlloOXpjMUYyeU1kTTZuU21abmpoYjFFQm8xeFhaMF9raFNEY19MUWdlczlyZmNIUDZ1VEgwM3pTdEZPa0JVTjZxd2N5V1NUVXI0OTlkY1JITkR0NWUyRUtibEVTR1NEbnRtWHNVcG1YSlhMVjBiVVRyRUptaEVEWXM1Z2RtYnRoLTA?oc=5"
+title: "Україна приєднується до Конвенції ОЕСР про боротьбу з хабарництвом"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Україна приєднується до Конвенції ОЕСР про боротьбу з хабарництвом
+
+## Чому на цій шальці
+
+Антикорупційний крок, який не наближає і не віддаляє угоду.
+
+## Оригінал
+
+> Україна приєднується до Конвенції ОЕСР про боротьбу з хабарництвом - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbjV6R3h5ZnNUY08xdVNnSzQxeFJNa01ESnF5SGlMbUNXU0tSMU1wUldmbnVOWWJVYkFZV0tfM1JnNk1UZ1RaVXd1MXVyenhNNkVsWWNvVGt5OElHUUpjdU5haktERGM4UWJ5aWNucmoyZXFTM3FQUkw1WXVwLWpYdEVtNmMxYWpFMEVkSU9JTlM1bTEta0Q1OXotSDJBX1YzeFJydFRiM3hRREpmRXZ1YTF6QVlvODZQRHfSAb8BQVVfeXFMT2VtLW9oa0ZCWmUtVXhEQVduQmNlOGU2TVFlU1NIZDlxVVh1NmJIamcyVV85MGcwdDFNRUllRlloOXpjMUYyeU1kTTZuU21abmpoYjFFQm8xeFhaMF9raFNEY19MUWdlczlyZmNIUDZ1VEgwM3pTdEZPa0JVTjZxd2N5V1NUVXI0OTlkY1JITkR0NWUyRUtibEVTR1NEbnRtWHNVcG1YSlhMVjBiVVRyRUptaEVEWXM1Z2RtYnRoLTA?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-db99508ff2"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-06-18T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSkI5T3NZLXRjNExjZTlaZ0JtZWZmMFl0dkV6UmhKTEhFTW5Sa3RKSDA4SXBjeUppcFJVQXAwcVdCU21JUlMwYzZSc2NfampSOWFObnI3RHhHV0ZucjA5NnFEQzVsS1FycmYtZmZJaDhkOHdQUmJFZE9TVG9kcW84bklZVndib2M2WmN0RjhheTVHOFQ2cTNxVWtsS20yUzltZDFpTVRqWTN1NFdMak9CVGRRYjlrWERNaS1KZTRDbXpHZ9IBxwFBVV95cUxPTWRNaDdmcTZlTEQ2OTlxbG8wX0M2SEd1YlZPMUNXdXUyamtSM29RNjNvV3BYQXNNOE9YdTF4OHdlYm1HY2pmQUZQRFRxeGxHZnBxYngxcTZ0YVZ5N0lseHFRVVBrcUZ0eWdKcl9ubXZmV09jTG5udkRCNDZxbnNvQmV0YTUxaGd2RTJVbkFpbWNJd0hoV1N5NmhHMVVCS1FQV0JMQWpGWC1iUFRnX1A5cVVaUDhtZi1kTGd5VkEzV1ExYU8zbGRz?oc=5"
+title: "Ексголова Тернопільської облради Головко засуджений до 9 років позбавлення волі"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Ексголова Тернопільської облради Головко засуджений до 9 років позбавлення волі
+
+## Чому на цій шальці
+
+Корупційна справа та внутрішня політика, не стосується угоди.
+
+## Оригінал
+
+> Ексголова Тернопільської облради Головко отримав 9 років позбавлення волі - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSkI5T3NZLXRjNExjZTlaZ0JtZWZmMFl0dkV6UmhKTEhFTW5Sa3RKSDA4SXBjeUppcFJVQXAwcVdCU21JUlMwYzZSc2NfampSOWFObnI3RHhHV0ZucjA5NnFEQzVsS1FycmYtZmZJaDhkOHdQUmJFZE9TVG9kcW84bklZVndib2M2WmN0RjhheTVHOFQ2cTNxVWtsS20yUzltZDFpTVRqWTN1NFdMak9CVGRRYjlrWERNaS1KZTRDbXpHZ9IBxwFBVV95cUxPTWRNaDdmcTZlTEQ2OTlxbG8wX0M2SEd1YlZPMUNXdXUyamtSM29RNjNvV3BYQXNNOE9YdTF4OHdlYm1HY2pmQUZQRFRxeGxHZnBxYngxcTZ0YVZ5N0lseHFRVVBrcUZ0eWdKcl9ubXZmV09jTG5udkRCNDZxbnNvQmV0YTUxaGd2RTJVbkFpbWNJd0hoV1N5NmhHMVVCS1FQV0JMQWpGWC1iUFRnX1A5cVVaUDhtZi1kTGd5VkEzV1ExYU8zbGRz?oc=5)

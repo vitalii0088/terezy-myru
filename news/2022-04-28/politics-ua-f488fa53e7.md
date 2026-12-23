@@ -1,0 +1,28 @@
+---
+id: "politics-ua-f488fa53e7"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-04-28T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS000YVFaWnJxQ1QzYTY0ZWlwcXk0Mi1jUnliRmpYSUZDT2xOU21FRGJuckQtek1xMGhQRmh3NzA4RWtrRlBiWkRiRE5EUnNFQlRwaWk5ZVo5clNTc2RaM3RyVXhHMV9rWk1USnExaVc1dDNlbTNOZVRjN1BjR2F1SDRMRmZOUml0NjhPMklxRVJJbDhkRmdmYXl6UU9LaXZ3QzBCZE9FSDJpMU92ckRMclhxbmTSAboBQVVfeXFMUGNxQnRRa3RXdC1MNDBLQ2pMZDhmd19yQUFqNHBubWgxWm5ueEg0QU9aYWx6b1hqNGZ2OHBtbnBFZWlvdHROOVo2SDltZFdiV1RidGlNQ05PQU9vS1ExYWpoRDBmVFRiTnlaUE11M3JCUXNGZ2lhNTJDVVR0aTNaMDI0SGJHWXpLcnFoVFczZkRLS1pkSVozQ1hleTQ2NEFwbmIyUXFUcnpYNTlfaEhLSVNpRDJ3NUM3Qzd3?oc=5"
+title: "Бундестаг схвалив передачу Україні важкого озброєння"
+pan: "neutral"
+weight: 2
+theme: "aid"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Бундестаг схвалив передачу Україні важкого озброєння
+
+## Чому на цій шальці
+
+Військова допомога посилює оборону, але сама по собі не наближає і не віддаляє перемир'я.
+
+## Оригінал
+
+> Німецький Бундестаг схвалив надання Україні важкого озброєння - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMitAFBVV95cUxNS000YVFaWnJxQ1QzYTY0ZWlwcXk0Mi1jUnliRmpYSUZDT2xOU21FRGJuckQtek1xMGhQRmh3NzA4RWtrRlBiWkRiRE5EUnNFQlRwaWk5ZVo5clNTc2RaM3RyVXhHMV9rWk1USnExaVc1dDNlbTNOZVRjN1BjR2F1SDRMRmZOUml0NjhPMklxRVJJbDhkRmdmYXl6UU9LaXZ3QzBCZE9FSDJpMU92ckRMclhxbmTSAboBQVVfeXFMUGNxQnRRa3RXdC1MNDBLQ2pMZDhmd19yQUFqNHBubWgxWm5ueEg0QU9aYWx6b1hqNGZ2OHBtbnBFZWlvdHROOVo2SDltZFdiV1RidGlNQ05PQU9vS1ExYWpoRDBmVFRiTnlaUE11M3JCUXNGZ2lhNTJDVVR0aTNaMDI0SGJHWXpLcnFoVFczZkRLS1pkSVozQ1hleTQ2NEFwbmIyUXFUcnpYNTlfaEhLSVNpRDJ3NUM3Qzd3?oc=5)

@@ -1,0 +1,20 @@
+---
+id: "politics-ua-2aea289cd1"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-06-29T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSnZHYlZKUzl2U0tuQjd0M1hINHdfcURTbW1VSk1scFZMcHhiNmxlOThuWHdYbE9WZVNadll0TmVNeHVDZV8yWGJ5TGl3b05FNHZ3Z0VSMDBCbmNpNmZNT1N3akJPb3d2M1ZBRmdidW82VDdoMFFRYlNuNU14QkhkUUxSWG1YdWtFaF80anU3SkhCempDT0kxWXd2dFA2VnRad1o2SWdGbllsQi0wZ3c4ZHFHa3bSAboBQVVfeXFMTllqbVVscE1rcDFUTHFYSHNNbzdRT0tLTTRIUDFPSl9tR1MtQUtfT1F6TWNLS0FKc2gtWjdLNGkzZjM3ZWJMYXU3VFNVdlFjSVZaWnc4eklIT2RQQmpNZm1tdlJzRFVRMTFUVUk4eERXeURlX2VEdDJWYWd6aVR6QXpSdzI2bHRlT0xNaDNqbjdVSkZIVDE5SkJnTW8tZDV1NzZMQXZuMlV1WEVpNHpHZHJLNWhMYU1TLXVR?oc=5"
+title: "Олена Пчілка: чим жила і що встигла зробити мама Лесі Українки - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Олена Пчілка: чим жила і що встигла зробити мама Лесі Українки - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSnZHYlZKUzl2U0tuQjd0M1hINHdfcURTbW1VSk1scFZMcHhiNmxlOThuWHdYbE9WZVNadll0TmVNeHVDZV8yWGJ5TGl3b05FNHZ3Z0VSMDBCbmNpNmZNT1N3akJPb3d2M1ZBRmdidW82VDdoMFFRYlNuNU14QkhkUUxSWG1YdWtFaF80anU3SkhCempDT0kxWXd2dFA2VnRad1o2SWdGbllsQi0wZ3c4ZHFHa3bSAboBQVVfeXFMTllqbVVscE1rcDFUTHFYSHNNbzdRT0tLTTRIUDFPSl9tR1MtQUtfT1F6TWNLS0FKc2gtWjdLNGkzZjM3ZWJMYXU3VFNVdlFjSVZaWnc4eklIT2RQQmpNZm1tdlJzRFVRMTFUVUk4eERXeURlX2VEdDJWYWd6aVR6QXpSdzI2bHRlT0xNaDNqbjdVSkZIVDE5SkJnTW8tZDV1NzZMQXZuMlV1WEVpNHpHZHJLNWhMYU1TLXVR?oc=5)

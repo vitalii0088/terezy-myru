@@ -1,0 +1,28 @@
+---
+id: "politics-ua-32719d5c42"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-10-26T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT2tHV1BVSktQWk9SbXBNNmY4TlA4YkdrbU16UC1vblNZVjcycnRJanVubGRVNVNzVGtqQWNoZnYxMnVicWRMX0NJQ3h1bmdldGNIeXZvMWhWd1l1b05nWVFSb3hLS0pwV0ZOdTRfMzFQWTlzcUdaZ1dXZTZjSkd6WGhOU2lUZ1A3dlkydmRGNGo5Si1mZTdjM09yenhaTThaZDV1OGRaZTdSeTV4Y0tFVWFoRG9mWW9VRlNTSHpn0gHDAUFVX3lxTE1kTDRURV83V3hJdkRxbDZ2M05Fdjc1QTIyZlQ5NzBWYVBFT3dBcTdKY3M4VmJxZmFjRzcybTVpaHZpZzdJTEx5c05ZWXM4dWdwTDJzMGh4aHM0OUVmWjdNRFRNc0NsWGZTTEJBVVAzZTVIMnNPYjRpaVBuWVRWUVM4ZUpFNlJpSTJ0VkFXSjdFd3RkdUhvU2w0TlVoWWxfZjlIMkozWnk3ZGh0Y3RSa2I5ZmtILWNXWHZaM3htUXdoZkpVbw?oc=5"
+title: "Суд оштрафував свідка у справі про спробу підкупу Кубракова і Найєма"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Суд оштрафував свідка у справі про спробу підкупу Кубракова і Найєма
+
+## Чому на цій шальці
+
+Внутрішня корупційна справа без прямого впливу на війну чи переговори.
+
+## Оригінал
+
+> Суд оштрафував свідка у справі про спробу підкупу Кубракова і Найєма - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivgFBVV95cUxQT2tHV1BVSktQWk9SbXBNNmY4TlA4YkdrbU16UC1vblNZVjcycnRJanVubGRVNVNzVGtqQWNoZnYxMnVicWRMX0NJQ3h1bmdldGNIeXZvMWhWd1l1b05nWVFSb3hLS0pwV0ZOdTRfMzFQWTlzcUdaZ1dXZTZjSkd6WGhOU2lUZ1A3dlkydmRGNGo5Si1mZTdjM09yenhaTThaZDV1OGRaZTdSeTV4Y0tFVWFoRG9mWW9VRlNTSHpn0gHDAUFVX3lxTE1kTDRURV83V3hJdkRxbDZ2M05Fdjc1QTIyZlQ5NzBWYVBFT3dBcTdKY3M4VmJxZmFjRzcybTVpaHZpZzdJTEx5c05ZWXM4dWdwTDJzMGh4aHM0OUVmWjdNRFRNc0NsWGZTTEJBVVAzZTVIMnNPYjRpaVBuWVRWUVM4ZUpFNlJpSTJ0VkFXSjdFd3RkdUhvU2w0TlVoWWxfZjlIMkozWnk3ZGh0Y3RSa2I5ZmtILWNXWHZaM3htUXdoZkpVbw?oc=5)

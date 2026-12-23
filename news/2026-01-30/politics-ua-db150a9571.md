@@ -1,0 +1,28 @@
+---
+id: "politics-ua-db150a9571"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-01-30T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeGoyWW1LdXFvTS1uZm96V3pPUncxVTV2M19LU0V2TWhpMXAwMi1wVlRFalNJa2g1eV9ORVpJZVdkaDhFRnJyWHBkdUx3d2VZeHV5MzlsbVNMOFU4RjZqX3VzbmlSaDF1cGNiMHowY0ludU5kT0c5SmN4OV9JX0ZoNy1nV0NKMnFsY253Qkl4Nkk1Z0xpZHZWSjc1VTcyVHJCUTdPMHA5Z25iMXowU0tLRzlBMmNmeFNrMktDVmNZNmkwVlU4YmfSAcsBQVVfeXFMUFVRRkdBZmNnVE5QMG1JUExvcjJ2cV9ZM19YQW9XalJnRW56TzF0eFV5THM4MEQwNGxpV0MzUnJFRTdCMl90NGNDNFMyMmp3amhvS3A3ZUlXa1FSQWxNb244b3lvc3pKWVkwLTAzY19RWnlaN0VCVTV5UTBxN3RLTkJJU0ZFaEp2LWF4Z0hnWl9tdU1xdjNrbEZfU0lJcGhTRllXNVMzZmNIU3JYcFJjWnlBZUlWdDJUbmV2VEFRR3RMdmMza2NHdGVtSU0?oc=5"
+title: "ЦПД попереджає про нову хвилю ШІ-відео з російською пропагандою в соцмережах"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+ЦПД попереджає про нову хвилю ШІ-відео з російською пропагандою в соцмережах
+
+## Чому на цій шальці
+
+Інформаційна війна, але сама новина не зсуває терези.
+
+## Оригінал
+
+> ЦПД попереджає про нову хвилю ШІ-відео з російською пропагандою в соцмережах - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMixgFBVV95cUxQeGoyWW1LdXFvTS1uZm96V3pPUncxVTV2M19LU0V2TWhpMXAwMi1wVlRFalNJa2g1eV9ORVpJZVdkaDhFRnJyWHBkdUx3d2VZeHV5MzlsbVNMOFU4RjZqX3VzbmlSaDF1cGNiMHowY0ludU5kT0c5SmN4OV9JX0ZoNy1nV0NKMnFsY253Qkl4Nkk1Z0xpZHZWSjc1VTcyVHJCUTdPMHA5Z25iMXowU0tLRzlBMmNmeFNrMktDVmNZNmkwVlU4YmfSAcsBQVVfeXFMUFVRRkdBZmNnVE5QMG1JUExvcjJ2cV9ZM19YQW9XalJnRW56TzF0eFV5THM4MEQwNGxpV0MzUnJFRTdCMl90NGNDNFMyMmp3amhvS3A3ZUlXa1FSQWxNb244b3lvc3pKWVkwLTAzY19RWnlaN0VCVTV5UTBxN3RLTkJJU0ZFaEp2LWF4Z0hnWl9tdU1xdjNrbEZfU0lJcGhTRllXNVMzZmNIU3JYcFJjWnlBZUlWdDJUbmV2VEFRR3RMdmMza2NHdGVtSU0?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-d8bce79d77"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-02-25T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOUlndklyejdmM3Vlb2FTZjZzV19aVnlsRmtxbE9sWDVLWHFGc3M1WW1wNm1mV3VYSEVwZ1I3Ym1XTUJTYWxWYVZGc3B2Mm4tbEMwWDVjODA3bUh0T21JQnJUczBHU0Z1SXM2bERfVDhlWXpBbU5pcUVCWjJodnR3aFFMNVFLRTg3bjl4V3dfb2h0eGhsaGtYbHFUdnRIOXh4VXA3SERQSW94M2lhUGVFb1BDQnhtTE5mLWxrZG1vUnlxYkhZb3Vr0gHMAUFVX3lxTE1Fejl1RmtfczJ0ZXNhSWVxcU9zbEJlS0ZSMU5YMW9sVUdwWWxsN25iVk95Wi1zSnd1X2lSR3B2dV96QktJU1RldXFDLTgxTHRLTzBJemc2OHkzNDJTTVhseWJ4dUxIX29CSE5WUVI3RXp1cFRrbmtGdTlhOHlJX1BhWS16amlxMHVTUEl5d3pwRnFFQTVNd0ozN2w1MUtHOTBIeEFDMUxuM0hJUEhRNWhIQjJVSVBrdl9QR2tvNG91VWIzOG1qQVRYLXNBSA?oc=5"
+title: "Українці в різних країнах провели акції до другої річниці повномасштабного вторгнення"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Українці в різних країнах провели акції до другої річниці повномасштабного вторгнення
+
+## Чому на цій шальці
+
+Символічні акції, які не впливають на переговори чи бойові дії.
+
+## Оригінал
+
+> Українці в усьому світі провели акції у другу річницю повномасштабної війни - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOUlndklyejdmM3Vlb2FTZjZzV19aVnlsRmtxbE9sWDVLWHFGc3M1WW1wNm1mV3VYSEVwZ1I3Ym1XTUJTYWxWYVZGc3B2Mm4tbEMwWDVjODA3bUh0T21JQnJUczBHU0Z1SXM2bERfVDhlWXpBbU5pcUVCWjJodnR3aFFMNVFLRTg3bjl4V3dfb2h0eGhsaGtYbHFUdnRIOXh4VXA3SERQSW94M2lhUGVFb1BDQnhtTE5mLWxrZG1vUnlxYkhZb3Vr0gHMAUFVX3lxTE1Fejl1RmtfczJ0ZXNhSWVxcU9zbEJlS0ZSMU5YMW9sVUdwWWxsN25iVk95Wi1zSnd1X2lSR3B2dV96QktJU1RldXFDLTgxTHRLTzBJemc2OHkzNDJTTVhseWJ4dUxIX29CSE5WUVI3RXp1cFRrbmtGdTlhOHlJX1BhWS16amlxMHVTUEl5d3pwRnFFQTVNd0ozN2w1MUtHOTBIeEFDMUxuM0hJUEhRNWhIQjJVSVBrdl9QR2tvNG91VWIzOG1qQVRYLXNBSA?oc=5)

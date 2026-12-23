@@ -1,0 +1,14 @@
+*.md
+*.json
+*.jsonl
+news/
+reports/
+forecasts/
+translations/
+archive/
+data/
+bench/runs/
+site/app.js
+site/data/
+site/bench/
+!package.json

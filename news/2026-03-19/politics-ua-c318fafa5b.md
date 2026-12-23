@@ -1,0 +1,28 @@
+---
+id: "politics-ua-c318fafa5b"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-03-19T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWhqd2Q5NlVUcjQwN0M0MlhOeExndUdTY0JveVdhU0tUdUxMTXZEamRzbnhVX3pWc0UxYVFwbFJpLXJrbmlfcFR3N05oRWNMTDJQZWFVbGRHYl9jSVhzT0hXTXFCLWZ0b2dvWkxfUG1NXzk0WUg0VEU0UjFLMGxIX2U3dkxRQ3FTNzhfOW5zUmFrTEd5MlozR3o4X2JjU25XOXFuOXBqZ0hITC0yZEpVQVpiU0NPcDjSAbwBQVVfeXFMT3hzZDZlbG9SRURveGo1dHhlZ3N3eDV2SDlVR25WME92eWRjczVKOFA2dVZhT1FzUFVaWWx6NWpIWl93RGdRd3F2anc0WUZtTU9ycFJWTGhsWmVqVGxUSTZkcUtCZFlncGdza3g2bDU4WXJ3MjU3TVczSTRzdHNFX05uV3pzX2prelBta3F4YUllZmNCSmJDYU9KYkE1RGtCSXpUbXhiU1lCUFVwWjMtb3I5T2ptMlMxNmtabzA?oc=5"
+title: "ВАКС засудив депутатку Марченко до двох років позбавлення волі"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+ВАКС засудив депутатку Марченко до двох років позбавлення волі
+
+## Чому на цій шальці
+
+Внутрішня судова справа, яка не змінює шляху до миру чи війни.
+
+## Оригінал
+
+> ВАКС засудив депутатку Марченко до двох років позбавлення волі - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMitwFBVV95cUxPcWhqd2Q5NlVUcjQwN0M0MlhOeExndUdTY0JveVdhU0tUdUxMTXZEamRzbnhVX3pWc0UxYVFwbFJpLXJrbmlfcFR3N05oRWNMTDJQZWFVbGRHYl9jSVhzT0hXTXFCLWZ0b2dvWkxfUG1NXzk0WUg0VEU0UjFLMGxIX2U3dkxRQ3FTNzhfOW5zUmFrTEd5MlozR3o4X2JjU25XOXFuOXBqZ0hITC0yZEpVQVpiU0NPcDjSAbwBQVVfeXFMT3hzZDZlbG9SRURveGo1dHhlZ3N3eDV2SDlVR25WME92eWRjczVKOFA2dVZhT1FzUFVaWWx6NWpIWl93RGdRd3F2anc0WUZtTU9ycFJWTGhsWmVqVGxUSTZkcUtCZFlncGdza3g2bDU4WXJ3MjU3TVczSTRzdHNFX05uV3pzX2prelBta3F4YUllZmNCSmJDYU9KYkE1RGtCSXpUbXhiU1lCUFVwWjMtb3I5T2ptMlMxNmtabzA?oc=5)

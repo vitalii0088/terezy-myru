@@ -1,0 +1,28 @@
+---
+id: "politics-ua-4ac7b81e80"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-11-23T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOUFZUE9nUDVoLUhuUUxvMnk0WTFKQlcwXzIzaDFaaHF0bzBJcWlDNHA3czhKZkpDVVNTaTdPOWY3SDBLYTBQenZaQUtGWFozbVoydW50d0xoRFEyWkI4Tm5ic1Y3Vk1SeUYtWGdVVnY0RlJXSUtka21WTl9rNzRtX2w3WjhUYlIxZHp6TW52Q1JFQjRIQ0FRQjhONTQ4RXdESnE4U0preDRmWGtvLTlXaEJ6TWdlTU9qTm9CWXpxMU5mNW4yX3RnaHgyWdIB0AFBVV95cUxOWmJpU0EzUjZLUkN1ZW1iaXZhUmZtMGZRdG1sV3JrOUhCUnhnTEFDeDJ5MzV5RVpFemlHMGRaX19DaVpTN1FyWV9OQ2h0RnRrUGQ4bTRpU2h3OGR6TTFXVmRUeWFpWHNsSWI3RktIYUlWLWxUR0lrTnBEMGNYc0VPMFlOLTZpdEFqMUcyLUc1RERYdkZaSFZBaTdMVERraFl6Wkd2ekhHMW5vaUtvRi1maG9peXdGVjc5WlJkYThrNVc1RlA4UUFXRkdOYzdSRFMx?oc=5"
+title: "ВАКС присудив нардепу Лабазюку сім років ув'язнення"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+ВАКС присудив нардепу Лабазюку сім років ув'язнення
+
+## Чому на цій шальці
+
+Внутрішня корупційна справа без прямого впливу на переговори.
+
+## Оригінал
+
+> ВАКС дав сім років в’язниці нардепу Лабазюку у справі про спробу підкупу Кубракова і Найєма - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiywFBVV95cUxNOUFZUE9nUDVoLUhuUUxvMnk0WTFKQlcwXzIzaDFaaHF0bzBJcWlDNHA3czhKZkpDVVNTaTdPOWY3SDBLYTBQenZaQUtGWFozbVoydW50d0xoRFEyWkI4Tm5ic1Y3Vk1SeUYtWGdVVnY0RlJXSUtka21WTl9rNzRtX2w3WjhUYlIxZHp6TW52Q1JFQjRIQ0FRQjhONTQ4RXdESnE4U0preDRmWGtvLTlXaEJ6TWdlTU9qTm9CWXpxMU5mNW4yX3RnaHgyWdIB0AFBVV95cUxOWmJpU0EzUjZLUkN1ZW1iaXZhUmZtMGZRdG1sV3JrOUhCUnhnTEFDeDJ5MzV5RVpFemlHMGRaX19DaVpTN1FyWV9OQ2h0RnRrUGQ4bTRpU2h3OGR6TTFXVmRUeWFpWHNsSWI3RktIYUlWLWxUR0lrTnBEMGNYc0VPMFlOLTZpdEFqMUcyLUc1RERYdkZaSFZBaTdMVERraFl6Wkd2ekhHMW5vaUtvRi1maG9peXdGVjc5WlJkYThrNVc1RlA4UUFXRkdOYzdSRFMx?oc=5)

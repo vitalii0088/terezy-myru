@@ -1,0 +1,28 @@
+---
+id: "politics-ua-2d17cf1a61"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-09-04T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWENKYWRxUTdYdlY1RHI3cHNBbTRyNGFWSGZTbmllLW9uTXhtYlVYZlJUVE9ydTJpYnJmWDZKNHg3aVJHaXYzN2RyektrdjUwZHBQazJTRFcxWVFUQk0xQzZ3MjV2WER2OWdkVGJwVGlvbTFNYTlRZmFLX3ctREZ2eE5QVnY0LXRaYmpGYkFOVVZkQTF4S0Rkd1FqU1hiWjBrWVBiQVg1MzRuT3ktMEtHUFU0TVc3STNvRDBsZUJ2Sk81ZnFRNXRDaDFEV1lxQXBIbk9NTXlmMzY3V21ndDZRNVNVbzLSAeoBQVVfeXFMTWJoQU9xc1dJb2ljVjI5WXM4SXFURDF2SFhlX216UERWcTd4REhndVFFYnB4QTV3QVV4Tzl3MkRScEhTVEV6T0ctSWpUb3NIMkxhWEpCNlhTbHBBT2c2UTZPdFJrSTNMdjVnd2VCdUlWN3ExbHlrMWYxY1pvYk0xb1haNnZLZzJoU25qUWk1TnVaUGxRMTN0cWt1czlJM1A1WWtSZ0FaVFVOblNIbUM0ZTkyOUVvTkpIV3Izcy1ucTFJYXNJTklVaS1kNERMRzg2TV9NZG9rUEF6ZXkyWTBXTEtQbjQ4QmFXWjVn?oc=5"
+title: "Операція «Феміда» спершу називалася «Діснейленд» через фігуранта"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Операція «Феміда» спершу називалася «Діснейленд» через фігуранта
+
+## Чому на цій шальці
+
+Корупційна справа; внутрішня політика без прямого впливу на угоду.
+
+## Оригінал
+
+> Операція «Феміда» спершу називалася «Діснейленд» через фігуранта на прізвисько «Міккі Маус» - керівник САП - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWENKYWRxUTdYdlY1RHI3cHNBbTRyNGFWSGZTbmllLW9uTXhtYlVYZlJUVE9ydTJpYnJmWDZKNHg3aVJHaXYzN2RyektrdjUwZHBQazJTRFcxWVFUQk0xQzZ3MjV2WER2OWdkVGJwVGlvbTFNYTlRZmFLX3ctREZ2eE5QVnY0LXRaYmpGYkFOVVZkQTF4S0Rkd1FqU1hiWjBrWVBiQVg1MzRuT3ktMEtHUFU0TVc3STNvRDBsZUJ2Sk81ZnFRNXRDaDFEV1lxQXBIbk9NTXlmMzY3V21ndDZRNVNVbzLSAeoBQVVfeXFMTWJoQU9xc1dJb2ljVjI5WXM4SXFURDF2SFhlX216UERWcTd4REhndVFFYnB4QTV3QVV4Tzl3MkRScEhTVEV6T0ctSWpUb3NIMkxhWEpCNlhTbHBBT2c2UTZPdFJrSTNMdjVnd2VCdUlWN3ExbHlrMWYxY1pvYk0xb1haNnZLZzJoU25qUWk1TnVaUGxRMTN0cWt1czlJM1A1WWtSZ0FaVFVOblNIbUM0ZTkyOUVvTkpIV3Izcy1ucTFJYXNJTklVaS1kNERMRzg2TV9NZG9rUEF6ZXkyWTBXTEtQbjQ4QmFXWjVn?oc=5)

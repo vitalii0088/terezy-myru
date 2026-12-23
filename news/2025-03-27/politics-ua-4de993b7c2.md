@@ -1,0 +1,28 @@
+---
+id: "politics-ua-4de993b7c2"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-03-27T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZWhidjZuSTVleWJhaFhSYU84M1EyTkpMbXZHLWdNM3Q5MUIzV0MxZHZYY29zMXFrQmYzTDZ2YXN3R3ZBUVVXa0M3MGxPVGRTUml4NEwwT0lBSHhkMDZMaVNjZ3dOc1BYT2R0YWlUU3ZGQjVFNGtwcWVwYkV2MHNvX29HZk9zSXJ4ZTlMNVhrRjU4cmFybVBJcHotcmJSR1RxTThpcUl2ZlhLcFA3WUxpNzdLMVdCUWxSWXBTdWgzT1lMR0JPdUHSAcsBQVVfeXFMTXhKWTBzZDhxQ3JKc3ByZ2lRTFZDanVrLUhtVkVVZ3drbnhHcDhXdjJpak5LbGJBUC1tM0JXbXZzaDRGd1NKcFc3ZDBaZDNCRVFxdHFadzdlWEhtRHRXZHAyWEZzbVQydFZTR0NpQTBuOEJUWWNGUGJmSGhJam0weDNzR1d6SERJZmREYUlDMWd4cjBnV01TSTQ5OWo5eTQ1MmVFVVVGQXUtblFEVWk4Y1Ezd1ByR2dwTHBwR3BvUUwxUWtJd3ZtTkxiNzg?oc=5"
+title: "Близькі полковника Лапіна вмовили його відмовитися від голодування"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Близькі полковника Лапіна вмовили його відмовитися від голодування
+
+## Чому на цій шальці
+
+Внутрішня справа з військовим, без впливу на переговори чи бойові дії.
+
+## Оригінал
+
+> Близькі полковника Лапіна вмовили його відмовитися від голодування - адвокати - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMixgFBVV95cUxPZWhidjZuSTVleWJhaFhSYU84M1EyTkpMbXZHLWdNM3Q5MUIzV0MxZHZYY29zMXFrQmYzTDZ2YXN3R3ZBUVVXa0M3MGxPVGRTUml4NEwwT0lBSHhkMDZMaVNjZ3dOc1BYT2R0YWlUU3ZGQjVFNGtwcWVwYkV2MHNvX29HZk9zSXJ4ZTlMNVhrRjU4cmFybVBJcHotcmJSR1RxTThpcUl2ZlhLcFA3WUxpNzdLMVdCUWxSWXBTdWgzT1lMR0JPdUHSAcsBQVVfeXFMTXhKWTBzZDhxQ3JKc3ByZ2lRTFZDanVrLUhtVkVVZ3drbnhHcDhXdjJpak5LbGJBUC1tM0JXbXZzaDRGd1NKcFc3ZDBaZDNCRVFxdHFadzdlWEhtRHRXZHAyWEZzbVQydFZTR0NpQTBuOEJUWWNGUGJmSGhJam0weDNzR1d6SERJZmREYUlDMWd4cjBnV01TSTQ5OWo5eTQ1MmVFVVVGQXUtblFEVWk4Y1Ezd1ByR2dwTHBwR3BvUUwxUWtJd3ZtTkxiNzg?oc=5)

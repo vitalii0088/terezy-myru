@@ -1,0 +1,24 @@
+---
+id: "politics-ua-9b46a00418"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-10-15T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFpobDJaaUdxWkdpYU1VcTNYamZHYm93T25naVZaUUY4dmxtNC1ORlRKWl9sR1I1VUg2T1FaSkFlaUQtek1WNFhOSFBxV2xOWEh6dU1TSkNyb3UzTTVfSUhPazlnRmZkYkNXbnNtcUt5TTZVS0Y1QzZ3MFNVd1kyUTFLMFJKVENMNFdvc0J4UUJibDdhdGhtbHlid29GXzNvak9vZ0xIYXFtUE1fb1NYR0JXQkVTRS02S2VrSmZJOTPSAcYBQVVfeXFMTVQ2N2xtU1R4RlpDRkVUR1hOU1BSWFROcUVJRXRjNVE1UTB4QV9LTkhKczJ1SXhGS1V6TVBRUFZySkZ0M1o3SGQ4YkpYMk0tNEhiSVZEOFNKc2xScFpBYXlfZ2JLT0U3N1pnYUM2b1E1NlFsdklHU2RDSkUwSTlSZ3hzcEZZZkpMYXVCbXhXTUpKVWxuSVBFOUZGU0RpUktkUVhxeGpQbTF6Rl9Wc0N0SWRIWkVncUVhSlRHd1ZfTUpiSnFodFdn?oc=5"
+title: "Пам'ять про УПА: інфраструктура, за думкою ексдепутата"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Чому на цій шальці
+
+Історико-меморіальна дискусія, не пов'язана з перебігом війни чи переговорів.
+
+## Оригінал
+
+> В Україні потрібно створювати інфраструктуру пам’яті про УПА - ексдепутат - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVFpobDJaaUdxWkdpYU1VcTNYamZHYm93T25naVZaUUY4dmxtNC1ORlRKWl9sR1I1VUg2T1FaSkFlaUQtek1WNFhOSFBxV2xOWEh6dU1TSkNyb3UzTTVfSUhPazlnRmZkYkNXbnNtcUt5TTZVS0Y1QzZ3MFNVd1kyUTFLMFJKVENMNFdvc0J4UUJibDdhdGhtbHlid29GXzNvak9vZ0xIYXFtUE1fb1NYR0JXQkVTRS02S2VrSmZJOTPSAcYBQVVfeXFMTVQ2N2xtU1R4RlpDRkVUR1hOU1BSWFROcUVJRXRjNVE1UTB4QV9LTkhKczJ1SXhGS1V6TVBRUFZySkZ0M1o3SGQ4YkpYMk0tNEhiSVZEOFNKc2xScFpBYXlfZ2JLT0U3N1pnYUM2b1E1NlFsdklHU2RDSkUwSTlSZ3hzcEZZZkpMYXVCbXhXTUpKVWxuSVBFOUZGU0RpUktkUVhxeGpQbTF6Rl9Wc0N0SWRIWkVncUVhSlRHd1ZfTUpiSnFodFdn?oc=5)

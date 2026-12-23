@@ -1,0 +1,28 @@
+---
+id: "politics-ua-1466fae928"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-03-10T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcHYzM0cwdGFVM0pJM1NQVklZVEs5TGtZS3lzYjJaQ3lJNTd4Qi0yamNEX0NJVHlZekl2LVJQdFFQZ3NLVFY3YkhKMmIyeDBhT1FPWENfSFY4X3UyZzFlZmFHdzNZaFdWdHo5RkdHaEVUVVJjQTRUMVJzTGo5TGkxcENjWXNaUFZwZWM4ZWlEM0RlWE1TZUF0d0VvTDNYWHF3UVJQNXFONkZseDRoVnVoTHpNY3BGN3NTSFJfcU5yVGNBOXPSAcgBQVVfeXFMT0tJZWRwcHNTWDdzb1VtdFg5Z2JNaXM0Z0lfQ21sWW5aWGd1LV93bkRmS2ZidXpJaHVubHNSdzRqRlR2WXc1U3RpcGRTM2NJSkI1TUpIXzBLZ21SQmJwVWV0czZ6NG9XQkxVNVVGaWhHT0ZkTG5iMzBxNjJndGhmLWhwNnV2MU9DVEx0UDRJZWpaVkZfSDBhdDBfVHBCTkh0a3gwMFpneTNZV1hqbkFhUEt4cEphc3ZQdXVPSkxpMVNrcjlxMzNMWUk?oc=5"
+title: "Рада відхилила законопроєкт про базову соціальну допомогу"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Верховна Рада відхилила законопроєкт про запровадження базової соціальної допомоги.
+
+## Чому на цій шальці
+
+Це внутрішня політика воєнного часу, яка прямо не впливає на угоду.
+
+## Оригінал
+
+> Рада відхилила законопроєкт про запровадження базової соціальної допомоги
+
+[Джерело](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcHYzM0cwdGFVM0pJM1NQVklZVEs5TGtZS3lzYjJaQ3lJNTd4Qi0yamNEX0NJVHlZekl2LVJQdFFQZ3NLVFY3YkhKMmIyeDBhT1FPWENfSFY4X3UyZzFlZmFHdzNZaFdWdHo5RkdHaEVUVVJjQTRUMVJzTGo5TGkxcENjWXNaUFZwZWM4ZWlEM0RlWE1TZUF0d0VvTDNYWHF3UVJQNXFONkZseDRoVnVoTHpNY3BGN3NTSFJfcU5yVGNBOXPSAcgBQVVfeXFMT0tJZWRwcHNTWDdzb1VtdFg5Z2JNaXM0Z0lfQ21sWW5aWGd1LV93bkRmS2ZidXpJaHVubHNSdzRqRlR2WXc1U3RpcGRTM2NJSkI1TUpIXzBLZ21SQmJwVWV0czZ6NG9XQkxVNVVGaWhHT0ZkTG5iMzBxNjJndGhmLWhwNnV2MU9DVEx0UDRJZWpaVkZfSDBhdDBfVHBCTkh0a3gwMFpneTNZV1hqbkFhUEt4cEphc3ZQdXVPSkxpMVNrcjlxMzNMWUk?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-fcd5c6966f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-02-14T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOWdUNXBOMEdRc05HUVQ2TU1GUV95Qm5rQzBrUHFjOEJhUFc0eG9yT3dyQzRXMXlqd09FY3VBcDBRcjFmMndWWlp3eDFOZGF4VkIxNUlhVkR6LUIxeEpQV3I0OGVZWFpBcEZQc2tiR2VNWTVlZ19tTm5rT1p2OWdmcHlBY2JpZ2xZMjZEeTdmdV9KT2JXR24tOXVWcG1XNjFNUW9IWmtSVWxFUXFVN1NETkFoajFFbHk5OG1md3UyVdIBxAFBVV95cUxOQ1htbXhOSllQOE1qMDNHN2RXTDBCbXUwNEVNeV8zWmlRVUwtUDh4R0JqMTYwQjZ4czNyTjkwWlUtcTRFZl80dnE2ckFjSzY3QW92ZDFmUUp6ZWtTY2RqaDRGS2NJcFVNVV9tbkUzUkRpSVg1Mm0yOFNRUXR5cEVRZGZmd3J4YTN4WXN3THNLekFJTC1pMVVJOE15NUdRRWJUMFJFWlphaEI2dDhSd3pwWGkxbDNmNjFpcFk1Z0JQcFo4aElB?oc=5"
+title: "Ткаченко: Рада може ухвалити закон про «депушкінізацію» наступного тижня"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Ткаченко: Рада може ухвалити закон про «депушкінізацію» наступного тижня
+
+## Чому на цій шальці
+
+Внутрішній законопроєкт воєнного часу без прямого впливу на переговори.
+
+## Оригінал
+
+> ВР може ухвалити закон з «депушкінізації» вже наступного тижня – Ткаченко - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivwFBVV95cUxNOWdUNXBOMEdRc05HUVQ2TU1GUV95Qm5rQzBrUHFjOEJhUFc0eG9yT3dyQzRXMXlqd09FY3VBcDBRcjFmMndWWlp3eDFOZGF4VkIxNUlhVkR6LUIxeEpQV3I0OGVZWFpBcEZQc2tiR2VNWTVlZ19tTm5rT1p2OWdmcHlBY2JpZ2xZMjZEeTdmdV9KT2JXR24tOXVWcG1XNjFNUW9IWmtSVWxFUXFVN1NETkFoajFFbHk5OG1md3UyVdIBxAFBVV95cUxOQ1htbXhOSllQOE1qMDNHN2RXTDBCbXUwNEVNeV8zWmlRVUwtUDh4R0JqMTYwQjZ4czNyTjkwWlUtcTRFZl80dnE2ckFjSzY3QW92ZDFmUUp6ZWtTY2RqaDRGS2NJcFVNVV9tbkUzUkRpSVg1Mm0yOFNRUXR5cEVRZGZmd3J4YTN4WXN3THNLekFJTC1pMVVJOE15NUdRRWJUMFJFWlphaEI2dDhSd3pwWGkxbDNmNjFpcFk1Z0JQcFo4aElB?oc=5)

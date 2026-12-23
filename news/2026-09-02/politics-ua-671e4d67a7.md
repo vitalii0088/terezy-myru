@@ -1,0 +1,20 @@
+---
+id: "politics-ua-671e4d67a7"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-09-02T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSU9jd2lURUYyekJ6UWtleTdSWG9ydHpoeTBnNkIxNUVxdzFUMGctdHJwTzU3elNIRDF0M2pYQ29qTDRqQWJncnk4V3RFOGJfSklwMm95RXJndm8xX2dLSHVNRUhiVTJCM0NKRndUWUZsYk5uVXdTLU8xNGVfMlRZUEpSMWRxV3hwYmZOZDRLcUJxUlQyRG1yd292N3ltc1BOdGI4blBB0gGrAUFVX3lxTE1ROVBhd2xTblFVZ05Xa2tJaTBBME91cVRRZ3ZIQjBSMExTYkZNdW9JNktuSW9ZMlZXdXJ3NGJqZ3J2Mk5jdVRLaUppa3NTdTVKMUFSYm1iSlFNM0NRa01weEJESG5tVGtmODdGR3k1dUxOWmdNWnlFbW1La3V6M0tTcGk0dm5rZjJQVnNhY0ZDcDU0c3pxUWNidE52aFBhSjY1d3U1WFcwdkgxbw?oc=5"
+title: "ЦВК Молдови призначила дату виборів башкана Гагаузії"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> ЦВК Молдови призначила дату виборів башкана Гагаузії - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMipgFBVV95cUxOSU9jd2lURUYyekJ6UWtleTdSWG9ydHpoeTBnNkIxNUVxdzFUMGctdHJwTzU3elNIRDF0M2pYQ29qTDRqQWJncnk4V3RFOGJfSklwMm95RXJndm8xX2dLSHVNRUhiVTJCM0NKRndUWUZsYk5uVXdTLU8xNGVfMlRZUEpSMWRxV3hwYmZOZDRLcUJxUlQyRG1yd292N3ltc1BOdGI4blBB0gGrAUFVX3lxTE1ROVBhd2xTblFVZ05Xa2tJaTBBME91cVRRZ3ZIQjBSMExTYkZNdW9JNktuSW9ZMlZXdXJ3NGJqZ3J2Mk5jdVRLaUppa3NTdTVKMUFSYm1iSlFNM0NRa01weEJESG5tVGtmODdGR3k1dUxOWmdNWnlFbW1La3V6M0tTcGk0dm5rZjJQVnNhY0ZDcDU0c3pxUWNidE52aFBhSjY1d3U1WFcwdkgxbw?oc=5)

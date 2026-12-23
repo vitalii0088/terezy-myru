@@ -1,0 +1,28 @@
+---
+id: "politics-ua-5112c6e080"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-08-09T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS1lwQ0d1Y05jaGltclZOUzNwY1c3YU1KeUhSdk1FRDk0Sm5ES1Qxc3JUb0FIQ3ZSeXhJOWJQU0p2Y3RqMjgxcWM1N0tIN2RodTJQb2RNdXA2WmQ2MHNLZjJ3STUzbUszeWZxNVJIVTF0R1M4bllYODlDMk9jSzRCYXpjME01UF9NQ0UyT01rcExZVUlWQjB3LS1wYTRGb01PNlluMGtFbmdRMy1KaG5WQkk4bEZzQnRT0gG-AUFVX3lxTE5vYjgzdlBJeW54NXlFVjVoYXE4azVPdUNvZk1WbFpacEVNVkhaeTBpTzNHNDRrcjQ0ZkUxY3NZQ1lvNnJhZjg4WmhSX3IyWV9iTFJ0ZjdhdlRLdGFaamRudnhXdkp2SkEzdlBuc3RUVTVwZTBwTF9OdEt1dGk1VmlIQUNGd1FYS0x4NDhHb0RzWHFOb0s5Q0lZQU5fV2dmdVhoeUJpTjFKVXY1UUFrN1R4aTkxT1dxcmQtMHY4ZFE?oc=5"
+title: "Арахамія вибачився перед українцями за скандали з депутатами"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Арахамія вибачився перед українцями за скандали з депутатами
+
+## Чому на цій шальці
+
+Внутрішньополітична заява без впливу на війну чи переговори.
+
+## Оригінал
+
+> Арахамія вибачився перед українцями за скандали з депутатами ВР - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS1lwQ0d1Y05jaGltclZOUzNwY1c3YU1KeUhSdk1FRDk0Sm5ES1Qxc3JUb0FIQ3ZSeXhJOWJQU0p2Y3RqMjgxcWM1N0tIN2RodTJQb2RNdXA2WmQ2MHNLZjJ3STUzbUszeWZxNVJIVTF0R1M4bllYODlDMk9jSzRCYXpjME01UF9NQ0UyT01rcExZVUlWQjB3LS1wYTRGb01PNlluMGtFbmdRMy1KaG5WQkk4bEZzQnRT0gG-AUFVX3lxTE5vYjgzdlBJeW54NXlFVjVoYXE4azVPdUNvZk1WbFpacEVNVkhaeTBpTzNHNDRrcjQ0ZkUxY3NZQ1lvNnJhZjg4WmhSX3IyWV9iTFJ0ZjdhdlRLdGFaamRudnhXdkp2SkEzdlBuc3RUVTVwZTBwTF9OdEt1dGk1VmlIQUNGd1FYS0x4NDhHb0RzWHFOb0s5Q0lZQU5fV2dmdVhoeUJpTjFKVXY1UUFrN1R4aTkxT1dxcmQtMHY4ZFE?oc=5)

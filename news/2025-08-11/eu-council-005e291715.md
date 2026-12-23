@@ -1,0 +1,28 @@
+---
+id: "eu-council-005e291715"
+source: "eu-council"
+source_name: "Рада ЄС"
+group: "intl"
+published: "2025-08-11T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirwNBVV95cUxOVkRwWVllQjNxV1d4TXZ3QUtOX1Jwa3hxcmxld180czBwZnVFcmRXWW9yaGVONDctRDNUYk5DM0xWVllfdnR1N2oySEhNRTNfN1pmY2F5S0lGNDNzaTg2cXd1T3g0eEtvbXJVbUFhcWEzVVk2aVphcHlNTVlRSUM2cnNSMXo0c1ZRODJBbWRDSkhkWWY1VDBaYVBsSUdQWjhscGhnRnRpV0lxYTNzUEE0U2JkQ1ZpbkViZG1SS3ZzVHQyLVpSSFdFTmhlUWExTmFqZmZ0emI0ZEdGbEt5dzVaOGRjN1pWNUY4X2NYT18tNWNfZUt4Y21HelRfc2l5bkxTU05MT3FRcEhZcnJmdmFNR2hzbzR0cm5QZFlLT3h3a1hHRG1hVzZFay05emlxWS1aMno3cWk2bXZmOU5lTzBQRzV1MTg5T1BHNkxuS3N1LWx3VkFPYWZta0pNeFVVR1NaYXV2NGdNMmZDQkJVdlB3SGl5Znh2em1Fcmd3djFGWjBzU2U0WVZLaE5RQmt6X0lDbEFNRW03ZVRQV3lqUEoyMmJoWHV4dEJvNy03T2JrUQ?oc=5"
+title: "Заява Верховного представника ЄС щодо приєднання країн до обмежувальних заходів"
+pan: "neutral"
+weight: 1
+theme: "aid"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Заява Верховного представника ЄС щодо приєднання країн до обмежувальних заходів
+
+## Чому на цій шальці
+
+Це санкційна процедура, тож вона стосується війни, але сама по собі не наближає і не віддаляє мир.
+
+## Оригінал
+
+> Statement by the High Representative on behalf of the European Union on the alignment of certain countries concerning restrictive measures in view of
+
+[Джерело](https://news.google.com/rss/articles/CBMirwNBVV95cUxOVkRwWVllQjNxV1d4TXZ3QUtOX1Jwa3hxcmxld180czBwZnVFcmRXWW9yaGVONDctRDNUYk5DM0xWVllfdnR1N2oySEhNRTNfN1pmY2F5S0lGNDNzaTg2cXd1T3g0eEtvbXJVbUFhcWEzVVk2aVphcHlNTVlRSUM2cnNSMXo0c1ZRODJBbWRDSkhkWWY1VDBaYVBsSUdQWjhscGhnRnRpV0lxYTNzUEE0U2JkQ1ZpbkViZG1SS3ZzVHQyLVpSSFdFTmhlUWExTmFqZmZ0emI0ZEdGbEt5dzVaOGRjN1pWNUY4X2NYT18tNWNfZUt4Y21HelRfc2l5bkxTU05MT3FRcEhZcnJmdmFNR2hzbzR0cm5QZFlLT3h3a1hHRG1hVzZFay05emlxWS1aMno3cWk2bXZmOU5lTzBQRzV1MTg5T1BHNkxuS3N1LWx3VkFPYWZta0pNeFVVR1NaYXV2NGdNMmZDQkJVdlB3SGl5Znh2em1Fcmd3djFGWjBzU2U0WVZLaE5RQmt6X0lDbEFNRW03ZVRQV3lqUEoyMmJoWHV4dEJvNy03T2JrUQ?oc=5)

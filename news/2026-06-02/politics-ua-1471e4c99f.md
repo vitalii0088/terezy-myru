@@ -1,0 +1,28 @@
+---
+id: "politics-ua-1471e4c99f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-06-02T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOa2F4d3pmVldYUXMyZ042YXZvRDlTeFd5MXp4Y1J5akdhajhRTFhCZ2psd2NYR3JYMU5YemliU0tIQWp1Q2RtTmZNc3J3blNnc1V0eTRja3ZPekZTZG1xTU10dE84T2FLWk5PVjUtd244LUkzX09HZEJwN3hXRy00d2tiT2JqU1UwelY4ZndqLURORWZyb19nc20wZlluYkRWeWM0dVRMTHlPYmpTdFBnQ3NablJ4WXY0SmxNLUUzcF9XRTN2dV85VFRGQmFtcmlSM2dnb1VhbmxvdTjSAeABQVVfeXFMTzdBYm92SlEtRXF0VmxNcDRyOXJBREJwNndyQk5SNjdNRnd0V2ZUTnFRUmNNbVNNWTBXdTFvNWNCY2NsVWJVVDVPTV9tckR2OG5VaktxQXRSMVQtTVg1MjN6OW4zNDM0Sk4zei1YcW5EU2RWX1Y5amNYMVBES09zR2M4NnpRM2IyUE9ZV1d3TnVmMU00cTVlRDlIUmU1YmtkdHpodGltcE5LUkswTDhza2dGNnZva1JKTFp0WkF2ZXlGT3JwZlVpanMxNV9ieXFMN1dLcUpiZDVWekd3dGx1bTU?oc=5"
+title: "Депутат заявив про мобілізацію іноземця на Буковині, ТЦК відповіли, що він українець"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Депутат заявив про мобілізацію іноземця на Буковині, ТЦК відповіли, що він українець
+
+## Чому на цій шальці
+
+Внутрішня мобілізаційна суперечка без впливу на мирні процеси.
+
+## Оригінал
+
+> Депутат заявив про мобілізацію іноземця на Буковині, у ТЦК відповіли, що чоловік є українцем - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi2wFBVV95cUxOa2F4d3pmVldYUXMyZ042YXZvRDlTeFd5MXp4Y1J5akdhajhRTFhCZ2psd2NYR3JYMU5YemliU0tIQWp1Q2RtTmZNc3J3blNnc1V0eTRja3ZPekZTZG1xTU10dE84T2FLWk5PVjUtd244LUkzX09HZEJwN3hXRy00d2tiT2JqU1UwelY4ZndqLURORWZyb19nc20wZlluYkRWeWM0dVRMTHlPYmpTdFBnQ3NablJ4WXY0SmxNLUUzcF9XRTN2dV85VFRGQmFtcmlSM2dnb1VhbmxvdTjSAeABQVVfeXFMTzdBYm92SlEtRXF0VmxNcDRyOXJBREJwNndyQk5SNjdNRnd0V2ZUTnFRUmNNbVNNWTBXdTFvNWNCY2NsVWJVVDVPTV9tckR2OG5VaktxQXRSMVQtTVg1MjN6OW4zNDM0Sk4zei1YcW5EU2RWX1Y5amNYMVBES09zR2M4NnpRM2IyUE9ZV1d3TnVmMU00cTVlRDlIUmU1YmtkdHpodGltcE5LUkswTDhza2dGNnZva1JKTFp0WkF2ZXlGT3JwZlVpanMxNV9ieXFMN1dLcUpiZDVWekd3dGx1bTU?oc=5)

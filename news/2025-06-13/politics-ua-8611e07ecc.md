@@ -1,0 +1,28 @@
+---
+id: "politics-ua-8611e07ecc"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-06-13T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdkJlejF5dFlIU3NWcDdXMEl1aWk3MFlnTkxYUDF4UW9RdWRKYzlfQlNTZ0s4aDRyT0o2cXhqYkpVcGxsX0I0QWpLWnVra2hHREZ6NS1JXzhDQlRnMUVFbUpjaFF1MkxlbEZhMkV1MWo3QXNEZ0RucGx1Nk9OMkFNOVlwNERtRkhhdHRyOFZzeTJENmZITUpROEJsM0RtQ0p4ZWpBSnVfc2hybEFmTGJjTHdPM2lEeDYtblhubFVRUVhkWWpSc29fQlZiSjhHWlRu0gHWAUFVX3lxTE9jdklVYmZQa1dpNXZmNkd3RHFmMnJLN3ZmRGcxamctN1h1NXZiUFh1OWJGOGJubDVpcFNZYnhfS25QYXI2NUFvWWtwXzRvaF9LZ0VHNUdWODdYdnJrT3otNG11UFI5YlpwQko4ZHhXY1A3ellkbU5sQmVrRFNwYU9pSXMxcXU5OXdHaWREdGdsZG9GaExVRkdIaDBkcDdZUUdjMlNzV2daTlQzZU1KSjBpLW1GTnpDc09qZmhHWkJ3ZjFfVDBkcWNzczhuREdDQUc2ZV9WNFE?oc=5"
+title: "У Раді зареєстрували законопроєкт про відповідальність працівників ТЦК за «бусифікацію»"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У Раді зареєстрували законопроєкт про відповідальність працівників ТЦК за «бусифікацію»
+
+## Чому на цій шальці
+
+Внутрішня політика воєнного часу; законопроєкт сам по собі не змінює переговорні перспективи.
+
+## Оригінал
+
+> Працівників ТЦК пропонують саджати за «бусифікацію» - у Раді зареєстрували законопроєкт - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdkJlejF5dFlIU3NWcDdXMEl1aWk3MFlnTkxYUDF4UW9RdWRKYzlfQlNTZ0s4aDRyT0o2cXhqYkpVcGxsX0I0QWpLWnVra2hHREZ6NS1JXzhDQlRnMUVFbUpjaFF1MkxlbEZhMkV1MWo3QXNEZ0RucGx1Nk9OMkFNOVlwNERtRkhhdHRyOFZzeTJENmZITUpROEJsM0RtQ0p4ZWpBSnVfc2hybEFmTGJjTHdPM2lEeDYtblhubFVRUVhkWWpSc29fQlZiSjhHWlRu0gHWAUFVX3lxTE9jdklVYmZQa1dpNXZmNkd3RHFmMnJLN3ZmRGcxamctN1h1NXZiUFh1OWJGOGJubDVpcFNZYnhfS25QYXI2NUFvWWtwXzRvaF9LZ0VHNUdWODdYdnJrT3otNG11UFI5YlpwQko4ZHhXY1A3ellkbU5sQmVrRFNwYU9pSXMxcXU5OXdHaWREdGdsZG9GaExVRkdIaDBkcDdZUUdjMlNzV2daTlQzZU1KSjBpLW1GTnpDc09qZmhHWkJ3ZjFfVDBkcWNzczhuREdDQUc2ZV9WNFE?oc=5)

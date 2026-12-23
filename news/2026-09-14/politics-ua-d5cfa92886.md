@@ -1,0 +1,29 @@
+---
+id: "politics-ua-d5cfa92886"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-09-14T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZmNyTk5yUFBHcl9EM1dMU3RycEx0RkR1c2F1QnBGQ0FDd3B5TmpfSFRpcWFuRURVc0VPeUVhT2dKeUFSSkx4OW1uSUd4QTV6TVduVXduSzBVOFdaNnM0cjdSSXhWU0lVSUdkd3IyZVhydnZtRHRDS1R4Nmh3TXBfdlpVVmVpSUdYT0VCd1ZhM2YxVFZGdE43N2tza1VET2J3UnhibFJ3SEVhM0NBZkFsdW9nS2VKMVR4cko3M2tqdnZSc0hEUWNJZGFxWUdfLUtFWi1kbtIB2gFBVV95cUxOWS1oVUhfNHozSThPYTB6N0hDVGxPcjRwRGk1UVEzTlpSU1E5TEFRM1VHdXNDZXRTbDVfQjRVVHZXc1ZXZE5MMXphaUpWYm9Dam9XWUpXX0hiMm5aY2Q3anZYS0p0alZsX1RRd0Q2eXhEdmN6Z2kwSzE1ZzhYNGhxVFpSNXBDQUQzVXdVbllFXzBiZXc4LXlZTWJjdVVBcWRyV0k3T0gyUDRmZ2VKVmxOVnhkTDdiUEw2OW9RX0VRTjZaaEFNeUplbUU1LTE2WkNmOEVrR3B6ZjY3QQ?oc=5"
+title: "Звільнення генпрокурора стоїть першим питанням порядку денного Ради у вівторок"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+event: "interfax-ua-c2f62473ad"
+---
+
+## Суть
+
+Звільнення генпрокурора стоїть першим питанням порядку денного Ради у вівторок
+
+## Чому на цій шальці
+
+Процедурна новина про той самий кадровий процес.
+
+## Оригінал
+
+> Звільнення генпрокурора стоїть першим питанням порядку денного Ради у вівторок - депутат - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZmNyTk5yUFBHcl9EM1dMU3RycEx0RkR1c2F1QnBGQ0FDd3B5TmpfSFRpcWFuRURVc0VPeUVhT2dKeUFSSkx4OW1uSUd4QTV6TVduVXduSzBVOFdaNnM0cjdSSXhWU0lVSUdkd3IyZVhydnZtRHRDS1R4Nmh3TXBfdlpVVmVpSUdYT0VCd1ZhM2YxVFZGdE43N2tza1VET2J3UnhibFJ3SEVhM0NBZkFsdW9nS2VKMVR4cko3M2tqdnZSc0hEUWNJZGFxWUdfLUtFWi1kbtIB2gFBVV95cUxOWS1oVUhfNHozSThPYTB6N0hDVGxPcjRwRGk1UVEzTlpSU1E5TEFRM1VHdXNDZXRTbDVfQjRVVHZXc1ZXZE5MMXphaUpWYm9Dam9XWUpXX0hiMm5aY2Q3anZYS0p0alZsX1RRd0Q2eXhEdmN6Z2kwSzE1ZzhYNGhxVFpSNXBDQUQzVXdVbllFXzBiZXc4LXlZTWJjdVVBcWRyV0k3T0gyUDRmZ2VKVmxOVnhkTDdiUEw2OW9RX0VRTjZaaEFNeUplbUU1LTE2WkNmOEVrR3B6ZjY3QQ?oc=5)

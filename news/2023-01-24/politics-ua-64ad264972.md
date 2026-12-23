@@ -1,0 +1,28 @@
+---
+id: "politics-ua-64ad264972"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-01-24T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQWVBdDdkZkZ0ZUlOVVNGQjdqZ2RWdnF6RnNlbUVMcGxhLWswalp1OENTZklBMkw0NHlvbkdSLVpsWG5DS045cEJCTW91LUwwVkFuX2NnRHdudWp1T3lEZ2sxQlVvd2s0YnlVODI5OHE3TmVITDZYaGdxWDFXcWU1UTZjMXd3LThLZ094TUFGQkdneXpiVXh3RFZYT29uT2tUNnozbEpFZGVtNFR2elhSZWtqdjdiME5EYlp1MUc3NEN0OUNYTGZwNWR1dlAwQ0FqSHBpZk5ITlNIQdIB3wFBVV95cUxQWmZNZUFTaE5vazJlVUt5bTJTNmNmRy1rTnhObExfSU5ONFBWOWd2RDNFa05CZHlBMEFsZWczdmxRQ3YwTU9uQnJZMFkzZ0VXaERTVFVGVzRGUjFENjZLb2xTaEtBZGtkRW50QUR2YnNucVpmb2xRR2pCMnpaRXR4YXYzSFBhbHJTUWJDQU54aUUtZnd0Zk1QU2MzWDgyMlhIc0dFYVBNTE95RDNEQjlFcTVvZ1NWVzhmNUNSbGdRMW1UNXBVNlFWbXFxcnBiajBvOWxhSUx0aWJnczY3RWkw?oc=5"
+title: "Резніков підтримав відставку свого заступника після скандалу із закупівлею харчів"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Резніков підтримав відставку свого заступника після скандалу із закупівлею харчів
+
+## Чому на цій шальці
+
+Це внутрішня кадрова й корупційна історія, яка не зачіпає переговорів.
+
+## Оригінал
+
+> Резніков підтримав відставку свого заступника після скандалу із закупівлею харчів для ЗСУ - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQWVBdDdkZkZ0ZUlOVVNGQjdqZ2RWdnF6RnNlbUVMcGxhLWswalp1OENTZklBMkw0NHlvbkdSLVpsWG5DS045cEJCTW91LUwwVkFuX2NnRHdudWp1T3lEZ2sxQlVvd2s0YnlVODI5OHE3TmVITDZYaGdxWDFXcWU1UTZjMXd3LThLZ094TUFGQkdneXpiVXh3RFZYT29uT2tUNnozbEpFZGVtNFR2elhSZWtqdjdiME5EYlp1MUc3NEN0OUNYTGZwNWR1dlAwQ0FqSHBpZk5ITlNIQdIB3wFBVV95cUxQWmZNZUFTaE5vazJlVUt5bTJTNmNmRy1rTnhObExfSU5ONFBWOWd2RDNFa05CZHlBMEFsZWczdmxRQ3YwTU9uQnJZMFkzZ0VXaERTVFVGVzRGUjFENjZLb2xTaEtBZGtkRW50QUR2YnNucVpmb2xRR2pCMnpaRXR4YXYzSFBhbHJTUWJDQU54aUUtZnd0Zk1QU2MzWDgyMlhIc0dFYVBNTE95RDNEQjlFcTVvZ1NWVzhmNUNSbGdRMW1UNXBVNlFWbXFxcnBiajBvOWxhSUx0aWJnczY3RWkw?oc=5)

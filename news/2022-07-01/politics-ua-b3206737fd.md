@@ -1,0 +1,20 @@
+---
+id: "politics-ua-b3206737fd"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-07-01T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGJ0UThyVGFzLUljMW9mS2tSUHBhVjBzUU8tdjBWMjlOTFZYQ09zN1NoVUFVTVh3S09YWXNyNnNwY29VcVNSWl9yOXREOEY5ZktRNFE0bWdfRE5POE9aclQzMjcyblBnaGNHZDFpZ2Jyd1BpbFYzcW9BSDBnVDNKX0l6WHlOYnFDSGFUWlFXQXJ2SHlmenZ2eVoyd9IBoAFBVV95cUxQX1lsTVpPUTJDdElTaGNfLXBMRmJVamZSUE1PR0I3T3NwdTdlZHpEMWRfa2hQV3J6ZGJGSTdCMlQtT0tselBWc3dQRlBmeVpvWGV3ZjNObmdBQjRNQmNRVFZpQ2FaMkNob1QyeS05OXNpVVF3Q0lud09paENrYmFvdG1RdC14cE9HZ3M4V3JkQzNQblBIenBacURSNTQtcUZV?oc=5"
+title: "Новим прем'єр-міністром Ізраїлю став Яїр Лапід"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Новим прем'єр-міністром Ізраїлю став Яїр Лапід - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSGJ0UThyVGFzLUljMW9mS2tSUHBhVjBzUU8tdjBWMjlOTFZYQ09zN1NoVUFVTVh3S09YWXNyNnNwY29VcVNSWl9yOXREOEY5ZktRNFE0bWdfRE5POE9aclQzMjcyblBnaGNHZDFpZ2Jyd1BpbFYzcW9BSDBnVDNKX0l6WHlOYnFDSGFUWlFXQXJ2SHlmenZ2eVoyd9IBoAFBVV95cUxQX1lsTVpPUTJDdElTaGNfLXBMRmJVamZSUE1PR0I3T3NwdTdlZHpEMWRfa2hQV3J6ZGJGSTdCMlQtT0tselBWc3dQRlBmeVpvWGV3ZjNObmdBQjRNQmNRVFZpQ2FaMkNob1QyeS05OXNpVVF3Q0lud09paENrYmFvdG1RdC14cE9HZ3M4V3JkQzNQblBIenBacURSNTQtcUZV?oc=5)

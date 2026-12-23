@@ -1,0 +1,20 @@
+---
+id: "politics-ua-1e8c263fd7"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-05-13T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLTJGZ2Fac2V5QkVtU2gxck13Si1heTc4dWxrcXNDU21zcmFzYTRuT25nakZySmlrV1ljM2JZUUVjNThQRWtkeVhrb1BkRV9tUGxwbXdkenRmdWdjcFRJV0ZXVkd3X010Tl82WFlEWkJ2bWF5NTZSMHQzQzhCTVowRGFCWXFhZDR2Q3R3dFFxbzN5ZHc1NXhJX1pPYXlDSHN0Yl9ZaTAzaTdBNVFZNEZfQk1Sc29maEJ30gG-AUFVX3lxTE92SGZzeEJPNWJLNWh0b213WHlxLWd6R1pQMHpLbEx0ajNNV3JLemd3azJKT1RrOEN2VUFGU2lGenhraU5nam05d1I0eHpVaHVZMDd3cXNnZ0Rmb1EyWlhweGNpbXc4VUFpdzRSX0lqOFk1WkRQZ21QSEdvUjBfTFAxTGRqcjh5Njl3LUg2cGE1VU5UdnBtTnM2WnR5Sm5UdkQ1SVR1MlRnWEdkdXFERWU0VDQxYURySG10MDBxWHc?oc=5"
+title: "Творчий вечір до 90-річчя Івана Марчука у Відні"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> У Відні відбувся творчий вечір, присвячений 90-річчю Івана Марчука - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLTJGZ2Fac2V5QkVtU2gxck13Si1heTc4dWxrcXNDU21zcmFzYTRuT25nakZySmlrV1ljM2JZUUVjNThQRWtkeVhrb1BkRV9tUGxwbXdkenRmdWdjcFRJV0ZXVkd3X010Tl82WFlEWkJ2bWF5NTZSMHQzQzhCTVowRGFCWXFhZDR2Q3R3dFFxbzN5ZHc1NXhJX1pPYXlDSHN0Yl9ZaTAzaTdBNVFZNEZfQk1Sc29maEJ30gG-AUFVX3lxTE92SGZzeEJPNWJLNWh0b213WHlxLWd6R1pQMHpLbEx0ajNNV3JLemd3azJKT1RrOEN2VUFGU2lGenhraU5nam05d1I0eHpVaHVZMDd3cXNnZ0Rmb1EyWlhweGNpbXc4VUFpdzRSX0lqOFk1WkRQZ21QSEdvUjBfTFAxTGRqcjh5Njl3LUg2cGE1VU5UdnBtTnM2WnR5Sm5UdkQ1SVR1MlRnWEdkdXFERWU0VDQxYURySG10MDBxWHc?oc=5)

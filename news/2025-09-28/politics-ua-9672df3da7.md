@@ -1,0 +1,20 @@
+---
+id: "politics-ua-9672df3da7"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-09-28T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTVvMWdaeVhXaV96eHY2SkVxdllqcmhBRWhwTXhTNkdvWnFaMHppaVA0V0tpU1lkZ0lZN1JNQkZKdzdTRGVuNDNfNFZKdk5wZzFoVmNUOTdXRzRYRktjYlJvcFE1RUpTcHc4MkpycEVoT1pQUVczQjNBRmhDTHNMSk9GSXJody1zVWV0RmlyNNIBlAFBVV95cUxQQmJQajY4NlhKVjBOcTdEN0ZlZGFEUnM0N1VpRU42d0Mtd1F4NEN1WW1wQmhpRTVyNkZCMF9qcndvejRjR3ZvaVplMmpzNm5rUzMwSXVITGR3akplSFdmMlUxcDR6SGlzWEhfenZUd3c4NkozcjVPZUlvRktqc2NGSU10akxtR0ZBRXZuWUtzUGVJV3VH?oc=5"
+title: "Давид Петросян, театральний режисер"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Давид Петросян, театральний режисер - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMijwFBVV95cUxQeTVvMWdaeVhXaV96eHY2SkVxdllqcmhBRWhwTXhTNkdvWnFaMHppaVA0V0tpU1lkZ0lZN1JNQkZKdzdTRGVuNDNfNFZKdk5wZzFoVmNUOTdXRzRYRktjYlJvcFE1RUpTcHc4MkpycEVoT1pQUVczQjNBRmhDTHNMSk9GSXJody1zVWV0RmlyNNIBlAFBVV95cUxQQmJQajY4NlhKVjBOcTdEN0ZlZGFEUnM0N1VpRU42d0Mtd1F4NEN1WW1wQmhpRTVyNkZCMF9qcndvejRjR3ZvaVplMmpzNm5rUzMwSXVITGR3akplSFdmMlUxcDR6SGlzWEhfenZUd3c4NkozcjVPZUlvRktqc2NGSU10akxtR0ZBRXZuWUtzUGVJV3VH?oc=5)

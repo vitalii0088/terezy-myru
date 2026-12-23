@@ -1,0 +1,28 @@
+---
+id: "politics-ua-5ea95404d4"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-09-14T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWjhhUDRUbXdBUlFzLVRDZ3ZXWFZ3eXd3VXBydUhldFJBb2lHUEFWX1U5WjRDUElPTHVWRUE3cWJPaVB0bVU2b29DNG9mX1RIU25fdjRNRnc2eFN3UXlmSnZZckd4Wjh3aG9QMFcyckZvLV90Y0t3RWExNnBEUWhteERZekV3c1UwODhTU05QRnhvcnpuSlhDOFg0Rm1XMk1xblZrZHdPYjhLc3k3UDhqTmNYaW5lYVhVUUdwN09PbHVpWm1vX09sbDZsZEhuMXlRaExvY3R2LU03akdYMk1DMFFSdkHSAeoBQVVfeXFMUFgzRk1rZHBLOWs5VUozWGZCcWI3SEJqVDAzLXI4bFpKR0tSclUtRlgxc3RpanVkdVczbF9MT2FVdkNCUDJQN0NzeGFYNm9ZbTREQ1JoYzYtbzlMQmVUYXFQUlJna0p0dFQ3TFkxU1dSVTVsYkhCRDdxbEZjblY2Z20xVU9ydlYzQXlKbllWX0tPOWNITEU1b0pqbGJZR2RDam5rUzJKT3YxZDNLejY0Slc1QWJXcDl6WFJiOWlFZ196bVplSGU4aWFjc0ZvOXhxMmNQNzIwZzBVblByeWNQVDZCS2NmTHpmX0Z3?oc=5"
+title: "Політолог: відсутність покарання за «вибори» на ТОТ заохочує Кремль до втручань у Європі"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Політолог: відсутність покарання за «вибори» на ТОТ заохочує Кремль до втручань у Європі
+
+## Чому на цій шальці
+
+Думка експерта, не подія; сама по собі шальку не зсуває.
+
+## Оригінал
+
+> Відсутність покарання Росії за «вибори» на ТОТ України заохочує Кремль до втручань у Європі - політолог - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWjhhUDRUbXdBUlFzLVRDZ3ZXWFZ3eXd3VXBydUhldFJBb2lHUEFWX1U5WjRDUElPTHVWRUE3cWJPaVB0bVU2b29DNG9mX1RIU25fdjRNRnc2eFN3UXlmSnZZckd4Wjh3aG9QMFcyckZvLV90Y0t3RWExNnBEUWhteERZekV3c1UwODhTU05QRnhvcnpuSlhDOFg0Rm1XMk1xblZrZHdPYjhLc3k3UDhqTmNYaW5lYVhVUUdwN09PbHVpWm1vX09sbDZsZEhuMXlRaExvY3R2LU03akdYMk1DMFFSdkHSAeoBQVVfeXFMUFgzRk1rZHBLOWs5VUozWGZCcWI3SEJqVDAzLXI4bFpKR0tSclUtRlgxc3RpanVkdVczbF9MT2FVdkNCUDJQN0NzeGFYNm9ZbTREQ1JoYzYtbzlMQmVUYXFQUlJna0p0dFQ3TFkxU1dSVTVsYkhCRDdxbEZjblY2Z20xVU9ydlYzQXlKbllWX0tPOWNITEU1b0pqbGJZR2RDam5rUzJKT3YxZDNLejY0Slc1QWJXcDl6WFJiOWlFZ196bVplSGU4aWFjc0ZvOXhxMmNQNzIwZzBVblByeWNQVDZCS2NmTHpmX0Z3?oc=5)

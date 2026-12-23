@@ -1,0 +1,28 @@
+---
+id: "politics-ua-cc58b0cdb6"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-04-08T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM3ZYM1NudE93UDhRNEFiUEw2OUh5UHdEdHpjYTU1eVZ1cXRnNXBKZE1iQjVkcGh3WXZhd3JDWUxGVlRINWxueXg3QVZMSEYwZzZhVGpkbVZ0d054TndVU2F2amg3OWRWMlpPU3NfSWlVRkpjZmh4M2JyM1diLU9UR002dEpxOG41UFpSWGVTdEpsQU9NWjNGT084cEVXemFUQnZuOS04UzB1cXZ3YVZJSEdfTHgyMmxXbng40gHAAUFVX3lxTE0wM2t6NVlMS0s4blFWWkRDX2xXelhJTnByTkxsQ0ViMExYcE1JSkRoLWZSN3ExZ1ZONmw3Q0Fab3loQ0E3SlBDUXJSWG5Xc1NYXy15alJhZ1ZTamNQVndJd2lsY2xCUHZqUTlaWERVVmYwT1pfWUFlS1M2U0U5RVBvaGtEclVzWkxtdWFubXcwUG1kSzRQNDV6cXhoTWtqejZEMkRjQzFPVVVCNElzQ1gwUllJdzNWaXk2TkQ4c1R4Xw?oc=5"
+title: "У ВАКС перебуває понад 300 кримінальних справ"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У ВАКС перебуває понад 300 кримінальних справ
+
+## Чому на цій шальці
+
+Внутрішнє судочинство, яке не зсуває війну чи мир.
+
+## Оригінал
+
+> На розгляді ВАКС перебуває понад 300 кримінальних справ - голова суду - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM3ZYM1NudE93UDhRNEFiUEw2OUh5UHdEdHpjYTU1eVZ1cXRnNXBKZE1iQjVkcGh3WXZhd3JDWUxGVlRINWxueXg3QVZMSEYwZzZhVGpkbVZ0d054TndVU2F2amg3OWRWMlpPU3NfSWlVRkpjZmh4M2JyM1diLU9UR002dEpxOG41UFpSWGVTdEpsQU9NWjNGT084cEVXemFUQnZuOS04UzB1cXZ3YVZJSEdfTHgyMmxXbng40gHAAUFVX3lxTE0wM2t6NVlMS0s4blFWWkRDX2xXelhJTnByTkxsQ0ViMExYcE1JSkRoLWZSN3ExZ1ZONmw3Q0Fab3loQ0E3SlBDUXJSWG5Xc1NYXy15alJhZ1ZTamNQVndJd2lsY2xCUHZqUTlaWERVVmYwT1pfWUFlS1M2U0U5RVBvaGtEclVzWkxtdWFubXcwUG1kSzRQNDV6cXhoTWtqejZEMkRjQzFPVVVCNElzQ1gwUllJdzNWaXk2TkQ4c1R4Xw?oc=5)

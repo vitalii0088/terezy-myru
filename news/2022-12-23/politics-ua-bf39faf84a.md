@@ -1,0 +1,28 @@
+---
+id: "politics-ua-bf39faf84a"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-12-23T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaGVIdktyN3ZfeXFWTGJ5TDdRM2pFSHdfTE5GWmdPSUo3djJMcjM2RXNwcWE3SmVfSkNfbDZialZRTTcwZTRJSUZseE1maENZNWpfM1RWb0NtNmpRZmlpamhxVEItZ2dIeGZqNnFzSVRqSWNKT3lTNGRLc1d3QlVrRWpwSDgxdmtOQ1B4bXAtOWtWMm5IanJEczVVakMzNHdISVBKQzNsUG1GYmRVMEE0a0xuOFlvVUNHTk9fTndBZ3hUdkY2LUZN0gHMAUFVX3lxTFBaSThGY3pLVE1aTFZjNnc0akM3aDhORkp4RzdBZzRoZUtGX2FJVWhySm5saFlXeWl2QUE5YkI2QzNpcWJiYlNOdnJ6amdUaldCcnU4UVY3M2VFNURLNnpqNjFuODRKZUJ4eWVNa0ZBck8ycUdfMi1qT3JTMTZuRk1lSnNXZWUtN2RtcHZJMWJJeTQzOVZZVGZ3cXc0OGhGLVJQSGxNLUpMS2NnYl9JamZrZ0JLRUZrVk51RmMwd3pNWEx5Sy1yNUNwd2d2bA?oc=5"
+title: "НАБУ повідомило про підозру ексдепутату та ще семи особам у справі на 112 мільйонів гривень"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+НАБУ повідомило про підозру ексдепутату та ще семи особам у справі на 112 мільйонів гривень
+
+## Чому на цій шальці
+
+Внутрішня корупційна справа, прямо не пов'язана з переговорами чи боями.
+
+## Оригінал
+
+> Справа на ₴112 мільйонів: НАБУ оголосило підозру ексдепутату і ще сімом особам - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMixwFBVV95cUxOaGVIdktyN3ZfeXFWTGJ5TDdRM2pFSHdfTE5GWmdPSUo3djJMcjM2RXNwcWE3SmVfSkNfbDZialZRTTcwZTRJSUZseE1maENZNWpfM1RWb0NtNmpRZmlpamhxVEItZ2dIeGZqNnFzSVRqSWNKT3lTNGRLc1d3QlVrRWpwSDgxdmtOQ1B4bXAtOWtWMm5IanJEczVVakMzNHdISVBKQzNsUG1GYmRVMEE0a0xuOFlvVUNHTk9fTndBZ3hUdkY2LUZN0gHMAUFVX3lxTFBaSThGY3pLVE1aTFZjNnc0akM3aDhORkp4RzdBZzRoZUtGX2FJVWhySm5saFlXeWl2QUE5YkI2QzNpcWJiYlNOdnJ6amdUaldCcnU4UVY3M2VFNURLNnpqNjFuODRKZUJ4eWVNa0ZBck8ycUdfMi1qT3JTMTZuRk1lSnNXZWUtN2RtcHZJMWJJeTQzOVZZVGZ3cXc0OGhGLVJQSGxNLUpMS2NnYl9JamZrZ0JLRUZrVk51RmMwd3pNWEx5Sy1yNUNwd2d2bA?oc=5)

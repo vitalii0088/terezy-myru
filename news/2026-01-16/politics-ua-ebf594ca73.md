@@ -1,0 +1,29 @@
+---
+id: "politics-ua-ebf594ca73"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-01-16T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWjFUVFdZLUFlUUVZWEJfeW4xR0hLdU1rNnkwWDNmWW84YVFNQ1FKODZDR0w2cms5WWhBV0JfY0V0MlFIMzh6cHVORDRheXJsejA2ZnhjbGVoX1pJOUlXSVBxTVpzOTdjMGNKRFFRdVpNdHVNUnhDM0ZDdVFFZXB0UHIyS3BPa0pmN25aWEh1aS00Z2c0RXJwWFYySTJqdWVZVE82amRjVUNmaVlzY1FLNGN6RWpiajg1Tk1pOdIBwgFBVV95cUxQYTZCaVBNTGVCUmo4TXhGNWplRmQ5eTE2YnhENEtuX3gwWnEwazBVVkJJV2dtdjMtTTFyTzBHLVljVG80WTF5SnhSNGZ3UFdqN29oNFhsUTlNd1N1T3VMeUczeTFTUHk2RmxZWTZBVElBMnQxQ1FfNEJ1Z1hjTUNGQU84SldwSVhyenJjS25zQ01MNTlhdDZ0LXpiR3NYUmZfQ0hseXdhRm5zX01LSVlWTUkwUWNURFpoZHY1WWVCSDFWdw?oc=5"
+title: "Прокурори просять ВАКС призначити Тимошенко електронний браслет"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+event: "bbc-ua-e6d239975d"
+---
+
+## Суть
+
+Прокурори просять ВАКС призначити Тимошенко електронний браслет
+
+## Чому на цій шальці
+
+Частина внутрішньої судової справи без впливу на війну.
+
+## Оригінал
+
+> Прокурори просять ВАКС призначити для Тимошенко електронний браслет‎ - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivAFBVV95cUxOWjFUVFdZLUFlUUVZWEJfeW4xR0hLdU1rNnkwWDNmWW84YVFNQ1FKODZDR0w2cms5WWhBV0JfY0V0MlFIMzh6cHVORDRheXJsejA2ZnhjbGVoX1pJOUlXSVBxTVpzOTdjMGNKRFFRdVpNdHVNUnhDM0ZDdVFFZXB0UHIyS3BPa0pmN25aWEh1aS00Z2c0RXJwWFYySTJqdWVZVE82amRjVUNmaVlzY1FLNGN6RWpiajg1Tk1pOdIBwgFBVV95cUxQYTZCaVBNTGVCUmo4TXhGNWplRmQ5eTE2YnhENEtuX3gwWnEwazBVVkJJV2dtdjMtTTFyTzBHLVljVG80WTF5SnhSNGZ3UFdqN29oNFhsUTlNd1N1T3VMeUczeTFTUHk2RmxZWTZBVElBMnQxQ1FfNEJ1Z1hjTUNGQU84SldwSVhyenJjS25zQ01MNTlhdDZ0LXpiR3NYUmZfQ0hseXdhRm5zX01LSVlWTUkwUWNURFpoZHY1WWVCSDFWdw?oc=5)

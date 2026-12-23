@@ -1,0 +1,20 @@
+---
+id: "politics-ua-a72d88dbdf"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-07-08T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTFNONDBORTRMcWVWeW1icU84WEh0cjd4TjJlZEtaUDhTSmwyLUFLeU9obUR5U3JPTkVPZGFaZkxxTzJTd3c3OG9kSGU5QjlYZWxwRDFCNDVTQllaWWh1OG1yRjA2QVBwSGRpWWJVakU2YjhYaXV2QzhQV2Faa2hmenJuOU5pdmF1OFRpeDVTR05KRkMzVG02WlIxaDZNS2lHWlp1Q19SRk1oSUpEbWg3UlI5Q3IxN29fY2ptQmFPZEpBN3lCMmk2dXNjRFpENEFyM25V0gHYAUFVX3lxTE02UURtdG1lTGo3VXNsX0NnQzJYbVhUYi1JaWdIVEwyN0hZcHdiY09nbVhNQmZqQTlmbl91a0E5TUp2MWMzLXp1bmZvQmJNMUU1WjFudVBWTjVaREJCOUt2akZmVzFNZGxfaFdOUFFsSklSY1hDYU5pVEdKX0lzTTlYWEJCdW95SGNSX0Y0cnlEY1c2NnNXUkxXNGl6c2ZqVXpWdXVWQkZxMDNoSGsxLVQxMmFmdHJLNlpRdmVvby1QY3gzMlVUSXhCdXpzRmtoOHdPZjBtdG1leQ?oc=5"
+title: "У ВР пропонують офіційно закріпити статус Духовного гімну України «Боже великий, єдиний» - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> У ВР пропонують офіційно закріпити статус Духовного гімну України «Боже великий, єдиний» - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTFNONDBORTRMcWVWeW1icU84WEh0cjd4TjJlZEtaUDhTSmwyLUFLeU9obUR5U3JPTkVPZGFaZkxxTzJTd3c3OG9kSGU5QjlYZWxwRDFCNDVTQllaWWh1OG1yRjA2QVBwSGRpWWJVakU2YjhYaXV2QzhQV2Faa2hmenJuOU5pdmF1OFRpeDVTR05KRkMzVG02WlIxaDZNS2lHWlp1Q19SRk1oSUpEbWg3UlI5Q3IxN29fY2ptQmFPZEpBN3lCMmk2dXNjRFpENEFyM25V0gHYAUFVX3lxTE02UURtdG1lTGo3VXNsX0NnQzJYbVhUYi1JaWdIVEwyN0hZcHdiY09nbVhNQmZqQTlmbl91a0E5TUp2MWMzLXp1bmZvQmJNMUU1WjFudVBWTjVaREJCOUt2akZmVzFNZGxfaFdOUFFsSklSY1hDYU5pVEdKX0lzTTlYWEJCdW95SGNSX0Y0cnlEY1c2NnNXUkxXNGl6c2ZqVXpWdXVWQkZxMDNoSGsxLVQxMmFmdHJLNlpRdmVvby1QY3gzMlVUSXhCdXpzRmtoOHdPZjBtdG1leQ?oc=5)

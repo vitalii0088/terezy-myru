@@ -1,0 +1,20 @@
+---
+id: "eu-council-1360f25733"
+source: "eu-council"
+source_name: "Рада ЄС"
+group: "intl"
+published: "2022-09-08T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPR1NNT0FtakFRSzFlZEtNdUhUMlJTTEdyUlVKVUpxcVk2dHNMNVhmSEVyM0NDOVBzeHd4ZHBzdU1xRm82VjBPZEJSQlpDaWVMT2l1Smc2T2NtZXJnLUVaVFN0ajdJVFd3UEkwRGZ6UDNyVW5Sdm1HX3R4X2I3OWpKODBXRW5DbnlLam4wV1M2NDB5aV9qNzdNZ0QxdEc1UTNsbHUtMTBDWWFtT2tMVHZQT1hOUlV6Si1EV0plUHNjeE1IaldTQml3aDY5TlhEVlRSaF9wNHNpZDZrMFRNZXBza2JqcjVrbjJvVUFPcDByZ254dUVaODUzVW55NFNGU1FjY0NfRTB0Q2pzMWlPX0t5TzFmODF6V1QySzJQc25qck5EX2c0SlY0RE85SzZ2NmVuQ0NWbU5PMmhtUmtJRTVMQmFiUHROdXJsd29TemU5LWN6UW1mZGxSSEhLZ01uRHhEZmZR?oc=5"
+title: "Cyber-attacks: Declaration by the High Representative on behalf of the European Union expressing solidarity with Albania and concern following the July malicious cyber activities"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Cyber-attacks: Declaration by the High Representative on behalf of the European Union expressing solidarity with Albania and concern following the July malicious cyber activities
+
+[Джерело](https://news.google.com/rss/articles/CBMi4wJBVV95cUxPR1NNT0FtakFRSzFlZEtNdUhUMlJTTEdyUlVKVUpxcVk2dHNMNVhmSEVyM0NDOVBzeHd4ZHBzdU1xRm82VjBPZEJSQlpDaWVMT2l1Smc2T2NtZXJnLUVaVFN0ajdJVFd3UEkwRGZ6UDNyVW5Sdm1HX3R4X2I3OWpKODBXRW5DbnlLam4wV1M2NDB5aV9qNzdNZ0QxdEc1UTNsbHUtMTBDWWFtT2tMVHZQT1hOUlV6Si1EV0plUHNjeE1IaldTQml3aDY5TlhEVlRSaF9wNHNpZDZrMFRNZXBza2JqcjVrbjJvVUFPcDByZ254dUVaODUzVW55NFNGU1FjY0NfRTB0Q2pzMWlPX0t5TzFmODF6V1QySzJQc25qck5EX2c0SlY0RE85SzZ2NmVuQ0NWbU5PMmhtUmtJRTVMQmFiUHROdXJsd29TemU5LWN6UW1mZGxSSEhLZ01uRHhEZmZR?oc=5)

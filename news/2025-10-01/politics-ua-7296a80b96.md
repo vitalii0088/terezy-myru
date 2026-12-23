@@ -1,0 +1,28 @@
+---
+id: "politics-ua-7296a80b96"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-10-01T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTlhSRl85dFFwX21kVWJSQ3VwWDZrQ2Y4UzNUUjY4RzZVRjJWRFdEcm9tRjM3TlczYXZVZ2plNDZSaV9ZajNOYm5JbzVZR2ZjaGtPRFJVYkZsT3VXNzc1dl8tVi1ZOE4xUjV5dzBBN3FxMTkzSTZtMWk2UXdaRzk2akxnaHJrM0U3WmM2dDRENjNNQ25zZExYc0VsUG5JRV9fLUl5NmM4UGNlTzRlMVJSTm5QWdIBuAFBVV95cUxPVXJEUkVPWGhfM09LVHZNa2RHVnhEN2ZwLWZ3TTRCZGFaekVqbW1LMnhJTmk3WHg2ZXphVnNnZGgwZzdhdHBXY210S3JzaEpVSHY4SU1hUXFnanJaYnVqaXZPU1NLZmVCNWdyaU15UDYwQUliN09zcWxLeGxtT0VTbG96bFktWGpRV2VCOTJJMVZDT0laMGVGR3E4Q1Uwa3RtWlk4Nm44MV9xR2dLUy03dVV6WUhxWGNK?oc=5"
+title: "Україна відзначає День захисників і захисниць та свято Покрови"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Україна відзначає День захисників і захисниць та свято Покрови
+
+## Чому на цій шальці
+
+Ритуальна подія без впливу на переговори.
+
+## Оригінал
+
+> Україна відзначає День захисників і захисниць та свято Покрови - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiswFBVV95cUxQTlhSRl85dFFwX21kVWJSQ3VwWDZrQ2Y4UzNUUjY4RzZVRjJWRFdEcm9tRjM3TlczYXZVZ2plNDZSaV9ZajNOYm5JbzVZR2ZjaGtPRFJVYkZsT3VXNzc1dl8tVi1ZOE4xUjV5dzBBN3FxMTkzSTZtMWk2UXdaRzk2akxnaHJrM0U3WmM2dDRENjNNQ25zZExYc0VsUG5JRV9fLUl5NmM4UGNlTzRlMVJSTm5QWdIBuAFBVV95cUxPVXJEUkVPWGhfM09LVHZNa2RHVnhEN2ZwLWZ3TTRCZGFaekVqbW1LMnhJTmk3WHg2ZXphVnNnZGgwZzdhdHBXY210S3JzaEpVSHY4SU1hUXFnanJaYnVqaXZPU1NLZmVCNWdyaU15UDYwQUliN09zcWxLeGxtT0VTbG96bFktWGpRV2VCOTJJMVZDT0laMGVGR3E4Q1Uwa3RtWlk4Nm44MV9xR2dLUy03dVV6WUhxWGNK?oc=5)

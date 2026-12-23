@@ -1,0 +1,20 @@
+---
+id: "politics-ua-0a49bc937f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-06-17T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMUlzWGdud240RHZFRDdNN1RUQjdiNTg4V0g0cllFSTR6ejlfTTlxblNaVzBSNmdRRVd5eGVjMzNicGc3RUVUOEUtV0pPSWd6Mnp3bFFTNHBrXzU5Q0pFQnR1ZzNTUmNXd2JIUUpaQmFsNFlIUlVERUkwNzZZcTQ2OU1VSXNmejVXSjlTclB2UHVVTWFUbGJxRWpUekV4WTZWU080emlHQkZWZnNMbkhMSmZsd9IBuAFBVV95cUxOVWJENmJDTGwtNDdNT0VlWUhveE1KWWZaN1VMYUZWNjdPMnNxS3VaNjVvaWdhWmNZQ3Z0SjlyVkR6SU4zZ2o1UkpRbUQ3TFJQbnVVaUZsOFJ2RzhXemh0NGhvNE5CVm56TzdZVHVnUF8yb2NCdGc0V2pHblAzVDEzVG5DNjVEZ0FyTXkzS2twSkM0SFp2Yl90M0lMQWhHU0pIWGVpZXZjODY3eEJuLVVGNElNbU95WjRN?oc=5"
+title: "В Україні презентували проєкт стратегії «Економіка майбутнього»"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> В Україні презентували проєкт стратегії «Економіка майбутнього» - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiswFBVV95cUxOMUlzWGdud240RHZFRDdNN1RUQjdiNTg4V0g0cllFSTR6ejlfTTlxblNaVzBSNmdRRVd5eGVjMzNicGc3RUVUOEUtV0pPSWd6Mnp3bFFTNHBrXzU5Q0pFQnR1ZzNTUmNXd2JIUUpaQmFsNFlIUlVERUkwNzZZcTQ2OU1VSXNmejVXSjlTclB2UHVVTWFUbGJxRWpUekV4WTZWU080emlHQkZWZnNMbkhMSmZsd9IBuAFBVV95cUxOVWJENmJDTGwtNDdNT0VlWUhveE1KWWZaN1VMYUZWNjdPMnNxS3VaNjVvaWdhWmNZQ3Z0SjlyVkR6SU4zZ2o1UkpRbUQ3TFJQbnVVaUZsOFJ2RzhXemh0NGhvNE5CVm56TzdZVHVnUF8yb2NCdGc0V2pHblAzVDEzVG5DNjVEZ0FyTXkzS2twSkM0SFp2Yl90M0lMQWhHU0pIWGVpZXZjODY3eEJuLVVGNElNbU95WjRN?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-4813b74d4a"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-09-25T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdzlKVjVlSmVDZ1RSZHlhMmZqZkpKSEtqbllJckM2c1ZEeTdId2tZdVhtY0ZUeEdQbkJWd3VMcWpvTVNXaUZCSTJxaTA0RXZtVXRIN2p2bmpiWGRwQ2huUmxtcXJKekRKZ2RsTnhyMkZzOVFrV29vOVpGUFh0eWpNaHJxZ1JVMXpsVXRjVUxlSTdqdWp1dVZLZzU1ejV0dlVsQmN6SDl4bUZ5NzN4bHdpMDVUS2FQdTQyelpzakF2VFVUYlNaWGl6SUZDbW1zSWfSAdQBQVVfeXFMUFBXQWlzN3Y3bk0tWkVPcWs3NDZWcXdQVE5QWmNTRnRvZ1Z1Y29CZ3pSbUl2TFV3ejhwcGwxMWZWUTVHMlhlUG9MQWI1cXdubkE4WjJvam5JekxXVGZ6YUpvTVR0ZHpXM3o5SmFja082YWI3cUFHMjhwb2F0Qks2eHFzTG5pRHhUSjVfREJWMy1fYmNUQTdJc2JSdEtzdzV6UTJLMG1CVUpwdmptWC1QMUNYbnZOcUVUWUNCY0JYamg0ZGE4aGxCYXQ3bEF4YjFSdlVxTnA?oc=5"
+title: "Звільнені командири «Азова» проходять медогляди"
+pan: "peace"
+weight: 3
+theme: "captives"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Звільнені з полону командири проходять медогляди і незабаром побачаться з родинами.
+
+## Чому на цій шальці
+
+Реальний обмін полоненими — конкретна дія, що наближає гуманітарне врегулювання.
+
+## Оригінал
+
+> Звільнені з полону командири «Азова» проходять медогляди і скоро побачаться з родинами - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMizwFBVV95cUxOdzlKVjVlSmVDZ1RSZHlhMmZqZkpKSEtqbllJckM2c1ZEeTdId2tZdVhtY0ZUeEdQbkJWd3VMcWpvTVNXaUZCSTJxaTA0RXZtVXRIN2p2bmpiWGRwQ2huUmxtcXJKekRKZ2RsTnhyMkZzOVFrV29vOVpGUFh0eWpNaHJxZ1JVMXpsVXRjVUxlSTdqdWp1dVZLZzU1ejV0dlVsQmN6SDl4bUZ5NzN4bHdpMDVUS2FQdTQyelpzakF2VFVUYlNaWGl6SUZDbW1zSWfSAdQBQVVfeXFMUFBXQWlzN3Y3bk0tWkVPcWs3NDZWcXdQVE5QWmNTRnRvZ1Z1Y29CZ3pSbUl2TFV3ejhwcGwxMWZWUTVHMlhlUG9MQWI1cXdubkE4WjJvam5JekxXVGZ6YUpvTVR0ZHpXM3o5SmFja082YWI3cUFHMjhwb2F0Qks2eHFzTG5pRHhUSjVfREJWMy1fYmNUQTdJc2JSdEtzdzV6UTJLMG1CVUpwdmptWC1QMUNYbnZOcUVUWUNCY0JYamg0ZGE4aGxCYXQ3bEF4YjFSdlVxTnA?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-26b4bdbd00"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-07-05T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmlDVVk5UlNVYmkyVWpKbUl4ZU9xVWxRVUQtM0wxZjlSNTFkamVfNUpyaHNhczI0WFlFZHMwOUd3a2NpRmcwVF9FTm5ncjYyZGRVblpoTFlIMk5CSm9keFh2OUNkdk50c29RbEtobVgyWU1YOGp3d0ZVcFViUnJUZkhHQkI4MkRiSzRTTnlCWS1qb043WHlnb056SE42cEhYZEdnLVc3cHVBWHozT0hzV185aGJhQ1M1R3dDUXJaaWFFYklobVo3dEFUS19RQzUzVVZYatIB2gFBVV95cUxNZFozNUNkQ0tDOVJFRTdBdV9HbFVESXdxNW15NjRleWFTczNNNEpYUmF1ckpld1pTb2xBWmpnX09Fa1BaRnZwYmd6alBzWm5ydVFydXBxZ1hDV2NQMHhVZUVLX29jX2lLVGdWNE5HdHBYWV9MdC1ZeUF4QjZxR1BEaE9LWEVTUUxidmMwSjZXUjlha042MWRhMUp0TDVaUUVhN21jbGZKMGlEeUNwWnVoTC1nR3FESkdaa2ppRHQxMDNWRTZORXlPZDh5NU1GUERGTC14aEVraE5PUQ?oc=5"
+title: "НАБУ провело обшуки у народної депутатки та її помічника"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+НАБУ провело обшуки у народної депутатки та її помічника
+
+## Чому на цій шальці
+
+Внутрішня корупційна справа без прямого впливу на угоду.
+
+## Оригінал
+
+> Детективи проводять обшуки у народної депутатки та її помічника - НАБУ - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmlDVVk5UlNVYmkyVWpKbUl4ZU9xVWxRVUQtM0wxZjlSNTFkamVfNUpyaHNhczI0WFlFZHMwOUd3a2NpRmcwVF9FTm5ncjYyZGRVblpoTFlIMk5CSm9keFh2OUNkdk50c29RbEtobVgyWU1YOGp3d0ZVcFViUnJUZkhHQkI4MkRiSzRTTnlCWS1qb043WHlnb056SE42cEhYZEdnLVc3cHVBWHozT0hzV185aGJhQ1M1R3dDUXJaaWFFYklobVo3dEFUS19RQzUzVVZYatIB2gFBVV95cUxNZFozNUNkQ0tDOVJFRTdBdV9HbFVESXdxNW15NjRleWFTczNNNEpYUmF1ckpld1pTb2xBWmpnX09Fa1BaRnZwYmd6alBzWm5ydVFydXBxZ1hDV2NQMHhVZUVLX29jX2lLVGdWNE5HdHBYWV9MdC1ZeUF4QjZxR1BEaE9LWEVTUUxidmMwSjZXUjlha042MWRhMUp0TDVaUUVhN21jbGZKMGlEeUNwWnVoTC1nR3FESkdaa2ppRHQxMDNWRTZORXlPZDh5NU1GUERGTC14aEVraE5PUQ?oc=5)

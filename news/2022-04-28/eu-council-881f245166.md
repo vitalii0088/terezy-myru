@@ -1,0 +1,20 @@
+---
+id: "eu-council-881f245166"
+source: "eu-council"
+source_name: "Рада ЄС"
+group: "intl"
+published: "2022-04-28T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0wJBVV95cUxObl9NTEhBS2x6dlJLa1owLUpKRWpRY3gycUxjdGFJRGRWUWxDY2dXRlRRQy1TaEZ1MnloVmw4OTc1MmRVQmIwblBzR2xxb0k3VG9LSXhaVTVsUm5pMWZHc01UbUI4Y2ZUb0dBMWZvUm1DVEdPSGhUcUpSUVVuVnpRcXpMOWRNVmRvTlZ6eVRGSWZBZU1faHZ4WUhGTEoyRDZaZzU0QWNVc2sxMU1MaTVZVXVRaVJ0bjZyZ2pZR2RrbFNUUkRjVmM0ZnVnODJsNkhHcENHbko3ZkpaN1BaTTlzZXVKOWg4QzQ1Y2hfZzFRdFN0Z2g3dlBia0tvMU1WZldzVndYWUlmUDVKd3dyM3ZJUWJ0M2ZwaU9CdjRUeXRjbkM3YXIxYUNNSE9zcWVCQlgya1lqM3FlaEs5VDhxLUYtbmMyUjBxNERUWlVzT1NiS29WZUk?oc=5"
+title: "Daisy chains: provisional agreement on a revised bank resolution framework"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Daisy chains: provisional agreement on a revised bank resolution framework
+
+[Джерело](https://news.google.com/rss/articles/CBMi0wJBVV95cUxObl9NTEhBS2x6dlJLa1owLUpKRWpRY3gycUxjdGFJRGRWUWxDY2dXRlRRQy1TaEZ1MnloVmw4OTc1MmRVQmIwblBzR2xxb0k3VG9LSXhaVTVsUm5pMWZHc01UbUI4Y2ZUb0dBMWZvUm1DVEdPSGhUcUpSUVVuVnpRcXpMOWRNVmRvTlZ6eVRGSWZBZU1faHZ4WUhGTEoyRDZaZzU0QWNVc2sxMU1MaTVZVXVRaVJ0bjZyZ2pZR2RrbFNUUkRjVmM0ZnVnODJsNkhHcENHbko3ZkpaN1BaTTlzZXVKOWg4QzQ1Y2hfZzFRdFN0Z2g3dlBia0tvMU1WZldzVndYWUlmUDVKd3dyM3ZJUWJ0M2ZwaU9CdjRUeXRjbkM3YXIxYUNNSE9zcWVCQlgya1lqM3FlaEs5VDhxLUYtbmMyUjBxNERUWlVzT1NiS29WZUk?oc=5)

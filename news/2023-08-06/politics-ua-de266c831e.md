@@ -1,0 +1,20 @@
+---
+id: "politics-ua-de266c831e"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-08-06T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejVfc0xiellRNGRGR0hZeUpBbzM5LTZzOVVKS1o3SzVkU1pldjNTdENjSFNrZEU0b0pZTVAzUVdUYl90Z0c0S0lhR290eHB3RDh5SlRvYWh0VWVzMm9BWlRrdktBblZlZFdiRDNwRWFacjhWOVJqSG1tMmwwcVNyeWMwYXlQZEhLclFST3hXQUFleWNjOW9XdEZMdEtoSXFRbVR3R2hIQmRXaEI0SlRPc1MwYTDSAboBQVVfeXFMUHoyWjJvMnhQOGxvN2M0XzBjay14WlBYdk5OcFp6MkE1VG9FRzVQNVdLbXc4WE42T0ptTHFObVlBYU51ZmIzZ0lWd0tsTU0ycTdYbEhCaWtXTFJlNFd1MThVODFDMkFxazF1SExSWTkzcHdfUGYyY3ExWjZkTW93c0t5YjJNUlZmM0dTTVZBOGFsanFNUUdCRWZZRE5vNUN4bzFWa0Z0TDVfZXJuaXM1OWRGU1Q0MjZpbm5B?oc=5"
+title: "На Львівщині відреставрували пам'ятний хрест Маркіяну Шашкевичу - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> На Львівщині відреставрували пам'ятний хрест Маркіяну Шашкевичу - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMitAFBVV95cUxQejVfc0xiellRNGRGR0hZeUpBbzM5LTZzOVVKS1o3SzVkU1pldjNTdENjSFNrZEU0b0pZTVAzUVdUYl90Z0c0S0lhR290eHB3RDh5SlRvYWh0VWVzMm9BWlRrdktBblZlZFdiRDNwRWFacjhWOVJqSG1tMmwwcVNyeWMwYXlQZEhLclFST3hXQUFleWNjOW9XdEZMdEtoSXFRbVR3R2hIQmRXaEI0SlRPc1MwYTDSAboBQVVfeXFMUHoyWjJvMnhQOGxvN2M0XzBjay14WlBYdk5OcFp6MkE1VG9FRzVQNVdLbXc4WE42T0ptTHFObVlBYU51ZmIzZ0lWd0tsTU0ycTdYbEhCaWtXTFJlNFd1MThVODFDMkFxazF1SExSWTkzcHdfUGYyY3ExWjZkTW93c0t5YjJNUlZmM0dTTVZBOGFsanFNUUdCRWZZRE5vNUN4bzFWa0Z0TDVfZXJuaXM1OWRGU1Q0MjZpbm5B?oc=5)

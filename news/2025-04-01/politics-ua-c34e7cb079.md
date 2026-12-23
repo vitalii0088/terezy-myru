@@ -1,0 +1,20 @@
+---
+id: "politics-ua-c34e7cb079"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-04-01T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdV9Zb0lFYV9WXzU3R2NmNVozMGVlNzgwSm1IcW9lTFoxVkZtdTZXWEhaTTNvakJld25wSkYyQVMwQURJNkpGTzQwd0JNUWExQW5zWXhROFhseEdXdF9YN1NfQnJNM2ZVS2JWVDlKVFFfQ3Z2ODAxVThFWENRVTFkdTg4M0pmM2RXbEY5UWg1Vk53R0lJVlJCU3NNdmJMa0FEakZJbmdtYmplN3JKSjU5ZEF6Z0E5OVlfOVhHNTBYR0hmN3M20gHKAUFVX3lxTE1zblJkbml2UDlyM1lSRHdFSGlRTU14c3ZDX0Y4SzZWMHFlTVZrSmVndk5zSmpQNjBXZDEtd2ZTaHZwTFE1Zi16ekE4QWlWZ2Z3V2dObFRxS1hMLVNqVVBVQlk1LWNMUUZtU2Joa1Fld1ozUE1IVWxsYmJHTVdoUFdUS3JTUlhLZzAxR0RxVVVJYzJ2RTRZX0VrZE9Oa3E4WDlzbV9fSWM2VkhlemphUWFqTmZ6LTM5dFp3b1VmOFhHcWp0SmlBZlUxdkE?oc=5"
+title: "Шестеро українців увійшли до рейтингу найбагатших за версією Forbes"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> До рейтингу найбагатших людей за версією Forbes увійшли шестеро українців - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMixAFBVV95cUxQdV9Zb0lFYV9WXzU3R2NmNVozMGVlNzgwSm1IcW9lTFoxVkZtdTZXWEhaTTNvakJld25wSkYyQVMwQURJNkpGTzQwd0JNUWExQW5zWXhROFhseEdXdF9YN1NfQnJNM2ZVS2JWVDlKVFFfQ3Z2ODAxVThFWENRVTFkdTg4M0pmM2RXbEY5UWg1Vk53R0lJVlJCU3NNdmJMa0FEakZJbmdtYmplN3JKSjU5ZEF6Z0E5OVlfOVhHNTBYR0hmN3M20gHKAUFVX3lxTE1zblJkbml2UDlyM1lSRHdFSGlRTU14c3ZDX0Y4SzZWMHFlTVZrSmVndk5zSmpQNjBXZDEtd2ZTaHZwTFE1Zi16ekE4QWlWZ2Z3V2dObFRxS1hMLVNqVVBVQlk1LWNMUUZtU2Joa1Fld1ozUE1IVWxsYmJHTVdoUFdUS3JTUlhLZzAxR0RxVVVJYzJ2RTRZX0VrZE9Oa3E4WDlzbV9fSWM2VkhlemphUWFqTmZ6LTM5dFp3b1VmOFhHcWp0SmlBZlUxdkE?oc=5)

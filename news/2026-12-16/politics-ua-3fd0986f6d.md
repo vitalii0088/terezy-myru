@@ -1,0 +1,29 @@
+---
+id: "politics-ua-3fd0986f6d"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-16T10:20:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWGVOSHZNWlpwTEFrOVJnU1pCajJCRWNSeHpTOGstT0lfVWlNRXJBNVlxeGZUZEdjWllHOEFwc1pqODBWWWUxWmpRQTIyZTVmTGZvN0FsMXE4Ny1xcGpUUnZ2TnpUcWJJWm1ZeGJPV0x3TkgyNElKQVVmUlBtcEFNT3JMQWc1YzhyOTdZSlNTQlhRaTRieGdHVVVYNzh4eFNIRXVCajliRnVFOHl4d0JtcjRDVFBfbkp6M0NDWG1Cbmh0czhSRXJ0WW5B0gHPAUFVX3lxTFBNSlRMSVZEbkFzOG94X3VkYVAzbVVxN01PYWNKZ0NfLVFRaGNsOS12aVRvWVVZMkMyMHRGYWJKcDZGVGtERF9RN0FWWHlDODYtOV9VeG8zMTJrVU5jQlR1YmlqN1YxMy1IVDNrbkdZWFhFSXowSmd0c3hSckRPUkUyclFnQ3Z5cm9qWkcyZHpjN25aZWY3QUVDR0wwdE1pVE1PQ2lHRDFjNDFLV0tPZFJReFowY0NWS0tXUjVKMVJaVC1DaE11MXhiRU1vd19Oaw?oc=5"
+title: "Віткофф і Кушнер прибули до Білорусі для спостереження за обміном полоненими"
+pan: "peace"
+weight: 3
+theme: "captives"
+rubric: 3
+model: "claude-haiku-5-5"
+event: "bbc-ua-e4da1a1c54"
+---
+
+## Суть
+
+Віткофф і Кушнер прибули до Білорусі для спостереження за обміном полоненими
+
+## Чому на цій шальці
+
+Це та сама подія, що й обмін полоненими за участі американських посланців.
+
+## Оригінал
+
+> Віткофф і Кушнер прибули до Білорусі для спостереження за обміном полоненими - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiygFBVV95cUxNWGVOSHZNWlpwTEFrOVJnU1pCajJCRWNSeHpTOGstT0lfVWlNRXJBNVlxeGZUZEdjWllHOEFwc1pqODBWWWUxWmpRQTIyZTVmTGZvN0FsMXE4Ny1xcGpUUnZ2TnpUcWJJWm1ZeGJPV0x3TkgyNElKQVVmUlBtcEFNT3JMQWc1YzhyOTdZSlNTQlhRaTRieGdHVVVYNzh4eFNIRXVCajliRnVFOHl4d0JtcjRDVFBfbkp6M0NDWG1Cbmh0czhSRXJ0WW5B0gHPAUFVX3lxTFBNSlRMSVZEbkFzOG94X3VkYVAzbVVxN01PYWNKZ0NfLVFRaGNsOS12aVRvWVVZMkMyMHRGYWJKcDZGVGtERF9RN0FWWHlDODYtOV9VeG8zMTJrVU5jQlR1YmlqN1YxMy1IVDNrbkdZWFhFSXowSmd0c3hSckRPUkUyclFnQ3Z5cm9qWkcyZHpjN25aZWY3QUVDR0wwdE1pVE1PQ2lHRDFjNDFLV0tPZFJReFowY0NWS0tXUjVKMVJaVC1DaE11MXhiRU1vd19Oaw?oc=5)

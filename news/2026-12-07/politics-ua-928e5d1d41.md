@@ -1,0 +1,20 @@
+---
+id: "politics-ua-928e5d1d41"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-07T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVVJGR0JoYVpuT2ZSQ1R6aW9Xa0hqajNiVWlnbzVjZjgtTW9KMmVZVkZLanhnYnBrMk1pREtWRWgzSGt6X0stZWNOMjJHUlg1a2hvaHB5V2dGeWtUR05jdTh4Y05JelVuekJMTmlyZ1hlMzNhSUJhZ3ZGWm5heFBfeU40WFg4TGZ2S2VMUjdjV2ZMc0nSAZgBQVVfeXFMUFFKRXdYNW1veHZWc25ZRUlyRFR1Q3ZnN3VhQ3o5aFpDdUZpQkMxN2tESk9WdUd1VTJrNXlvVzBYM09LamZ2S05rcFNrVVhsSEpjSGtLVVZoc0VsRnBKXzB0Z1h4UWE3SjNZejdPcjNHRnAwcUtqWXc5TF9rZWRncTlMYWQtMXJCcWFfR1ZETl9NYWpReE1mV0I?oc=5"
+title: "Павел Жачек, депутат чеського парламенту"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Павел Жачек, депутат чеського парламенту - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVVJGR0JoYVpuT2ZSQ1R6aW9Xa0hqajNiVWlnbzVjZjgtTW9KMmVZVkZLanhnYnBrMk1pREtWRWgzSGt6X0stZWNOMjJHUlg1a2hvaHB5V2dGeWtUR05jdTh4Y05JelVuekJMTmlyZ1hlMzNhSUJhZ3ZGWm5heFBfeU40WFg4TGZ2S2VMUjdjV2ZMc0nSAZgBQVVfeXFMUFFKRXdYNW1veHZWc25ZRUlyRFR1Q3ZnN3VhQ3o5aFpDdUZpQkMxN2tESk9WdUd1VTJrNXlvVzBYM09LamZ2S05rcFNrVVhsSEpjSGtLVVZoc0VsRnBKXzB0Z1h4UWE3SjNZejdPcjNHRnAwcUtqWXc5TF9rZWRncTlMYWQtMXJCcWFfR1ZETl9NYWpReE1mV0I?oc=5)

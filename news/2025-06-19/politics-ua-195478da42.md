@@ -1,0 +1,28 @@
+---
+id: "politics-ua-195478da42"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-06-19T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVGdlUllWNXVjUklsY0FBWTVWWGNyd0MydlpoNXRIanA1ekVTbkxwX2VWamh4MTlHMDQxa1U0d2EydTIzd00xbmVBZlJHQVlNLURKRU1WbU9QQjRoT0FYU3BvbVRYVXBwSldydjQtOXE4OFVyRXAwOVZxQWtieUNySHA0YldVU2ZHR1lNdk9ONnhad3E0TGJiN09kb0R6dElzbG9DWTJrMHV4U3FleDZvSmtYOVA4QW42UFFLdVFjcGxJZ9IBxwFBVV95cUxNUnJ5T0ZEUEIxaUNpbHhIYXY2MmU5MXlLcHNsLVp1aG1rUWN4RTdXSXR3MTNpUEJUNUJrektGVzB6OFNWLWNWZlVJWklkbnVLUllwSlQyMGhXN2dUSXFHUF9Rd09LS05zWF8wWFRrTE0taUJhdk1DNG0xX0h1RUt1dnFYOUg3VHl6ME9nWmdFMy11SjVBVmpRZTFZUkw0blNpOGNuTmRxVjIwcGl0ajJ5YWFiNEhCSWdfTHZBTE91cUZkV0JpcE5Z?oc=5"
+title: "Рада розширила категорії осіб із особливими заслугами перед Батьківщиною"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Рада розширила категорії осіб із особливими заслугами перед Батьківщиною
+
+## Чому на цій шальці
+
+Нагородження та визнання заслуг, не зсуває терези.
+
+## Оригінал
+
+> Рада розширила категорії осіб із особливими заслугами перед Батьківщиною - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVGdlUllWNXVjUklsY0FBWTVWWGNyd0MydlpoNXRIanA1ekVTbkxwX2VWamh4MTlHMDQxa1U0d2EydTIzd00xbmVBZlJHQVlNLURKRU1WbU9QQjRoT0FYU3BvbVRYVXBwSldydjQtOXE4OFVyRXAwOVZxQWtieUNySHA0YldVU2ZHR1lNdk9ONnhad3E0TGJiN09kb0R6dElzbG9DWTJrMHV4U3FleDZvSmtYOVA4QW42UFFLdVFjcGxJZ9IBxwFBVV95cUxNUnJ5T0ZEUEIxaUNpbHhIYXY2MmU5MXlLcHNsLVp1aG1rUWN4RTdXSXR3MTNpUEJUNUJrektGVzB6OFNWLWNWZlVJWklkbnVLUllwSlQyMGhXN2dUSXFHUF9Rd09LS05zWF8wWFRrTE0taUJhdk1DNG0xX0h1RUt1dnFYOUg3VHl6ME9nWmdFMy11SjVBVmpRZTFZUkw0blNpOGNuTmRxVjIwcGl0ajJ5YWFiNEhCSWdfTHZBTE91cUZkV0JpcE5Z?oc=5)

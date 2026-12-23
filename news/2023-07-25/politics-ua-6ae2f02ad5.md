@@ -1,0 +1,28 @@
+---
+id: "politics-ua-6ae2f02ad5"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-07-25T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ3F1ZTdBVWRGODE2c3hXcmJHdnYwVDgwYzBldDBiNG9VZjN6bWJZd19NLTlQUG1URUgxbEhZYk1IMzdycFdjY3dyQk9QU2laSDBmRFA0Yzk0dDh5ZkF2RTNWczVGWkxZakJVeTVKTXZwd0tnYmxfQ01qOUg1c0RydG52T2ZidTlCWExHakhrRE1Ic2h2TFFNR0RXSkY2UnN2MnE1VXh0cmFPS0NTOWc5VE1sQUVPZEJRbGFPNkotTFZ3aDdnODctekRzcmNmQXJOckFZ0gHYAUFVX3lxTE52bllaZVZ4WGJmdms0RDI2Y2REdDdYNS0teExOM0VreWo5Ym56Q1I2Ry1lRUZNUHR2UDhhMWUxeno4cGdXRkdDQnR5RHFwQkI2UlBCYjhseDRNd25tNXJXbjZENFV3Qy1uOElrbmQzZjZFMVdTNXdfNjhWeERabXBnb3FsODlCTUVHczQ1R3dlYjZTbndvWWxjRG9LMGZxUWZiWlMxd005WnM1bUFNZnpmSzFJZUs4eHRvYTNCNHpPVU1ubWVaRVpoMmpVa3NjVWpSMmxZVklkYw?oc=5"
+title: "Депутат Арістов складає мандат після історії з Мальдівами"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Депутат Арістов складає мандат після історії з Мальдівами
+
+## Чому на цій шальці
+
+Внутрішньополітична подія без впливу на переговори.
+
+## Оригінал
+
+> «Засвітився» на Мальдівах: депутат Арістов складає мандат - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ3F1ZTdBVWRGODE2c3hXcmJHdnYwVDgwYzBldDBiNG9VZjN6bWJZd19NLTlQUG1URUgxbEhZYk1IMzdycFdjY3dyQk9QU2laSDBmRFA0Yzk0dDh5ZkF2RTNWczVGWkxZakJVeTVKTXZwd0tnYmxfQ01qOUg1c0RydG52T2ZidTlCWExHakhrRE1Ic2h2TFFNR0RXSkY2UnN2MnE1VXh0cmFPS0NTOWc5VE1sQUVPZEJRbGFPNkotTFZ3aDdnODctekRzcmNmQXJOckFZ0gHYAUFVX3lxTE52bllaZVZ4WGJmdms0RDI2Y2REdDdYNS0teExOM0VreWo5Ym56Q1I2Ry1lRUZNUHR2UDhhMWUxeno4cGdXRkdDQnR5RHFwQkI2UlBCYjhseDRNd25tNXJXbjZENFV3Qy1uOElrbmQzZjZFMVdTNXdfNjhWeERabXBnb3FsODlCTUVHczQ1R3dlYjZTbndvWWxjRG9LMGZxUWZiWlMxd005WnM1bUFNZnpmSzFJZUs4eHRvYTNCNHpPVU1ubWVaRVpoMmpVa3NjVWpSMmxZVklkYw?oc=5)

@@ -1,0 +1,20 @@
+---
+id: "politics-ua-5c4ba6231b"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-05-15T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQakd4MGtDTzZ4YnFLcTNOTXZiZDdlcl9WU1J6Q3pUVC0ycWY4ekFvOVdqUkFFNlJ0Rld1bFhhandMc2pPdFd4cjkyZV9lQnNuYjJKbjc4SlRCUUNPeVNOOG44LW5VRVpFeHJaZ2FHbUtzUWhtZ2ZCNThxN3VUZW42ekM4NDMzVi03WG9Bb0JVVl9wV1RzT0JlMWdKcW9ZcVlzZkxjcGNXa3ZFWGc1NkRiUTI0V0NVNlNQ0gG-AUFVX3lxTE1LOFhJcURPcE5CbzdsbVVEWHZoTnhzOGllWjlwLTF3UVdURDRoQjRodWpBYU9iUGRYbHBxRjRybWF3NXVJclp1cG9FeG9GSXVObFJ0QjE2NDFtbkJFWU1Ba3hmMExkWVBZSzhPbzZmTlFTbXg2MGhnR21iazhrSGF0Z0hqWm1USzR6ZHFQdkNQc2MySU9lN25ubzFiRTdMSmUxZXN3a19zWGtYYjZyMFpmQW1ta3Q5dkNuTzY0Q1E?oc=5"
+title: "Звіт ТСК: система захисту прав дитини перебуває у кризовому стані"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Система захисту прав дитини перебуває у кризовому стані - звіт ТСК - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQakd4MGtDTzZ4YnFLcTNOTXZiZDdlcl9WU1J6Q3pUVC0ycWY4ekFvOVdqUkFFNlJ0Rld1bFhhandMc2pPdFd4cjkyZV9lQnNuYjJKbjc4SlRCUUNPeVNOOG44LW5VRVpFeHJaZ2FHbUtzUWhtZ2ZCNThxN3VUZW42ekM4NDMzVi03WG9Bb0JVVl9wV1RzT0JlMWdKcW9ZcVlzZkxjcGNXa3ZFWGc1NkRiUTI0V0NVNlNQ0gG-AUFVX3lxTE1LOFhJcURPcE5CbzdsbVVEWHZoTnhzOGllWjlwLTF3UVdURDRoQjRodWpBYU9iUGRYbHBxRjRybWF3NXVJclp1cG9FeG9GSXVObFJ0QjE2NDFtbkJFWU1Ba3hmMExkWVBZSzhPbzZmTlFTbXg2MGhnR21iazhrSGF0Z0hqWm1USzR6ZHFQdkNQc2MySU9lN25ubzFiRTdMSmUxZXN3a19zWGtYYjZyMFpmQW1ta3Q5dkNuTzY0Q1E?oc=5)

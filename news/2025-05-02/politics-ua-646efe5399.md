@@ -1,0 +1,20 @@
+---
+id: "politics-ua-646efe5399"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-05-02T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVmxvcVhnQjM2TUFQOHFBdkdMb2RTWmljaElOUXI4VWN4SWhRQXY4SERlYnVMaUcwU1ByaUR1cXllMkRmZ1NBbFVyTWZBQl9zSy10YnQ0SDFaQW9fSUE2S2E4cTZadzlzaHkzRzJBSEdRdi1iSy1LNzJfWnFmT0hPakJLMnJJeXJQUS0tSUVtakRTd21VekRsN1ZaekJLT2k4Z1VMaHQyaTByRDY50gGyAUFVX3lxTE11SWk4OTB1aW9NQnFjMElhSTJrOV9kR0lFekNhbnRHSFFZMFBpeHUxRlpmNG1tUXprdGJLMnpVUmJ0UmtRNFU3dlJWZzRnZGw0OHkxa1lOR0NpS25heUktOWFQazRjWGNlNEx0dmpkR3QwYkZTNGppX0tkcjhOR1FSV1ZmbHlzVHlyQnJfOU9VMkRXVlAwQ1lkM1phRXZONkZSVEhQN2JKbXJqVUdnb0RBZ1E?oc=5"
+title: "Кандидат у президенти Польщі Навроцький зустрівся з Трампом"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Кандидат у президенти Польщі Навроцький зустрівся з Трампом - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMirAFBVV95cUxPVmxvcVhnQjM2TUFQOHFBdkdMb2RTWmljaElOUXI4VWN4SWhRQXY4SERlYnVMaUcwU1ByaUR1cXllMkRmZ1NBbFVyTWZBQl9zSy10YnQ0SDFaQW9fSUE2S2E4cTZadzlzaHkzRzJBSEdRdi1iSy1LNzJfWnFmT0hPakJLMnJJeXJQUS0tSUVtakRTd21VekRsN1ZaekJLT2k4Z1VMaHQyaTByRDY50gGyAUFVX3lxTE11SWk4OTB1aW9NQnFjMElhSTJrOV9kR0lFekNhbnRHSFFZMFBpeHUxRlpmNG1tUXprdGJLMnpVUmJ0UmtRNFU3dlJWZzRnZGw0OHkxa1lOR0NpS25heUktOWFQazRjWGNlNEx0dmpkR3QwYkZTNGppX0tkcjhOR1FSV1ZmbHlzVHlyQnJfOU9VMkRXVlAwQ1lkM1phRXZONkZSVEhQN2JKbXJqVUdnb0RBZ1E?oc=5)

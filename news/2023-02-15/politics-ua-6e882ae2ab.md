@@ -1,0 +1,28 @@
+---
+id: "politics-ua-6e882ae2ab"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-02-15T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjFoa2RSVWlEdlZ4R0tVeWhXeWZOMzctQ1lPQm5KdVZla2JJWVdnZFNpaFphYnV2d2FNd09Jc2p5dnpPZllRUFA3dlN2QzUxUWwza1ZycVpNc09aNFNIQmIwVHNJY2RPQXQ0Yzl3WlJaRTBjeGFxWEJxU0dVVzlRNVFOTDBtdzZjdk96QWIzaC1WRWpHMEp5NVBIWExUR29UYTBkV2o2dUh3ZjNqbXdENlo0SFRvVjdpS1NsUHdB0gHDAUFVX3lxTE1ZeXNrYjFrckpHTGRVZVlBb1FmMTUtbUZkdHAybkZvUW56dGVuYnVMeGF4VVJJMGJySXRHSFdyakdkZjhyZDdIM1dGLWViVng5Rnc1LXdxck1jTmppalpMYkNCNWNiOFRnUEl4Unl6WFNaaEY1cVhOcE0tRW95Nmk1NmVfTktMSFpJemFqNFNSRTVxNDhFSDFvcEdZazBuT2xLRWREZkFPemp4Y0d4eTIteDhqY0dUcXYtYnNXbENoLUU0Yw?oc=5"
+title: "На Харківщині село Ватутіне перейменували на Залужне"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+На Харківщині село Ватутіне перейменували на Залужне
+
+## Чому на цій шальці
+
+Внутрішнє рішення про назву без впливу на бойові дії чи переговори.
+
+## Оригінал
+
+> На Харківщині село Ватутіне перейменували на Залужне - рішення облради - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjFoa2RSVWlEdlZ4R0tVeWhXeWZOMzctQ1lPQm5KdVZla2JJWVdnZFNpaFphYnV2d2FNd09Jc2p5dnpPZllRUFA3dlN2QzUxUWwza1ZycVpNc09aNFNIQmIwVHNJY2RPQXQ0Yzl3WlJaRTBjeGFxWEJxU0dVVzlRNVFOTDBtdzZjdk96QWIzaC1WRWpHMEp5NVBIWExUR29UYTBkV2o2dUh3ZjNqbXdENlo0SFRvVjdpS1NsUHdB0gHDAUFVX3lxTE1ZeXNrYjFrckpHTGRVZVlBb1FmMTUtbUZkdHAybkZvUW56dGVuYnVMeGF4VVJJMGJySXRHSFdyakdkZjhyZDdIM1dGLWViVng5Rnc1LXdxck1jTmppalpMYkNCNWNiOFRnUEl4Unl6WFNaaEY1cVhOcE0tRW95Nmk1NmVfTktMSFpJemFqNFNSRTVxNDhFSDFvcEdZazBuT2xLRWREZkFPemp4Y0d4eTIteDhqY0dUcXYtYnNXbENoLUU0Yw?oc=5)

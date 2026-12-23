@@ -1,0 +1,28 @@
+---
+id: "politics-ua-8ac54e022d"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-16T14:45:54.000Z"
+url: "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORTNZQjJTcVVmLTBSRGNYU3c3aWREVWI5ZzZqWk02bnc0cERxTFZpbjFURWNFSEprQTk2UkUtZXRnRXBlUTk1dUQzeVJVZ254X2RzTVJtYkQ1TVZBV2JZWVRNckFjWnRSOGFBYlBLTi1RM0tnV1VGeE9XVHJwdzVHR0NBbERaVi02UTJQUFRDMG5WWFJWYllXSEFQQkUyZ1h4eXNrNGw2b0VVR2k3TzFteVRnN3NSc3ZQZlFtQ1dWY0ZCM1VXamlpcmNoOHJOOTNDV29lSVdCV2Z1N0FrUUJNeHE5aWVvRG_SAewBQVVfeXFMT2xhcGQ1M2xFdGltbFJkUWJwUWp6aVJKWXZqRDlKU0EtR2FfQ3hGMzl4TnpIRkE1SDhuWWlaaUJFenExLTFkOTFLQ3Nac1FWd2xsMTdHMUthZ25XYVlscnYza2hGbG5NUDlPMG1CXzlwVmZ2T1RmT3RRcmJjVjdTRW5EeVlNZjJvTFhZTThHSmZkdThMME5JU0l5YUtLY3I2aFNPWW5MU0N0bVhzcTRLYThiZWZHRUQ4aU1FWmVOUG5EemVvZE5Ba3BfMjM5b2szSGJjMjZGWVA2dU5tbUZlNElNQW5DRXNZb3A0Y2k?oc=5"
+title: "Спецпосланець Трампа: США сподіваються на наступний раунд переговорів"
+pan: "neutral"
+weight: 2
+theme: "talks"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Спецпосланець Трампа: США сподіваються на наступний раунд переговорів
+
+## Чому на цій шальці
+
+Сподівання без дати й домовленості, тема переговорів важлива, але дії немає.
+
+## Оригінал
+
+> США сподіваються на проведення невдовзі наступного раунду переговорів щодо миру - спецпосланці Трампа - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi5wFBVV95cUxORTNZQjJTcVVmLTBSRGNYU3c3aWREVWI5ZzZqWk02bnc0cERxTFZpbjFURWNFSEprQTk2UkUtZXRnRXBlUTk1dUQzeVJVZ254X2RzTVJtYkQ1TVZBV2JZWVRNckFjWnRSOGFBYlBLTi1RM0tnV1VGeE9XVHJwdzVHR0NBbERaVi02UTJQUFRDMG5WWFJWYllXSEFQQkUyZ1h4eXNrNGw2b0VVR2k3TzFteVRnN3NSc3ZQZlFtQ1dWY0ZCM1VXamlpcmNoOHJOOTNDV29lSVdCV2Z1N0FrUUJNeHE5aWVvRG_SAewBQVVfeXFMT2xhcGQ1M2xFdGltbFJkUWJwUWp6aVJKWXZqRDlKU0EtR2FfQ3hGMzl4TnpIRkE1SDhuWWlaaUJFenExLTFkOTFLQ3Nac1FWd2xsMTdHMUthZ25XYVlscnYza2hGbG5NUDlPMG1CXzlwVmZ2T1RmT3RRcmJjVjdTRW5EeVlNZjJvTFhZTThHSmZkdThMME5JU0l5YUtLY3I2aFNPWW5MU0N0bVhzcTRLYThiZWZHRUQ4aU1FWmVOUG5EemVvZE5Ba3BfMjM5b2szSGJjMjZGWVA2dU5tbUZlNElNQW5DRXNZb3A0Y2k?oc=5)

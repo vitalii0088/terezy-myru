@@ -1,0 +1,20 @@
+---
+id: "politics-ua-3c24f8649a"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-10-28T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOVpyeUtTeUN3aTBZRGdHZDQwX3NvTmQ1a25iUVVDM3N5ckhrbzgxck16SE10UGpxMTEtVFJhX1VpVjN4MkdCYjdKVFFSMDJhREhQQ201dkkzUDR1elFYYXFWamlZbW95bzBKQm9hYXZBOTBwdkhNamU4N1VFOXNQSEhPckxhY3dQQ1lfUFN0UXVIVUNEendfSXVOVDgweHpiR3lCemE4OFRaQU1uZVVFei0yaEFwMXNUUjFacV9UT0F5UW1jMTR5VDNB0gHPAUFVX3lxTE10cVJYcjFpNy1EdTU1NE1Zd1h0QjUwMnNZSEpHclJRbjkxeDNzbnUyUU5pWTcxQlVzc3RuWWRVdi0xSlYwSGdZWEpkazBWZVFaYndEN3Ffa2hYY3pfUnRjNGNudmtaTEhkUE5FbDlsMHlEOUR5R0llNG1pSVV5SGxyTGZPVDY2bllGWGZXQ1VnalNta2oxallVaFZudXU3WWRFMzc1ZmRpQmFIMG9HRDJVSGxfcmppN1NqNmhYbnZMQWJYaTVzd1RxTzNaNk5LYw?oc=5"
+title: "Вибори в Ізраїлі: екзитполи не визначили переможця, явка найвища за 20 років"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Вибори в Ізраїлі: екзитполи не визначили переможця, явка - найвища за 20 років - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiygFBVV95cUxQOVpyeUtTeUN3aTBZRGdHZDQwX3NvTmQ1a25iUVVDM3N5ckhrbzgxck16SE10UGpxMTEtVFJhX1VpVjN4MkdCYjdKVFFSMDJhREhQQ201dkkzUDR1elFYYXFWamlZbW95bzBKQm9hYXZBOTBwdkhNamU4N1VFOXNQSEhPckxhY3dQQ1lfUFN0UXVIVUNEendfSXVOVDgweHpiR3lCemE4OFRaQU1uZVVFei0yaEFwMXNUUjFacV9UT0F5UW1jMTR5VDNB0gHPAUFVX3lxTE10cVJYcjFpNy1EdTU1NE1Zd1h0QjUwMnNZSEpHclJRbjkxeDNzbnUyUU5pWTcxQlVzc3RuWWRVdi0xSlYwSGdZWEpkazBWZVFaYndEN3Ffa2hYY3pfUnRjNGNudmtaTEhkUE5FbDlsMHlEOUR5R0llNG1pSVV5SGxyTGZPVDY2bllGWGZXQ1VnalNta2oxallVaFZudXU3WWRFMzc1ZmRpQmFIMG9HRDJVSGxfcmppN1NqNmhYbnZMQWJYaTVzd1RxTzNaNk5LYw?oc=5)

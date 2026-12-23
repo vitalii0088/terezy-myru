@@ -1,0 +1,28 @@
+---
+id: "politics-ua-f770895897"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-03-17T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaGNSTmRSZTJtM284c1ZxMFkxWHpRNEFlVmFRVko3RjFTUnNPbkdvejdoMmhGTWJLdVhvZFJ1eGtQeDJXRUdmQUw4b1Rxdm5GR3dzc1RaRGRLN3RCNGtmcmNCdFJZMnRoTGZSME45bWFRV0pTcFd6ZTQxM3NaeFM4aWZfcWNoUGVFOGdWb0tLVHNZOV9pcFpRRUxHMVd0eloySXBRU0FLY1k5WXUwc0ZNWmdkOXJ0N2FKWXhTMkZNejNXMXRtckxMcEdXcDN4ekhyRWFpMFBaNDRsU3NqSTNzVE11amFpcHdMYjVwdNIB8gFBVV95cUxPTngxMFpBWUtmWnFRN204VXJUWDNiZVVsaGhQRjNiYmlwdmR1Q0NYN1VPSXBaaEZSeDF5ZHVxZFRwZV9oOUw3a3Vva3NSU3JwdkhjTzFJY1p3QWRYeFBPZ3FJcGt6SWNWZEpJRUJoSmV5YXZXbzM3R2RsR2Z6cEttbVFnTG42TTJ6UERfV25WVU5KV1hablRpVFhxOTdWVkdrMG5MTFZ6Z3dVU3h1YzY3OGQ5Mi05eTFDOWZaWHNOZUoxQkFKd0R1b1RBSmcyUlJrZGMtQWE2S2xJSnVmdGIwZjRYTVJJbE1UTVREZHFjZV9rQQ?oc=5"
+title: "Верховний Суд: порушення ТЦК не скасовують подальший призов"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Верховний Суд вирішив, що порушення ТЦК під час мобілізації не звільняють від призову в подальшому.
+
+## Чому на цій шальці
+
+Внутрішнє правове рішення щодо мобілізації, без впливу на переговори.
+
+## Оригінал
+
+> Порушення ТЦК під час мобілізації не звільняють у подальшому від призову - Верховний Суд - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaGNSTmRSZTJtM284c1ZxMFkxWHpRNEFlVmFRVko3RjFTUnNPbkdvejdoMmhGTWJLdVhvZFJ1eGtQeDJXRUdmQUw4b1Rxdm5GR3dzc1RaRGRLN3RCNGtmcmNCdFJZMnRoTGZSME45bWFRV0pTcFd6ZTQxM3NaeFM4aWZfcWNoUGVFOGdWb0tLVHNZOV9pcFpRRUxHMVd0eloySXBRU0FLY1k5WXUwc0ZNWmdkOXJ0N2FKWXhTMkZNejNXMXRtckxMcEdXcDN4ekhyRWFpMFBaNDRsU3NqSTNzVE11amFpcHdMYjVwdNIB8gFBVV95cUxPTngxMFpBWUtmWnFRN204VXJUWDNiZVVsaGhQRjNiYmlwdmR1Q0NYN1VPSXBaaEZSeDF5ZHVxZFRwZV9oOUw3a3Vva3NSU3JwdkhjTzFJY1p3QWRYeFBPZ3FJcGt6SWNWZEpJRUJoSmV5YXZXbzM3R2RsR2Z6cEttbVFnTG42TTJ6UERfV25WVU5KV1hablRpVFhxOTdWVkdrMG5MTFZ6Z3dVU3h1YzY3OGQ5Mi05eTFDOWZaWHNOZUoxQkFKd0R1b1RBSmcyUlJrZGMtQWE2S2xJSnVmdGIwZjRYTVJJbE1UTVREZHFjZV9rQQ?oc=5)

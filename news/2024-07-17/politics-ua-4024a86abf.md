@@ -1,0 +1,28 @@
+---
+id: "politics-ua-4024a86abf"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-07-17T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVi1lemRSMmd4VHYweF9oNjRwbUh2RFJ1aExCWWxwamdPcFMyOWh5S3JYZHpKUEQ1c0hpTlZMc0w2bUFSdDM3TFRXZTJhd1hmUTZFR3U4MmhIVTZKRVQzc2ViNGJFR3NBa0VhUjVBQWZ6SHktU0JYQU1iZXg3MjhDaHk2cU5TMk4wM0xBdDJuVUxPX2ZkSTBmc0hsTWxSMUVkSTZFenJJUEZIeW9uZ0w1bzFFcEh1U1JHdjlPTkR1WHJ2dFR5dXlpQUlNQ1k3ejBJZHlj0gHYAUFVX3lxTE1EUzVrWndSQmtCOENnMDBnSV9MdEtuNk9MLVZpR1dpVkdYdnR5ZzhmeUF0SnZVdzMwdU5GYjhrRGR6eWVsV0JJTGNSVVR1a3Q0WkJ2TXlodVppaHNYQlJfNUZZMm40aDU0cWhGalAtM0ZtaFd5Ty0xV0tibjdENFg4ZUlwUWFBeS15X3hQWHlLSEtQcGFKaVlJSDZSVTM0SUhDaUJCaHJQcHR6VWU4cHpqMTFvNDRCQ3liY0xnUVFlVHJIZlRNQjZVY1Zqd2QyV3NDLWxlV0o1bw?oc=5"
+title: "Рада дозволила призначати старосту під час війни без громадського обговорення"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Депутат повідомив, що Рада дозволила призначати старосту під час війни без громадського обговорення.
+
+## Чому на цій шальці
+
+Це внутрішнє законодавче рішення воєнного часу, яке не зсуває переговори.
+
+## Оригінал
+
+> Рада дозволила призначати під час війни старосту без громадського обговорення - депутат - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVi1lemRSMmd4VHYweF9oNjRwbUh2RFJ1aExCWWxwamdPcFMyOWh5S3JYZHpKUEQ1c0hpTlZMc0w2bUFSdDM3TFRXZTJhd1hmUTZFR3U4MmhIVTZKRVQzc2ViNGJFR3NBa0VhUjVBQWZ6SHktU0JYQU1iZXg3MjhDaHk2cU5TMk4wM0xBdDJuVUxPX2ZkSTBmc0hsTWxSMUVkSTZFenJJUEZIeW9uZ0w1bzFFcEh1U1JHdjlPTkR1WHJ2dFR5dXlpQUlNQ1k3ejBJZHlj0gHYAUFVX3lxTE1EUzVrWndSQmtCOENnMDBnSV9MdEtuNk9MLVZpR1dpVkdYdnR5ZzhmeUF0SnZVdzMwdU5GYjhrRGR6eWVsV0JJTGNSVVR1a3Q0WkJ2TXlodVppaHNYQlJfNUZZMm40aDU0cWhGalAtM0ZtaFd5Ty0xV0tibjdENFg4ZUlwUWFBeS15X3hQWHlLSEtQcGFKaVlJSDZSVTM0SUhDaUJCaHJQcHR6VWU4cHpqMTFvNDRCQ3liY0xnUVFlVHJIZlRNQjZVY1Zqd2QyV3NDLWxlV0o1bw?oc=5)

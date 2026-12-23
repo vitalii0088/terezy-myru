@@ -1,0 +1,20 @@
+---
+id: "politics-ua-c692a0d504"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-12-29T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ1ZJLWQ1ZmVNWTk4WTdUWkVWSnA2c2g0SGJ6b3NsSktFZlBKZEgxT3NDUndiczlnbDFwUElHb1U1aHk5Z1ZZRGtLVkF6U051WUpQdXJMOE1qb2VvVFdneEZFTExjWVFhQUtKZFNPb2V2bEQzakxLN0o5NFJaRjNqRVV1SVFvenV1RHFCcmF3NlZ4SVRQeTN5RGhtUHhIalRINWtIRzd5bXdzTDFxM1pNc3FWQ21nak9DZFNnUk5BNVRpYmxuekc5NWVEcnNmclXSAdQBQVVfeXFMTmRmc3RVaFBXUjVtMTRObC1hUGpTSC02U2JJUWhTczRpWXRxb3hlM0w0a05KU2FDQl9mR0F4TzFuNzhtcDUzdmw5WHo5MS1GUFZZbHFCYjVqc1J3VVhYMk1aTDdrQm92NEY3Q3RsNzJjOVhOeTBYaGtxblUwaFp6SFRfUXd0MFhJdm8yR04zTXlCM3ZYM0tmc2p1UG1fVjJCNWJlQVplbWhfX3FOYl9Oa3BNM1dMQVNqclhUUnBsQUhMeFhTUTAwUHlRbnJlVk5yU0hkVmo?oc=5"
+title: "Поліцейські Латвії та України викрили кіберзлочинну мережу із сотні «грошових мулів» - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Поліцейські Латвії та України викрили кіберзлочинну мережу із сотні «грошових мулів» - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ1ZJLWQ1ZmVNWTk4WTdUWkVWSnA2c2g0SGJ6b3NsSktFZlBKZEgxT3NDUndiczlnbDFwUElHb1U1aHk5Z1ZZRGtLVkF6U051WUpQdXJMOE1qb2VvVFdneEZFTExjWVFhQUtKZFNPb2V2bEQzakxLN0o5NFJaRjNqRVV1SVFvenV1RHFCcmF3NlZ4SVRQeTN5RGhtUHhIalRINWtIRzd5bXdzTDFxM1pNc3FWQ21nak9DZFNnUk5BNVRpYmxuekc5NWVEcnNmclXSAdQBQVVfeXFMTmRmc3RVaFBXUjVtMTRObC1hUGpTSC02U2JJUWhTczRpWXRxb3hlM0w0a05KU2FDQl9mR0F4TzFuNzhtcDUzdmw5WHo5MS1GUFZZbHFCYjVqc1J3VVhYMk1aTDdrQm92NEY3Q3RsNzJjOVhOeTBYaGtxblUwaFp6SFRfUXd0MFhJdm8yR04zTXlCM3ZYM0tmc2p1UG1fVjJCNWJlQVplbWhfX3FOYl9Oa3BNM1dMQVNqclhUUnBsQUhMeFhTUTAwUHlRbnJlVk5yU0hkVmo?oc=5)

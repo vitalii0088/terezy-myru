@@ -1,0 +1,28 @@
+---
+id: "politics-ua-50f9e91a26"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-03-18T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT21rSXYwYmQ2bHRqRUtUQkJTS3RjdUs0M0xUMWVtaWZnWmtKSjVKbmIzMktZZkF2UGU4Y0IxQ3NuaTN0V05ZZWhjSDk2dG96cFZhT2lBUmJqelVkRmdoS0ZPTE9oNjlxRk9teEd3RzQxMGdKVTRjT05DZXotVHVGUzM1OG5IVkVVa0lZbk1GalZDM0tOcUsyZXAzYloyWjFNNVZZY1JSZk0xOFRadm9fNDEtOXo5NERRclVBVmt6MEstZ9IBxwFBVV95cUxPYkpsenJTUHV2NTBmczh6VjRqZk1yaERBRGFIaVNheVV3LWhkdjY0VDgwam9xemZjUl9tUjdCcHJnN1lUZGFOaXotUkhrVnZxaDdPc0diV0tLaFJNMnc1a2ZvQlRuVzJGZ3lNNUM2Vm03RDR2ZFJfZG1vdi1vNzRkNEdfQVZ5dndHLW1FQS1BU2ZESzh4R0J6VmRqYnNSRVQ4N1ZLbGtKbUUzTUFJRjhNb0ljbV9sRVRGZVllMHlnQmRaejdVaGhF?oc=5"
+title: "За фігурантів спецоперації НАБУ внесли застави в справі про земельну корупцію в Києві"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Укрінформ повідомляє, що за фігурантів спецоперації НАБУ щодо земельної корупції в Києві внесли застави.
+
+## Чому на цій шальці
+
+Це внутрішня корупційна справа, яка не впливає на переговори.
+
+## Оригінал
+
+> Земельна корупція в Києві: за фігурантів спецоперації НАБУ внесли застави - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT21rSXYwYmQ2bHRqRUtUQkJTS3RjdUs0M0xUMWVtaWZnWmtKSjVKbmIzMktZZkF2UGU4Y0IxQ3NuaTN0V05ZZWhjSDk2dG96cFZhT2lBUmJqelVkRmdoS0ZPTE9oNjlxRk9teEd3RzQxMGdKVTRjT05DZXotVHVGUzM1OG5IVkVVa0lZbk1GalZDM0tOcUsyZXAzYloyWjFNNVZZY1JSZk0xOFRadm9fNDEtOXo5NERRclVBVmt6MEstZ9IBxwFBVV95cUxPYkpsenJTUHV2NTBmczh6VjRqZk1yaERBRGFIaVNheVV3LWhkdjY0VDgwam9xemZjUl9tUjdCcHJnN1lUZGFOaXotUkhrVnZxaDdPc0diV0tLaFJNMnc1a2ZvQlRuVzJGZ3lNNUM2Vm03RDR2ZFJfZG1vdi1vNzRkNEdfQVZ5dndHLW1FQS1BU2ZESzh4R0J6VmRqYnNSRVQ4N1ZLbGtKbUUzTUFJRjhNb0ljbV9sRVRGZVllMHlnQmRaejdVaGhF?oc=5)

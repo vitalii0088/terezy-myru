@@ -1,0 +1,28 @@
+---
+id: "politics-ua-3e174eb4b7"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-10-08T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSVExUGFLdDNjTFpjZExJNGplWlRId0NyWTQ0RmV1RG5QNjhTXzJMSFMyVmhHYTQ3OHFMbEtBRm1nNG91Q1hKd2RZTkVMWnF5MXRyZmZLQVd6UmgwU3NWdlo3NTFXRXhRem5UQjVaMVVLU01ZSGRTT2dZaWJRV1hjbkxvRlZyY05BRGtwMThpbmdnU1d5dDI1YVIwaU9KOGhFM0VzLUVRUmFxUDFQdWc5dG9VQ09xUVlwY1lKQUtJeUQwdkh0TXNsc1BEWXhHblloUEVZbVBIMm5kSlpK0gHiAUFVX3lxTE82aGdxZC1nQW5WRkJPVy1UV1lyVDBJVzhpZGpGVGY5ZmpFSklrYXNpV1RkNGpyenp1X2pZdi1CaG4xNmN0QmJMZUxxU2ZTdmVab0FmQUhwYndDU0hYeHY2LWhYd3NrdXhHYUVPR2lseWh2Sl9qZlFUYXZOc0Qwc1BuQUo1Q2FSb0xLcEVfY1pveE9RQURpWHNBWk1jYzdlSG1EcGUtal81WlZHMVJCY1VNUDRLRlZ5QThpWFlRVjV1aXhMT2JIYmNWS1BWbHBla05uNTdJMHhDdzR3ZVhBNmtuR3c?oc=5"
+title: "Рада підтвердила неможливість місцевих виборів під час воєнного стану"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Рада підтвердила неможливість місцевих виборів під час воєнного стану
+
+## Чому на цій шальці
+
+Внутрішньополітичне рішення, яке не змінює перебіг переговорів чи бойових дій.
+
+## Оригінал
+
+> Рада підтвердила неможливість місцевих виборів під час воєнного стану - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSVExUGFLdDNjTFpjZExJNGplWlRId0NyWTQ0RmV1RG5QNjhTXzJMSFMyVmhHYTQ3OHFMbEtBRm1nNG91Q1hKd2RZTkVMWnF5MXRyZmZLQVd6UmgwU3NWdlo3NTFXRXhRem5UQjVaMVVLU01ZSGRTT2dZaWJRV1hjbkxvRlZyY05BRGtwMThpbmdnU1d5dDI1YVIwaU9KOGhFM0VzLUVRUmFxUDFQdWc5dG9VQ09xUVlwY1lKQUtJeUQwdkh0TXNsc1BEWXhHblloUEVZbVBIMm5kSlpK0gHiAUFVX3lxTE82aGdxZC1nQW5WRkJPVy1UV1lyVDBJVzhpZGpGVGY5ZmpFSklrYXNpV1RkNGpyenp1X2pZdi1CaG4xNmN0QmJMZUxxU2ZTdmVab0FmQUhwYndDU0hYeHY2LWhYd3NrdXhHYUVPR2lseWh2Sl9qZlFUYXZOc0Qwc1BuQUo1Q2FSb0xLcEVfY1pveE9RQURpWHNBWk1jYzdlSG1EcGUtal81WlZHMVJCY1VNUDRLRlZ5QThpWFlRVjV1aXhMT2JIYmNWS1BWbHBla05uNTdJMHhDdzR3ZVhBNmtuR3c?oc=5)

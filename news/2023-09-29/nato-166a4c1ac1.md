@@ -1,0 +1,20 @@
+---
+id: "nato-166a4c1ac1"
+source: "nato"
+source_name: "НАТО"
+group: "intl"
+published: "2023-09-29T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMisgJBVV95cUxOS0U4TTQ5TFRROEw4NjZqbVIzbjF6eHJZWmFOYVRQUXF1b0RZeDZoUzdtUjI0NVJTSkU2SUJkZE5YN0t0aE1LRnhVQUtvQkd2M0l4dE9DdVIxNkIyX2NIdXVOUXlLX2JSYUpkVzI4MEpBSm15WjRWMzdGZXVsR0xnc2lJS2RjSTlCQV80YklPTnY3ZkNWZXpDXzRpZnlTV1ZsaG5ZMFNTYzVRT2JxYUMyaFlNalNXVGN4aTlPV0RPVEh3YmQtM1ppdEttbGZRRmc5dDk0YjJoVFE2dXlDMWZQNE1QYUxBVTgxVllIZFp6NkJxODdzV05ueGF3TGlUNnh5a0pyTGlCQmlUSWgyV1g1aUJ4TmFuR3lHOTV2QUNXM3JOWmUxWUtjYVBuaWVsMk1YSWc?oc=5"
+title: "Огляд NATO Review про стримування ядерною зброєю"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> NATO Review - The urgent imperative to maintain NATO’s nuclear deterrence
+
+[Джерело](https://news.google.com/rss/articles/CBMisgJBVV95cUxOS0U4TTQ5TFRROEw4NjZqbVIzbjF6eHJZWmFOYVRQUXF1b0RZeDZoUzdtUjI0NVJTSkU2SUJkZE5YN0t0aE1LRnhVQUtvQkd2M0l4dE9DdVIxNkIyX2NIdXVOUXlLX2JSYUpkVzI4MEpBSm15WjRWMzdGZXVsR0xnc2lJS2RjSTlCQV80YklPTnY3ZkNWZXpDXzRpZnlTV1ZsaG5ZMFNTYzVRT2JxYUMyaFlNalNXVGN4aTlPV0RPVEh3YmQtM1ppdEttbGZRRmc5dDk0YjJoVFE2dXlDMWZQNE1QYUxBVTgxVllIZFp6NkJxODdzV05ueGF3TGlUNnh5a0pyTGlCQmlUSWgyV1g1aUJ4TmFuR3lHOTV2QUNXM3JOWmUxWUtjYVBuaWVsMk1YSWc?oc=5)

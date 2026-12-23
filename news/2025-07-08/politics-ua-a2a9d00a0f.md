@@ -1,0 +1,28 @@
+---
+id: "politics-ua-a2a9d00a0f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-07-08T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRVBUQkhPcWJQZkJPNjRRUFdtelN5ejlqS2I2NklZMGRkazBoSDlRa2hrNjdFcWpvSF9OcWxWVmRYMFgwMXR2X1F1SDhDQnBWOUdxZ3JhbXNYQWdnMzNkc0VpZGcyd2NGSFVFZlRucEtGaEF5WDRINzVnRFBYX0E2dlRSaTgwYjdYY2lxbUJYazFpbGd3RzNHaEVsQjZjUDREdzlHbVhFWlhKWDRTbnYxZjVxYjdYd21CWktqZURUU0lMdmlnZnfSAcsBQVVfeXFMTXo3RFBwQnFLbVFFeE0xQ0ZhcUhQMzdtcWFCd1pIeWhScGpfaHlENVRKRXFMZ3o5eVVhakR0LVNMQ3dxYnhkZE9IaG0yRGx1RVV5d1RVSmYxbEhWSnNUczdGM1paS0NWVUxQdU5PeHRZT0tWcWpTYnpyZjVTNFQyaGVjcmJtbjYxTkhpbHFVTHZzLUtBMHVnLWprN1d2ZnI5WXRNeGJlQzJFSlFaVUVBdU1CSDFZRFNFY1FYa1Q4bWFGNjRyeUFRTlYwNkU?oc=5"
+title: "Директор НАБУ розповів про родинні зв'язки з начальником КМВА Ткаченком"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Директор НАБУ розповів про родинні зв'язки з начальником КМВА Ткаченком
+
+## Чому на цій шальці
+
+Внутрішня кадрово-корупційна тема без прямого впливу на переговори; вага низька.
+
+## Оригінал
+
+> Директор НАБУ розповів про свої родинні зв'язки з начальником КМВА Ткаченком - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMixgFBVV95cUxQRVBUQkhPcWJQZkJPNjRRUFdtelN5ejlqS2I2NklZMGRkazBoSDlRa2hrNjdFcWpvSF9OcWxWVmRYMFgwMXR2X1F1SDhDQnBWOUdxZ3JhbXNYQWdnMzNkc0VpZGcyd2NGSFVFZlRucEtGaEF5WDRINzVnRFBYX0E2dlRSaTgwYjdYY2lxbUJYazFpbGd3RzNHaEVsQjZjUDREdzlHbVhFWlhKWDRTbnYxZjVxYjdYd21CWktqZURUU0lMdmlnZnfSAcsBQVVfeXFMTXo3RFBwQnFLbVFFeE0xQ0ZhcUhQMzdtcWFCd1pIeWhScGpfaHlENVRKRXFMZ3o5eVVhakR0LVNMQ3dxYnhkZE9IaG0yRGx1RVV5d1RVSmYxbEhWSnNUczdGM1paS0NWVUxQdU5PeHRZT0tWcWpTYnpyZjVTNFQyaGVjcmJtbjYxTkhpbHFVTHZzLUtBMHVnLWprN1d2ZnI5WXRNeGJlQzJFSlFaVUVBdU1CSDFZRFNFY1FYa1Q4bWFGNjRyeUFRTlYwNkU?oc=5)

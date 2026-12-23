@@ -1,0 +1,28 @@
+---
+id: "politics-ua-ff6220348c"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-10-21T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxPa012cHFxUUtYWXM4S01UUF82ZFlOT3U2ZnpjbFMzcC16TXFHSENxb2Vwd3RLTzAzb2w1cTNlSkV0MnVER09JclNBZ0xzTnV0VWdjZ3d6UXo2U0pJTTdrcUIwMkxmaUVvczlWOVdad2FPUDVpT1gwYlJwd0FqTHZPd3FRMldTTTg4azVGZ1Y4QW44dDFkUC05SUxCQlpkeVVTbVBEQ0FNQllnd21GSjN0a3FQNFlxRGo2bUJPZVkzdThnS3N6dDdaNXBn0gHPAUFVX3lxTE1icmxDTTZsc1p3OTBuZ0dPbXZJWjdfT19LM1ZjdG5YX2xyZnlzSGp3aHc2T1BQVVZGRTN4UU16b0ZwNlpRV3lFdVJ3UEhlZFVXVXdlekkyTlp1UW0xUkJ2WUkzS2I1TWg0UXFpOV9FcHJZMExqNVZzN3JHY05kckFsS0lScHN0amNJRGpDVTRQRWVvVHVqVF9MaU1MT3FQbC1ZOWhvYTdzQnpsOWVwMUQ3LTZveWFodFJ5amNvZDNCTlZqbDg0NVZLZWh2YzUxcw?oc=5"
+title: "Бюджетний комітет підтримав збільшення зарплат військовим"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Бюджетний комітет Верховної Ради підтримав правку про підвищення грошового забезпечення військових, за словами депутата.
+
+## Чому на цій шальці
+
+Внутрішнє рішення про оплату військових, яке не змінює перспективи миру.
+
+## Оригінал
+
+> Бюджетний комітет ВР підтримав правку про збільшення зарплат військовим - депутат - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiygFBVV95cUxPa012cHFxUUtYWXM4S01UUF82ZFlOT3U2ZnpjbFMzcC16TXFHSENxb2Vwd3RLTzAzb2w1cTNlSkV0MnVER09JclNBZ0xzTnV0VWdjZ3d6UXo2U0pJTTdrcUIwMkxmaUVvczlWOVdad2FPUDVpT1gwYlJwd0FqTHZPd3FRMldTTTg4azVGZ1Y4QW44dDFkUC05SUxCQlpkeVVTbVBEQ0FNQllnd21GSjN0a3FQNFlxRGo2bUJPZVkzdThnS3N6dDdaNXBn0gHPAUFVX3lxTE1icmxDTTZsc1p3OTBuZ0dPbXZJWjdfT19LM1ZjdG5YX2xyZnlzSGp3aHc2T1BQVVZGRTN4UU16b0ZwNlpRV3lFdVJ3UEhlZFVXVXdlekkyTlp1UW0xUkJ2WUkzS2I1TWg0UXFpOV9FcHJZMExqNVZzN3JHY05kckFsS0lScHN0amNJRGpDVTRQRWVvVHVqVF9MaU1MT3FQbC1ZOWhvYTdzQnpsOWVwMUQ3LTZveWFodFJ5amNvZDNCTlZqbDg0NVZLZWh2YzUxcw?oc=5)

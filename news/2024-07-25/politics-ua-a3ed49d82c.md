@@ -1,0 +1,28 @@
+---
+id: "politics-ua-a3ed49d82c"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-07-25T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT01vV0hveXBKVHdPdWJBVmR0MWp6RDZ3STJUUlltclR1aWYtQVlqVVp2TURrZHdlclNsak5tRTNnTE5kUVU4cUJMbTB2MkxEUkF3ZkhzTFRidXAxYmdTb1UzN0ROZm9QSFFTa3hLemRVdHRQdEhSam9sb2t1N3FVSEZvNnNXdFhBM2FBMFNQSzdWcDh5QzZndWFXY0N0RVMtUlN0MG9QUFVOLTVnWkswOGh5akF0VVnSAbwBQVVfeXFMTno5czJMaERWTmhjVWJweVNreFlsUzQ4RjRYWm1aX2RyNmxlNG1HQnlXZ2hqMUNCOXNVV1ppSy1ldldnbkVsb2wxcmQySllKaEw3SUlNejhiMk9rOG9POTdWUUtCb2UwX1Q3TTczLWZreV9nTVRnRUxaUlE5RlYzT2pnQVJPbkVLTGEyTTZyUDlfVzNERUFoUjNRMzVveWdrMG1zUVlkaU9OaGRXVENhaXZvRlZuQ2Vtc2REd2w?oc=5"
+title: "Медведчук є підозрюваним у трьох кримінальних справах, заявила прокуратура"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Медведчук є підозрюваним у трьох кримінальних справах, заявила прокуратура
+
+## Чому на цій шальці
+
+Судове провадження щодо внутрішньої політики без впливу на переговори.
+
+## Оригінал
+
+> Медведчук є підозрюваним у трьох кримінальних справах - прокуратура - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMitwFBVV95cUxOT01vV0hveXBKVHdPdWJBVmR0MWp6RDZ3STJUUlltclR1aWYtQVlqVVp2TURrZHdlclNsak5tRTNnTE5kUVU4cUJMbTB2MkxEUkF3ZkhzTFRidXAxYmdTb1UzN0ROZm9QSFFTa3hLemRVdHRQdEhSam9sb2t1N3FVSEZvNnNXdFhBM2FBMFNQSzdWcDh5QzZndWFXY0N0RVMtUlN0MG9QUFVOLTVnWkswOGh5akF0VVnSAbwBQVVfeXFMTno5czJMaERWTmhjVWJweVNreFlsUzQ4RjRYWm1aX2RyNmxlNG1HQnlXZ2hqMUNCOXNVV1ppSy1ldldnbkVsb2wxcmQySllKaEw3SUlNejhiMk9rOG9POTdWUUtCb2UwX1Q3TTczLWZreV9nTVRnRUxaUlE5RlYzT2pnQVJPbkVLTGEyTTZyUDlfVzNERUFoUjNRMzVveWdrMG1zUVlkaU9OaGRXVENhaXZvRlZuQ2Vtc2REd2w?oc=5)

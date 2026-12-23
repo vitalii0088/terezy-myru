@@ -1,0 +1,20 @@
+---
+id: "politics-ua-8bbdb51d53"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-12-23T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFRWRXY5QTBVOTh3RTNJakVNbFVKQkxWSHpkMFFWcnhzT1pMbmJ5VUFEVkZneFdPdXpUeXJqY3hwc0daR2x2SXpvWGFXR2gwa3ItSE52ZklNWW9jMENQZnR1MUtBWGxLMThEVm1UdExseVppSVFMd1lubTk2b1JwZW92UzZrSXhPbldrRVVYdjJKb2NWUEdXdWlCNXAzWWFM0gGmAUFVX3lxTE1zXzZ1QTFLRERVR1cteGpQaFkwTlA4T0hjX3FwUDRmbmtlZ250bVBxVnJxTVRlMHJlcklBMXh6anRQQ1Z6SmptdzFkWFNzdjdqU25zTlUzX3RzSzU0aFdTRzlNSFJqNll2aTY4eURwUkJBekFJd1NtbmlSSmNwT3ZxTTJlYnkzQ2JhU1hkVmxjTWljTWd5TGtfRy1xN1VwN0NzejY4OEE?oc=5"
+title: "Російському співаку Іраклі не дозволили в'їзд до Молдови"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Російського співака Іраклі не пустили в Молдову - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFRWRXY5QTBVOTh3RTNJakVNbFVKQkxWSHpkMFFWcnhzT1pMbmJ5VUFEVkZneFdPdXpUeXJqY3hwc0daR2x2SXpvWGFXR2gwa3ItSE52ZklNWW9jMENQZnR1MUtBWGxLMThEVm1UdExseVppSVFMd1lubTk2b1JwZW92UzZrSXhPbldrRVVYdjJKb2NWUEdXdWlCNXAzWWFM0gGmAUFVX3lxTE1zXzZ1QTFLRERVR1cteGpQaFkwTlA4T0hjX3FwUDRmbmtlZ250bVBxVnJxTVRlMHJlcklBMXh6anRQQ1Z6SmptdzFkWFNzdjdqU25zTlUzX3RzSzU0aFdTRzlNSFJqNll2aTY4eURwUkJBekFJd1NtbmlSSmNwT3ZxTTJlYnkzQ2JhU1hkVmxjTWljTWd5TGtfRy1xN1VwN0NzejY4OEE?oc=5)

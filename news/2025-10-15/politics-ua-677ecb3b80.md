@@ -1,0 +1,20 @@
+---
+id: "politics-ua-677ecb3b80"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-10-15T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGpKRmhrMXZmdm92UzFhdDhnMTZpa21McUV4Z0o3TExnRHNTMFVTX1lGMHNUU2VnMU5GdjNkdmRkUk1XUzd0RUtPeTRfQ1FoenBXX1NMV1doVGpIMUkxTko1OUVmcVQxT0dsbjYtMXNGVWItWkNKUHd0dUszb2Y0dUo0UU5EQzdscGRWc01QTzdOMW1LNXVFWFdTQXBJd3lLdzNGS1VQSHdNb1NPU0dGWmF4eDR3Z9IBuwFBVV95cUxNemUxbmhwUl92UlQyZlFWQTdxajQxNVRuWHJQWU5FQkRwbnhzTjNDekdETmhvMG5TM1dpYjMxRng5dkZxZlh4SVI3aG16dm0xdGtfTXp2bldRUFV2Wm1aaUlKQ1VCZGNBdnR0MjlCa09ubXBfU19XbDI1MFd3RDRMelBsVnhSWV9nMlZvT3NCNElqeTlpNzlEeGZaQWF5VThkblQtVDBjcTJzQlNYY0p4UDF4Q3VkWlptQzQ0?oc=5"
+title: "Назарію Яремчуку присвоїли звання «Почесний громадянин Буковини»"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Назарію Яремчуку присвоїли звання «Почесний громадянин Буковини» - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMitgFBVV95cUxNaGpKRmhrMXZmdm92UzFhdDhnMTZpa21McUV4Z0o3TExnRHNTMFVTX1lGMHNUU2VnMU5GdjNkdmRkUk1XUzd0RUtPeTRfQ1FoenBXX1NMV1doVGpIMUkxTko1OUVmcVQxT0dsbjYtMXNGVWItWkNKUHd0dUszb2Y0dUo0UU5EQzdscGRWc01QTzdOMW1LNXVFWFdTQXBJd3lLdzNGS1VQSHdNb1NPU0dGWmF4eDR3Z9IBuwFBVV95cUxNemUxbmhwUl92UlQyZlFWQTdxajQxNVRuWHJQWU5FQkRwbnhzTjNDekdETmhvMG5TM1dpYjMxRng5dkZxZlh4SVI3aG16dm0xdGtfTXp2bldRUFV2Wm1aaUlKQ1VCZGNBdnR0MjlCa09ubXBfU19XbDI1MFd3RDRMelBsVnhSWV9nMlZvT3NCNElqeTlpNzlEeGZaQWF5VThkblQtVDBjcTJzQlNYY0p4UDF4Q3VkWlptQzQ0?oc=5)

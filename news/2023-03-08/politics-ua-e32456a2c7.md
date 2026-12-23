@@ -1,0 +1,24 @@
+---
+id: "politics-ua-e32456a2c7"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-03-08T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVWVSNTFKVmlnUC1Kc2RKdmtmZFVNR2V4TmJhVUJhakN4c00zWjFhaFdjOHNiYjZ0Tk1jQ1V5M2xqUkxEWThKbHdmcXk2UFFpbktGU19leGZFOEk5c195dWZtR2dzQWhqZU93bmh3eFhOX3N2MFBuWHNzVFI5dk85M1VjQmZ6SlBIVk5tVkdDU0w0TGl3YTNJOGNPZ0ZzTVBST3J0Mi01clBDMVNfYzctWlRPTExka29uYkHSAb8BQVVfeXFMUDBXc2pmSjJ2bFNzTFBoazAwM0lrSG5hRXlkdHZrMTNWWkotT1pkZ001b251dFpDV2MxSnh5cVlhcE9JVEQxeTEtbEtMWUw2Vzhrcy0yTGJtSFZRaktkQTFMdW55d2pBMkhkTl9DMjE0djBzOU9YM1FET2RoYmxhYjM1ZjVWVHJHeEJ0b0tnWjlqandJanhqSHgweVVxR1dxc1FSNWRTS0c4aDdTM3NzbzRqSUdpQ2c2SFpILWE1cVk?oc=5"
+title: "Сергій Данилов, заступник директора Центру близькосхідних досліджень"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Чому на цій шальці
+
+Не стосується війни.
+
+## Оригінал
+
+> Сергій Данилов, заступник директора Центру близькосхідних досліджень - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiugFBVV95cUxNVWVSNTFKVmlnUC1Kc2RKdmtmZFVNR2V4TmJhVUJhakN4c00zWjFhaFdjOHNiYjZ0Tk1jQ1V5M2xqUkxEWThKbHdmcXk2UFFpbktGU19leGZFOEk5c195dWZtR2dzQWhqZU93bmh3eFhOX3N2MFBuWHNzVFI5dk85M1VjQmZ6SlBIVk5tVkdDU0w0TGl3YTNJOGNPZ0ZzTVBST3J0Mi01clBDMVNfYzctWlRPTExka29uYkHSAb8BQVVfeXFMUDBXc2pmSjJ2bFNzTFBoazAwM0lrSG5hRXlkdHZrMTNWWkotT1pkZ001b251dFpDV2MxSnh5cVlhcE9JVEQxeTEtbEtMWUw2Vzhrcy0yTGJtSFZRaktkQTFMdW55d2pBMkhkTl9DMjE0djBzOU9YM1FET2RoYmxhYjM1ZjVWVHJHeEJ0b0tnWjlqandJanhqSHgweVVxR1dxc1FSNWRTS0c4aDdTM3NzbzRqSUdpQ2c2SFpILWE1cVk?oc=5)

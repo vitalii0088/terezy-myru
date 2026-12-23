@@ -1,0 +1,28 @@
+---
+id: "politics-ua-eccf818370"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-12-25T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRjRKdm54cTM4eG9YVXlaYmE4MmFWakgtRlFkXzMzQ2Uycjl3aFdRQzFucmNiUzlEcGJqTWVEMkpOaGdpRGRoeUxJckFFdlF0M256MG1GWXlrZlBDOFZwdjBsdGU3a0ZEUTMzWThwajRaYm9VQmM4X1ZnMlo1RFBFMVh5bVFsUzdXQXZoLUxYdk9JaVoteTZ4N1JKSm1GYjRBOWVwaGVzZUhlVFpIYUlmblV2RdIBuAFBVV95cUxQYjJjWHFHSHpYdjJtUi1xOFNzVGVOWkUtdnFSTXdtQ3NiTVEtcGlEVTg4RU9sMFNyclgzTlJVSlQxX2ZycTlaaTgzN3JQeEkwaFJxUEcySTlweXl4TnhwV0xlSElGVWJzNVM2MVRYQ3hjOWNEdTdpYThUblQ0bENDQk5ZREt2RnBHb2wzZUNxeUR6aTg1ZnIzM0lHdWg3UEZrNW00Wm92M081c0d5ZWl5NmZBSDNvUVEw?oc=5"
+title: "Колишнього керівника столичного метро Брагінського оголосили в розшук"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Колишнього керівника столичного метро Брагінського оголосили в розшук
+
+## Чому на цій шальці
+
+Внутрішня корупційна справа, без прямого впливу на угоду.
+
+## Оригінал
+
+> Екскерівника столичного метро Брагінського оголосили у розшук - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiswFBVV95cUxQRjRKdm54cTM4eG9YVXlaYmE4MmFWakgtRlFkXzMzQ2Uycjl3aFdRQzFucmNiUzlEcGJqTWVEMkpOaGdpRGRoeUxJckFFdlF0M256MG1GWXlrZlBDOFZwdjBsdGU3a0ZEUTMzWThwajRaYm9VQmM4X1ZnMlo1RFBFMVh5bVFsUzdXQXZoLUxYdk9JaVoteTZ4N1JKSm1GYjRBOWVwaGVzZUhlVFpIYUlmblV2RdIBuAFBVV95cUxQYjJjWHFHSHpYdjJtUi1xOFNzVGVOWkUtdnFSTXdtQ3NiTVEtcGlEVTg4RU9sMFNyclgzTlJVSlQxX2ZycTlaaTgzN3JQeEkwaFJxUEcySTlweXl4TnhwV0xlSElGVWJzNVM2MVRYQ3hjOWNEdTdpYThUblQ0bENDQk5ZREt2RnBHb2wzZUNxeUR6aTg1ZnIzM0lHdWg3UEZrNW00Wm92M081c0d5ZWl5NmZBSDNvUVEw?oc=5)

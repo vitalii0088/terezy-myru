@@ -1,0 +1,28 @@
+---
+id: "politics-ua-e492d34aa6"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-01-15T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYWhOMlFTQ1hMaTIwRWhLZ01HZDlZMVpDd21ZeW0yQk9WNDJhQVg3MFRTdDVLZF9IODgzWlpIWURmVGlYWXZZRGI5VXRGWVN0TmxhX0JoUHl4aXB1a2pCVXVqRHhuSWFWNEVQLVJ3X0hERU1RT182TjMwZ0VDRUR2dnZ4M0s3eldyUHBvMnhfbV9JRWQxaUZiOXNiSHhTMWtDVF9MYXZTbXZPcU5CZGcyeUV5c3lzYjVkNGJwakMwYVFCT0FienBPMkdBTWtnWmNDcElmUXk0d254aW9TNlYtOEtaaUZxakXSAewBQVVfeXFMT0o1MWlpVm5nRlVwdHJSalg2WWNJcmZsZDZvdWxEVkZtV3NBUFduS3JLbVNueDdPQnFRa0ZIVE5ZV0JOemV0ZERIU1RDUWNNc3VLRTZrY2VUOW5FYTZyb2F5Z0lDN01pNkJ5NENxV01Fa1RLb25TTzlkQ1NwbGN0bU55ZWhKcDZrczZNZmx4ZUM0V25mRmRhdmxOWTc1UG9LaGs1aVkydU9TbVFORW10XzVOVEM5NzZ6SVp6eUpMdFpRdlppa1BKNk9KcVN5OS1NOVNBcGZBSE5wNUxkVDdmbjJxRjBKSEcxdUxHcVc?oc=5"
+title: "Рада повернула на повторне друге читання законопроєкт про відстрочку для контрактників 18–24 років"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Рада відправила на повторне друге читання законопроєкт про відстрочку для контрактників віком 18–24 роки.
+
+## Чому на цій шальці
+
+Внутрішнє мобілізаційне рішення без дії, що наближає чи віддаляє мир.
+
+## Оригінал
+
+> Рада відправила на повторне друге читання законопроєкт про відстрочку для контрактників 18-24 років - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYWhOMlFTQ1hMaTIwRWhLZ01HZDlZMVpDd21ZeW0yQk9WNDJhQVg3MFRTdDVLZF9IODgzWlpIWURmVGlYWXZZRGI5VXRGWVN0TmxhX0JoUHl4aXB1a2pCVXVqRHhuSWFWNEVQLVJ3X0hERU1RT182TjMwZ0VDRUR2dnZ4M0s3eldyUHBvMnhfbV9JRWQxaUZiOXNiSHhTMWtDVF9MYXZTbXZPcU5CZGcyeUV5c3lzYjVkNGJwakMwYVFCT0FienBPMkdBTWtnWmNDcElmUXk0d254aW9TNlYtOEtaaUZxakXSAewBQVVfeXFMT0o1MWlpVm5nRlVwdHJSalg2WWNJcmZsZDZvdWxEVkZtV3NBUFduS3JLbVNueDdPQnFRa0ZIVE5ZV0JOemV0ZERIU1RDUWNNc3VLRTZrY2VUOW5FYTZyb2F5Z0lDN01pNkJ5NENxV01Fa1RLb25TTzlkQ1NwbGN0bU55ZWhKcDZrczZNZmx4ZUM0V25mRmRhdmxOWTc1UG9LaGs1aVkydU9TbVFORW10XzVOVEM5NzZ6SVp6eUpMdFpRdlppa1BKNk9KcVN5OS1NOVNBcGZBSE5wNUxkVDdmbjJxRjBKSEcxdUxHcVc?oc=5)

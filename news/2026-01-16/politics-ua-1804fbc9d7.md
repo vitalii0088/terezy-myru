@@ -1,0 +1,29 @@
+---
+id: "politics-ua-1804fbc9d7"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-01-16T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjlCaS1VcjdJR3NvdGlReGJUcXpBYUpQNWgzWjhPODdnTzY3MjRQdjB1Nk8xOXZYbWkydEVjTVNSbVJvV0hIZkx5UjF4THRfclJWYjJsRkpacEVZQTE5OS04UlNYOThlR1RVTURFUkVCbElxUWZ2MDcxRTJNVEZWNmxqSFNkZXZ4SnkwVUxaYU4xLWp3MlpqQmlybElBRDVJVTZQeXh0dTg0ekhpU09oRVlUMTByZVEtdG1JWEZhZ0ZPV0gyQkM4WFN6ONIB0AFBVV95cUxPOVAxbWswN2YxSEhJTU9jMnpUdkJrNk0yQXo2VFlTcFlIdjFjNTZoYXUtVi1WTG5ONGg5N19sNFZqS1o4RlNsS0tKa0puMGJyQ3hFWWZjSks0czJ0ZFljOVBhYmZzbjRYZVJDTnhWekttcXRmVlBIZmtkZUV0Y2NZYVc4bG0wRllfTGVqcHNmTTJFb3RDQ1VXQ19PVFFZUkhsOXp1S1NSVzg0UnR3UUZZdUR1cHZzWk9iSi1XT1gxem1TY0VkZlZzSmxPWW1nczhf?oc=5"
+title: "Прокурор заявив про ризик переховування Тимошенко від слідства і суду"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+event: "bbc-ua-e6d239975d"
+---
+
+## Суть
+
+Прокурор заявив про ризик переховування Тимошенко від слідства і суду
+
+## Чому на цій шальці
+
+Частина внутрішньої судової справи без впливу на війну.
+
+## Оригінал
+
+> ‎Прокурор заявив про ризик переховування Тимошенко від органів слідства і суду - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjlCaS1VcjdJR3NvdGlReGJUcXpBYUpQNWgzWjhPODdnTzY3MjRQdjB1Nk8xOXZYbWkydEVjTVNSbVJvV0hIZkx5UjF4THRfclJWYjJsRkpacEVZQTE5OS04UlNYOThlR1RVTURFUkVCbElxUWZ2MDcxRTJNVEZWNmxqSFNkZXZ4SnkwVUxaYU4xLWp3MlpqQmlybElBRDVJVTZQeXh0dTg0ekhpU09oRVlUMTByZVEtdG1JWEZhZ0ZPV0gyQkM4WFN6ONIB0AFBVV95cUxPOVAxbWswN2YxSEhJTU9jMnpUdkJrNk0yQXo2VFlTcFlIdjFjNTZoYXUtVi1WTG5ONGg5N19sNFZqS1o4RlNsS0tKa0puMGJyQ3hFWWZjSks0czJ0ZFljOVBhYmZzbjRYZVJDTnhWekttcXRmVlBIZmtkZUV0Y2NZYVc4bG0wRllfTGVqcHNmTTJFb3RDQ1VXQ19PVFFZUkhsOXp1S1NSVzg0UnR3UUZZdUR1cHZzWk9iSi1XT1gxem1TY0VkZlZzSmxPWW1nczhf?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-8d078be169"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-04-24T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlN3eEU4MHF1Zmc2Wm8tUWhZdk9fVUl2dUl4Z0NhUWI4RWE3djd0T1hGZGVIbUhxdW1hd2c2MWFSbnhQV2hYNFhCR0VqS3p2LXlFcmFLOEdBUUhtLTNqd2xhVTlzbWxVaUhFV0E5eDM5ZzhlUHVUVFRZY1hIRVNyb0lhdzB0VVl3SDlrd1k3WEx1Nld4ODNhTnJLWXFJd3AwdkZOSlVuaHVpb0ZIcTZJa0UzWXJITERtaVo1YXZkQlNyT1VKeGVB0gHMAUFVX3lxTFA0R1QwTDFkRmlGUnRsYkprNDJ3aFUzdzlVelFHaHZjTWpvcmNTMnNTRHN6OXlCYkFMOWZqN0xELWYtWmlZNlRPMkZmWnA4ZDBtQzQwZkluTm0xcnllSjFyVXhtMUlGQl9fMDhvRlFJSGdiMlVYTDBJOEttMDVVQ0tWZmRCOTlyS0ZDVF93V21UT0psV2dUYU43LU13Z3IzRGQzZ1AxOXlhUmY3TThuZmhJdFAyYW1aQkVrdHE0Z05GbWQ2Wk4ycV9NRmhqZg?oc=5"
+title: "В Україні заочно оголосили підозру керівнику ЛДПР Слуцькому"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+В Україні заочно оголосили підозру керівнику ЛДПР Слуцькому
+
+## Чому на цій шальці
+
+Правова дія проти російського політика, без впливу на переговори.
+
+## Оригінал
+
+> В Україні заочно оголосили підозру керівнику російської партії «ЛДПР» Слуцькому - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlN3eEU4MHF1Zmc2Wm8tUWhZdk9fVUl2dUl4Z0NhUWI4RWE3djd0T1hGZGVIbUhxdW1hd2c2MWFSbnhQV2hYNFhCR0VqS3p2LXlFcmFLOEdBUUhtLTNqd2xhVTlzbWxVaUhFV0E5eDM5ZzhlUHVUVFRZY1hIRVNyb0lhdzB0VVl3SDlrd1k3WEx1Nld4ODNhTnJLWXFJd3AwdkZOSlVuaHVpb0ZIcTZJa0UzWXJITERtaVo1YXZkQlNyT1VKeGVB0gHMAUFVX3lxTFA0R1QwTDFkRmlGUnRsYkprNDJ3aFUzdzlVelFHaHZjTWpvcmNTMnNTRHN6OXlCYkFMOWZqN0xELWYtWmlZNlRPMkZmWnA4ZDBtQzQwZkluTm0xcnllSjFyVXhtMUlGQl9fMDhvRlFJSGdiMlVYTDBJOEttMDVVQ0tWZmRCOTlyS0ZDVF93V21UT0psV2dUYU43LU13Z3IzRGQzZ1AxOXlhUmY3TThuZmhJdFAyYW1aQkVrdHE0Z05GbWQ2Wk4ycV9NRmhqZg?oc=5)

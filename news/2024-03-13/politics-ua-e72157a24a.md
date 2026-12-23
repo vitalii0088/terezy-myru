@@ -1,0 +1,28 @@
+---
+id: "politics-ua-e72157a24a"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-03-13T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdVhXUnREbDZIalFLdHhyellGR0ZzTFVYTHpnYXExUnlMcGlHZzBqaUpGcVVaWUp6TXd5SU9nOWxGS1dHa0MxSmhBTEFBV0lMQ1ItQ3FvZS1ZWkRsSllaTUNrbHkzeWpDSzBvSnJTYW5aZFdMRjNHal9XXzZxaGg2Um13T0xsX3lOMlRhNzZuX185dUNtRDFCRUR4dHBPM1l4Z0VvZE4zWHFLU296VFk0djR2Z01pRDlHb1VB0gHAAUFVX3lxTE9wd3FpeTJvNUczM0pSX19ZdGxvSnNUN195ZDRTbVVaM1ZBLURCcjNWOEMzVld4VlVHaEJvdXhSYlN6Q3AtWjZ4QmctY192bTJCRkJNbm9iLXVqSHdXQVRfa2VNTXZBLWpIcXV4azVFTkgyc0l6elctQXZ5VVpBN0JRR2lnWFUzTlI3c1FJU2wxRGU0NUp2ODN5Ym5aaEh4UHVya1QySjhhYlN4OUhmb1VDWGtXTEFQWGQ2bjJSd1FieA?oc=5"
+title: "Військовий порадив, яким джерелам інформації довіряти під час війни"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Військовий порадив, яким джерелам інформації довіряти під час війни
+
+## Чому на цій шальці
+
+Поради щодо інформації, без впливу на хід війни.
+
+## Оригінал
+
+> Військовий порадив джерела інформації, яким можна довіряти під час війни - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdVhXUnREbDZIalFLdHhyellGR0ZzTFVYTHpnYXExUnlMcGlHZzBqaUpGcVVaWUp6TXd5SU9nOWxGS1dHa0MxSmhBTEFBV0lMQ1ItQ3FvZS1ZWkRsSllaTUNrbHkzeWpDSzBvSnJTYW5aZFdMRjNHal9XXzZxaGg2Um13T0xsX3lOMlRhNzZuX185dUNtRDFCRUR4dHBPM1l4Z0VvZE4zWHFLU296VFk0djR2Z01pRDlHb1VB0gHAAUFVX3lxTE9wd3FpeTJvNUczM0pSX19ZdGxvSnNUN195ZDRTbVVaM1ZBLURCcjNWOEMzVld4VlVHaEJvdXhSYlN6Q3AtWjZ4QmctY192bTJCRkJNbm9iLXVqSHdXQVRfa2VNTXZBLWpIcXV4azVFTkgyc0l6elctQXZ5VVpBN0JRR2lnWFUzTlI3c1FJU2wxRGU0NUp2ODN5Ym5aaEh4UHVya1QySjhhYlN4OUhmb1VDWGtXTEFQWGQ2bjJSd1FieA?oc=5)

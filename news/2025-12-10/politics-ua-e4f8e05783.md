@@ -1,0 +1,28 @@
+---
+id: "politics-ua-e4f8e05783"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-12-10T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbng1RDFGRVVHV3F5MXBPejEyTkI3TzhaaFkzcnRONTlHbUh6enprVzVxTzF0Rjd6Zk5wdGlyMTRyRFhuV24tZkJnQS1ZblIwMnBYNmlGWmIzRHV3TjNUYy1nUVZwMTVMNDVLdUJxaFhwa2dUbGxJZG5RU1lmcFhkeDJVandWdFhfMGFmak5ZOU83akVjM3hRUV8tY0xxODZkdHRSaVVaejEyZmtEQ1VEdDNka1ktREQ5NERqWUJoU1FQLVZPSnlWSWxrd0VoVU05NVlZUnRDQlBFMXZKcHVsZ9IB5gFBVV95cUxONnJZdjlnYWRZaG83X0x1ZU1KQjNWX2xUQ2VrUEE0bFp6NUZTRXBnWFdFcnhzLW93VEFXQjMyY3VfdWYxOExtbDBOSTE1RnhWdlRHSmFoQU01SF91M0U2V0RUTFhLSG9rNlJGaFZjQnAySndJUC1ONXh0SlZ1S3hIN09NV1JhZGEtNEtJVnh2QlVvUUJDcmo0WjJmNHlwaVJXZk0zMmlRYkI1ODUzOGhlX21OS1BMNVRDWDRPQ1NqY2hTWDdYempGZjdUWVg5R2k4S0ZLREVMcEhKbWR0UlJmWWtXZGxPQQ?oc=5"
+title: "У ДБР не збереглося відео з офісу у справі «Мідас»"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Укрінформ повідомляє, що відео, де могли бути зафіксовані розмови у справі «Мідас», не збереглося.
+
+## Чому на цій шальці
+
+Корупційна справа всередині країни, яка не впливає на переговори.
+
+## Оригінал
+
+> У ДБР не збереглося відео, де могли бути зафіксовані розмови в офісі з фігурантами справи «Мідас» - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbng1RDFGRVVHV3F5MXBPejEyTkI3TzhaaFkzcnRONTlHbUh6enprVzVxTzF0Rjd6Zk5wdGlyMTRyRFhuV24tZkJnQS1ZblIwMnBYNmlGWmIzRHV3TjNUYy1nUVZwMTVMNDVLdUJxaFhwa2dUbGxJZG5RU1lmcFhkeDJVandWdFhfMGFmak5ZOU83akVjM3hRUV8tY0xxODZkdHRSaVVaejEyZmtEQ1VEdDNka1ktREQ5NERqWUJoU1FQLVZPSnlWSWxrd0VoVU05NVlZUnRDQlBFMXZKcHVsZ9IB5gFBVV95cUxONnJZdjlnYWRZaG83X0x1ZU1KQjNWX2xUQ2VrUEE0bFp6NUZTRXBnWFdFcnhzLW93VEFXQjMyY3VfdWYxOExtbDBOSTE1RnhWdlRHSmFoQU01SF91M0U2V0RUTFhLSG9rNlJGaFZjQnAySndJUC1ONXh0SlZ1S3hIN09NV1JhZGEtNEtJVnh2QlVvUUJDcmo0WjJmNHlwaVJXZk0zMmlRYkI1ODUzOGhlX21OS1BMNVRDWDRPQ1NqY2hTWDdYempGZjdUWVg5R2k4S0ZLREVMcEhKbWR0UlJmWWtXZGxPQQ?oc=5)

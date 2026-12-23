@@ -1,0 +1,20 @@
+---
+id: "politics-ua-14063848cd"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-08-13T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbUV0bHFkaTZ2T0NLNlQ3UXBCRURwdkpzTjZDRlFwMWlyMXFuUjU4UzJpd1E3aGcxN0dTT2ZPbmZDei1sSXFCblBubjJFS0FqbWhTZFBwWVY1VUpzSXVyRkV3MWs0NlBPRGxEMUNwSTJsM3Q2aXFBdVM2Z1ZYeFo0ckZFcHhVSUdYN0RIM01VVGJiUdIBlwFBVV95cUxQWlRsZGJzUGRoazM4c0ZaSDhiODctaElrUE9XRUtGRUlsUXhQRnhXWTZYRlloR3ZRdkRMZGJZNzZVZnpNSkwwRE1sNllXdzZyeHBXT25jYmtDcmJUZTlqaUxZUlZyT2JWWDVBNi1CbS1VWGdzVUwyeWZVZEd2NFN6OWJrSmFHbkFZLWs0aEZQZzRZejNnYkFn?oc=5"
+title: "Родеріх Кізеветтер, депутат Бундестагу - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Родеріх Кізеветтер, депутат Бундестагу - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMikgFBVV95cUxPbUV0bHFkaTZ2T0NLNlQ3UXBCRURwdkpzTjZDRlFwMWlyMXFuUjU4UzJpd1E3aGcxN0dTT2ZPbmZDei1sSXFCblBubjJFS0FqbWhTZFBwWVY1VUpzSXVyRkV3MWs0NlBPRGxEMUNwSTJsM3Q2aXFBdVM2Z1ZYeFo0ckZFcHhVSUdYN0RIM01VVGJiUdIBlwFBVV95cUxQWlRsZGJzUGRoazM4c0ZaSDhiODctaElrUE9XRUtGRUlsUXhQRnhXWTZYRlloR3ZRdkRMZGJZNzZVZnpNSkwwRE1sNllXdzZyeHBXT25jYmtDcmJUZTlqaUxZUlZyT2JWWDVBNi1CbS1VWGdzVUwyeWZVZEd2NFN6OWJrSmFHbkFZLWs0aEZQZzRZejNnYkFn?oc=5)

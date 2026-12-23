@@ -1,0 +1,20 @@
+---
+id: "politics-ua-c1f72b8984"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-11-16T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd3RMSnExOFR0TlBlU2J0a1loRldTVlNjaVRBZE52VmhPY3JoLUZreXZpVWJ1SHpYZ0NaNHlHblgzclFqTVNMZkRjV0pFOFZMeHJPZElxUGI0cXl5RDR0bVltR2pPYmJ2SFpJdGRMUW95eVNubDhrbFFiZWkwT3JreHBTYXZOU3lkSkFGQ1JvdUdsTjhXcW1zOW9LUnlDb3A3czJFbVBNeWZ2MUdSM3dLQzN5OVZHUHlEOHdTSdIBwgFBVV95cUxOLXBYMjlxQVE1d214ZmptcVMwRmVwT3Znd1RnSVZWbmo1NXJtUVRjc0w4dVZWYkFGSTRtS1JJY2pyRVdxV1VPckdZZmh4SFNEN0hhLXJyN0tkUm84WHhsaG56WGYwc2NHR1JuSTNqMGR2UmF0SWYzbnFJWnM0ZFBYRmZ5NmVQNVl3a095SllFZlUtNm1TcWhWQkJkeWhXMENTX2lha1pFX3JMMkRGa2g2Vzg4RkhobnRmSnY4SUVyZkpUQQ?oc=5"
+title: "Жан Беленюк — кандидат на посаду президента НОК"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Жан Беленюк, олімпійський чемпіон, депутат ВР, кандидат в президенти НОК - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivAFBVV95cUxPd3RMSnExOFR0TlBlU2J0a1loRldTVlNjaVRBZE52VmhPY3JoLUZreXZpVWJ1SHpYZ0NaNHlHblgzclFqTVNMZkRjV0pFOFZMeHJPZElxUGI0cXl5RDR0bVltR2pPYmJ2SFpJdGRMUW95eVNubDhrbFFiZWkwT3JreHBTYXZOU3lkSkFGQ1JvdUdsTjhXcW1zOW9LUnlDb3A3czJFbVBNeWZ2MUdSM3dLQzN5OVZHUHlEOHdTSdIBwgFBVV95cUxOLXBYMjlxQVE1d214ZmptcVMwRmVwT3Znd1RnSVZWbmo1NXJtUVRjc0w4dVZWYkFGSTRtS1JJY2pyRVdxV1VPckdZZmh4SFNEN0hhLXJyN0tkUm84WHhsaG56WGYwc2NHR1JuSTNqMGR2UmF0SWYzbnFJWnM0ZFBYRmZ5NmVQNVl3a095SllFZlUtNm1TcWhWQkJkeWhXMENTX2lha1pFX3JMMkRGa2g2Vzg4RkhobnRmSnY4SUVyZkpUQQ?oc=5)

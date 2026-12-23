@@ -1,0 +1,28 @@
+---
+id: "politics-ua-8be7f47461"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-11-14T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPR00ydGdMVDJtdHAwZkxIVURxdEhDVmFGOWV4bVNwR1B5VGYzU2twWFRoNEEyX3ZkWVBOOXUxdG13QWpjVkllemtkT0lacEY1TEZaVTFabDRlcWdpZ0ZfMWh5emJBdkZGUmRMeFFvYS14d2hlZ3BVYVFXOVhaZHlPckNiUDJVcjMzZTkxRzEwRFZDYkhiNGRNdWFSMDRzdlhXVldkb1JlRHI4ZHpEcDhucEctdEg2SUx6ZGx5OGRwTENiSUx2bHE1Vnd3NGx5eHFuVnNxcGNvcVRoVWhpVnfSAeMBQVVfeXFMTkRUVnVsc1BKck9NTE9XSW1DNXBxZlUxQm5fOC05MTRXS3NxdHVyNllHZ1c1OHkyUC1GZUVaQjhMdnhHc0hxLWNib2FlUVhJVXhDTFJGOFI1TmI5WTRrc0J1eldfeFlWcEF5QUQyRkJheUNXMVJOaFFUNGFWTS0tT0JHU1hLWVdFMXVxWVBmRExwdDVON0huMC1XRGx1d0gwRG5Vd1B6NjJ2LTYzVU15eUhpQlUzRHRCczE0d2FDNmdncVdrbDlrbVRrakpINTFKVGpkemNPRjdSY1NXZFV2cGFGRHc?oc=5"
+title: "Підозрюваний у держзраді депутат Деркач увійшов до оборонного комітету Ради Федерації"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Підозрюваний у держзраді депутат Деркач увійшов до оборонного комітету Ради Федерації
+
+## Чому на цій шальці
+
+Кадрове рішення в російських елітах без впливу на переговори.
+
+## Оригінал
+
+> Підозрюваний у держзраді депутат-втікач Деркач увійшов до оборонного комітету Ради Федерацій - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPR00ydGdMVDJtdHAwZkxIVURxdEhDVmFGOWV4bVNwR1B5VGYzU2twWFRoNEEyX3ZkWVBOOXUxdG13QWpjVkllemtkT0lacEY1TEZaVTFabDRlcWdpZ0ZfMWh5emJBdkZGUmRMeFFvYS14d2hlZ3BVYVFXOVhaZHlPckNiUDJVcjMzZTkxRzEwRFZDYkhiNGRNdWFSMDRzdlhXVldkb1JlRHI4ZHpEcDhucEctdEg2SUx6ZGx5OGRwTENiSUx2bHE1Vnd3NGx5eHFuVnNxcGNvcVRoVWhpVnfSAeMBQVVfeXFMTkRUVnVsc1BKck9NTE9XSW1DNXBxZlUxQm5fOC05MTRXS3NxdHVyNllHZ1c1OHkyUC1GZUVaQjhMdnhHc0hxLWNib2FlUVhJVXhDTFJGOFI1TmI5WTRrc0J1eldfeFlWcEF5QUQyRkJheUNXMVJOaFFUNGFWTS0tT0JHU1hLWVdFMXVxWVBmRExwdDVON0huMC1XRGx1d0gwRG5Vd1B6NjJ2LTYzVU15eUhpQlUzRHRCczE0d2FDNmdncVdrbDlrbVRrakpINTFKVGpkemNPRjdSY1NXZFV2cGFGRHc?oc=5)

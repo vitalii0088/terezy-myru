@@ -1,0 +1,28 @@
+---
+id: "politics-ua-f3d765ef75"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-06-23T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeHJYRXd1THR6WWhrVFNDRlFrMnREQ0lMZ0xOWjc3eVRCNTFJRTg1Si1QOGNqQ05wel93X0NxWnh3NlYyVXIyR3VmWjNLV0l5OHJYeHFxOGpOczZsYUk3bUlBaHp0TWJQUGYtdnhBMnRqb0o5NGNyV0FRRld4emhYZUhkMUthd2JhaG4xTzJnWjJIbTFyclQ5X3pBX09IRS1nSTNTaE51SXNaYXlrSnNER1UtZEh0bXJCUXg2d1NOONIBxAFBVV95cUxNYjJOdTc2VDA5Q1RjU3VpLTFxM1ZkbTMxYkJ0bi01SzlfTU9lUzRLQ1RLR1FJYklFVmFka2xIS3hmTVRES3RVeVhWRHkyWVpYRHNReVZ1d291YzZTek91YVhfM1lhanhBTERSd3VHanA1NV95Tk93U1NqUW5BcjZoOFFZc1Q0UHJpbTZ5OXFuaXl5ckZrNUVxTk1HUE5rRlZYSmFsVWJWamFTNUgtWElGX2JUMDVZSGpwQjVzR3VGLW5nX3I4?oc=5"
+title: "Розстріляний окупантами пам'ятник Шевченку відновили на Чернігівщині"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Розстріляний окупантами пам'ятник Шевченку відновили на Чернігівщині
+
+## Чому на цій шальці
+
+Відновлення пам'ятника; не впливає на переговори чи бойові дії.
+
+## Оригінал
+
+> Розстріляний загарбниками пам'ятник Шевченку відновили на Чернігівщині - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivwFBVV95cUxNeHJYRXd1THR6WWhrVFNDRlFrMnREQ0lMZ0xOWjc3eVRCNTFJRTg1Si1QOGNqQ05wel93X0NxWnh3NlYyVXIyR3VmWjNLV0l5OHJYeHFxOGpOczZsYUk3bUlBaHp0TWJQUGYtdnhBMnRqb0o5NGNyV0FRRld4emhYZUhkMUthd2JhaG4xTzJnWjJIbTFyclQ5X3pBX09IRS1nSTNTaE51SXNaYXlrSnNER1UtZEh0bXJCUXg2d1NOONIBxAFBVV95cUxNYjJOdTc2VDA5Q1RjU3VpLTFxM1ZkbTMxYkJ0bi01SzlfTU9lUzRLQ1RLR1FJYklFVmFka2xIS3hmTVRES3RVeVhWRHkyWVpYRHNReVZ1d291YzZTek91YVhfM1lhanhBTERSd3VHanA1NV95Tk93U1NqUW5BcjZoOFFZc1Q0UHJpbTZ5OXFuaXl5ckZrNUVxTk1HUE5rRlZYSmFsVWJWamFTNUgtWElGX2JUMDVZSGpwQjVzR3VGLW5nX3I4?oc=5)

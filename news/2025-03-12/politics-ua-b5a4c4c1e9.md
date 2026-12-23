@@ -1,0 +1,28 @@
+---
+id: "politics-ua-b5a4c4c1e9"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-03-12T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVXdoUlBQZzZBRUVXaldxbDVheG9yX3hHSlhLMGQ1N0tMcVpEaTNnclVzOWprYTJIOFQxS3JlVzhvMDFidmNGd25EUkdtTWhlUkpDNEhrLVAzRERmRmFFcktLSmpkX1pQZVhIanZ0b1NzdDFCaFkwM05DT3Y0OUVreGx6cVZBcl9ZS3J0UUhpNUxDckd2R19McHowNGp4VTNrMmQ1Q1gxX1RhYVFOLV8yc2ZIWkNZY2MxWUFGbGl6TmtKbkllc3VWVtIBzgFBVV95cUxPYlEtQm5iVzh5dm5wLUZJRThUNVRBRm1xeUZlakl3MUJfcjk0WGFJUXlQNENwbXJHQmhwVGhsbWNoTDhKQlhEdFZnWkVZeUtpbW1xSWJqbnEwVGlJbWlGUVJoNGNwSXR2My0yMk9xd0NzVlpiSlp1bU1aNHpuMWFOSl9obUkyVmVxQjVGX2lwM2UyMDQ4eWRxcTFmSlpLZ3lMSnNUR0doOUMyVzhYUkdLQ29WLWJNcElUTzdmeGxGamR3UTRQMUNDWjdBbC1Hdw?oc=5"
+title: "Мобілізація та воєнний стан не припиняться під час перемир'я, каже депутат"
+pan: "neutral"
+weight: 1
+theme: "talks"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Мобілізація та воєнний стан не припиняться під час перемир'я, каже депутат
+
+## Чому на цій шальці
+
+Уточнення позиції Києва щодо внутрішніх рішень, без нової дії.
+
+## Оригінал
+
+> Україна не припинятиме мобілізацію та воєнний стан під час перемир’я - депутат - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVXdoUlBQZzZBRUVXaldxbDVheG9yX3hHSlhLMGQ1N0tMcVpEaTNnclVzOWprYTJIOFQxS3JlVzhvMDFidmNGd25EUkdtTWhlUkpDNEhrLVAzRERmRmFFcktLSmpkX1pQZVhIanZ0b1NzdDFCaFkwM05DT3Y0OUVreGx6cVZBcl9ZS3J0UUhpNUxDckd2R19McHowNGp4VTNrMmQ1Q1gxX1RhYVFOLV8yc2ZIWkNZY2MxWUFGbGl6TmtKbkllc3VWVtIBzgFBVV95cUxPYlEtQm5iVzh5dm5wLUZJRThUNVRBRm1xeUZlakl3MUJfcjk0WGFJUXlQNENwbXJHQmhwVGhsbWNoTDhKQlhEdFZnWkVZeUtpbW1xSWJqbnEwVGlJbWlGUVJoNGNwSXR2My0yMk9xd0NzVlpiSlp1bU1aNHpuMWFOSl9obUkyVmVxQjVGX2lwM2UyMDQ4eWRxcTFmSlpLZ3lMSnNUR0doOUMyVzhYUkdLQ29WLWJNcElUTzdmeGxGamR3UTRQMUNDWjdBbC1Hdw?oc=5)

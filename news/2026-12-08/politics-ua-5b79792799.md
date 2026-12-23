@@ -1,0 +1,28 @@
+---
+id: "politics-ua-5b79792799"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-08T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWWs5enBRdTZ6ekxVUVI5d3I0VDljWlk3RFhCdlRmTlVmdzdxWlVtTmN6NFlxeVdDQThmdkxhblBqUWFPNnl5SkExSGlZdnVQWm9wakcxT1BXQUtlQUp6MVAxLU0yV1lIdmREa0xmNFVGaXdQcFV6YV9laXN1SUdfRENid0VUYlhsRTNIeHgydlF1T0JrOEgtcDh0dkZHaHNoRFNIY013Ujg3Z25PZnV2SldocDV3LV9Tc2NwWU43Q2RLUzdBcF9BR19MbWRsT1VodFFjRjR2MmRzQdIB3wFBVV95cUxObUplQ1AySkI1WXhpd3lNdzdkdThDcVg3bmdFVVdIWnJyNFNibXpPZFMzS3ZMVnJXTU40cHRKaVFnMDdVeWREa1pybXEwY0w1dFNHZUxFTVprQmlmY0xiWEJIOUtXX0YzSG8wS3FkZ0V4cVh2VmRrdlFKdnBTamU4RVNQcGJsWUxnUzdxOHUySUZrYjFUOFl6NXVhcGh5WlN2RXdONGMxbWxsQUtTcGYwX19Ud0NyTUtvWlRKVUtySklSSEtVSmhITGFzcVNjNTBfT05pTnBuNFUyRXhJVVZR?oc=5"
+title: "Наливайко: готові адмініструвати програму підтримки редакцій, які постраждали від ударів РФ"
+pan: "neutral"
+weight: 1
+theme: "aid"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Наливайко: готові адмініструвати програму підтримки редакцій, які постраждали від ударів РФ
+
+## Чому на цій шальці
+
+Це допомога медіа без впливу на переговори.
+
+## Оригінал
+
+> Наливайко: Готові адмініструвати програму підтримки редакцій, які постраждали від ударів РФ - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWWs5enBRdTZ6ekxVUVI5d3I0VDljWlk3RFhCdlRmTlVmdzdxWlVtTmN6NFlxeVdDQThmdkxhblBqUWFPNnl5SkExSGlZdnVQWm9wakcxT1BXQUtlQUp6MVAxLU0yV1lIdmREa0xmNFVGaXdQcFV6YV9laXN1SUdfRENid0VUYlhsRTNIeHgydlF1T0JrOEgtcDh0dkZHaHNoRFNIY013Ujg3Z25PZnV2SldocDV3LV9Tc2NwWU43Q2RLUzdBcF9BR19MbWRsT1VodFFjRjR2MmRzQdIB3wFBVV95cUxObUplQ1AySkI1WXhpd3lNdzdkdThDcVg3bmdFVVdIWnJyNFNibXpPZFMzS3ZMVnJXTU40cHRKaVFnMDdVeWREa1pybXEwY0w1dFNHZUxFTVprQmlmY0xiWEJIOUtXX0YzSG8wS3FkZ0V4cVh2VmRrdlFKdnBTamU4RVNQcGJsWUxnUzdxOHUySUZrYjFUOFl6NXVhcGh5WlN2RXdONGMxbWxsQUtTcGYwX19Ud0NyTUtvWlRKVUtySklSSEtVSmhITGFzcVNjNTBfT05pTnBuNFUyRXhJVVZR?oc=5)

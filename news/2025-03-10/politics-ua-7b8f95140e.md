@@ -1,0 +1,28 @@
+---
+id: "politics-ua-7b8f95140e"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-03-10T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd3BYUk9ma3JCbERKNEh2dzZCMzlqWkpTdkhZcW5uUHFON1o5eFhza3lsYXo5WnZ3aUU1NDFGRG5rTHhBY2I5MG1wRzlsV3AzdHNoSi1DeGRwcVpIWTRPQnNXWEEteGZiU1k2eXdfNWxSbzJKcHlqS3ltNENRYlVXeFFiWHRic2xxY3kydW4yeHFiSjFZaHVMUzFpZGQtUXlycC00MEsyVnpzdTVhUFpuakgxRndtV19xcGxMYk5mWDl0N2JrdklpaHJyYXlpSXUxMzROZWFQc9IB3AFBVV95cUxNVmI2NWYzNWFCdkw3Ml9JYXF3VHVnR2NhSDBNWHhCeV9mTThqUXJMSS1FT1h5TFdFZ3BTbXEzcURMQWt1ME1QcDFaOUFVOTJjOThBZ0ZYcFY2R3VQMU1iNjRtZWhjSU5DQTNKRVJXWkoyV0FkT3hRckVUMzFqNGMyS2UweEdIWC1Pdzl1cy1XU1Nua3BxMVZuM1lLbzlidXJfWnpXblM4MVlzLVRJbU9pQnc2QXNnSVppQ3NjQWFpSVo2U3UwX2ZrSkdMS2J1TVF0WlVlb2ljS281OVBh?oc=5"
+title: "Начальник КМВА після розслідування Bihus.Info ініціює переформатування Ради оборони Києва"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Начальник КМВА після розслідування Bihus.Info ініціює переформатування Ради оборони Києва
+
+## Чому на цій шальці
+
+Внутрішня політика без прямого впливу на війну чи переговори.
+
+## Оригінал
+
+> Начальник КМВА після розслідування Bihus.Info ініціює переформатування Ради оборони Києва - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd3BYUk9ma3JCbERKNEh2dzZCMzlqWkpTdkhZcW5uUHFON1o5eFhza3lsYXo5WnZ3aUU1NDFGRG5rTHhBY2I5MG1wRzlsV3AzdHNoSi1DeGRwcVpIWTRPQnNXWEEteGZiU1k2eXdfNWxSbzJKcHlqS3ltNENRYlVXeFFiWHRic2xxY3kydW4yeHFiSjFZaHVMUzFpZGQtUXlycC00MEsyVnpzdTVhUFpuakgxRndtV19xcGxMYk5mWDl0N2JrdklpaHJyYXlpSXUxMzROZWFQc9IB3AFBVV95cUxNVmI2NWYzNWFCdkw3Ml9JYXF3VHVnR2NhSDBNWHhCeV9mTThqUXJMSS1FT1h5TFdFZ3BTbXEzcURMQWt1ME1QcDFaOUFVOTJjOThBZ0ZYcFY2R3VQMU1iNjRtZWhjSU5DQTNKRVJXWkoyV0FkT3hRckVUMzFqNGMyS2UweEdIWC1Pdzl1cy1XU1Nua3BxMVZuM1lLbzlidXJfWnpXblM4MVlzLVRJbU9pQnc2QXNnSVppQ3NjQWFpSVo2U3UwX2ZrSkdMS2J1TVF0WlVlb2ljS281OVBh?oc=5)

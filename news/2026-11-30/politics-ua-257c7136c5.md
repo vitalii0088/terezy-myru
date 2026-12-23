@@ -1,0 +1,28 @@
+---
+id: "politics-ua-257c7136c5"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-11-30T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOExRbXQxRGtTVWRQUTRTYjlOTUR0OTRyOHhaYk1xUUozb0U1SXR3eVhobEFYWTFkRmR6Zm5KeGJfdF9oYkNhUDZ2a1lZbTlnakVwbHctMHZNaTM2Vk5UOWxOT0hGbDEwYkdSc3ZMMFRyelBaQ05penY4dll4NlExU2t4c0hNaFl0OXJzV2k1SXdfOEJWYXA1X2Fac2lhZ3oxOGo0ekVfMEZyOTRudVAyWFhwcGRpLU5fajlfNkxlaXVIZ9IBxwFBVV95cUxOUDlXal9ERVFLMlJxWTVIVzlhazU0VXhjYVB6eVh6bHpRMDhSUWdmZHAzWUJQSkV5MEdscmE5UHg2ZklWYjVXcC1uRk01dXJRc0lDTTNDcGNDNjBDako4Q0trOHhwdVVwZHRsVVVlZTJ1dUlDNTl5S1g3cmZ2RURZY3pJb1VoZWxhVzNtYmwxVHFRa3lYU3lNdDY1c2NJVm1zOW5JeWdYSHJZN1dBb1V1emQzZldwNzdOZGo5T0paN2l1NzRTaGtr?oc=5"
+title: "Реформа СБУ: хто контролюватиме службу і коли чекати змін"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Реформа СБУ: хто контролюватиме службу і коли чекати змін
+
+## Чому на цій шальці
+
+Внутрішня політика воєнного часу без прямого впливу на угоду.
+
+## Оригінал
+
+> СБУ на порозі змін: хто контролюватиме спецслужбу і коли чекати реформи - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOExRbXQxRGtTVWRQUTRTYjlOTUR0OTRyOHhaYk1xUUozb0U1SXR3eVhobEFYWTFkRmR6Zm5KeGJfdF9oYkNhUDZ2a1lZbTlnakVwbHctMHZNaTM2Vk5UOWxOT0hGbDEwYkdSc3ZMMFRyelBaQ05penY4dll4NlExU2t4c0hNaFl0OXJzV2k1SXdfOEJWYXA1X2Fac2lhZ3oxOGo0ekVfMEZyOTRudVAyWFhwcGRpLU5fajlfNkxlaXVIZ9IBxwFBVV95cUxOUDlXal9ERVFLMlJxWTVIVzlhazU0VXhjYVB6eVh6bHpRMDhSUWdmZHAzWUJQSkV5MEdscmE5UHg2ZklWYjVXcC1uRk01dXJRc0lDTTNDcGNDNjBDako4Q0trOHhwdVVwZHRsVVVlZTJ1dUlDNTl5S1g3cmZ2RURZY3pJb1VoZWxhVzNtYmwxVHFRa3lYU3lNdDY1c2NJVm1zOW5JeWdYSHJZN1dBb1V1emQzZldwNzdOZGo5T0paN2l1NzRTaGtr?oc=5)

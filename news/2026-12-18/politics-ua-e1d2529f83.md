@@ -1,0 +1,20 @@
+---
+id: "politics-ua-e1d2529f83"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-18T13:05:04.000Z"
+url: "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMGZ0b01zQnVOSVA0cW9SVy1zNzM2RlZiWFVHenIxeGVWVnBIZFZueG5kYnFFMWE2TVFXVGVYRmlDUVAxOW0xVGJwVDRDVHNaMDhFYy1BZE1YR2xIQWk5VndSQzdtX1AzYnJVWFRGbnpYckYyWkZwOWJOREQzQXJUa3U2N1ZPZE5XbTRmblpEbG16Yjg0NnZLQzRhUGVUbFU0ZHBR0gGoAUFVX3lxTE00aTVGMUZWeUlwWnFaR3FYS1JoaEdScDV5TFVPdnZkWmxVZlphZDJ5Um5ET3VXVkhtVWdaLU5UNnNrZ3pkcGtRc19nbS14akE4czFwVlM3T1VwVjJYbERMWFJPYThYTzB0bEpmenUtalNaMTM1VW16dDhDeUlzQ3RmeXZrRWQwVWtGNVFSZ0ZJNGs0UDFrM0VDMFJMR284NDNTVFJsaWI5eA?oc=5"
+title: "Раді пропонують встановити Дні трипільської культури"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Раді пропонують встановити Дні трипільської культури - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMGZ0b01zQnVOSVA0cW9SVy1zNzM2RlZiWFVHenIxeGVWVnBIZFZueG5kYnFFMWE2TVFXVGVYRmlDUVAxOW0xVGJwVDRDVHNaMDhFYy1BZE1YR2xIQWk5VndSQzdtX1AzYnJVWFRGbnpYckYyWkZwOWJOREQzQXJUa3U2N1ZPZE5XbTRmblpEbG16Yjg0NnZLQzRhUGVUbFU0ZHBR0gGoAUFVX3lxTE00aTVGMUZWeUlwWnFaR3FYS1JoaEdScDV5TFVPdnZkWmxVZlphZDJ5Um5ET3VXVkhtVWdaLU5UNnNrZ3pkcGtRc19nbS14akE4czFwVlM3T1VwVjJYbERMWFJPYThYTzB0bEpmenUtalNaMTM1VW16dDhDeUlzQ3RmeXZrRWQwVWtGNVFSZ0ZJNGs0UDFrM0VDMFJMR284NDNTVFJsaWI5eA?oc=5)

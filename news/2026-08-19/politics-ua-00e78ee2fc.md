@@ -1,0 +1,28 @@
+---
+id: "politics-ua-00e78ee2fc"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-08-19T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTlEzeTBUNlhISUg4cWlXWlpSNWRON3phdXY4SUxvTjlZb2FDYV8yWDB4TERaRDlYNWtQVHA4ZVNKYTAzZTFyQmZhQnJwYmhTOWt5bFBib0VRT2o3RnpLanJOdVJCb3V1SndoTnRRbFFFdGFCNVFOcDFTdDBvUFdzY3FoX0hORUYtUV9Qbkpjei1IQkZLZ1dGQ3NIT01rX1F4X2FEMU1NQ29rNFUtdWl1X0VyclQ5Rlo0MUViZmtRXzHSAcYBQVVfeXFMT2FsZXJmVnR3TFd6QmhPWkFhb2ZJY1pYeURseXU0QzZyMU9xQXRaenV6aTFTVU12TGdSaW5XSEY2cVNnQlo1YUYxSFhFVTBFUU5SQndIMTByaUNHV2pjRy10SWdCbWZDcW8xMHdTXzlJYzhPOWpZYXExOXRCWEkwclBvMkZERDhSQ1IwRW9jeW9INUZZclo5Z3hoVXVtQTVTR1oyZDZaTFBCeUxfN2NUNXhpVHhOcWo5VzFOTDdyQXV0WWFWN2pR?oc=5"
+title: "Голову НБУ Пишного викликали до Ради через ситуацію довкола Sense Bank"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Голову НБУ Пишного викликали до Ради через ситуацію довкола Sense Bank
+
+## Чому на цій шальці
+
+Фінансово-політична справа всередині країни, без впливу на переговори.
+
+## Оригінал
+
+> До Ради викликали голову НБУ Пишного через ситуацію довкола Sense Bank - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTlEzeTBUNlhISUg4cWlXWlpSNWRON3phdXY4SUxvTjlZb2FDYV8yWDB4TERaRDlYNWtQVHA4ZVNKYTAzZTFyQmZhQnJwYmhTOWt5bFBib0VRT2o3RnpLanJOdVJCb3V1SndoTnRRbFFFdGFCNVFOcDFTdDBvUFdzY3FoX0hORUYtUV9Qbkpjei1IQkZLZ1dGQ3NIT01rX1F4X2FEMU1NQ29rNFUtdWl1X0VyclQ5Rlo0MUViZmtRXzHSAcYBQVVfeXFMT2FsZXJmVnR3TFd6QmhPWkFhb2ZJY1pYeURseXU0QzZyMU9xQXRaenV6aTFTVU12TGdSaW5XSEY2cVNnQlo1YUYxSFhFVTBFUU5SQndIMTByaUNHV2pjRy10SWdCbWZDcW8xMHdTXzlJYzhPOWpZYXExOXRCWEkwclBvMkZERDhSQ1IwRW9jeW9INUZZclo5Z3hoVXVtQTVTR1oyZDZaTFBCeUxfN2NUNXhpVHhOcWo5VzFOTDdyQXV0WWFWN2pR?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-bd5a79ed6a"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-09-11T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ2k3WTg4QTBWN1c2NlJhd1JNTFhWTzMtQjROYVhjYXdFWWtKRmdWZkpvQlphdm1KNXVZTUJybFBQR0ZRZUlQUEhtMDM1LVMyNnJTSHo2Y2w3VkZ3QmtXZU1nYVZvbnZlZV8yaUFDZE5XaTZuSTlrMDRMcE45c3dNTWo1UENsSS04aTVldTRlQTU1c0oyRVVOUHhLMEhuX21YejNBem42eWYyUVRXTHY3eU80em9mREUxcjZnRjFxY1VuTEVBYWlLN2JyYm5hQdIB0wFBVV95cUxNQVdDdHNiUzZBRUVBTVJUTG5JTjZaVms4MnlMdm53VXBiSG5VdkRrMkgwR2NRT0FLSnRKc0NKam52WVAzbVJTNmZTRGJRcm8zMWJ0ZmQwRGI4aU1HY0kxNlJWY3ROa1VlZ2tvaVloQzZYLVhzYUhONHJXWi1ZOHZQb2EtS3hPZ281LTJEWjdMZ1pGSDRjWC1ESXRhT201dFpZUXU5RTZtVlQySjQwbENlR0hmZkNaY3hEeW1ia2UyOWphQlJVWGk5ckRmaW5kd21sVi13?oc=5"
+title: "Кубілюс спростував російські фейки про «тиск ЄС на Україну» щодо мобілізації жінок"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Кубілюс спростував російські фейки про «тиск ЄС на Україну» щодо мобілізації жінок
+
+## Чому на цій шальці
+
+Це спростування дезінформації, яке не змінює перебіг війни.
+
+## Оригінал
+
+> Кубілюс спростував російські фейки про «тиск ЄС на Україну» щодо мобілізації жінок - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZ2k3WTg4QTBWN1c2NlJhd1JNTFhWTzMtQjROYVhjYXdFWWtKRmdWZkpvQlphdm1KNXVZTUJybFBQR0ZRZUlQUEhtMDM1LVMyNnJTSHo2Y2w3VkZ3QmtXZU1nYVZvbnZlZV8yaUFDZE5XaTZuSTlrMDRMcE45c3dNTWo1UENsSS04aTVldTRlQTU1c0oyRVVOUHhLMEhuX21YejNBem42eWYyUVRXTHY3eU80em9mREUxcjZnRjFxY1VuTEVBYWlLN2JyYm5hQdIB0wFBVV95cUxNQVdDdHNiUzZBRUVBTVJUTG5JTjZaVms4MnlMdm53VXBiSG5VdkRrMkgwR2NRT0FLSnRKc0NKam52WVAzbVJTNmZTRGJRcm8zMWJ0ZmQwRGI4aU1HY0kxNlJWY3ROa1VlZ2tvaVloQzZYLVhzYUhONHJXWi1ZOHZQb2EtS3hPZ281LTJEWjdMZ1pGSDRjWC1ESXRhT201dFpZUXU5RTZtVlQySjQwbENlR0hmZkNaY3hEeW1ia2UyOWphQlJVWGk5ckRmaW5kd21sVi13?oc=5)

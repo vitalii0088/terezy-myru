@@ -1,0 +1,28 @@
+---
+id: "politics-ua-3128b27183"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-02-28T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHhvWWZ1OHhKMDZpWUR1UXFDVTVvNWhTX0phdkoxc1NwcnFzYzd5YXluWjN6SHR2ZHlmbzIycC1PYWc0eF9FVzFYSk51WDdfNkwzUnlPQVZ5S0Z5WHhsZF9zdWI1bGxzWlJrUVQwb0piTGo4M1MzZ3hFaU1kbXhvTmNfMkVULW43V2RWbUNwajl3OUFodGpaVnB2TVBsSFZ0a21mYnV3WVg4MmUyNTB1MnFHeXJyTHlF0gG-AUFVX3lxTE9wSFhaQk9QOVM3OFJYZ3pBX1lYbUFOeW4zOG9WdEl5SW1NU01HQUs3elgtV2pydFJuZW5MZjE2LTFkeHlqRmZXVGtaZjlkaGxIMWJuU3lpeFlMV0huckNzdUw1UXFqQ1VNOFhUQ0hTZXFLdWtfaXBwQUIxTXU4SERQdVk4cmM0VTJtZEJEazB3MzVGc3ZwdVB0Z2wxaU9JQWZqSlBHeUF5c081cGt2VHNDQzAtQ05NQW11NkVRN3c?oc=5"
+title: "Укрзалізниця запровадила тимчасові обмеження руху поїздів на деяких напрямках"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Укрзалізниця запровадила тимчасові обмеження руху поїздів на деяких напрямках
+
+## Чому на цій шальці
+
+Оперативна логістика, яка не змінює шалі переговорів чи війни.
+
+## Оригінал
+
+> Укрзалізниця запровадила тимчасові обмеження руху поїздів на деяких напрямках - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOHhvWWZ1OHhKMDZpWUR1UXFDVTVvNWhTX0phdkoxc1NwcnFzYzd5YXluWjN6SHR2ZHlmbzIycC1PYWc0eF9FVzFYSk51WDdfNkwzUnlPQVZ5S0Z5WHhsZF9zdWI1bGxzWlJrUVQwb0piTGo4M1MzZ3hFaU1kbXhvTmNfMkVULW43V2RWbUNwajl3OUFodGpaVnB2TVBsSFZ0a21mYnV3WVg4MmUyNTB1MnFHeXJyTHlF0gG-AUFVX3lxTE9wSFhaQk9QOVM3OFJYZ3pBX1lYbUFOeW4zOG9WdEl5SW1NU01HQUs3elgtV2pydFJuZW5MZjE2LTFkeHlqRmZXVGtaZjlkaGxIMWJuU3lpeFlMV0huckNzdUw1UXFqQ1VNOFhUQ0hTZXFLdWtfaXBwQUIxTXU4SERQdVk4cmM0VTJtZEJEazB3MzVGc3ZwdVB0Z2wxaU9JQWZqSlBHeUF5c081cGt2VHNDQzAtQ05NQW11NkVRN3c?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-dd4803045a"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-07-17T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZW80QVc1TmVWWDBfcjc4S1NRQl9HRkdPdnRSby04YkRPTTJma2NjS0FQOVhwYVpjN2RVeFV5SnJuaVoxaG5Sd1kyaVJSNFEzM1FWWmdKaUJTbU5WbDI3WFozeENNTEZMWV9melJKdUZIMFlxdC01bG1mYkNDbmFlcDVYdEU2TmNibTNwbU41SVViSi1FbjNyVzl2STQ1bkUzVDdHb2ZTbDVPcXNUN0FQQ0kzU1c0Y05Kc0MyYjd0UHgtNHZQZ0VVR1BTR19JWV83ZUlOYlRNXy00cjJy0gHiAUFVX3lxTE0xV1NCOWZBYjM2cFNlVE91MXRsVS1DZnRlRG1ZT1lSQXZCR2VvclFIV3Zsb25RMUFrRHJDc28yMTFVNjlXYnV5OElDb1lTaUVGb1IwOGFncVJOVmZPOWt4dVBrOTdNMzdPcExvdWt3SHp5S3dlQ0RHMXRKbUJ1VnpCTFdrdDRWMndoRFRzWVFhR2lYQjV4MGdRVlp2N3hzbldPTElWVEVxbGdMaTFGWERYNklvRDVZYmJTQjZkdE1YWEJhcFp3bllLWkZhdXhab29qTG5EM0lpLVM0RGZKeXM5anc?oc=5"
+title: "Дайджест пропаганди: «народна війна» як фінансова піраміда"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Дайджест пропаганди: «народна війна» як фінансова піраміда
+
+## Чому на цій шальці
+
+Огляд російської пропаганди без дій, що впливають на мир чи війну.
+
+## Оригінал
+
+> Російська «народна війна» перетворилась на фінансову піраміду: дайджест пропаганди за 16 липня - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZW80QVc1TmVWWDBfcjc4S1NRQl9HRkdPdnRSby04YkRPTTJma2NjS0FQOVhwYVpjN2RVeFV5SnJuaVoxaG5Sd1kyaVJSNFEzM1FWWmdKaUJTbU5WbDI3WFozeENNTEZMWV9melJKdUZIMFlxdC01bG1mYkNDbmFlcDVYdEU2TmNibTNwbU41SVViSi1FbjNyVzl2STQ1bkUzVDdHb2ZTbDVPcXNUN0FQQ0kzU1c0Y05Kc0MyYjd0UHgtNHZQZ0VVR1BTR19JWV83ZUlOYlRNXy00cjJy0gHiAUFVX3lxTE0xV1NCOWZBYjM2cFNlVE91MXRsVS1DZnRlRG1ZT1lSQXZCR2VvclFIV3Zsb25RMUFrRHJDc28yMTFVNjlXYnV5OElDb1lTaUVGb1IwOGFncVJOVmZPOWt4dVBrOTdNMzdPcExvdWt3SHp5S3dlQ0RHMXRKbUJ1VnpCTFdrdDRWMndoRFRzWVFhR2lYQjV4MGdRVlp2N3hzbldPTElWVEVxbGdMaTFGWERYNklvRDVZYmJTQjZkdE1YWEJhcFp3bllLWkZhdXhab29qTG5EM0lpLVM0RGZKeXM5anc?oc=5)

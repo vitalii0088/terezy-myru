@@ -1,0 +1,28 @@
+---
+id: "politics-ua-dd11182584"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-01-05T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbnE5bG5nNW5UOUVGZk0zdFppN1dLMmwtNmNFNUhYcmFmUTUxVE4xWkJhczFycWlzVVgtTFNNdGprWmpSeHJFV0c1UGNwX21JWFYyaTlxaGtDNzBZVmY2cVdqa01tenBtNFJuUVZSUk9NMWcxeTZPeXhVbTkycnRBaEMyWl90UzlXWWRLSC10RXJHc3FFc0taX0JncnFpcHZsdVJQM1JMdXc5VFhuSDVxeGo0QVR1LVVBUzU1VWhYZDRrV0gzeURCNE9lX1Z4RTRIZUHSAdcBQVVfeXFMUDdMWHZTbHNFYllwYVVQOW4tR09aanRCSnF1Z2VOTjNIX3pLdWlIdzBKeUNDY0V5aDB3aV8zWXZnYllJN2RMRHh2U2w4Mk90RWJIQm9PZm1RVTdUaVI4TllsbGFkUDBoa0t1V25IWFM1b3ZaS0ZkZ1RXQ25kSDc5Y0RiRHB5azd5Rk9jNGhiRXhYZjEwbENZSk04SDZVb2ZBWFAxUVNzdkZrQ1Bkc0pWR1VhMjY3RnhhYXdCWXBoX3hScHBjdHgwUlBLbks0aVFTOTB3R0lWanc?oc=5"
+title: "Оборонний комітет ВР підтримав зняття Безуглої з посади заступниці голови комітету"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Оборонний комітет ВР підтримав зняття Безуглої з посади заступниці голови комітету
+
+## Чому на цій шальці
+
+Внутрішньополітичне кадрове рішення, яке не зачіпає переговори чи бойові дії.
+
+## Оригінал
+
+> Оборонний комітет ВР підтримав зняття Безуглої з посади заступниці голови - Костенко - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbnE5bG5nNW5UOUVGZk0zdFppN1dLMmwtNmNFNUhYcmFmUTUxVE4xWkJhczFycWlzVVgtTFNNdGprWmpSeHJFV0c1UGNwX21JWFYyaTlxaGtDNzBZVmY2cVdqa01tenBtNFJuUVZSUk9NMWcxeTZPeXhVbTkycnRBaEMyWl90UzlXWWRLSC10RXJHc3FFc0taX0JncnFpcHZsdVJQM1JMdXc5VFhuSDVxeGo0QVR1LVVBUzU1VWhYZDRrV0gzeURCNE9lX1Z4RTRIZUHSAdcBQVVfeXFMUDdMWHZTbHNFYllwYVVQOW4tR09aanRCSnF1Z2VOTjNIX3pLdWlIdzBKeUNDY0V5aDB3aV8zWXZnYllJN2RMRHh2U2w4Mk90RWJIQm9PZm1RVTdUaVI4TllsbGFkUDBoa0t1V25IWFM1b3ZaS0ZkZ1RXQ25kSDc5Y0RiRHB5azd5Rk9jNGhiRXhYZjEwbENZSk04SDZVb2ZBWFAxUVNzdkZrQ1Bkc0pWR1VhMjY3RnhhYXdCWXBoX3hScHBjdHgwUlBLbks0aVFTOTB3R0lWanc?oc=5)

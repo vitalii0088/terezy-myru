@@ -1,0 +1,28 @@
+---
+id: "politics-ua-c61334dd0e"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-05-28T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxNU1dkWHpUQWJnUWNNRlRzcklxM1JkM0tObHJyXzd0dGdLTC1CY0x3amhWRE0tY1JsY1NJWlk3dmhJZzkxUksxSGZnZmZsLXZmVmZTejZ6WnRmb0l4dXdXWlk3cloxNXVXNjdKS2VJM2xUbVZ6QVEwNUFrYXNuZ05DSkdfUzNaU0xJSFFjM3NsU0tMSWxCeWI4V3RVbTJJZzdqTGpTWGlQeDRkVUd30gGyAUFVX3lxTE82R1VGY0VRMzM2U1ZyQWRzbGNteFR4Q1BDWmk5cl9rbUxWQmxfcm1GYUxFRTBqSHdMMElpY3RoYjE3UkZLRWJSX0NIRGJyR1E3RU53NnUydlFnV2FhdF9mVm4wS0ZLaXdGYVZ3SFh2N2tDTXZsQ3hkbGY4NXZra1ZWX1FnUV83QVdjMXpEUHVXMXBFRUVXVVdINkhWMjNtMEF5RERvcWdnUmp2eDNUd1N3SWc?oc=5"
+title: "ВАКС призначив підготовче засідання у справі Тимошенко"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+ВАКС призначив підготовче засідання у справі Тимошенко
+
+## Чому на цій шальці
+
+Внутрішньополітична судова справа без впливу на війну.
+
+## Оригінал
+
+> ВАКС призначив підготовче засідання у справі Тимошенко
+
+[Джерело](https://news.google.com/rss/articles/CBMirAFBVV95cUxNU1dkWHpUQWJnUWNNRlRzcklxM1JkM0tObHJyXzd0dGdLTC1CY0x3amhWRE0tY1JsY1NJWlk3dmhJZzkxUksxSGZnZmZsLXZmVmZTejZ6WnRmb0l4dXdXWlk3cloxNXVXNjdKS2VJM2xUbVZ6QVEwNUFrYXNuZ05DSkdfUzNaU0xJSFFjM3NsU0tMSWxCeWI4V3RVbTJJZzdqTGpTWGlQeDRkVUd30gGyAUFVX3lxTE82R1VGY0VRMzM2U1ZyQWRzbGNteFR4Q1BDWmk5cl9rbUxWQmxfcm1GYUxFRTBqSHdMMElpY3RoYjE3UkZLRWJSX0NIRGJyR1E3RU53NnUydlFnV2FhdF9mVm4wS0ZLaXdGYVZ3SFh2N2tDTXZsQ3hkbGY4NXZra1ZWX1FnUV83QVdjMXpEUHVXMXBFRUVXVVdINkhWMjNtMEF5RERvcWdnUmp2eDNUd1N3SWc?oc=5)

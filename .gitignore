@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+.env*
+*.log
+
+# Generated: npm run bundle, npm run build
+site/app.js
+site/data/
+site/bench/
+data/

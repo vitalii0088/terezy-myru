@@ -1,0 +1,28 @@
+---
+id: "politics-ua-ebd695417b"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-05-15T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS09jN2xfNFdhcEZ5cU4zSjg1N2tLMGZaejFRVi1VOTQ0QU5ZbG9NMGpLd1pDZklmb0xGMjh4SkZrclhWRzloX1h6VFVmdHVTOVdNaENwNHJBdXRfZFlxb1VKbXRNdEl5QkpHT3hGRGhOX0NWZGRTSW55eUVSRGRFQTdZdW84dm1YRy1za0ZiampXYTY4TkozMDg0cWFkOTJlWjM4b0FadmNYSnVRMU930gG0AUFVX3lxTFAzdW1TZ2pWM2MyODgzYkUtTG9uSWhhQjRuT1J3MkR0UWc0MURSeVhucnNsQ2hnOVVnLU1fUGJlMkc1MUg5WVhucXZZQnhLU2Y2dVdtTVlQcmpOcTlvM3BROXlBdnloV0pMbVJTaU45NTBRUHRBZmdCRklGWDZYZm44bm5DdmQxMmRKZmlnOU9sMERpNkppLVJVT1Z1VTdMUjlaOGdobEpCXzBkVFBpd3NHU3g2SA?oc=5"
+title: "Рада обмежила розмір пенсій державних зрадників і колаборантів"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Рада обмежила розмір пенсій державних зрадників і колаборантів
+
+## Чому на цій шальці
+
+Внутрішнє законодавче рішення, яке прямо не змінює перебіг переговорів.
+
+## Оригінал
+
+> Рада обмежила розмір пенсії держзрадникам та колаборантам - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMirwFBVV95cUxQS09jN2xfNFdhcEZ5cU4zSjg1N2tLMGZaejFRVi1VOTQ0QU5ZbG9NMGpLd1pDZklmb0xGMjh4SkZrclhWRzloX1h6VFVmdHVTOVdNaENwNHJBdXRfZFlxb1VKbXRNdEl5QkpHT3hGRGhOX0NWZGRTSW55eUVSRGRFQTdZdW84dm1YRy1za0ZiampXYTY4TkozMDg0cWFkOTJlWjM4b0FadmNYSnVRMU930gG0AUFVX3lxTFAzdW1TZ2pWM2MyODgzYkUtTG9uSWhhQjRuT1J3MkR0UWc0MURSeVhucnNsQ2hnOVVnLU1fUGJlMkc1MUg5WVhucXZZQnhLU2Y2dVdtTVlQcmpOcTlvM3BROXlBdnloV0pMbVJTaU45NTBRUHRBZmdCRklGWDZYZm44bm5DdmQxMmRKZmlnOU9sMERpNkppLVJVT1Z1VTdMUjlaOGdobEpCXzBkVFBpd3NHU3g2SA?oc=5)

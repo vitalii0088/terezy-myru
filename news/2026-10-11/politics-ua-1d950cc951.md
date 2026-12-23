@@ -1,0 +1,28 @@
+---
+id: "politics-ua-1d950cc951"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-10-11T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYkxxUUVUMmJkR3UxVk9uZ3dLVmoydTJTS3IwMnAwUGk0QmwzR0ZjZk9OUnE4blUyNjg5Q3RMVWFSZnZVSkFsQ091cWZCbE1YaVFaSXRKMjJXZXc5RjNaX1JSa2JOQy11VENSbmFJUDBMQ2NyTElRakl2M0xZb0NNUmtVMk5qaWE5c1FuZ3g2ZS1oMlFrOEl4NFluR2lyTWg3RDZOMUYyd2J6OGw1ODBFcWhyMHhHSk1TOXNXNm00eE5pTzk0WU5jOGFiZ2l0djZVOUJKQdIB2gFBVV95cUxQWmM1ZG94OHg1MXRvWU9ZWGltdjN2Z0o3T0ZwTlpqZnVCVGFubWVodmpGcGlNVzR5aUhJSENhTENCNThBZ2xMam5aV21DMVZWaGZBR0NoUGFzeTRlNnZwWUg1cy05ODY0SWFsWHlDWGFyR1ZxVnkwSFRMX2hDb25VbHVlRi0xYTVkTkVpSXEzV0lHbkNkbWtsNnNUWFRjOWNOMXJjakNkakxBajlhQUQwR2lHQ0xyNVVDXzg4UFVkd3F2SGVkc0ZKNWt3TUdBYWRuVjRnZk1zbWRJdw?oc=5"
+title: "У Латвії поки не підтримали поправки про постійний дозвіл на проживання для українців"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У Латвії поки не підтримали поправки про постійний дозвіл на проживання для українців
+
+## Чому на цій шальці
+
+Це внутрішня міграційна політика без прямого впливу на перемир'я чи бойові дії.
+
+## Оригінал
+
+> У Латвії поки не підтримали поправки про постійний дозвіл на проживання для українців - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYkxxUUVUMmJkR3UxVk9uZ3dLVmoydTJTS3IwMnAwUGk0QmwzR0ZjZk9OUnE4blUyNjg5Q3RMVWFSZnZVSkFsQ091cWZCbE1YaVFaSXRKMjJXZXc5RjNaX1JSa2JOQy11VENSbmFJUDBMQ2NyTElRakl2M0xZb0NNUmtVMk5qaWE5c1FuZ3g2ZS1oMlFrOEl4NFluR2lyTWg3RDZOMUYyd2J6OGw1ODBFcWhyMHhHSk1TOXNXNm00eE5pTzk0WU5jOGFiZ2l0djZVOUJKQdIB2gFBVV95cUxQWmM1ZG94OHg1MXRvWU9ZWGltdjN2Z0o3T0ZwTlpqZnVCVGFubWVodmpGcGlNVzR5aUhJSENhTENCNThBZ2xMam5aV21DMVZWaGZBR0NoUGFzeTRlNnZwWUg1cy05ODY0SWFsWHlDWGFyR1ZxVnkwSFRMX2hDb25VbHVlRi0xYTVkTkVpSXEzV0lHbkNkbWtsNnNUWFRjOWNOMXJjakNkakxBajlhQUQwR2lHQ0xyNVVDXzg4UFVkd3F2SGVkc0ZKNWt3TUdBYWRuVjRnZk1zbWRJdw?oc=5)

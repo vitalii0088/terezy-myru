@@ -1,0 +1,28 @@
+---
+id: "politics-ua-1e6b654dfb"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-11-06T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVXV2anY1cUJqd3VpTVhScHZpSDJYMU9yVjdGdm5QZjh2OGI1NElRanJSZ1lXRHhidlJHR244NG9tWldjTTNESldDZDBjaktqaFBfeW9obkpabXRRU0laY1VlZ1dXb1ZoX0loLWdodUdSZ0RvdGRRaF9uX2VMMHZfM2Zsa0FjRFFBczhia1pmdVp3ZEVyRk9yQUptSzc3MEtoOUxoZnotSmtMOHc1SG1MQTkwWjZra0NwRTgwc0FPcGTSAcYBQVVfeXFMT1lBYzMyNTczc29EbVhxOEJheHJlTENtUWlGaEM4XzNTSXBGSDhicXFjVjd1LXBicXZ3WjQ5VnhVYmhFb01MdUc1Ny1MQXJzXzQxNHBidXdVMGJDZnRuVUhtVGE1M0ZmRkc3TTJYZ0lGVWdIQmFuNW8yUXlheF91RTBPUE9TOUxiMHNEMENTSmkxY3dkd1pOTFgyWjYzRGNwbkdyZXUtUW5TVVRLd3RMOHYzV2NfMlhXRzVhTnpVLS1IeEFQR3Z3?oc=5"
+title: "У парламенті Чехії стало більше українських прапорів"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У парламенті Чехії стало більше українських прапорів
+
+## Чому на цій шальці
+
+Символічна підтримка без дії.
+
+## Оригінал
+
+> Три замість одного: на парламенті Чехії стало більше українських прапорів - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVXV2anY1cUJqd3VpTVhScHZpSDJYMU9yVjdGdm5QZjh2OGI1NElRanJSZ1lXRHhidlJHR244NG9tWldjTTNESldDZDBjaktqaFBfeW9obkpabXRRU0laY1VlZ1dXb1ZoX0loLWdodUdSZ0RvdGRRaF9uX2VMMHZfM2Zsa0FjRFFBczhia1pmdVp3ZEVyRk9yQUptSzc3MEtoOUxoZnotSmtMOHc1SG1MQTkwWjZra0NwRTgwc0FPcGTSAcYBQVVfeXFMT1lBYzMyNTczc29EbVhxOEJheHJlTENtUWlGaEM4XzNTSXBGSDhicXFjVjd1LXBicXZ3WjQ5VnhVYmhFb01MdUc1Ny1MQXJzXzQxNHBidXdVMGJDZnRuVUhtVGE1M0ZmRkc3TTJYZ0lGVWdIQmFuNW8yUXlheF91RTBPUE9TOUxiMHNEMENTSmkxY3dkd1pOTFgyWjYzRGNwbkdyZXUtUW5TVVRLd3RMOHYzV2NfMlhXRzVhTnpVLS1IeEFQR3Z3?oc=5)

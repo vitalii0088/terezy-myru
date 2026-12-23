@@ -1,0 +1,28 @@
+---
+id: "politics-ua-374edef01e"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-09-01T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxQb1hubkE4N05KYTQ4N1B0WkpFY3lpd3ZYeGlGa1ozVzRJelFTWDJ4bnNGVS0zdE1BS3dEd1pGX1lpRUtsb0VOYnJYSjRwakx4Y2tIcjVOa2tWQy15YXY5ZmwwRDJIeGtFd2VBOXlQOGJnMXdmbEdDd1ctTlUwSktPYV80LTlwZWkwTEdQdHdaZ05NRm42czVfYTViSVgtWEQxRW51dmNjeXdLOWxZTi0zRFBsZEJELUVsRnfSAb8BQVVfeXFMTmt6NWIwY1g5ZVNtbl9RV05rVUNDVEowZktZRzEwbE5VRld4OFpBWU1mOXM2cUVlV21OejBkcXlhcFhEckFqY0h5ajR3VTM1LWZCdHhkQzBjRTVzZG5BMzhPS052TDVRQVg0NEE5QnNQT2doWUhpY1JGMkFDR3JraVVHNUlHNnhzZ3huMzRsc1ZPVHpuQXRqTlZSdTdkQ0JFMWxoMUJhV0Q2aFBYYVJjMm5vY0wwa1pmdG5PVTJOdzg?oc=5"
+title: "ВАКС продовжить підготовче засідання у справі Тимошенко 3 вересня"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+ВАКС продовжить підготовче засідання у справі Тимошенко 3 вересня.
+
+## Чому на цій шальці
+
+Внутрішньо-судовий процес, який не наближає і не віддаляє угоду.
+
+## Оригінал
+
+> ВАКС продовжить підготовче засідання у справі Тимошенко 3 вересня - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiugFBVV95cUxQb1hubkE4N05KYTQ4N1B0WkpFY3lpd3ZYeGlGa1ozVzRJelFTWDJ4bnNGVS0zdE1BS3dEd1pGX1lpRUtsb0VOYnJYSjRwakx4Y2tIcjVOa2tWQy15YXY5ZmwwRDJIeGtFd2VBOXlQOGJnMXdmbEdDd1ctTlUwSktPYV80LTlwZWkwTEdQdHdaZ05NRm42czVfYTViSVgtWEQxRW51dmNjeXdLOWxZTi0zRFBsZEJELUVsRnfSAb8BQVVfeXFMTmt6NWIwY1g5ZVNtbl9RV05rVUNDVEowZktZRzEwbE5VRld4OFpBWU1mOXM2cUVlV21OejBkcXlhcFhEckFqY0h5ajR3VTM1LWZCdHhkQzBjRTVzZG5BMzhPS052TDVRQVg0NEE5QnNQT2doWUhpY1JGMkFDR3JraVVHNUlHNnhzZ3huMzRsc1ZPVHpuQXRqTlZSdTdkQ0JFMWxoMUJhV0Q2aFBYYVJjMm5vY0wwa1pmdG5PVTJOdzg?oc=5)

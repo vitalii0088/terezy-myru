@@ -1,0 +1,28 @@
+---
+id: "politics-ua-22e719f637"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-01-02T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOUs4dEdrY2pKOUJrY3I5allPRFhYQWJBS2pkN3NncjIybDYybUZBTzRQU2V6VkNsQ3UzeUVpYXdZLU5oUDFQMDNBQnAtMk1tOThUdVgxUjRmaUNzdVE0U0MyUDNaVnF5Yi1oYkNqYkNIZXc4T0YwelF1NFdfaFp5UXpuQndSMS12WV9QcEJHMDB1UzJoaXlRY01RTFRfUlpCZTJvWDR6WVpUYkRuS1NlWDJubXFtbDQxOTRTedIBwgFBVV95cUxOTzFaVDZwNVlDN3hSZnRxdTZpVDNjLS1aNEVGWFZRQWg4YU1rZ0RyZmhiX1M1eThuYXFHY1lKUGNXMHBvdGVRV3ZTaWdtc1hybUNsc3BrYUR0QXkzRVVqbHhON2xVd241VEdmdm5SQjc4MmN5YmpDQUFfWU1kaEZ1WEtwLVhuOFdLeGxBYzFOVDN6RjV4alEwenphVEZHY0FyT2cyR3o1S2taSDRwRF9LSGtIQThENlBmOW15bVFSWFpPUQ?oc=5"
+title: "У Німеччині вимагають жорсткішого курсу щодо українських біженців"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У Німеччині вимагають жорсткішого курсу щодо українських біженців
+
+## Чому на цій шальці
+
+Внутрішньополітична дискусія в ЄС без зсуву війни чи миру.
+
+## Оригінал
+
+> У Німеччині вимагають жорсткішого курсу щодо українських біженців - ЗМІ - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivAFBVV95cUxNOUs4dEdrY2pKOUJrY3I5allPRFhYQWJBS2pkN3NncjIybDYybUZBTzRQU2V6VkNsQ3UzeUVpYXdZLU5oUDFQMDNBQnAtMk1tOThUdVgxUjRmaUNzdVE0U0MyUDNaVnF5Yi1oYkNqYkNIZXc4T0YwelF1NFdfaFp5UXpuQndSMS12WV9QcEJHMDB1UzJoaXlRY01RTFRfUlpCZTJvWDR6WVpUYkRuS1NlWDJubXFtbDQxOTRTedIBwgFBVV95cUxOTzFaVDZwNVlDN3hSZnRxdTZpVDNjLS1aNEVGWFZRQWg4YU1rZ0RyZmhiX1M1eThuYXFHY1lKUGNXMHBvdGVRV3ZTaWdtc1hybUNsc3BrYUR0QXkzRVVqbHhON2xVd241VEdmdm5SQjc4MmN5YmpDQUFfWU1kaEZ1WEtwLVhuOFdLeGxBYzFOVDN6RjV4alEwenphVEZHY0FyT2cyR3o1S2taSDRwRF9LSGtIQThENlBmOW15bVFSWFpPUQ?oc=5)

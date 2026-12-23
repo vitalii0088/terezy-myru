@@ -1,0 +1,20 @@
+---
+id: "politics-ua-2f1844515b"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-04-21T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWWVCTzVHVWVMSHhka29yNDI3NW43N2htOGNtVTBGcjNIZGJqemIxR3VnbHZIT0xWUkZ6eUNMd1FYU0YwcWJoX21wMEI5SnhrMEJ3aml5S1RpRVNkRkJSZEpBQ2dxSm0wSUdGVmd2aTJWMWdCRFlVYlpfR290TDNSWjNxdUNObC1XOVUwa3ptMEYwOGViVmFLYkQzTjZqWEtWeE5HSlhCLWpzck3SAbABQVVfeXFMUGE4NzExUjRSNUxONUN1RnNQaVJtaHVicFdvc2ZjVExNYVBTekFxcnJZVWVLSXVTLV9ROUZfN1JYY3gwVV9wMnk5bGkwSk14c1JVbEJnenV2eV91V0lFejVzM0NKWjh1XzNBZy1QMjg4ZDd4STJzaG51RFNUbjJMX29SemtXb0pRZnNsbnN1SGI0YUp1eVFRYVBrQndsMnluZjRSYjRpdkdoaGVrdDB3WUg?oc=5"
+title: "Прощання з колишнім депутатом Олегом Барною у Києві"
+pan: "skip"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> У Києві попрощалися з колишнім депутатом Олегом Барною - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWWVCTzVHVWVMSHhka29yNDI3NW43N2htOGNtVTBGcjNIZGJqemIxR3VnbHZIT0xWUkZ6eUNMd1FYU0YwcWJoX21wMEI5SnhrMEJ3aml5S1RpRVNkRkJSZEpBQ2dxSm0wSUdGVmd2aTJWMWdCRFlVYlpfR290TDNSWjNxdUNObC1XOVUwa3ptMEYwOGViVmFLYkQzTjZqWEtWeE5HSlhCLWpzck3SAbABQVVfeXFMUGE4NzExUjRSNUxONUN1RnNQaVJtaHVicFdvc2ZjVExNYVBTekFxcnJZVWVLSXVTLV9ROUZfN1JYY3gwVV9wMnk5bGkwSk14c1JVbEJnenV2eV91V0lFejVzM0NKWjh1XzNBZy1QMjg4ZDd4STJzaG51RFNUbjJMX29SemtXb0pRZnNsbnN1SGI0YUp1eVFRYVBrQndsMnluZjRSYjRpdkdoaGVrdDB3WUg?oc=5)

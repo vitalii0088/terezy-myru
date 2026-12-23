@@ -1,0 +1,28 @@
+---
+id: "politics-ua-0d41a92a76"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-09-20T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdHFBa1E5TTF1dW9sWllkd3pOWEJBMk1KSVlpb1F0ekozOVExcWpOVV9zRk84VGw0WlM5aGlaSUl1SnRYUlh1VzkzWkxOX0twODZod2gyV0lSQjA2aC1ldmJTNXJDZDY4ZkdENUI3RFNWN2hTeFdzVmFNV0Y2M2RxdDV5YUxnRkhaa2U3UlRrbVN2aHV6OTNzZTdpbHd2OThlR0dWMWRVaDAyODVST3liTkRKU1puV0NhQWd2ZUNWendNVmFj0gHKAUFVX3lxTFAtbWZ2UXJtZ1h3a1FGbV9CQWVxUlU3WDhOMm1XNDEzN0VUaUFSSV85RXRsV2hOVHZqOE1STWRPQzJHLUxlTHBpNy0wTWZpTU15SkpmeFFOWWtjanlVUm9laDRYWXdFNFBmMGNQQUhMSkNjNFVyZndWZmdGMDZJb1RCMXNGV28zR0ItR1d1ekpQY1FCVnFEMF9mMWpJTkdvX21oTkVjcFhSYk1hSUFYa1pndzJ3NTEtZ0d6aHBSQ2hjYVFpeDdXaXZ0UWc?oc=5"
+title: "В Україні обмежили використання Telegram військовими та держорганами"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+В Україні обмежили використання Telegram військовими та держорганами
+
+## Чому на цій шальці
+
+Внутрішнє рішення безпеки, що не зсуває терези до миру чи війни.
+
+## Оригінал
+
+> В Україні обмежили використання Телеграму військовими та у держорганах - РНБО - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMixAFBVV95cUxQdHFBa1E5TTF1dW9sWllkd3pOWEJBMk1KSVlpb1F0ekozOVExcWpOVV9zRk84VGw0WlM5aGlaSUl1SnRYUlh1VzkzWkxOX0twODZod2gyV0lSQjA2aC1ldmJTNXJDZDY4ZkdENUI3RFNWN2hTeFdzVmFNV0Y2M2RxdDV5YUxnRkhaa2U3UlRrbVN2aHV6OTNzZTdpbHd2OThlR0dWMWRVaDAyODVST3liTkRKU1puV0NhQWd2ZUNWendNVmFj0gHKAUFVX3lxTFAtbWZ2UXJtZ1h3a1FGbV9CQWVxUlU3WDhOMm1XNDEzN0VUaUFSSV85RXRsV2hOVHZqOE1STWRPQzJHLUxlTHBpNy0wTWZpTU15SkpmeFFOWWtjanlVUm9laDRYWXdFNFBmMGNQQUhMSkNjNFVyZndWZmdGMDZJb1RCMXNGV28zR0ItR1d1ekpQY1FCVnFEMF9mMWpJTkdvX21oTkVjcFhSYk1hSUFYa1pndzJ3NTEtZ0d6aHBSQ2hjYVFpeDdXaXZ0UWc?oc=5)

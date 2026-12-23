@@ -1,0 +1,20 @@
+---
+id: "politics-ua-1c4b49e625"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-11-22T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPemhnX3NSUUxsVkJVN3Y0bDFJTE5fX0hqbGFLeThWZ2JDNTIxU1MyNmt2TkhPR3VmWE1rRzFlQ0FvelhNR3ctazRZWUI0SVhGUWFJNmJaWFZoT00xWk1zTFZTaFB1eVYzMW9DUkt5QmVYWU0wd1VURTlhWVZVOTVmeTNRaHlWZmJxX3JoNVN5aHBFUmtWUGp0SWlYUnh6U1ctMmVFdUgyZm1JWjk4T3dPY0lCbTlUYlczY3o3cE5ocW1jUdIBxwFBVV95cUxNbmgyelpxUXFHN3Z6cFoyaUtfWVFpcENyV1J3Wk9uVTZxX1djUHNXc3U3Z3BWRWxkN2d1UmhCaU9MNkx5NnFUNzV5YldUVDlZT2FrUGtETFRVc1prdVdYMS1TSGFuakF3d29ja3ZBT0hiXy1XaTJxMkZBNExGUU1KdHRiS3NSeTBNeFE4MFJYMWFiYUt5a0JrU2MyNlE0RW9LeHhNZ2lld2dPeHBoZ1NWVlVIaG9XNjMySjQwbnliQU1KY1A0NGtB?oc=5"
+title: "Новообраний президент Аргентини: людина з бензопилою й українським прапором - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Новообраний президент Аргентини: людина з бензопилою й українським прапором - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPemhnX3NSUUxsVkJVN3Y0bDFJTE5fX0hqbGFLeThWZ2JDNTIxU1MyNmt2TkhPR3VmWE1rRzFlQ0FvelhNR3ctazRZWUI0SVhGUWFJNmJaWFZoT00xWk1zTFZTaFB1eVYzMW9DUkt5QmVYWU0wd1VURTlhWVZVOTVmeTNRaHlWZmJxX3JoNVN5aHBFUmtWUGp0SWlYUnh6U1ctMmVFdUgyZm1JWjk4T3dPY0lCbTlUYlczY3o3cE5ocW1jUdIBxwFBVV95cUxNbmgyelpxUXFHN3Z6cFoyaUtfWVFpcENyV1J3Wk9uVTZxX1djUHNXc3U3Z3BWRWxkN2d1UmhCaU9MNkx5NnFUNzV5YldUVDlZT2FrUGtETFRVc1prdVdYMS1TSGFuakF3d29ja3ZBT0hiXy1XaTJxMkZBNExGUU1KdHRiS3NSeTBNeFE4MFJYMWFiYUt5a0JrU2MyNlE0RW9LeHhNZ2lld2dPeHBoZ1NWVlVIaG9XNjMySjQwbnliQU1KY1A0NGtB?oc=5)

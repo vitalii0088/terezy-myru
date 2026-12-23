@@ -1,0 +1,20 @@
+---
+id: "politics-ua-dcad685853"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-10-06T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxPR0xRWWpQdkhoOVRaZ1ZqbUdOeVNVLWh5QmZRc19tS2pVZkRsV21YelU0b3BRdnhSdm53ck5iUnkycHlMMDJZbHFIX1JNd2ZncnhIM2Nsb3o1dGQ4VmZYTVhma0dFZVBJM20ya2JMai1sSGRPcGFLY2RoZ2s1ZkdJVlRiZXlwWkkwQU14bjFBQzlvZTQtQnRBVE51T0tnSFZtVklVX05UX0t0dGVud1JRY20tanB6TC1JN1hwZ9IBwgFBVV95cUxNMjVobDFmSnl5SndnWmt0X2dSbFFmLUJmejhNRUhJT1dlb2c3VTk0TnE1Rm9UZmdpTXozUHVuTGR6ajZkbkJQbTBDSDl0REdCRTlvVWVFUVIzb0lTd1V1Wm51cHprcThrT2NyaHBZalNXX3U2aHNVUHIyNGVpUTlQQlctZU53M0xOT0QxSkgzRzlHcjRCOGVRdHBxS2ZFZkJEdHBKMjF0dUhVRHJTVGo1UER3bklqRGg5cmpvN0NCSmtUdw?oc=5"
+title: "Комітет ВР рекомендував ухвалити закон про освіту мовами нацменшин - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Комітет ВР рекомендував ухвалити закон про освіту мовами нацменшин - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivAFBVV95cUxPR0xRWWpQdkhoOVRaZ1ZqbUdOeVNVLWh5QmZRc19tS2pVZkRsV21YelU0b3BRdnhSdm53ck5iUnkycHlMMDJZbHFIX1JNd2ZncnhIM2Nsb3o1dGQ4VmZYTVhma0dFZVBJM20ya2JMai1sSGRPcGFLY2RoZ2s1ZkdJVlRiZXlwWkkwQU14bjFBQzlvZTQtQnRBVE51T0tnSFZtVklVX05UX0t0dGVud1JRY20tanB6TC1JN1hwZ9IBwgFBVV95cUxNMjVobDFmSnl5SndnWmt0X2dSbFFmLUJmejhNRUhJT1dlb2c3VTk0TnE1Rm9UZmdpTXozUHVuTGR6ajZkbkJQbTBDSDl0REdCRTlvVWVFUVIzb0lTd1V1Wm51cHprcThrT2NyaHBZalNXX3U2aHNVUHIyNGVpUTlQQlctZU53M0xOT0QxSkgzRzlHcjRCOGVRdHBxS2ZFZkJEdHBKMjF0dUhVRHJTVGo1UER3bklqRGg5cmpvN0NCSmtUdw?oc=5)

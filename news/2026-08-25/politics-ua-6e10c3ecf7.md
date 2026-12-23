@@ -1,0 +1,20 @@
+---
+id: "politics-ua-6e10c3ecf7"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-08-25T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXRDQk5LYk42YW0wdERPT2ZhaUxGeVZaWURjZFc3YXpDa0FNMjFwSWVkX3RPeUVMU3padkt6SlVPV19MUWJmWWNtTk1mSUd0cllNckV5MUZ1cVhLLVZ1QTF6aGctZUo0Qzg5bWtoajRPWjFtVjViUEhVYzFqQzNEVWxLSy1kdnRHbExYcU1RaEQ2b09GU01QZFFqZWpoZWsycnUxTUNBclJ6SlVGaWfSAbMBQVVfeXFMUG1qZE9CdzJ3U3lmMGpQOXFLNTZkdXUwSklubXJWb0dPaDM3dmQwWkplN1RGandPMk5Hd3hpaVNDTFFKNTVES0ZGMHJvMDNES1Y3ZmdaYnlkcmUyV3Y3ZG9jNnZ2bktyWDJBY2RPREpYNWhEc3o1eER1S2dJaEFzNk03bHdid1c5WkpZcGJjOXN6amM5cHFsREs4MFdoREdQQjBJUzJSTHZQSE1vdWkzX1hSQlk?oc=5"
+title: "Вибори у Франції: хто може стати головним суперником Ле Пен"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Вибори у Франції: хто може стати головним суперником Ле Пен - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXRDQk5LYk42YW0wdERPT2ZhaUxGeVZaWURjZFc3YXpDa0FNMjFwSWVkX3RPeUVMU3padkt6SlVPV19MUWJmWWNtTk1mSUd0cllNckV5MUZ1cVhLLVZ1QTF6aGctZUo0Qzg5bWtoajRPWjFtVjViUEhVYzFqQzNEVWxLSy1kdnRHbExYcU1RaEQ2b09GU01QZFFqZWpoZWsycnUxTUNBclJ6SlVGaWfSAbMBQVVfeXFMUG1qZE9CdzJ3U3lmMGpQOXFLNTZkdXUwSklubXJWb0dPaDM3dmQwWkplN1RGandPMk5Hd3hpaVNDTFFKNTVES0ZGMHJvMDNES1Y3ZmdaYnlkcmUyV3Y3ZG9jNnZ2bktyWDJBY2RPREpYNWhEc3o1eER1S2dJaEFzNk03bHdid1c5WkpZcGJjOXN6amM5cHFsREs4MFdoREdQQjBJUzJSTHZQSE1vdWkzX1hSQlk?oc=5)

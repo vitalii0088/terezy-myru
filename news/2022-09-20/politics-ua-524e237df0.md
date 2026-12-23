@@ -1,0 +1,28 @@
+---
+id: "politics-ua-524e237df0"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-09-20T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSE9IMnZ6aHp1OXBqeUhJX1NMOWVGempTLWpKYmRhN255azFiSmpKNHRDT2plREV5S1VJelBCb2prSHFIZ1FlbHNEaUlZRGF5ZmdTS3J5dUdtYVdPSFVSNnloa0RpZF9Pc2MwbHhTeDlaWUhXX1dnRUUxLVNSTWNHclN1V3FoSHZheVZxSjFQLW5SM2pJVEJEaHg2anFjSUFLczNFOG9lcUt6MkM1a0w0X18wR25mYTVaN1Z6U1dZbWFjN0EzMTBkbnpHWkNETFdk0gHWAUFVX3lxTE9WRS1Ja2FMcUNIbWhIS1VGY2R6TzlFcktLa0hfOGd5R1dfeEVoVDRLWVd5cWNpWE0wTlJJSTh5NnhjNVdJaERhY0F3RzdOTmpKS1hFVjJ3OFA2Y29JN1dVTEtuMXhCR1JXclREczA5dFBfQ2NKVWZhMF9YTFNTb2NlTlhaYjlUQVU3dWdQN1ptU01tTm9UN2E3MTNPVUx5RUNzYmhweGV6WEt1alJFUlRwWkNYTk50U2ltX01ZazcyUkNsR0p1THd3VmN1R2dPaEktb3FTZ0E?oc=5"
+title: "Чоловіки, у яких народилася третя дитина, можуть демобілізуватися: Рада ухвалила закон"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Чоловіки, у яких народилася третя дитина, можуть демобілізуватися: Рада ухвалила закон
+
+## Чому на цій шальці
+
+Внутрішній закон про військову службу, без прямого впливу на переговори.
+
+## Оригінал
+
+> Чоловіки, в яких народилася третя дитина, можуть демобілізуватися - Рада ухвалила закон - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSE9IMnZ6aHp1OXBqeUhJX1NMOWVGempTLWpKYmRhN255azFiSmpKNHRDT2plREV5S1VJelBCb2prSHFIZ1FlbHNEaUlZRGF5ZmdTS3J5dUdtYVdPSFVSNnloa0RpZF9Pc2MwbHhTeDlaWUhXX1dnRUUxLVNSTWNHclN1V3FoSHZheVZxSjFQLW5SM2pJVEJEaHg2anFjSUFLczNFOG9lcUt6MkM1a0w0X18wR25mYTVaN1Z6U1dZbWFjN0EzMTBkbnpHWkNETFdk0gHWAUFVX3lxTE9WRS1Ja2FMcUNIbWhIS1VGY2R6TzlFcktLa0hfOGd5R1dfeEVoVDRLWVd5cWNpWE0wTlJJSTh5NnhjNVdJaERhY0F3RzdOTmpKS1hFVjJ3OFA2Y29JN1dVTEtuMXhCR1JXclREczA5dFBfQ2NKVWZhMF9YTFNTb2NlTlhaYjlUQVU3dWdQN1ptU01tTm9UN2E3MTNPVUx5RUNzYmhweGV6WEt1alJFUlRwWkNYTk50U2ltX01ZazcyUkNsR0p1THd3VmN1R2dPaEktb3FTZ0E?oc=5)

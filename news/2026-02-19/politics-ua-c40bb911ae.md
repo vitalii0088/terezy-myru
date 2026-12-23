@@ -1,0 +1,20 @@
+---
+id: "politics-ua-c40bb911ae"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-02-19T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcHpnWFo0VC16eEptRE4tdHQ3TTA2dy1TT3BBWjZUVk51T3BkMnFYYThtNjlHV0VwTWJwSGVLNmhPM3lUWW5xZ25ycjdrbzBydkp1Vk52TnlHS0QtOVN5WTd5X1JQUDNJSlhUSnJGTS1JWlBpMy1sOGdpUlFDRUd6dkZYM3VRLXY5cVZCX3lOVWNFS1RzVUI4VXpQQTJaankzb2FYUDdB0gGrAUFVX3lxTFAybV8xenJnWDJZN200NGFPejNPamh1d2JMZVBqd2lpQUhQNTZ4Y3VOZXZ0a2lOWFhfVExxRi1rRUxCanczbnlobFZMUHNyZzlwTk4xaTJtMEhpVEJQYU1uWWJ1OEs3cnVYSGlTR1hTQ2VRdDFodWVBUWpFVzVYS19pRUFhT0lJbXNMVFZMRnlqbHNiRlVqR2Jkd2ZHclVHRDFFSHpGX19pSE9uNA?oc=5"
+title: "У Раді пропонують запровадити День української музики"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> У Раді пропонують запровадити День української музики - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMipgFBVV95cUxQcHpnWFo0VC16eEptRE4tdHQ3TTA2dy1TT3BBWjZUVk51T3BkMnFYYThtNjlHV0VwTWJwSGVLNmhPM3lUWW5xZ25ycjdrbzBydkp1Vk52TnlHS0QtOVN5WTd5X1JQUDNJSlhUSnJGTS1JWlBpMy1sOGdpUlFDRUd6dkZYM3VRLXY5cVZCX3lOVWNFS1RzVUI4VXpQQTJaankzb2FYUDdB0gGrAUFVX3lxTFAybV8xenJnWDJZN200NGFPejNPamh1d2JMZVBqd2lpQUhQNTZ4Y3VOZXZ0a2lOWFhfVExxRi1rRUxCanczbnlobFZMUHNyZzlwTk4xaTJtMEhpVEJQYU1uWWJ1OEs3cnVYSGlTR1hTQ2VRdDFodWVBUWpFVzVYS19pRUFhT0lJbXNMVFZMRnlqbHNiRlVqR2Jkd2ZHclVHRDFFSHpGX19pSE9uNA?oc=5)

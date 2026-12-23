@@ -1,0 +1,20 @@
+---
+id: "politics-ua-41764e1b52"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-03-10T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRHk2cV9MRjMzOUJrREtWY1dFWnFyVm16VVFqMk54UGU3U2lIUEJZaTlsallKQ3hTOWZTOTdrcGtMUDdvUXQ5VXBQVzBsdkZVeHlfckFrZ0UzM0haZU1GN2tmOFNrZkNxVGhlMFIwMFl2bnZWbG9NRzF4MWlFb0pfbFFNYmFnRjJQWjFPcF9JSUFRdDhuSmNGOG9CX3FSUm1JUjM2b3UybC1EcEEyZHRaY1hlcHY4ZHFkSnpYNlZRbjjSAcYBQVVfeXFMUFQxTlNXa2dGQl9FSFZwbDhnN21LMzRIN01Fekp6UllKdVJvamZuN0p1d2NubnZvTkRaRkkyajdwM0lvdTdlaFNyb0c2MmNyelk5MTlOeTIwWWJuOE5TV0U2TmcwWEwzWmhUVWRKMXVrODVKMlREX1o0RHNZSmF4MnBUazJXYlNXRGF1ZzNQa0xfZmJKN1JQcUZ6SHhZeXJldFdfZzJGbzJKQmt0WTFQTWFCYTdFNzVlT1EzQnR0V1BPNGlRZFpn?oc=5"
+title: "Ініціатива «SAVE MISHA» на підтримку Саакашвілі"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> У Києві родина й прихильники Саакашвілі запустили ініціативу «SAVE MISHA» - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRHk2cV9MRjMzOUJrREtWY1dFWnFyVm16VVFqMk54UGU3U2lIUEJZaTlsallKQ3hTOWZTOTdrcGtMUDdvUXQ5VXBQVzBsdkZVeHlfckFrZ0UzM0haZU1GN2tmOFNrZkNxVGhlMFIwMFl2bnZWbG9NRzF4MWlFb0pfbFFNYmFnRjJQWjFPcF9JSUFRdDhuSmNGOG9CX3FSUm1JUjM2b3UybC1EcEEyZHRaY1hlcHY4ZHFkSnpYNlZRbjjSAcYBQVVfeXFMUFQxTlNXa2dGQl9FSFZwbDhnN21LMzRIN01Fekp6UllKdVJvamZuN0p1d2NubnZvTkRaRkkyajdwM0lvdTdlaFNyb0c2MmNyelk5MTlOeTIwWWJuOE5TV0U2TmcwWEwzWmhUVWRKMXVrODVKMlREX1o0RHNZSmF4MnBUazJXYlNXRGF1ZzNQa0xfZmJKN1JQcUZ6SHhZeXJldFdfZzJGbzJKQmt0WTFQTWFCYTdFNzVlT1EzQnR0V1BPNGlRZFpn?oc=5)

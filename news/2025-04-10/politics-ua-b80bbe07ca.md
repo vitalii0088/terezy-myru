@@ -1,0 +1,28 @@
+---
+id: "politics-ua-b80bbe07ca"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-04-10T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYUtZemdfN2dsdTJNckQ0NVRyUjd4T2Vhc1J1TUdaSU9EYmpxNkFJQXdNYzYzTWhYMTJ6NEhrUGZjeGd4RWN4ZGsxdEdCdWF3NmxYb2czN19LeFM5UjMxSzl6NVh1R2t2cW1BNzZsejVWY1hkZXNBVUN6UzB2NkVXcThVaXVVSFVxNWhBaW9sNnZ0TGhwQUpSamZpM1pSdEJxamV2amF5WXV3M2ZUajdkbGZvc2kwc2l3aU54V2tzc2VGQUJraEtoQU5FVEh4Wkh2UHRwTUl2Q1dhaHJJaUxoQ2c4SWRfakVS0gHuAUFVX3lxTE9HZHQxSHhSRDc3QVFlRmE1TU8yZWJiZkxYSU5VZlV0UTIzbDNTQ3BRbXhkVXc5R2pZNGF1MV9qVEVmQ3B4My1KelpkSE84c1NpOFhuNmtNMkZaSzJZQzY0TDNHSjY5bGZsRFoyQk84dkt6enRtY2tXcjVRTzlGNTg0UlBTdGhiRlQxS19ReDBRWDMtLWNPVWlrNWVNY2RkWElFb2FZM1dkMmNjUVI3a3pFUXN2bTVaZElQMUZFczcwdGV6S1pjSjF3YXRFOXhnMlQ3LXFhQ0QtQlhIY3lJQk5hbTBLbmpXdE1Ca3ZuWFE?oc=5"
+title: "У банківській комірці голови Одеської облради знайшли понад $200 тисяч і злитки золота"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У банківській комірці голови Одеської облради знайшли понад $200 тисяч і злитки золота
+
+## Чому на цій шальці
+
+Корупційна справа у внутрішній політиці, без прямого впливу на переговори.
+
+## Оригінал
+
+> В банківській комірці голови Одеської облради Діденка знайшли понад $200 тисяч у мішках і злитки золота - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYUtZemdfN2dsdTJNckQ0NVRyUjd4T2Vhc1J1TUdaSU9EYmpxNkFJQXdNYzYzTWhYMTJ6NEhrUGZjeGd4RWN4ZGsxdEdCdWF3NmxYb2czN19LeFM5UjMxSzl6NVh1R2t2cW1BNzZsejVWY1hkZXNBVUN6UzB2NkVXcThVaXVVSFVxNWhBaW9sNnZ0TGhwQUpSamZpM1pSdEJxamV2amF5WXV3M2ZUajdkbGZvc2kwc2l3aU54V2tzc2VGQUJraEtoQU5FVEh4Wkh2UHRwTUl2Q1dhaHJJaUxoQ2c4SWRfakVS0gHuAUFVX3lxTE9HZHQxSHhSRDc3QVFlRmE1TU8yZWJiZkxYSU5VZlV0UTIzbDNTQ3BRbXhkVXc5R2pZNGF1MV9qVEVmQ3B4My1KelpkSE84c1NpOFhuNmtNMkZaSzJZQzY0TDNHSjY5bGZsRFoyQk84dkt6enRtY2tXcjVRTzlGNTg0UlBTdGhiRlQxS19ReDBRWDMtLWNPVWlrNWVNY2RkWElFb2FZM1dkMmNjUVI3a3pFUXN2bTVaZElQMUZFczcwdGV6S1pjSjF3YXRFOXhnMlQ3LXFhQ0QtQlhIY3lJQk5hbTBLbmpXdE1Ca3ZuWFE?oc=5)

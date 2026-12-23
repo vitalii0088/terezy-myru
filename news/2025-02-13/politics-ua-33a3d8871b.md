@@ -1,0 +1,20 @@
+---
+id: "politics-ua-33a3d8871b"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-02-13T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZVNSZGtQOWZOQXBCVzgwMGN1NW8zZ2JUSVJlUkdYT3FJRlFPcVpiYUlEel91YUd3WVB0aVVJc1VQZjBQQ1c2Y3RYbnBZYXhuVHJLeE4xWmU3cHgyb2FVSVJCODRkUVE3c1RQZnhlclV5RGkwVkNZU1dYTGVWVWxJdlJDVUU3MnFOOE43Mi1ReDVwUnd1SkhIaGpDZll5YTM3dnF5cTctUdIBrAFBVV95cUxPWXduTngzbUZZR2Y1MzFLSFlGNzJ6VEp4dnhqa1pNTGJKcUs0VEJocUdLMDdCTUYzZy1teGc2VFdaUkxmTnFCNm5YSEc0N0lYTGREMTBtV1AwTmU4RWdMYm9mbGY2bHU5Ri1FMzFjQ2ROUzQ4TmRhdV94Q1Q1S1VzbU1xd3FLamxJOXpZMTRfb0plUW1kU2FjYkk2TGR4M3BIV2lJdVl1MlMwV1l0?oc=5"
+title: "Суд у справі про вбивство Фаріон продовжиться 26 лютого - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Суд у справі про вбивство Фаріон продовжиться 26 лютого - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZVNSZGtQOWZOQXBCVzgwMGN1NW8zZ2JUSVJlUkdYT3FJRlFPcVpiYUlEel91YUd3WVB0aVVJc1VQZjBQQ1c2Y3RYbnBZYXhuVHJLeE4xWmU3cHgyb2FVSVJCODRkUVE3c1RQZnhlclV5RGkwVkNZU1dYTGVWVWxJdlJDVUU3MnFOOE43Mi1ReDVwUnd1SkhIaGpDZll5YTM3dnF5cTctUdIBrAFBVV95cUxPWXduTngzbUZZR2Y1MzFLSFlGNzJ6VEp4dnhqa1pNTGJKcUs0VEJocUdLMDdCTUYzZy1teGc2VFdaUkxmTnFCNm5YSEc0N0lYTGREMTBtV1AwTmU4RWdMYm9mbGY2bHU5Ri1FMzFjQ2ROUzQ4TmRhdV94Q1Q1S1VzbU1xd3FLamxJOXpZMTRfb0plUW1kU2FjYkk2TGR4M3BIV2lJdVl1MlMwV1l0?oc=5)

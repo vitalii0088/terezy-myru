@@ -1,0 +1,28 @@
+---
+id: "politics-ua-b6d632375b"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-07T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX1J5Z2lBTUlmOVJiVE9LcEUyTzhaQlRGdlg4UXBta2dEclVZdWtveFowUXpuYjBZZHRwRGpwY19qSThMX3JTQ3pNS1RBZ3RKdkk3U05EWGVaREN2dW9UbDk3TVRFV2VsLVRHT2ZxbVBpQ0p4UkNQeXZ0MVJOMllKcGV6LUFtQ0hpTHktZ1lTbjRMOHRQX1BqZTRTQWFiaG1YYmZBUFJnUlZyNnhnLVJvZ2NiVEgwb3B2cHZZZ05YZi00WmJ6SlBkMWhBcHJlbjlNekVTWHhBWVBlQy1YVHUyRFhIY0Jjd9IB6wFBVV95cUxNaVN3cjhlQjhGWGZ2Z3VLdUFJTnBvS3QwVmowMlphTHhjM1dOdGZ6X042SUViWUJOQXFLMTJJRTBLU2tNZGZINFJPQUJtU042ZWlrSEEzSmxsWUxFZmpMRk9rb0ZSOWxqbm9RSnFKd3FDMHpMWEU2blhqNWh6Qll1bVJqMTNITkt4ODNiQTg4WDduRFRHS1BldHM0Ymp5UjJiN0VzVlNTMGRNbUtneElmVnJyN1hGeVdXNC1Jb1lET1Y1X2N4M1BrU2lrOGRPeWN5NFJ1V3lnd3M0UlFUaGxzQ2NvdHZIR0lKT2NJ?oc=5"
+title: "Веніславський пояснив пропозицію про РЕБи на будинках без згоди мешканців"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Веніславський пояснив пропозицію про РЕБи на будинках без згоди мешканців
+
+## Чому на цій шальці
+
+Законодавча ініціатива щодо засобів захисту, яка сама не наближає і не віддаляє мир.
+
+## Оригінал
+
+> Веніславський пояснив, навіщо пропонують дозволити встановлення РЕБів на будинках без згоди мешканців - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX1J5Z2lBTUlmOVJiVE9LcEUyTzhaQlRGdlg4UXBta2dEclVZdWtveFowUXpuYjBZZHRwRGpwY19qSThMX3JTQ3pNS1RBZ3RKdkk3U05EWGVaREN2dW9UbDk3TVRFV2VsLVRHT2ZxbVBpQ0p4UkNQeXZ0MVJOMllKcGV6LUFtQ0hpTHktZ1lTbjRMOHRQX1BqZTRTQWFiaG1YYmZBUFJnUlZyNnhnLVJvZ2NiVEgwb3B2cHZZZ05YZi00WmJ6SlBkMWhBcHJlbjlNekVTWHhBWVBlQy1YVHUyRFhIY0Jjd9IB6wFBVV95cUxNaVN3cjhlQjhGWGZ2Z3VLdUFJTnBvS3QwVmowMlphTHhjM1dOdGZ6X042SUViWUJOQXFLMTJJRTBLU2tNZGZINFJPQUJtU042ZWlrSEEzSmxsWUxFZmpMRk9rb0ZSOWxqbm9RSnFKd3FDMHpMWEU2blhqNWh6Qll1bVJqMTNITkt4ODNiQTg4WDduRFRHS1BldHM0Ymp5UjJiN0VzVlNTMGRNbUtneElmVnJyN1hGeVdXNC1Jb1lET1Y1X2N4M1BrU2lrOGRPeWN5NFJ1V3lnd3M0UlFUaGxzQ2NvdHZIR0lKT2NJ?oc=5)

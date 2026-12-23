@@ -1,0 +1,20 @@
+---
+id: "eu-council-7cd824aefe"
+source: "eu-council"
+source_name: "Рада ЄС"
+group: "intl"
+published: "2026-08-14T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiiANBVV95cUxQWkI5Si1qNGJNZllDNUUwX1kxODdqeDR4OXhpekxSNTdqSUtuaU1hT3dNdlJaUFJZRGJoMHc2ZlhBY2luQUhwM0dPb25YU3BoWVZYSFRLalpxaUxacDJQVFZfVXlUanYzaDFxOEtvSWR3VnprbndSYXBPeG41T19uZk8xZUVlZlVxUXR6czc5RXNsY01DeERaTElLRjRiZXVNV0tQY2hqSzZ4NGtZY3dpSmo0cmh6bHNITENIRU5vNzQ1UUU2b3VVS3NpVkpCUDJ0LVlpYnNHYnR4UDBFa21LVkhjUnVobDhlLTZNVXlsU0pvSG10ZlZxaDMxWHpBeENMSmVkelpDZ2dZaFUyeDYtZlBDbldRVkFSUHpzYUJlaFlfRVJIOVBpTERidzAwWHFJX20wd1hHRkNUU0I3Q29aSzJ4QlpWaFdrLUIwR0lUUzJyR2VjN1dkaDB1eC16UWhpeFhtSExybU1QelVSLTdqeXBMYkFVc0hfZUloUkxqc21KN1pzM2htRA?oc=5"
+title: "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures directed against certain persons and entities in view of the situation in Iran"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures directed against certain persons and entities in view of the situation in Iran
+
+[Джерело](https://news.google.com/rss/articles/CBMiiANBVV95cUxQWkI5Si1qNGJNZllDNUUwX1kxODdqeDR4OXhpekxSNTdqSUtuaU1hT3dNdlJaUFJZRGJoMHc2ZlhBY2luQUhwM0dPb25YU3BoWVZYSFRLalpxaUxacDJQVFZfVXlUanYzaDFxOEtvSWR3VnprbndSYXBPeG41T19uZk8xZUVlZlVxUXR6czc5RXNsY01DeERaTElLRjRiZXVNV0tQY2hqSzZ4NGtZY3dpSmo0cmh6bHNITENIRU5vNzQ1UUU2b3VVS3NpVkpCUDJ0LVlpYnNHYnR4UDBFa21LVkhjUnVobDhlLTZNVXlsU0pvSG10ZlZxaDMxWHpBeENMSmVkelpDZ2dZaFUyeDYtZlBDbldRVkFSUHpzYUJlaFlfRVJIOVBpTERidzAwWHFJX20wd1hHRkNUU0I3Q29aSzJ4QlpWaFdrLUIwR0lUUzJyR2VjN1dkaDB1eC16UWhpeFhtSExybU1QelVSLTdqeXBMYkFVc0hfZUloUkxqc21KN1pzM2htRA?oc=5)

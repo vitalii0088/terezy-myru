@@ -1,0 +1,28 @@
+---
+id: "politics-ua-e1fa334314"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-05-05T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcXNzSXlldFY0UWVxcHlsREtPZm9FTGJsenZSbC1jNFJlR2VpQThRcWxtV0xhODRXT2hEajM4bmZiWkNLc0V2VlUyb0NfX0tKTFIwOFZuWkR2UTlHWFlPMzhpVTAxNjQtTzhpUHRlLVVKTXVwTXc1dlFvQlBGeDZMZ19IV252em5fbTFjLWhndWwwdHdBRzd2V0c0YXh5VEZlSTI4S2ozZ0xOczhZdDVPbWpOdFJJLUVhdnBDTVVHX0dXUF9jUklCLWZIRmRyRDVKcGfSAdcBQVVfeXFMTUJkMDFJM1dMejVqQ3JRQUdFcHB2VUNncmhvZmFKZXlQUzcwVko5V180TXhiX3djYWhWTmtTYTVlVVFaSk1RWGYtdW5vR0dsa1NfWVJ4elZWWHU5d0tjN2JoLXFyWGtmWUxhbU9jeXZBRE5FNTBOaDRjVzZnT090VFdzbmVPRHJzSktKVnE3X1NMSGF1bXYtazAzR09NZzBYYzdMQjB2aDFmeDNKUlFqREc2dnREUC1tWXV0QTVZRUVxZTdRRmtGR29mZjVBQjV6RWtTai1pcGM?oc=5"
+title: "Європарламент ухвалив резолюцію на захист жінок, які тікають від війни"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Європарламент ухвалив резолюцію на захист жінок, які тікають від війни
+
+## Чому на цій шальці
+
+Політична заява без безпосередньої дії на переговори чи бойові дії.
+
+## Оригінал
+
+> Європарламент ухвалив резолюцію на захист жінок, які тікають з України від війни з рф - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcXNzSXlldFY0UWVxcHlsREtPZm9FTGJsenZSbC1jNFJlR2VpQThRcWxtV0xhODRXT2hEajM4bmZiWkNLc0V2VlUyb0NfX0tKTFIwOFZuWkR2UTlHWFlPMzhpVTAxNjQtTzhpUHRlLVVKTXVwTXc1dlFvQlBGeDZMZ19IV252em5fbTFjLWhndWwwdHdBRzd2V0c0YXh5VEZlSTI4S2ozZ0xOczhZdDVPbWpOdFJJLUVhdnBDTVVHX0dXUF9jUklCLWZIRmRyRDVKcGfSAdcBQVVfeXFMTUJkMDFJM1dMejVqQ3JRQUdFcHB2VUNncmhvZmFKZXlQUzcwVko5V180TXhiX3djYWhWTmtTYTVlVVFaSk1RWGYtdW5vR0dsa1NfWVJ4elZWWHU5d0tjN2JoLXFyWGtmWUxhbU9jeXZBRE5FNTBOaDRjVzZnT090VFdzbmVPRHJzSktKVnE3X1NMSGF1bXYtazAzR09NZzBYYzdMQjB2aDFmeDNKUlFqREc2dnREUC1tWXV0QTVZRUVxZTdRRmtGR29mZjVBQjV6RWtTai1pcGM?oc=5)

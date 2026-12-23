@@ -1,0 +1,28 @@
+---
+id: "politics-ua-f658c364b0"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-12-02T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSW9OS3RmUlNydTdKTWc0aTdWcFZ5ak9xalFhLTRQQUJkSHo3d085clpTS3NnYzVkNHNsLWJrRm1MamI2Ry1RcW9ON0tQS3JTMEpZSE9lT0FEN2U2RE1NSTQwVTZkYk43b2xnVWtXNWZoVGdxMU1iVmVQNUFwa1k5Zk01aXNadGhCRzBJRmVncnZQZmhMQWRYNnlNOTdXcjhWTEU1OHByNkZIUFlHV1VUb3BqSUF4MFJqSElfeUk0bVc0RzNxWlpZ0gHMAUFVX3lxTE0yOFNqdmU1YTVlNF8yQ3pNYnE2QjhrcjdXWG9OcWRBZnV1OEFucnBhT0w0SXJicHp5bXZkRE5FdU9XSEVqMk42QzBWRVVhdnk5eFNpb3BpNFhnZGNOM19KRURvTm5MaERHM0Z0Q3RNbDJfZjVoT0VsRV9CVzVlcjRYRlNObDBTUDRCWXFSZWRqM3A1S1ZjcTU2TUF0eTgxN3dPVFRETlZhaWdBa2Ntc1NjamtZQnJJOGVva2JnREJVNVg2X3NqNUh6dEZ2Yw?oc=5"
+title: "Веніславський: до 95% мобілізаційних заходів відбуваються без конфліктів"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Веніславський: до 95% мобілізаційних заходів відбуваються без конфліктів
+
+## Чому на цій шальці
+
+Внутрішня заява про мобілізацію без зміни політики чи дій.
+
+## Оригінал
+
+> Веніславський каже, що до 95% мобілізаційних заходів відбувається безконфліктно - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMixwFBVV95cUxQSW9OS3RmUlNydTdKTWc0aTdWcFZ5ak9xalFhLTRQQUJkSHo3d085clpTS3NnYzVkNHNsLWJrRm1MamI2Ry1RcW9ON0tQS3JTMEpZSE9lT0FEN2U2RE1NSTQwVTZkYk43b2xnVWtXNWZoVGdxMU1iVmVQNUFwa1k5Zk01aXNadGhCRzBJRmVncnZQZmhMQWRYNnlNOTdXcjhWTEU1OHByNkZIUFlHV1VUb3BqSUF4MFJqSElfeUk0bVc0RzNxWlpZ0gHMAUFVX3lxTE0yOFNqdmU1YTVlNF8yQ3pNYnE2QjhrcjdXWG9OcWRBZnV1OEFucnBhT0w0SXJicHp5bXZkRE5FdU9XSEVqMk42QzBWRVVhdnk5eFNpb3BpNFhnZGNOM19KRURvTm5MaERHM0Z0Q3RNbDJfZjVoT0VsRV9CVzVlcjRYRlNObDBTUDRCWXFSZWRqM3A1S1ZjcTU2TUF0eTgxN3dPVFRETlZhaWdBa2Ntc1NjamtZQnJJOGVva2JnREJVNVg2X3NqNUh6dEZ2Yw?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-10f02f5c12"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-06-16T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcFp6WXY1YW1PME12TFI4dE1Xc1dLY3RjbHNRQjlGZzg0VnI5Z2FrNE1JVklRRUJ3YjFvMHBvZUttX0wwQWJJWlplTjFrNUJxVlJ6WTZ3QV9xUngtVDlXaFNkVWVvVW1adXllQXhSbTFBeXgyMlJGbUc3dC1rbF9Ra1hIbGJqOUh0Y1hiazd3bzlKdHVWNmlPTzBJQWlrS0M0ZkE2SE52c1ozc29saVB3VHpIM3RiUU560gG-AUFVX3lxTE1WWmt0RzhpTGs2X3Fqc3B2V1NzMGNCdERSSG1UUFdpanFuU3czdEJzSTNxR3dKcl9EUzM5WUg4MzVCUkNlWjlqSTJWNk9pQm5DbGJQQlFfNVlXbTRBYW5VTWpOdmNQS3VDT3NMTEhaeHFzQXR4MXRZSE9nLTNMZ1lPM3FtS1hOQXF1ZEJYdndIOVBPVVJSdWN5cVNZWGpuTENWbEJPejBfQ05KYUJRUWZDRGJ5RHhxMGF0anE2Zmc?oc=5"
+title: "ВАКС переніс підготовче засідання у справі Тимошенко"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Вищий антикорупційний суд переніс підготовче засідання у справі Тимошенко.
+
+## Чому на цій шальці
+
+Внутрішня судова процедура без впливу на переговори чи війну.
+
+## Оригінал
+
+> ВАКС переніс підготовче засідання у справі Тимошенко
+
+[Джерело](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcFp6WXY1YW1PME12TFI4dE1Xc1dLY3RjbHNRQjlGZzg0VnI5Z2FrNE1JVklRRUJ3YjFvMHBvZUttX0wwQWJJWlplTjFrNUJxVlJ6WTZ3QV9xUngtVDlXaFNkVWVvVW1adXllQXhSbTFBeXgyMlJGbUc3dC1rbF9Ra1hIbGJqOUh0Y1hiazd3bzlKdHVWNmlPTzBJQWlrS0M0ZkE2SE52c1ozc29saVB3VHpIM3RiUU560gG-AUFVX3lxTE1WWmt0RzhpTGs2X3Fqc3B2V1NzMGNCdERSSG1UUFdpanFuU3czdEJzSTNxR3dKcl9EUzM5WUg4MzVCUkNlWjlqSTJWNk9pQm5DbGJQQlFfNVlXbTRBYW5VTWpOdmNQS3VDT3NMTEhaeHFzQXR4MXRZSE9nLTNMZ1lPM3FtS1hOQXF1ZEJYdndIOVBPVVJSdWN5cVNZWGpuTENWbEJPejBfQ05KYUJRUWZDRGJ5RHhxMGF0anE2Zmc?oc=5)

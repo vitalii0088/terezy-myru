@@ -1,0 +1,28 @@
+---
+id: "eu-council-c00100573c"
+source: "eu-council"
+source_name: "Рада ЄС"
+group: "intl"
+published: "2026-03-19T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitwNBVV95cUxOc3l1LWxrT2lRUjFPSXM4SjNGRkZkOWxySlRMNVc0RFNRbDBidGJPSUF0TS1uYkZXX1JQZGxwZTVQOTV6ekVmemFTS19SU0VJeXhTMWVJVXJLcEtQa1Z1Qnp5cWR0anBlaEF3MWpqRGlybWNIMTdBN1FGNFVwY3l6enpQR1ZUME9xa3dUTlhaZVJKd1VxSmw3RGFkRGVlb0dMQWY4dEg2ZDBmWXhyYzdYU2tVOGVQMm4xRFJ2X1BOdkFrZVQ5S3ExSk1JanJRa2RiTmprQjduN0ozVEl1OHBEX0F6a3RzdG5adGpqX1pHZ2VrSk5rVWRxejltRmZrZFRPWDFRN2dCOEE3djhMMnJrTFdvTlFVUGlBQ0hVLWR5ZkljWURUN052dmw2TmlBMzc1RjIyNEF6UU5nZVIxVWZOMzJSNFVRMm5NM2w2ODJTNHlfaDB6U0J1dnluZmIybGUxcVVkZXlKOFFmeE9sUFl4ZVlIS05oczFBMFdocm5wV2Q4TzNFMGRRNEdIb2dxa0MxcXRxY19lbjQwUE4zSloyZk1CVEJJUFJ5UzhBaFZQMFlLdlR4VHc4?oc=5"
+title: "Заява ВП ЄС про приєднання країн до санкцій через незаконну анексію територій"
+pan: "neutral"
+weight: 1
+theme: "aid"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Заява ВП ЄС про приєднання країн до санкцій через незаконну анексію територій
+
+## Чому на цій шальці
+
+Санкційна процедура, що сама по собі не зсуває терези.
+
+## Оригінал
+
+> Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in response to the illegal recognition, occupation or annexation by the Russian Federation of certain non-government controlled ar
+
+[Джерело](https://news.google.com/rss/articles/CBMitwNBVV95cUxOc3l1LWxrT2lRUjFPSXM4SjNGRkZkOWxySlRMNVc0RFNRbDBidGJPSUF0TS1uYkZXX1JQZGxwZTVQOTV6ekVmemFTS19SU0VJeXhTMWVJVXJLcEtQa1Z1Qnp5cWR0anBlaEF3MWpqRGlybWNIMTdBN1FGNFVwY3l6enpQR1ZUME9xa3dUTlhaZVJKd1VxSmw3RGFkRGVlb0dMQWY4dEg2ZDBmWXhyYzdYU2tVOGVQMm4xRFJ2X1BOdkFrZVQ5S3ExSk1JanJRa2RiTmprQjduN0ozVEl1OHBEX0F6a3RzdG5adGpqX1pHZ2VrSk5rVWRxejltRmZrZFRPWDFRN2dCOEE3djhMMnJrTFdvTlFVUGlBQ0hVLWR5ZkljWURUN052dmw2TmlBMzc1RjIyNEF6UU5nZVIxVWZOMzJSNFVRMm5NM2w2ODJTNHlfaDB6U0J1dnluZmIybGUxcVVkZXlKOFFmeE9sUFl4ZVlIS05oczFBMFdocm5wV2Q4TzNFMGRRNEdIb2dxa0MxcXRxY19lbjQwUE4zSloyZk1CVEJJUFJ5UzhBaFZQMFlLdlR4VHc4?oc=5)

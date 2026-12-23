@@ -1,0 +1,28 @@
+---
+id: "politics-ua-7f33fe4ff5"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-07-24T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdl9pRm9GRmFkZlVUOVdDcDBUUGEzRXYybV9RTE11Y3U5NFBXaWRFNzQzWS1RazlzTmd4OF9HOHg0RUJtVGVNandVYXZOaUJIREZTNTVFTTcwYXZiYWpISWxhSEJRS3NHaGpkRy1lM2ZhR2gyWjFOeUJuRlZrUnd0UmJLSXpYYUhQa2RPcW1tQTF1Vkp4Mmk4QUFtYjVobVRZelRYLWdGX1hIdFdPeW00N3c1SnpUdDdLRUxrWFZSNGRPMjZFd2JIdVhZeU1PUXg3ZlpyZTJjV0V4Ql9h0gHiAUFVX3lxTE1hblVKV2poTkwxcFprTnNvZGpLcUZCSGZIVnp0S0RQZllPSG5EaVdlX3RUWmhmd1MxZlJaRmk0Wm9XTFN3VG1ZYmdZUVhXZTNfWTdBS29QV0xuUEkwN1ZKZktsQmlyZUMybndfa0pKel9yU3NkYUFzLWFBbzM3aTJjRzhQMUJ1Tzd5QXpIb0Q1WnE5N080dVpLN0pPZVduSVRyUXNiR1Y0T0o2OEtpZTFjTnRVV2VGZEd2ejI0WWVMM05hVXFjSERiV0dPVzdZRkNPTVlmNElvNGNONFNrYXBDcEE?oc=5"
+title: "Медведчуку та спільникам повідомили про підозру у справі нафтопроводу «Самара-Західний напрямок»"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Медведчуку та спільникам повідомили про підозру у справі нафтопроводу «Самара-Західний напрямок»
+
+## Чому на цій шальці
+
+Кримінальна справа з внутрішньою політикою, яка не впливає на переговори.
+
+## Оригінал
+
+> Медведчуку і спільникам повідомили про підозру у справі нафтопроводу «Самара-Західний напрямок» - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdl9pRm9GRmFkZlVUOVdDcDBUUGEzRXYybV9RTE11Y3U5NFBXaWRFNzQzWS1RazlzTmd4OF9HOHg0RUJtVGVNandVYXZOaUJIREZTNTVFTTcwYXZiYWpISWxhSEJRS3NHaGpkRy1lM2ZhR2gyWjFOeUJuRlZrUnd0UmJLSXpYYUhQa2RPcW1tQTF1Vkp4Mmk4QUFtYjVobVRZelRYLWdGX1hIdFdPeW00N3c1SnpUdDdLRUxrWFZSNGRPMjZFd2JIdVhZeU1PUXg3ZlpyZTJjV0V4Ql9h0gHiAUFVX3lxTE1hblVKV2poTkwxcFprTnNvZGpLcUZCSGZIVnp0S0RQZllPSG5EaVdlX3RUWmhmd1MxZlJaRmk0Wm9XTFN3VG1ZYmdZUVhXZTNfWTdBS29QV0xuUEkwN1ZKZktsQmlyZUMybndfa0pKel9yU3NkYUFzLWFBbzM3aTJjRzhQMUJ1Tzd5QXpIb0Q1WnE5N080dVpLN0pPZVduSVRyUXNiR1Y0T0o2OEtpZTFjTnRVV2VGZEd2ejI0WWVMM05hVXFjSERiV0dPVzdZRkNPTVlmNElvNGNONFNrYXBDcEE?oc=5)

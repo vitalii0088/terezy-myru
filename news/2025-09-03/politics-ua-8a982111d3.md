@@ -1,0 +1,20 @@
+---
+id: "politics-ua-8a982111d3"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-09-03T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkVTVVBHeEloUGd6WVVNMEhfcjF1UzV2M0RoVV92eTBLM29PRUh6RlA4NDhtTGtmU2xDLUl6YjFYc2JYcHk2a0ZGcG91dFpoRjM4bmtxYUlLb2lTMFJEbDBnTTE4RFpWNi1aWFkzaktoaTV5ZGZUYzNGNUZ6bmFkcm1xRURQakQ3T1d0UktILVFwcnZMeFJnNm5HdWRYMHdQRkl5QUlhZVlXZXMyTTFJa2lBLW5Uc2wx0gG-AUFVX3lxTE8xZ3c3T3M0bEhiNnU2SHN0TDV0T3NlMWpORUg1T1I2dHg3SlFzX0pMZmZFNzVmd0hjaEdSc0hwa3ZBT084MFFINVFaQTg2aE5kRklUTm5iQVNLSlc4LWRnWmQ3SkZpVnpSZ3JQOU9jY0xTQjN4S0tPelQ4c2xpTWZ3OUVEbUgtaXFFMk9zWkpTcWw2b2gzd2ktTVI2czh6SGNINE5aUG5INWJPa2p0SFJQZHhINWpNWW5jZlI0ZUE?oc=5"
+title: "(Без)барʼєрність: чи можуть люди з інвалідністю долучатися до політики"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> (Без)барʼєрність: чи можуть люди з інвалідністю долучатися до політики - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkVTVVBHeEloUGd6WVVNMEhfcjF1UzV2M0RoVV92eTBLM29PRUh6RlA4NDhtTGtmU2xDLUl6YjFYc2JYcHk2a0ZGcG91dFpoRjM4bmtxYUlLb2lTMFJEbDBnTTE4RFpWNi1aWFkzaktoaTV5ZGZUYzNGNUZ6bmFkcm1xRURQakQ3T1d0UktILVFwcnZMeFJnNm5HdWRYMHdQRkl5QUlhZVlXZXMyTTFJa2lBLW5Uc2wx0gG-AUFVX3lxTE8xZ3c3T3M0bEhiNnU2SHN0TDV0T3NlMWpORUg1T1I2dHg3SlFzX0pMZmZFNzVmd0hjaEdSc0hwa3ZBT084MFFINVFaQTg2aE5kRklUTm5iQVNLSlc4LWRnWmQ3SkZpVnpSZ3JQOU9jY0xTQjN4S0tPelQ4c2xpTWZ3OUVEbUgtaXFFMk9zWkpTcWw2b2gzd2ktTVI2czh6SGNINE5aUG5INWJPa2p0SFJQZHhINWpNWW5jZlI0ZUE?oc=5)

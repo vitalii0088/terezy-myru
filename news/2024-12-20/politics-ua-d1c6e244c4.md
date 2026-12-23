@@ -1,0 +1,28 @@
+---
+id: "politics-ua-d1c6e244c4"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-12-20T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVTJjamJwYjFlT21rcVRqeWl0NEdZWl9kVHNFS003d2dFRkNXSHk3Y2dCWkd2Ml9aTmVMbUpiN1dMUzkwejB3T2tmTzNESzdBYS1rWlBMbnAwQ1hzcmZuYnRzRmxiUTFrVFRMWjlPYjNBLW1RZUxMRFh4dU9PaEV4TFBidVQ5Uk9NS09zeUhjTks3cklmQTlNTGdDUnJpNm5tYnRzRV9aSU5JU1lkVjV1N0dlWHdGN2lUZTJHYjVkVUhMWDdoQXJfelROZHRyM2V0UHV6bTR30gHbAUFVX3lxTFBKUklQVnllZmFsb2ZpbzJzRF9sd0k2U1VEWlFpZldhaWg0X3hqVkJvTE9PSDlCWlZCZ1FPYXBVVmNmSTRLREpQYmNJSm5yZTYzRDJkU1IwbmJsbTBnYVdmSlV5d0ptaVVBSnVCWXJPWlhLSjliQmtIb2VCYnljVTJRSEowZnc2dG02X3YzVGw3Smp0R0JLZnp5SF9VV251UkhCUGlZdG52d2ZMcFRoZ0JVMnpMWXFzb3ZIbTlHY2tzRXNfb1ZuTzlJOFlCUzNsMzdYdFhLNElwMVA5NA?oc=5"
+title: "Укрінформ: огляд подій національної безпеки й оборони у III кварталі 2024 року"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Укрінформ: огляд подій національної безпеки й оборони у III кварталі 2024 року
+
+## Чому на цій шальці
+
+Аналітичний огляд без нової дії, тож терези не зсувається.
+
+## Оригінал
+
+> Національна безпека й оборона: головні події, процеси, тенденції у III кварталі 2024 року - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVTJjamJwYjFlT21rcVRqeWl0NEdZWl9kVHNFS003d2dFRkNXSHk3Y2dCWkd2Ml9aTmVMbUpiN1dMUzkwejB3T2tmTzNESzdBYS1rWlBMbnAwQ1hzcmZuYnRzRmxiUTFrVFRMWjlPYjNBLW1RZUxMRFh4dU9PaEV4TFBidVQ5Uk9NS09zeUhjTks3cklmQTlNTGdDUnJpNm5tYnRzRV9aSU5JU1lkVjV1N0dlWHdGN2lUZTJHYjVkVUhMWDdoQXJfelROZHRyM2V0UHV6bTR30gHbAUFVX3lxTFBKUklQVnllZmFsb2ZpbzJzRF9sd0k2U1VEWlFpZldhaWg0X3hqVkJvTE9PSDlCWlZCZ1FPYXBVVmNmSTRLREpQYmNJSm5yZTYzRDJkU1IwbmJsbTBnYVdmSlV5d0ptaVVBSnVCWXJPWlhLSjliQmtIb2VCYnljVTJRSEowZnc2dG02X3YzVGw3Smp0R0JLZnp5SF9VV251UkhCUGlZdG52d2ZMcFRoZ0JVMnpMWXFzb3ZIbTlHY2tzRXNfb1ZuTzlJOFlCUzNsMzdYdFhLNElwMVA5NA?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-5b5797c3a6"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-02-25T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT05xWDl2UnB2RlMxbGdGLU1nQnowamQ2TEx6MkpSLWJBMV9lVTg2MlFwTFBzWlNhakJvQnlXNGtDdWhOQ2EyTjI5ZjJzd2Z2dURwMEIxWVZhcHRvVDd0S3N5YktHZGpwTHFmNWdQdGthb1VEUjZXNWJIVktWVWVPVlRLeVR2VDNDTm81bEJqRjU1aHliVTRyd1VBV0N3RkcwWkEtTzJBQWRMYV9sSDdtVVdGbU15RlJ1YjFOcDBmY0w2VE9JYThmN29YQWZmbWdoamNN0gHYAUFVX3lxTE5lb2NWNHpSbU1BMlQ2UEc2NWNFOHhzSEhnb1Fqd2stb1AyTGUxYlQ2ZnhDOXZ0THpKcEp2bU42Sm11N3B1TnppR2VtdFVWTmt6bW1qaDdqNWVuR1JSaGVqQi1pU0RVM29JSnh1dzZxR3EyTlM1dEdzdDBTb1NaZWc3T1dZTTU0ckZ4SHFqTkZvRXJDV3Q0TlRVRlFnVWtoMUt2T3JmcXFRTmk1U196YnByZVdNT29ESXJTVHBqNUtZcnlpYWUzRjByMEkyVkFwQ0kzVTlfM05jWg?oc=5"
+title: "У польському парламенті показали російський «Шахед» і розповіли про звірства РФ в Україні"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У польському парламенті показали російський «Шахед» і розповіли про звірства РФ в Україні
+
+## Чому на цій шальці
+
+Інформаційна подія без нових дій на фронті чи в переговорах.
+
+## Оригінал
+
+> У польському парламенті показали російський «Шахед» і розповіли про звірства РФ в Україні - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPT05xWDl2UnB2RlMxbGdGLU1nQnowamQ2TEx6MkpSLWJBMV9lVTg2MlFwTFBzWlNhakJvQnlXNGtDdWhOQ2EyTjI5ZjJzd2Z2dURwMEIxWVZhcHRvVDd0S3N5YktHZGpwTHFmNWdQdGthb1VEUjZXNWJIVktWVWVPVlRLeVR2VDNDTm81bEJqRjU1aHliVTRyd1VBV0N3RkcwWkEtTzJBQWRMYV9sSDdtVVdGbU15RlJ1YjFOcDBmY0w2VE9JYThmN29YQWZmbWdoamNN0gHYAUFVX3lxTE5lb2NWNHpSbU1BMlQ2UEc2NWNFOHhzSEhnb1Fqd2stb1AyTGUxYlQ2ZnhDOXZ0THpKcEp2bU42Sm11N3B1TnppR2VtdFVWTmt6bW1qaDdqNWVuR1JSaGVqQi1pU0RVM29JSnh1dzZxR3EyTlM1dEdzdDBTb1NaZWc3T1dZTTU0ckZ4SHFqTkZvRXJDV3Q0TlRVRlFnVWtoMUt2T3JmcXFRTmk1U196YnByZVdNT29ESXJTVHBqNUtZcnlpYWUzRjByMEkyVkFwQ0kzVTlfM05jWg?oc=5)

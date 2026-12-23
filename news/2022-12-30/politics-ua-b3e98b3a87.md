@@ -1,0 +1,20 @@
+---
+id: "politics-ua-b3e98b3a87"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-12-30T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbml6akVIckdLeEFMcUk0REp3TTZQSGEzSnZpMjdNelFMaVZIM3lDSW9NSERvN0xZYjR5dDE4dGk2bkM3WkJXV09odDhEdXdpTTlXZFV3Q2REei1qUEhDcnZPMzNyRkdMa1VfVVkxc0QwV3lDWWVCaGFjQVEtR0I0VXJ6YkVSVEpvY2lYNEhyVlJxdVBNMFNjQm9QTFNGVWQ1ZUhvTVlPNEh4eXQxSExRTXV30gG3AUFVX3lxTFAyWGdDXzlBVFhZV0dTV2EyY3J1X0NtT1NzSXBvZHVlYkYyamdoUFV3enZNUy1qSmVjUVZ2NWk4STk4aG52X2luLTczWUJKNF9ZREN4ZndEZGxldGFYV0xUSnhfZGE5b2VVR1pPWV9jQmRZd045RmV6bm16d09HR3Z5TFRqOVFCQWVUQ2g0d0ZsaVRtVk1pYV9qeE5DTEN4Q2JsOHg1azdGR3YxSWxHNGZ1VHZ4TFhBQQ?oc=5"
+title: "Особистості, які пішли з життя у 2022 році"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Їх втратив світ і Україна: особистості, які пішли у 2022 році - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMisgFBVV95cUxPbml6akVIckdLeEFMcUk0REp3TTZQSGEzSnZpMjdNelFMaVZIM3lDSW9NSERvN0xZYjR5dDE4dGk2bkM3WkJXV09odDhEdXdpTTlXZFV3Q2REei1qUEhDcnZPMzNyRkdMa1VfVVkxc0QwV3lDWWVCaGFjQVEtR0I0VXJ6YkVSVEpvY2lYNEhyVlJxdVBNMFNjQm9QTFNGVWQ1ZUhvTVlPNEh4eXQxSExRTXV30gG3AUFVX3lxTFAyWGdDXzlBVFhZV0dTV2EyY3J1X0NtT1NzSXBvZHVlYkYyamdoUFV3enZNUy1qSmVjUVZ2NWk4STk4aG52X2luLTczWUJKNF9ZREN4ZndEZGxldGFYV0xUSnhfZGE5b2VVR1pPWV9jQmRZd045RmV6bm16d09HR3Z5TFRqOVFCQWVUQ2g0d0ZsaVRtVk1pYV9qeE5DTEN4Q2JsOHg1azdGR3YxSWxHNGZ1VHZ4TFhBQQ?oc=5)

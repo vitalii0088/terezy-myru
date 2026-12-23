@@ -1,0 +1,28 @@
+---
+id: "politics-ua-cbcf2ff629"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-21T10:52:51.000Z"
+url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVJDR3I5cWVDbG9rZWMzMUFYRktReVNPMHQxU0hPaXJoX0hLOHVKdEdkSzJUN0s5dU5XbEpOb0F4SU93VmdNeHhRTUE4Qi12UmQteXZhWGhycDQzVkdNQzlDdTlSZk9VUGpEN19hWHB0ZTMxVzZFNHl4VVlUVi1wTkZRMHNjOG5TWjgyT1FUNlV2aWVVeWw5UnM4QkVRZUVseTZaYURRcVNHbjJTYS1XR9IBtgFBVV95cUxNd0QzMldoSVFPc2d4M2NPR2lBOUZ6QVQtS2lLbmZBUUZTMzFjZVg3NzVKSmhmeV80Y0NWcE9ndHMtbHFNVFhDeFhaNWNnSWFzRHUwQkVuYkllbmJLVVZXcGdXZGJ0Q2RYUTJMdGNRZjMtcEstM19uOE9peF9SVmJWTnJyOE1hQVR1dmJpanFxNVNLbXptMmhFdE5qR3o0R0F6WUZYNWtSR2g4Z0NpcUltaEo3SlV2QQ?oc=5"
+title: "За кого українці проголосували б на президентських виборах"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+За кого українці проголосували б на президентських виборах
+
+## Чому на цій шальці
+
+Опитування про вибори є внутрішньою політикою без впливу на переговори.
+
+## Оригінал
+
+> За кого українці проголосували б на президентських виборах - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVJDR3I5cWVDbG9rZWMzMUFYRktReVNPMHQxU0hPaXJoX0hLOHVKdEdkSzJUN0s5dU5XbEpOb0F4SU93VmdNeHhRTUE4Qi12UmQteXZhWGhycDQzVkdNQzlDdTlSZk9VUGpEN19hWHB0ZTMxVzZFNHl4VVlUVi1wTkZRMHNjOG5TWjgyT1FUNlV2aWVVeWw5UnM4QkVRZUVseTZaYURRcVNHbjJTYS1XR9IBtgFBVV95cUxNd0QzMldoSVFPc2d4M2NPR2lBOUZ6QVQtS2lLbmZBUUZTMzFjZVg3NzVKSmhmeV80Y0NWcE9ndHMtbHFNVFhDeFhaNWNnSWFzRHUwQkVuYkllbmJLVVZXcGdXZGJ0Q2RYUTJMdGNRZjMtcEstM19uOE9peF9SVmJWTnJyOE1hQVR1dmJpanFxNVNLbXptMmhFdE5qR3o0R0F6WUZYNWtSR2g4Z0NpcUltaEo3SlV2QQ?oc=5)

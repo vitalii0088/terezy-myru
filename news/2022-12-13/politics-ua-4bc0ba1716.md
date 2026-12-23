@@ -1,0 +1,20 @@
+---
+id: "politics-ua-4bc0ba1716"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-12-13T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbmstZUVuYWlUdzFZR21iUFpTRHFHdkxVM2JzOUdtdjRiX2w2bmFZcTlkRWtvRTdlZElFczhhNVhiNnEtLXNIekZfYkJPZ2lQRU5wY21QaktuV2hPQ3IwMnl3ZGlMQnhubV92dmNHNGNFUkZLWkIyazB5c0xhYlI2ZmlHZTRiNGIwS1diek9idkhoeUE2T1JhMGFlckVFZ3lMeGNmNGNZTdIBrAFBVV95cUxQUlZhY1RKRlA4aVEyWUFYQ2dPQ3JzRWNYdG9lREZTeV9mSW1HdEJfWHVoRDhlcjRJRWw5bWtUbDdDSTlsSkZPV0pDZkhEOW9kNmxtM2lBVWR4YlM5TGdmM1FsRktqQl9JRndFNEdCa3pkUEQ2ZEU3a0FSNnhCWTNsTnVWRy1LR01yaUlrTTZZTmZKZWJ3ZWdqY1VLNHZoZHR6NzVNdElNVFNSYkMx?oc=5"
+title: "Рада ліквідувала Окружний адміністративний суд Києва"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Рада ліквідувала Окружний адміністративний суд Києва - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMipwFBVV95cUxNbmstZUVuYWlUdzFZR21iUFpTRHFHdkxVM2JzOUdtdjRiX2w2bmFZcTlkRWtvRTdlZElFczhhNVhiNnEtLXNIekZfYkJPZ2lQRU5wY21QaktuV2hPQ3IwMnl3ZGlMQnhubV92dmNHNGNFUkZLWkIyazB5c0xhYlI2ZmlHZTRiNGIwS1diek9idkhoeUE2T1JhMGFlckVFZ3lMeGNmNGNZTdIBrAFBVV95cUxQUlZhY1RKRlA4aVEyWUFYQ2dPQ3JzRWNYdG9lREZTeV9mSW1HdEJfWHVoRDhlcjRJRWw5bWtUbDdDSTlsSkZPV0pDZkhEOW9kNmxtM2lBVWR4YlM5TGdmM1FsRktqQl9JRndFNEdCa3pkUEQ2ZEU3a0FSNnhCWTNsTnVWRy1LR01yaUlrTTZZTmZKZWJ3ZWdqY1VLNHZoZHR6NzVNdElNVFNSYkMx?oc=5)

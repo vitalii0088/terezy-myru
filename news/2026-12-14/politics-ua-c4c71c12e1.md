@@ -1,0 +1,20 @@
+---
+id: "politics-ua-c4c71c12e1"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-14T11:09:12.000Z"
+url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTk1ucDI0clBGWEZYelVFNU1xTVNKeS1ZMTlySE15elB2VUxZTDcyYUpONTZkOE45UDQ2bW1lblFRdmFSLWtJZ1FYY2diSW5XRTZrRXVUSDFyZG9lVkY1bjhYOGNRMzBIa2w2VG1Jd2tveTJrUmVkdDl1Y053d3FDdjR6b1czWFZIM3JSQlY3c2hnMXMxd2Q4S0I5OF9LRVdESzQ5RG9rdE9QeW9nMC1GVy1pQkM5ei0yVl9ObDE2ZUdqdUxERlYtUGl30gHPAUFVX3lxTE9LQ1A0OGJtR2RZNDh1anlRSGFkN1hTbEs1VVJ2UDFsQ09IQXpvbXdkU1d0NDZWMVZNSGtuM1plbHNpMDZqSFFMSVRCeVk4Z0NGZk1EUjhiNFVFcm5vQml2LUd3eE1GdFFsanFMZFVxZ19kWFY1T08xY3R5aHRnQ2xuSkxvUHhIS0E3cFJPVU9xNkNzb1M5VzlnSmV5UHhfTm1DWTdhWFAtQzRDSTJDTnN5cHNYWFhfbnUtNWJYcGM5S2NFZHlHVE1aVEZ3ZVlDTQ?oc=5"
+title: "Кишинів назвав вибори в Придністров'ї фарсом і готовий до діалогу"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Кишинів назвав «вибори» в Придністров'ї фарсом, але заявив про готовність до діалогу - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiygFBVV95cUxNTk1ucDI0clBGWEZYelVFNU1xTVNKeS1ZMTlySE15elB2VUxZTDcyYUpONTZkOE45UDQ2bW1lblFRdmFSLWtJZ1FYY2diSW5XRTZrRXVUSDFyZG9lVkY1bjhYOGNRMzBIa2w2VG1Jd2tveTJrUmVkdDl1Y053d3FDdjR6b1czWFZIM3JSQlY3c2hnMXMxd2Q4S0I5OF9LRVdESzQ5RG9rdE9QeW9nMC1GVy1pQkM5ei0yVl9ObDE2ZUdqdUxERlYtUGl30gHPAUFVX3lxTE9LQ1A0OGJtR2RZNDh1anlRSGFkN1hTbEs1VVJ2UDFsQ09IQXpvbXdkU1d0NDZWMVZNSGtuM1plbHNpMDZqSFFMSVRCeVk4Z0NGZk1EUjhiNFVFcm5vQml2LUd3eE1GdFFsanFMZFVxZ19kWFY1T08xY3R5aHRnQ2xuSkxvUHhIS0E3cFJPVU9xNkNzb1M5VzlnSmV5UHhfTm1DWTdhWFAtQzRDSTJDTnN5cHNYWFhfbnUtNWJYcGM5S2NFZHlHVE1aVEZ3ZVlDTQ?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-82b4826b8c"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-04-03T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHlacUFFS0lfZGM4cDBLMDc5WE5BWmdvNHBKMVdQdGFEd0trRWw5emVocy1VZWtHNTBOdHpUajluTkM2NmNXRUp6MHBGTmFjX1IxWU5WaTJvbUY2TzExYjJ6blZoM3dfYjdFcUtyZldmeG44LVA4dER6Ymk4SHRadGhGVl9ia0IxNmhYY05sNWc4MGxHT2RxTmlhTERtbU9JYkJCQ18wTGY5TlJ0cDhMekdvd1dIcGxvOUZqZHFrWllPUdIBxwFBVV95cUxQQjN5Q0JONXIyQzRJeDRfYmFWaGFzZzRJMmV4RWMxN3NISDZ6WjJjRGVidUhnT0lNeWtncUJ5anlQdlM3M1Q1OU9JV0wzcWROdHZLTE9ESEZESFE4Ri1iOGZTcFhEV0ZkNTdGYnpOMnd5ZmhMa3Fzam93VXYxeW92elYzakhVYmhydkxERUdKN2JPUDJfVkQ1bF9jX3JBWTBpZl9lZEg4RlNmVGtZNXN6UHpNZ0ltYWpHc3p2VzRoeDl4anVtbWFJ?oc=5"
+title: "Київрада планує повернути громаді ділянки, що фігурують у «земельній справі»"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Київрада планує повернути громаді ділянки, що фігурують у «земельній справі»
+
+## Чому на цій шальці
+
+Внутрішнє рішення міської влади, без впливу на війну чи переговори.
+
+## Оригінал
+
+> Київрада планує повернути громаді ділянки, що фігурують у «земельній справі»
+
+[Джерело](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSHlacUFFS0lfZGM4cDBLMDc5WE5BWmdvNHBKMVdQdGFEd0trRWw5emVocy1VZWtHNTBOdHpUajluTkM2NmNXRUp6MHBGTmFjX1IxWU5WaTJvbUY2TzExYjJ6blZoM3dfYjdFcUtyZldmeG44LVA4dER6Ymk4SHRadGhGVl9ia0IxNmhYY05sNWc4MGxHT2RxTmlhTERtbU9JYkJCQ18wTGY5TlJ0cDhMekdvd1dIcGxvOUZqZHFrWllPUdIBxwFBVV95cUxQQjN5Q0JONXIyQzRJeDRfYmFWaGFzZzRJMmV4RWMxN3NISDZ6WjJjRGVidUhnT0lNeWtncUJ5anlQdlM3M1Q1OU9JV0wzcWROdHZLTE9ESEZESFE4Ri1iOGZTcFhEV0ZkNTdGYnpOMnd5ZmhMa3Fzam93VXYxeW92elYzakhVYmhydkxERUdKN2JPUDJfVkQ1bF9jX3JBWTBpZl9lZEg4RlNmVGtZNXN6UHpNZ0ltYWpHc3p2VzRoeDl4anVtbWFJ?oc=5)

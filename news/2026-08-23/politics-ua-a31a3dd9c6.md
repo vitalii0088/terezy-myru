@@ -1,0 +1,28 @@
+---
+id: "politics-ua-a31a3dd9c6"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-08-23T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTzZ6QzQzMEd4M2RNOTJkVGJkWFo3OUZraElJWWdpbm5MSUlQbVdtT1BnM0t1bnlKdjB1cHVHOVNLaFRqRXhJdGlJT0FieDlUejJTYkN6VU51cXU0dklUbzZSdVdvVk9vZ2xTMVIwYUdHbG15bnVhazZSaE1VVmRjS3JXQ2JTMzlFQkNxTWxRRkt2Uncta0ZLamJPUERTOVJQMDV5eW5scU1FZS0ycEJaM3VKNVE2WlNuYWp5UnZvb0xrRmxrX3JhaXFUX2hkMS1sb0lhelh0ONIB3AFBVV95cUxPV1hMTkRLbVNPV29JVUthZ3FPc3gwRzdHd2IzV0Uyeng1VzdYaTZtZDJZSWt6VkpfMkxVOUV5ZUVNSzhCUGN5TjhZUUh2TTBLVUs4Qlp0Z29NWjFoUjBHOWJ1WEJfSlNybFBrR1BiMDRhcEFvZW8wcHc1RVFkM3gxNzNfU0F3UjcxT1FxMkdqZXRiNzNGRHVwMmxWam96RkxWMEQ2UVNIOVc5MUJwQ0Y5bkF6OUVsNzRtRTQzOW4tVmdRZ2Zsd3lDb1ZPcWtfR1kzeF9XbmszRHlSS1Fx?oc=5"
+title: "Буданов обговорив із Келлогом перспективи виробництва озброєння в Україні та США"
+pan: "neutral"
+weight: 1
+theme: "aid"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Буданов обговорив із Келлогом перспективи виробництва озброєння в Україні та США
+
+## Чому на цій шальці
+
+Обговорення оборонної співпраці без конкретних рішень.
+
+## Оригінал
+
+> Буданов обговорив із Келлогом перспективи українсько-американського виробництва озброєння - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTzZ6QzQzMEd4M2RNOTJkVGJkWFo3OUZraElJWWdpbm5MSUlQbVdtT1BnM0t1bnlKdjB1cHVHOVNLaFRqRXhJdGlJT0FieDlUejJTYkN6VU51cXU0dklUbzZSdVdvVk9vZ2xTMVIwYUdHbG15bnVhazZSaE1VVmRjS3JXQ2JTMzlFQkNxTWxRRkt2Uncta0ZLamJPUERTOVJQMDV5eW5scU1FZS0ycEJaM3VKNVE2WlNuYWp5UnZvb0xrRmxrX3JhaXFUX2hkMS1sb0lhelh0ONIB3AFBVV95cUxPV1hMTkRLbVNPV29JVUthZ3FPc3gwRzdHd2IzV0Uyeng1VzdYaTZtZDJZSWt6VkpfMkxVOUV5ZUVNSzhCUGN5TjhZUUh2TTBLVUs4Qlp0Z29NWjFoUjBHOWJ1WEJfSlNybFBrR1BiMDRhcEFvZW8wcHc1RVFkM3gxNzNfU0F3UjcxT1FxMkdqZXRiNzNGRHVwMmxWam96RkxWMEQ2UVNIOVc5MUJwQ0Y5bkF6OUVsNzRtRTQzOW4tVmdRZ2Zsd3lDb1ZPcWtfR1kzeF9XbmszRHlSS1Fx?oc=5)

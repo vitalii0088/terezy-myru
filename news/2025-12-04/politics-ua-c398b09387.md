@@ -1,0 +1,20 @@
+---
+id: "politics-ua-c398b09387"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-12-04T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWlZiNG00QmRnak1RakhQUklrUGJkd2pMeWF3b2dKZEJVVHRsTnNiQ1B0eHhVQUg5UW5MTXZ2aXUwU3hLa0N0Qk1objRWZldrYWZFNTJfYTExX3JlbVNCeEJodnY3cUFwN0ZBSl9lMGxmZzhza3dsWkFOQXhBcjZiWk1GRjROcDNYQVZYT3BUcXdkZnBEUWZZRzN5VGh4bUdBck5vRmVKOHFMTmVfTnFucUlUakNrUdIBuwFBVV95cUxNN0NidE5Ka01YSzM0TDlLeUp1WVdUV2h2RVVTM0w2blk2a1RzaXhlRkxRaHA5NVpmVjVMQk9pZ2paVXFBSTZncXFxbzBTODlSTHBiTFQ1ckdCSk9ycDRjQ2hOZlRhN0ZsTWk2SEk5U1lGUXl4YnhuQWNZWTdnWkdfMmg2SVJIa0wzWllUVTNMQXhfWVdUcjZPdi1nUVJpT2dBajEwMnFiMnNRazNJXzlzbno3bDVhSTFZdnU4?oc=5"
+title: "Ігор Михальчишин, виконавчий директор Конгресу українців Канади - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Ігор Михальчишин, виконавчий директор Конгресу українців Канади - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWlZiNG00QmRnak1RakhQUklrUGJkd2pMeWF3b2dKZEJVVHRsTnNiQ1B0eHhVQUg5UW5MTXZ2aXUwU3hLa0N0Qk1objRWZldrYWZFNTJfYTExX3JlbVNCeEJodnY3cUFwN0ZBSl9lMGxmZzhza3dsWkFOQXhBcjZiWk1GRjROcDNYQVZYT3BUcXdkZnBEUWZZRzN5VGh4bUdBck5vRmVKOHFMTmVfTnFucUlUakNrUdIBuwFBVV95cUxNN0NidE5Ka01YSzM0TDlLeUp1WVdUV2h2RVVTM0w2blk2a1RzaXhlRkxRaHA5NVpmVjVMQk9pZ2paVXFBSTZncXFxbzBTODlSTHBiTFQ1ckdCSk9ycDRjQ2hOZlRhN0ZsTWk2SEk5U1lGUXl4YnhuQWNZWTdnWkdfMmg2SVJIa0wzWllUVTNMQXhfWVdUcjZPdi1nUVJpT2dBajEwMnFiMnNRazNJXzlzbno3bDVhSTFZdnU4?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-c983c2e38b"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-06-25T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObWl5UmdDZHVQOUE0Rm94QWwzby0zZUY4R281M2FkN0Q0RmowZWo2RzBYcGVNbXVkRlFTZkdCbkh4ajE0RFNkaFQwcVBEdC1YTjc1TEFpY1paa0FYVmRqcEFjZjhNakJDRTMwNXlvNFRyMmJFVHJnenYzN0VrcjB3VkxZNm5zc3pWR3h1bVBqZzlrTkoyOHJwVVB4RzRJNW1ZblhZRFJBdHBISHVMZHJjdllCWW5YWGI4dWVaSDBxTUttLW80V0xVNmkydU1qTU1fbHBWdjd4Y2oxUzdMMUh5QXhVbW1UTjdM0gHuAUFVX3lxTE5BZXhIUWJVcnNEMDF2dFBiR2JzTENpSU1xWWctUHl3RTE3UUpwdC1vakkwRXdGTXBKMXBkM2JRM3dyYnlYZGFRcWREbWlWOGNsUHhXS2JIcUQ2NnJOUEFDM09FRllsakl3aUU4V1J2RGN2Z2dSblAwRkVlX1N0bFlPa2dLQnFibjVHdkd0MlFHNGR3LVhXQWZXN2ZDR2NuMkhldktveXluOVdmYWZnNFdjNVBWV1oyMktPNnQ1c2hkaEMzT2JTZERZZ1ZuV0EyZG42RldTLWRvak44eUhScmlsYXUtNElGd1JnVHV2NkE?oc=5"
+title: "Міноборони розробляє норми для системи підготовки до нацспротиву"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Міноборони розробляє норми для системи підготовки до нацспротиву
+
+## Чому на цій шальці
+
+Внутрішня оборонна організація без впливу на переговори чи бойові дії.
+
+## Оригінал
+
+> У Міноборони розробляють нормативну базу цілісної системи підготовки громадян до нацспротиву - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi6AFBVV95cUxObWl5UmdDZHVQOUE0Rm94QWwzby0zZUY4R281M2FkN0Q0RmowZWo2RzBYcGVNbXVkRlFTZkdCbkh4ajE0RFNkaFQwcVBEdC1YTjc1TEFpY1paa0FYVmRqcEFjZjhNakJDRTMwNXlvNFRyMmJFVHJnenYzN0VrcjB3VkxZNm5zc3pWR3h1bVBqZzlrTkoyOHJwVVB4RzRJNW1ZblhZRFJBdHBISHVMZHJjdllCWW5YWGI4dWVaSDBxTUttLW80V0xVNmkydU1qTU1fbHBWdjd4Y2oxUzdMMUh5QXhVbW1UTjdM0gHuAUFVX3lxTE5BZXhIUWJVcnNEMDF2dFBiR2JzTENpSU1xWWctUHl3RTE3UUpwdC1vakkwRXdGTXBKMXBkM2JRM3dyYnlYZGFRcWREbWlWOGNsUHhXS2JIcUQ2NnJOUEFDM09FRllsakl3aUU4V1J2RGN2Z2dSblAwRkVlX1N0bFlPa2dLQnFibjVHdkd0MlFHNGR3LVhXQWZXN2ZDR2NuMkhldktveXluOVdmYWZnNFdjNVBWV1oyMktPNnQ1c2hkaEMzT2JTZERZZ1ZuV0EyZG42RldTLWRvak44eUhScmlsYXUtNElGd1JnVHV2NkE?oc=5)

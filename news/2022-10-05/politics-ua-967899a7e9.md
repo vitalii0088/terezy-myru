@@ -1,0 +1,20 @@
+---
+id: "politics-ua-967899a7e9"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-10-05T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHREVUdRaGZidXlLQnZka0x0U2JCMlFtdXlORmVwUmQ3MjIzWGJNOE1DbmFoSHBOTFpHYjg3ZWNKLWNhZVpveDZaR3RkdElDUVZ4ZFo3Qm9BV0E5dFFkMmhtREd5NWRiR0o5d3dGNExBUGdsd0FVV1NsVExueXRPaWowaTFFUU9YcE0tb05iQkdSWlM4VDlZaEpQR01DUUZPRkhXeNIBqgFBVV95cUxOanRISGpoWE1zT1JfZ2wzLWlkR3IyVDRXQWNsdmljLW9Cb3haY0wxc0FOdlJRQV9QQVo3eW05T01CSUZ5WVJITG1vZmstLVFmVTJwald1NzZncUNnZFhNVlZBVWdHdjQwYlUwUHlJOEo1RkFrOGhxX18xRkFRQ1cyNndCTWZlR0kwX2lmRmlvaDBVenR4NC1MTzV6X0JOSVpuZTRQNFVxWTJEZw?oc=5"
+title: "Роман Костенко: полковник СБУ і народний депутат"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Роман Костенко, полковник СБУ, народний депутат України - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHREVUdRaGZidXlLQnZka0x0U2JCMlFtdXlORmVwUmQ3MjIzWGJNOE1DbmFoSHBOTFpHYjg3ZWNKLWNhZVpveDZaR3RkdElDUVZ4ZFo3Qm9BV0E5dFFkMmhtREd5NWRiR0o5d3dGNExBUGdsd0FVV1NsVExueXRPaWowaTFFUU9YcE0tb05iQkdSWlM4VDlZaEpQR01DUUZPRkhXeNIBqgFBVV95cUxOanRISGpoWE1zT1JfZ2wzLWlkR3IyVDRXQWNsdmljLW9Cb3haY0wxc0FOdlJRQV9QQVo3eW05T01CSUZ5WVJITG1vZmstLVFmVTJwald1NzZncUNnZFhNVlZBVWdHdjQwYlUwUHlJOEo1RkFrOGhxX18xRkFRQ1cyNndCTWZlR0kwX2lmRmlvaDBVenR4NC1MTzV6X0JOSVpuZTRQNFVxWTJEZw?oc=5)

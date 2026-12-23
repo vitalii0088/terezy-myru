@@ -1,0 +1,28 @@
+---
+id: "politics-ua-5c92d5b2b2"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-11-23T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS0xTMGRCT1BiajNWb0tMWVFTWnJRU3lrNENRUVVlTVctYmNOdWpCdUtFLWVGYng5UXRibEItWUlhMG5YUHpIY1pHeXFSSnMwS29nc3I3VnhLZEhIQ1JJWjRSMmlOcU1ndkROSGRKMEt3endRRjJJSTZoQ2czZnpVZnlURXBmNzBlUjhEUkRzVERDVzIxV2gtNjFicjdKUFdFUDFDSmlIMDZpdHdSV2YyMWtfOXJNc2VIWlN6Q2M3TDRLRjFzSUVoS1VTc3VjR2JqYV96YkxnUnnSAd4BQVVfeXFMT0ZCSlJmQlpWY3o4QmZTend3dWJLX1BVLXVTYUpjeGhnQWo3TVExT0E4QUttN2xLN2lVUWlJdm9lNllRSXRFaDRVYUVOOXgyV3JDRkVHZ2E1M3k2MmVCY1MxMVNucFhSS3RITkp5anpKRHZvcElJMEZUbzVoTVRBTExUMHpGcFE0S20tS1A4NE1BWmZORm5sYzViR0dQVURtTVVMcXVuUFF6VnoySWV2UVVyZGdTMFdhRUg1ZnJnbzBnUnZKUE1UVHR4Z3ZqSUhFb1NDNXRoTHcyRHlxV2tn?oc=5"
+title: "Україна очікує активної підтримки від нового президента Аргентини"
+pan: "neutral"
+weight: 1
+theme: "aid"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Україна очікує активної підтримки від нового президента Аргентини
+
+## Чому на цій шальці
+
+Лише очікування підтримки без конкретної дії, тому вага мінімальна.
+
+## Оригінал
+
+> З обранням нового президента Аргентини Україна розраховує на її активну підтримку - посол - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS0xTMGRCT1BiajNWb0tMWVFTWnJRU3lrNENRUVVlTVctYmNOdWpCdUtFLWVGYng5UXRibEItWUlhMG5YUHpIY1pHeXFSSnMwS29nc3I3VnhLZEhIQ1JJWjRSMmlOcU1ndkROSGRKMEt3endRRjJJSTZoQ2czZnpVZnlURXBmNzBlUjhEUkRzVERDVzIxV2gtNjFicjdKUFdFUDFDSmlIMDZpdHdSV2YyMWtfOXJNc2VIWlN6Q2M3TDRLRjFzSUVoS1VTc3VjR2JqYV96YkxnUnnSAd4BQVVfeXFMT0ZCSlJmQlpWY3o4QmZTend3dWJLX1BVLXVTYUpjeGhnQWo3TVExT0E4QUttN2xLN2lVUWlJdm9lNllRSXRFaDRVYUVOOXgyV3JDRkVHZ2E1M3k2MmVCY1MxMVNucFhSS3RITkp5anpKRHZvcElJMEZUbzVoTVRBTExUMHpGcFE0S20tS1A4NE1BWmZORm5sYzViR0dQVURtTVVMcXVuUFF6VnoySWV2UVVyZGdTMFdhRUg1ZnJnbzBnUnZKUE1UVHR4Z3ZqSUhFb1NDNXRoTHcyRHlxV2tn?oc=5)

@@ -1,0 +1,20 @@
+---
+id: "politics-ua-f162fd9869"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-12-24T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3p5X3BqMllGSTBodjRLekYzWjNON3dVTkNKc20xRHowQmxNcmpHQXhFTEZvcFN5TU9ya2h0eWd3eUpTX1lhU3l2X09CV3JpRGI1MVp4bXotMVRLU3lZbVdLNkk1ZEZ5S2pNU2hjLWpfdFRPdV9TNHlTd0FlamgxOEpsN29oaWN1UFpDblAtTEJBWDYzUEstZjA4b1BBSU5NOU8wanBuZ2hoQVdjTDB0X0VsUEnSAboBQVVfeXFMTzRBdEZKdXFtR0NxeE9UMTJxZUpYTXQ3RHNIWG9NZjh0RG8xT3VzMldHa1hZblZrTmE1Ukd0TzNRMHVjdGQ4YVlBRm1tb1NvZEtuTkhRclQtRjZydDBCRUk5SWx1NFBOOXVUVU1zNzdYRmVmb0VWelM3WGF1ODNHdy12V19hTUprQlNFZUxxRFcxRUNHQ0tUS3puc2FfRmhZRi00NUoyQzBjM19hbGZRS3ZkTkRlSkc2TTRR?oc=5"
+title: "Олександр Барвінський: народний робітник у вінку справедливості"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Олександр Барвінський. Народний робітник у вінку справедливості - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ3p5X3BqMllGSTBodjRLekYzWjNON3dVTkNKc20xRHowQmxNcmpHQXhFTEZvcFN5TU9ya2h0eWd3eUpTX1lhU3l2X09CV3JpRGI1MVp4bXotMVRLU3lZbVdLNkk1ZEZ5S2pNU2hjLWpfdFRPdV9TNHlTd0FlamgxOEpsN29oaWN1UFpDblAtTEJBWDYzUEstZjA4b1BBSU5NOU8wanBuZ2hoQVdjTDB0X0VsUEnSAboBQVVfeXFMTzRBdEZKdXFtR0NxeE9UMTJxZUpYTXQ3RHNIWG9NZjh0RG8xT3VzMldHa1hZblZrTmE1Ukd0TzNRMHVjdGQ4YVlBRm1tb1NvZEtuTkhRclQtRjZydDBCRUk5SWx1NFBOOXVUVU1zNzdYRmVmb0VWelM3WGF1ODNHdy12V19hTUprQlNFZUxxRFcxRUNHQ0tUS3puc2FfRmhZRi00NUoyQzBjM19hbGZRS3ZkTkRlSkc2TTRR?oc=5)

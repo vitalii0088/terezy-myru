@@ -1,0 +1,20 @@
+---
+id: "politics-ua-345658658b"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-11-11T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTGgyREktSGU2bi1wWlJkTlNiR05ydWxGbGU2ejFYZnNYTHM3X1AtcG9ydVRGaHh5THU3RDBleXRIQU9FdGRxODcxUzJ3WGF1UG1iQ2lIbWxMWG51XzYxclo5aXNrN3BRMTdNazRTalZ3SHBpVDN2UFZyMlFVdDU5cHdMUm1sdG5xdEdIQndqVmZMUkFWS2pCYnhycW5lMHJR0gGmAUFVX3lxTE9ldU9YVUh5aXMtcnRYZ0pMZ09QSjNtZmlwWmhqMXJCOWhVTk1aTDJyRjF4YkhNQk1rWDlUb3E3amJ2QTJFMWI5N01YNEJjNVVXbnl2R19qT1k5Z1ZqclNvWjNuUGdJNmlhRkVUSTRVb0VwaENwVE5JT3NvejJwS1o0VXloMVBndFZRVUJlOTZ0aDk3VV8wN1F4cE1EQWpoaE5LaENkdEE?oc=5"
+title: "Дементій Білий, херсонський краєзнавець, політолог - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Дементій Білий, херсонський краєзнавець, політолог - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMioAFBVV95cUxNTGgyREktSGU2bi1wWlJkTlNiR05ydWxGbGU2ejFYZnNYTHM3X1AtcG9ydVRGaHh5THU3RDBleXRIQU9FdGRxODcxUzJ3WGF1UG1iQ2lIbWxMWG51XzYxclo5aXNrN3BRMTdNazRTalZ3SHBpVDN2UFZyMlFVdDU5cHdMUm1sdG5xdEdIQndqVmZMUkFWS2pCYnhycW5lMHJR0gGmAUFVX3lxTE9ldU9YVUh5aXMtcnRYZ0pMZ09QSjNtZmlwWmhqMXJCOWhVTk1aTDJyRjF4YkhNQk1rWDlUb3E3amJ2QTJFMWI5N01YNEJjNVVXbnl2R19qT1k5Z1ZqclNvWjNuUGdJNmlhRkVUSTRVb0VwaENwVE5JT3NvejJwS1o0VXloMVBndFZRVUJlOTZ0aDk3VV8wN1F4cE1EQWpoaE5LaENkdEE?oc=5)

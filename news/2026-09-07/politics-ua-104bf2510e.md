@@ -1,0 +1,28 @@
+---
+id: "politics-ua-104bf2510e"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-09-07T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMDFRNVRSRHJWZVlEdU1FUWxZVTd6WC10cGNneTZnN1pLUTVWM1NkSFdlVGQ3cVI2THBRX2dVRTZNTkhCcE9LNWtPS3J5U0wxcjBEVFZOLWxycEtZSm1Jd1lTYXpHWkpDYlJ1d1NYSEIwODI0MV9JQWt0YjhDcEtKNWVJb3hodi0yTVNOMktBRE0ydVpyaVhSdVAwTDFGR2luRzB4ZEtfOGRBQzNGaXA0VVNpUWJuaFHSAbwBQVVfeXFMT1hYbVhrTWFzMTNMV1hFTk9NeVJOYlBqVHpyRFBuS3hiZlBwdk1NU1BaUXNOVlZTQVlHakpJMlRjZ0F1dkJiMVAzN29Qc0plOVhuOENkcTNwYUQ1dUo4QXhUbWxZbGlNanVWQ0pNcG52R3NYSnlrOGpQZjd6aEF2V2FfRTV4X3JwYmdQSDJZWlVVa0pRVEpIdE91TG5PRTBmcV9RSi05cXBCeTIzQll4YmNCMjRCeUpqbTdiZEM?oc=5"
+title: "У Фонді «Східна Європа» пояснили бронювання ексміністра Федорова"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Заголовок повідомляє про пояснення щодо бронювання ексміністра Федорова.
+
+## Чому на цій шальці
+
+Внутрішньополітична тема, яка прямо не впливає на переговори чи бойові дії.
+
+## Оригінал
+
+> У Фонді «Східна Європа» пояснили бронювання ексміністра Федорова - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMitwFBVV95cUxOMDFRNVRSRHJWZVlEdU1FUWxZVTd6WC10cGNneTZnN1pLUTVWM1NkSFdlVGQ3cVI2THBRX2dVRTZNTkhCcE9LNWtPS3J5U0wxcjBEVFZOLWxycEtZSm1Jd1lTYXpHWkpDYlJ1d1NYSEIwODI0MV9JQWt0YjhDcEtKNWVJb3hodi0yTVNOMktBRE0ydVpyaVhSdVAwTDFGR2luRzB4ZEtfOGRBQzNGaXA0VVNpUWJuaFHSAbwBQVVfeXFMT1hYbVhrTWFzMTNMV1hFTk9NeVJOYlBqVHpyRFBuS3hiZlBwdk1NU1BaUXNOVlZTQVlHakpJMlRjZ0F1dkJiMVAzN29Qc0plOVhuOENkcTNwYUQ1dUo4QXhUbWxZbGlNanVWQ0pNcG52R3NYSnlrOGpQZjd6aEF2V2FfRTV4X3JwYmdQSDJZWlVVa0pRVEpIdE91TG5PRTBmcV9RSi05cXBCeTIzQll4YmNCMjRCeUpqbTdiZEM?oc=5)

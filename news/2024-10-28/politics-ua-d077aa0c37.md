@@ -1,0 +1,20 @@
+---
+id: "politics-ua-d077aa0c37"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-10-28T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaHpzck9tajA5RG9jdGtBajMyQTI4RDhVX09FdU1SRktGWjAyczR5UW1yMGJ4Y2VCTHdTYVFxMVF4a0Jwekp6YW5sakRBNUJrYXNaWGFEcWE4REpkaUgzSnVXbERwNFRlZk53Wmh4aU9hd2RoejUyZ2ZWTVk0ekJyNkQtSjd6WS04T2FENXZmeHFMemN0dndmMC10TmREY0VaZVNzWTdEalpDYVVE0gGyAUFVX3lxTFBFME9qT2Q5TEF6RkV1SjlBMDY0allIQkxGUXVkTExJZUNvUW5ibm1OZk10TVhCOG16OFFRX1poOWtqS1YtS1V4U29GeUxCUXEyV0R1WXhWM1pJMG16YVd5RDdaanlJTTRMbXZDcEU0cDJ0bUVKNWQ2SDZKUlFQVVpqQWdRWHQ0SWxGNTNBamZoTlZhSWVCbjU3MU9YVjN0MmV0TnpDQlVzbkNIUlBKRzdFR2c?oc=5"
+title: "Вибори в Грузії: «Грузинська мрія» назавжди чи нова революція?"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Вибори в Грузії: «Грузинська мрія» назавжди чи нова революція? - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaHpzck9tajA5RG9jdGtBajMyQTI4RDhVX09FdU1SRktGWjAyczR5UW1yMGJ4Y2VCTHdTYVFxMVF4a0Jwekp6YW5sakRBNUJrYXNaWGFEcWE4REpkaUgzSnVXbERwNFRlZk53Wmh4aU9hd2RoejUyZ2ZWTVk0ekJyNkQtSjd6WS04T2FENXZmeHFMemN0dndmMC10TmREY0VaZVNzWTdEalpDYVVE0gGyAUFVX3lxTFBFME9qT2Q5TEF6RkV1SjlBMDY0allIQkxGUXVkTExJZUNvUW5ibm1OZk10TVhCOG16OFFRX1poOWtqS1YtS1V4U29GeUxCUXEyV0R1WXhWM1pJMG16YVd5RDdaanlJTTRMbXZDcEU0cDJ0bUVKNWQ2SDZKUlFQVVpqQWdRWHQ0SWxGNTNBamZoTlZhSWVCbjU3MU9YVjN0MmV0TnpDQlVzbkNIUlBKRzdFR2c?oc=5)

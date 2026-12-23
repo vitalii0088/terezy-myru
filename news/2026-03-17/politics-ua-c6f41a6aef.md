@@ -1,0 +1,28 @@
+---
+id: "politics-ua-c6f41a6aef"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-03-17T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcm5kRUtfRDR0S3NpTHM2Z2N5SEJkNE1YdVYxeDE1LTM0OC1xOTNYMmFXZGZhVWwzdkVjU1U2djdGNlZCd1NqVGJQZy1OZEpqMzlyMFl2TkNzVVI1V3BJTXZCeUN5cnpQR05adTF1VExZZTVuNXpPak1SYjRNOEc2MGtqSUYySEdrWGI0aXJvV0FaYWdFNUxmSFczS2FXSzRKNlN3OHpuU2FHQTlUWG5KQW9oVzhEZmJnX0dlcmNQU3Z5dDJLUmlSZtIBzgFBVV95cUxNODU2blhZdkVpT1BHMkdtenA1Ym5VSDAtcVhYY2RpNHFYZXpYWTlwUFh1T1NIOHNtTW91OVluMmVOY2dwN090R2xRVHdYaXJENEFES21LSFdZZDYxSUFNbWMwMjJLQ1JLQVdESWdNdDZpMFBfcTVCYzRZUzRRdVZqdmlCYV9qeURoTE9Xckhsa1ZOSFVmMWJNY3NGSU9RSmxjZGw0bDBDVmlLUUVZYW1nNWVkVGN2WTJNeUY0QTdmMTN2ZDFmdng1QnJzOEZEQQ?oc=5"
+title: "Голова ВС про одностатеві шлюби, військові суди й зарплати суддів"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Голова Верховного Суду говорить про узаконення одностатевих шлюбів, військові суди та зарплати суддів.
+
+## Чому на цій шальці
+
+Внутрішньополітичне питання воєнного часу без прямого впливу на переговори чи бойові дії.
+
+## Оригінал
+
+> Голова ВС - про узаконення одностатевих шлюбів, військові суди і зарплати суддів - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcm5kRUtfRDR0S3NpTHM2Z2N5SEJkNE1YdVYxeDE1LTM0OC1xOTNYMmFXZGZhVWwzdkVjU1U2djdGNlZCd1NqVGJQZy1OZEpqMzlyMFl2TkNzVVI1V3BJTXZCeUN5cnpQR05adTF1VExZZTVuNXpPak1SYjRNOEc2MGtqSUYySEdrWGI0aXJvV0FaYWdFNUxmSFczS2FXSzRKNlN3OHpuU2FHQTlUWG5KQW9oVzhEZmJnX0dlcmNQU3Z5dDJLUmlSZtIBzgFBVV95cUxNODU2blhZdkVpT1BHMkdtenA1Ym5VSDAtcVhYY2RpNHFYZXpYWTlwUFh1T1NIOHNtTW91OVluMmVOY2dwN090R2xRVHdYaXJENEFES21LSFdZZDYxSUFNbWMwMjJLQ1JLQVdESWdNdDZpMFBfcTVCYzRZUzRRdVZqdmlCYV9qeURoTE9Xckhsa1ZOSFVmMWJNY3NGSU9RSmxjZGw0bDBDVmlLUUVZYW1nNWVkVGN2WTJNeUY0QTdmMTN2ZDFmdng1QnJzOEZEQQ?oc=5)

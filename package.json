@@ -1,0 +1,43 @@
+{
+  "name": "terezy-myru",
+  "version": "0.1.0",
+  "description": "AI-weighed news of the Russian-Ukrainian war on a 3D scale, and an open benchmark of political forecasting for language models",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "collect": "node scripts/collect.mjs",
+    "analyze": "node scripts/analyze.mjs",
+    "forecast": "node scripts/forecast.mjs",
+    "build": "node scripts/build.mjs && node scripts/export.mjs && node bench/score.mjs && node scripts/english.mjs && node scripts/piles.mjs",
+    "translate": "node scripts/english.mjs --translate",
+    "update": "npm run collect && npm run analyze && npm run forecast && npm run build && npm run translate && npm run report",
+    "start": "npm run bundle && node scripts/serve.mjs",
+    "bundle": "node scripts/bundle.mjs",
+    "open": "node scripts/open.mjs",
+    "daily": "node scripts/daily.mjs",
+    "history": "node scripts/history.mjs",
+    "report": "node scripts/report.mjs",
+    "pack": "node bench/pack.mjs",
+    "bench": "node bench/run.mjs",
+    "score": "node bench/score.mjs",
+    "export": "node scripts/export.mjs",
+    "test": "node --test",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "@eslint/js": "^10.0.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3"
+  }
+}

@@ -1,0 +1,20 @@
+---
+id: "politics-ua-a6e8253dc2"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-12-15T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWl9oR3ppTUhEWXV1eFF5ZkNEMGNXbFhPbW81cXdxU0JidUtMVXQ5NE95bDlwTkJiSDAwbFBKaWl4aHZybl9kWlZjakdKajd0b2tnTG9XMFRDOHptc2k1ZTRvMmoxcC03QlhZcU15dTY5NDZWREtGcG9WYjItMG4xcVFtcHNGM1JlS0RvUnF5Z0Utd0V1UUNFSXRydVR1RE5RYlFSeWRyVTZoNGVoMGFKOVpTSVRLS0FmX0HSAb8BQVVfeXFMTmlQWi1ZNV9FS0pacDBObWliYUxuY1ZudkVxejhrS2JGMklEV0FmTVE4NEtIaEpLUkljVEV1QThiWE82aW82THZFYmJzVjBxQ0dXaG03Qk9qV0YxeFF6VmFSMFYwUURPZjJDZzZwcF9kcUthai1YRXdCNU5QN0x5T0NfTVM4V0tQTXkyTzZ6dTd2dUhRTDBYSHViYjJveFdXMHgxNExraHVreFZHRm1tVTY5cW44dDNjRS04RmdMM0k?oc=5"
+title: "Суперечка Китаю і Японії через Тайвань: чи матиме наслідки для України"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Суперечка Китаю і Японії через Тайвань: чи будуть наслідки для України - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWl9oR3ppTUhEWXV1eFF5ZkNEMGNXbFhPbW81cXdxU0JidUtMVXQ5NE95bDlwTkJiSDAwbFBKaWl4aHZybl9kWlZjakdKajd0b2tnTG9XMFRDOHptc2k1ZTRvMmoxcC03QlhZcU15dTY5NDZWREtGcG9WYjItMG4xcVFtcHNGM1JlS0RvUnF5Z0Utd0V1UUNFSXRydVR1RE5RYlFSeWRyVTZoNGVoMGFKOVpTSVRLS0FmX0HSAb8BQVVfeXFMTmlQWi1ZNV9FS0pacDBObWliYUxuY1ZudkVxejhrS2JGMklEV0FmTVE4NEtIaEpLUkljVEV1QThiWE82aW82THZFYmJzVjBxQ0dXaG03Qk9qV0YxeFF6VmFSMFYwUURPZjJDZzZwcF9kcUthai1YRXdCNU5QN0x5T0NfTVM4V0tQTXkyTzZ6dTd2dUhRTDBYSHViYjJveFdXMHgxNExraHVreFZHRm1tVTY5cW44dDNjRS04RmdMM0k?oc=5)

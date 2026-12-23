@@ -1,0 +1,28 @@
+---
+id: "politics-ua-4daf248685"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-10-13T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWkdzdlVVMHlzVnE4em1oWTdfTHIzcGxNOFZScV81UzNLN0JlbXlMOC1fUGlIR1IxQkJ3Z21qQk54bXByanlYUkxBbXdnRE5Hak5XOUlVOG5pTWsxUGVnNFZUc19lVVhzcm1UMDQzRXhmcG1KYnhHMVFQM2tCVlk3WUV1NDFCampYSmp2bGVDdHZjYnNTVGRUa0hJZDdDZFIyXzl4SFZmakFobmtEMnBaendwMXVtRDZXSGdubU5mdGRVYVJUc0VDQzFwTUpPcDFJQThBQtIB2gFBVV95cUxQMEtaQ1l5RWVkOHRYZExLWWdaS3B5c2g5NjRaQllmejZNaHVTY2oyWEFjREROUGhNeXk2NDdJd1hySXVQVmxBQjZnT3M4aWk4dEpIclZQbGk4QVRoWjliSkU3NVQ2WmlMNzJzb1BmYkYyMzUyN2p5QnRQX2Q1TkJsNnhIY3Z1Y1pGV2xXTmdsOUJkTDlEMkc1eWRURFEyOS1ha2Ytd05MbjNqQWN6V194RExhV2VqUDc2c29pZjg2M3lkUW0wcWY3ZF9jWU1Za0szamNCWnprU3F0UQ?oc=5"
+title: "Рада створила ТСК для розслідування майна заводу «Арсенал»"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Рада створила ТСК для розслідування майна заводу «Арсенал»
+
+## Чому на цій шальці
+
+Внутрішня парламентська процедура щодо можливих порушень, без впливу на фронт чи переговори.
+
+## Оригінал
+
+> Рада створила ТСК для розслідування можливих порушень із майном заводу «Арсенал» у Києві - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWkdzdlVVMHlzVnE4em1oWTdfTHIzcGxNOFZScV81UzNLN0JlbXlMOC1fUGlIR1IxQkJ3Z21qQk54bXByanlYUkxBbXdnRE5Hak5XOUlVOG5pTWsxUGVnNFZUc19lVVhzcm1UMDQzRXhmcG1KYnhHMVFQM2tCVlk3WUV1NDFCampYSmp2bGVDdHZjYnNTVGRUa0hJZDdDZFIyXzl4SFZmakFobmtEMnBaendwMXVtRDZXSGdubU5mdGRVYVJUc0VDQzFwTUpPcDFJQThBQtIB2gFBVV95cUxQMEtaQ1l5RWVkOHRYZExLWWdaS3B5c2g5NjRaQllmejZNaHVTY2oyWEFjREROUGhNeXk2NDdJd1hySXVQVmxBQjZnT3M4aWk4dEpIclZQbGk4QVRoWjliSkU3NVQ2WmlMNzJzb1BmYkYyMzUyN2p5QnRQX2Q1TkJsNnhIY3Z1Y1pGV2xXTmdsOUJkTDlEMkc1eWRURFEyOS1ha2Ytd05MbjNqQWN6V194RExhV2VqUDc2c29pZjg2M3lkUW0wcWY3ZF9jWU1Za0szamNCWnprU3F0UQ?oc=5)

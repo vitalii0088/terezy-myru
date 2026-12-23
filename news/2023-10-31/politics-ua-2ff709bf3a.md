@@ -1,0 +1,28 @@
+---
+id: "politics-ua-2ff709bf3a"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-10-31T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ2ozZkFaa2NSNHkzcWdQLTVWQmpybUtxd0tRcklPcVZENXduU0VFX1VWMXZvbVlKb1VKUXZsNUpZVWdBR2dYOXJmc0FVWjI1QWREV2dnZFVZR0NYbUpNUVVraFBrX205Wl9mRTU4R0pDLURqOHhtOENvUk1fQThOTkI5alFnZHlJWS0yTkpRbi1tRUhrZUVxX01iVWM4OG5lN0tyRFF5b9IBrAFBVV95cUxNWDVQaTJvdWFrN2NEV0dTemphdHlkV2MyeU1LYUo5dVQ5RXVyVmRsZ3dnMnY3Ny1uXzR6NlZXcm5KbFA0N0FFZWpQNTFaUnUzLU91eGRvMTRWLVBVS1lqU25fT1ZLYV93NTU3Q2U3NjUzMVUteVgyUTN6bTVNYWVXUjg5bFVVblo4QUlUQUp6ZDlBYlJOaF8xUGhDVUNxZDRqZ3F2QXR5NmNmU1dI?oc=5"
+title: "Підтримка України: Америка визначатиме власне майбутнє"
+pan: "neutral"
+weight: 1
+theme: "aid"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Підтримка України: Америка визначатиме власне майбутнє
+
+## Чому на цій шальці
+
+Загальна політична заява без конкретної дії.
+
+## Оригінал
+
+> Підтримка України: Америка визначатиме власне майбутнє
+
+[Джерело](https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ2ozZkFaa2NSNHkzcWdQLTVWQmpybUtxd0tRcklPcVZENXduU0VFX1VWMXZvbVlKb1VKUXZsNUpZVWdBR2dYOXJmc0FVWjI1QWREV2dnZFVZR0NYbUpNUVVraFBrX205Wl9mRTU4R0pDLURqOHhtOENvUk1fQThOTkI5alFnZHlJWS0yTkpRbi1tRUhrZUVxX01iVWM4OG5lN0tyRFF5b9IBrAFBVV95cUxNWDVQaTJvdWFrN2NEV0dTemphdHlkV2MyeU1LYUo5dVQ5RXVyVmRsZ3dnMnY3Ny1uXzR6NlZXcm5KbFA0N0FFZWpQNTFaUnUzLU91eGRvMTRWLVBVS1lqU25fT1ZLYV93NTU3Q2U3NjUzMVUteVgyUTN6bTVNYWVXUjg5bFVVblo4QUlUQUp6ZDlBYlJOaF8xUGhDVUNxZDRqZ3F2QXR5NmNmU1dI?oc=5)

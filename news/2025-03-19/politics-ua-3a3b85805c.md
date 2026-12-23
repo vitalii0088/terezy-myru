@@ -1,0 +1,28 @@
+---
+id: "politics-ua-3a3b85805c"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-03-19T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNUpoNlY3bi10eXhGQmxhNV9WM2pmcnVSWmxES2FzZnpkU0lVaXU3TjJ0a0JIRTlUNU80VHAwRzdSUzQzQnEwQlJ2SE5tWGhxSF9VYWJOdzlLRVZqRi1rTE11djJKSzVTdUljYVVkeUZaNW1nYWpTaHZzbVU1dkhqenp3UmkzSnBOZk9YeTNPY3JJV1RRVXVwaDJqN3FvWXRkSnoxSll1dlJvTDVEZU51Q0QzeWVFa0xya3J3MkRGemFkcUJCMlUwckh5dUV1SkRIVi1jMDdRSzdSNExqWlYyclRqQnV3Vllj0gHuAUFVX3lxTFBxTnFiOElId2E5VXd4RElJM2lYMF9HT2t2N1V6T3dmeTRHZU5NbC1hQnUyWmUxZFhfY3d3REh5b0NKOEFjZ19iTjRScWllVmRZSXR5TjNrUC01c3hQQTNjazhvRlRfTzVKTjNSUzhHaVo1U3dEUXZTb1d0Rzh1TlRISTVMNEhkaVY2Nk1SRWpPUTBYdTctM3AtU0hVQ01fYXZSdnJiUVB0Ql9pUl9vbklWQ2lqM3N3Y3dWZlBxb2dzSnh4WG5JMnFCa3JFc0JOc3hucE5kTFVoMW9TMkwyNTgtZGk5aTZZQ3oxSURBNVE?oc=5"
+title: "Зеленський у розмові з Трампом погодився на часткове припинення вогню"
+pan: "peace"
+weight: 3
+theme: "talks"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Зеленський після розмови з Трампом погодився на часткове припинення вогню і анонсував нові переговори. Деталі припинення вогню в матеріалах не уточнено.
+
+## Чому на цій шальці
+
+Домовленість про часткове припинення вогню важлива, але ще не підтверджена документом чи діями.
+
+## Оригінал
+
+> Зеленський у розмові з Трампом погодився на часткове припинення вогню і анонсував чергові переговори - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNUpoNlY3bi10eXhGQmxhNV9WM2pmcnVSWmxES2FzZnpkU0lVaXU3TjJ0a0JIRTlUNU80VHAwRzdSUzQzQnEwQlJ2SE5tWGhxSF9VYWJOdzlLRVZqRi1rTE11djJKSzVTdUljYVVkeUZaNW1nYWpTaHZzbVU1dkhqenp3UmkzSnBOZk9YeTNPY3JJV1RRVXVwaDJqN3FvWXRkSnoxSll1dlJvTDVEZU51Q0QzeWVFa0xya3J3MkRGemFkcUJCMlUwckh5dUV1SkRIVi1jMDdRSzdSNExqWlYyclRqQnV3Vllj0gHuAUFVX3lxTFBxTnFiOElId2E5VXd4RElJM2lYMF9HT2t2N1V6T3dmeTRHZU5NbC1hQnUyWmUxZFhfY3d3REh5b0NKOEFjZ19iTjRScWllVmRZSXR5TjNrUC01c3hQQTNjazhvRlRfTzVKTjNSUzhHaVo1U3dEUXZTb1d0Rzh1TlRISTVMNEhkaVY2Nk1SRWpPUTBYdTctM3AtU0hVQ01fYXZSdnJiUVB0Ql9pUl9vbklWQ2lqM3N3Y3dWZlBxb2dzSnh4WG5JMnFCa3JFc0JOc3hucE5kTFVoMW9TMkwyNTgtZGk5aTZZQ3oxSURBNVE?oc=5)

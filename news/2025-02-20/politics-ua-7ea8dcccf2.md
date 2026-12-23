@@ -1,0 +1,28 @@
+---
+id: "politics-ua-7ea8dcccf2"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-02-20T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTjhDejZPb3F4cjhYYXRodHhFSkdVcmZjX3JzS0RzMWJPMF9pai0xMnlxczhuSlFnNkRYcjlpYmRqak5TX2Q1S1A5Y1BPZ25DM3p4MmhIZVJqSk9BYzJUQnM2ekdwMC1FTHEwaXdZdW01QTFhZWc5N3lSZWRhV1NWNVJTbWVHWjEyNzNkZUxOS05CVjNxeHBTSVFOTGNfUXYyU2gtX1ozbHdCdG8zSUdNRWNWLUpZbWFXdlFfaDA0alhsZ9IBxwFBVV95cUxOMXhoSTdmUEJ2bklHRmxnSUd3ZDI5UjZnTXMzN2lsTEdFLUlaVl9mNnFmZDlWeTdOZERXcmhsRTNFZTRueG05UUVCR3RUNk8tb3VIQXFrMmtYaGptRlJ5ck5jZjlvWlQ4ZUtmUjR0NGx3N1FiZkpOMGdyQmRkMEt0RE81UkxjczRONVdCaEtDWWZzT0NSQnk5VnZLR1RQSmRDMUF5LXo2a3NQUm90bl90OGRwa2UxRUIwUDZfNG80UFU2enEyRjZZ?oc=5"
+title: "Російського актора Пєвцова заочно засудили в Україні до 10 років"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Російського актора Пєвцова заочно засудили в Україні до 10 років
+
+## Чому на цій шальці
+
+Судове рішення щодо пропагандиста не змінює ходу війни чи переговорів.
+
+## Оригінал
+
+> В Україні російського актора Пєвцова заочно засудили до 10 років в'язниці - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTjhDejZPb3F4cjhYYXRodHhFSkdVcmZjX3JzS0RzMWJPMF9pai0xMnlxczhuSlFnNkRYcjlpYmRqak5TX2Q1S1A5Y1BPZ25DM3p4MmhIZVJqSk9BYzJUQnM2ekdwMC1FTHEwaXdZdW01QTFhZWc5N3lSZWRhV1NWNVJTbWVHWjEyNzNkZUxOS05CVjNxeHBTSVFOTGNfUXYyU2gtX1ozbHdCdG8zSUdNRWNWLUpZbWFXdlFfaDA0alhsZ9IBxwFBVV95cUxOMXhoSTdmUEJ2bklHRmxnSUd3ZDI5UjZnTXMzN2lsTEdFLUlaVl9mNnFmZDlWeTdOZERXcmhsRTNFZTRueG05UUVCR3RUNk8tb3VIQXFrMmtYaGptRlJ5ck5jZjlvWlQ4ZUtmUjR0NGx3N1FiZkpOMGdyQmRkMEt0RE81UkxjczRONVdCaEtDWWZzT0NSQnk5VnZLR1RQSmRDMUF5LXo2a3NQUm90bl90OGRwa2UxRUIwUDZfNG80UFU2enEyRjZZ?oc=5)

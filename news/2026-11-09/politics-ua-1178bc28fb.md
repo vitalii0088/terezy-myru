@@ -1,0 +1,28 @@
+---
+id: "politics-ua-1178bc28fb"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-11-09T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQk50aHZSaUdEZS1oTkhaSUtmTHNtdzhoTDBnRmpGdlF0b0QzS3JmZjc3OURXclNuZEx5NjBhSDhzby15UHNKNlBpVElDMEJrM2hOcktJaUpJM0ZjcnV4ZGs4cjFIcXlZMGlaeWFPTURpc05TaEhwMDdDZUJBSzNpV083U3VlTVYxQXc2TGdmbjRqMXQxVmZWb1RzWUNMRl96QTZvNVBZOUItVWN3MFRXOTlFX2Q4RDl1aVdrTUs0UDBtMy1FdmwtNDYtUkdqelF6WWRNc0Q1WXVxUmVx0gHiAUFVX3lxTE56TWVmbVpPclJiakI1YS1SNG9iaDBNanNOT3YtWWlVYnh4dHVrSmc0dWNRQXV3OVVObTV5MUljcDVzSmpSb0hyOTFoNkhUcTlFTGdOX09sTFdBb2FJb3lOUGh3bVVnUTdyNW9wT3U2Z3Y5NmR4LXNNcjNKVVNIM2dxWVo5MzNqUzBGMmNPVUxkY0Q1WnlXTXJzVzhybnlZYmJvM0pUUlpXS0ZYUTNvT3RiYWQ1RkFTMkY0VWtkcHBqazlseER3Zm5va3pYTVB4clZBcWxjSlJYMUwyMlFWMjFaY0E?oc=5"
+title: "НАБУ і САП завершили слідство у справі про розкрадання ₴141 млн"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+НАБУ і САП завершили слідство у справі про розкрадання понад 141 мільйона гривень на «зеленому» тарифі.
+
+## Чому на цій шальці
+
+Корупційна справа у внутрішній політиці без прямого впливу на угоду.
+
+## Оригінал
+
+> НАБУ і САП завершили слідство у справі про розкрадання понад ₴141 мільйона на «зеленому» тарифі - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQk50aHZSaUdEZS1oTkhaSUtmTHNtdzhoTDBnRmpGdlF0b0QzS3JmZjc3OURXclNuZEx5NjBhSDhzby15UHNKNlBpVElDMEJrM2hOcktJaUpJM0ZjcnV4ZGs4cjFIcXlZMGlaeWFPTURpc05TaEhwMDdDZUJBSzNpV083U3VlTVYxQXc2TGdmbjRqMXQxVmZWb1RzWUNMRl96QTZvNVBZOUItVWN3MFRXOTlFX2Q4RDl1aVdrTUs0UDBtMy1FdmwtNDYtUkdqelF6WWRNc0Q1WXVxUmVx0gHiAUFVX3lxTE56TWVmbVpPclJiakI1YS1SNG9iaDBNanNOT3YtWWlVYnh4dHVrSmc0dWNRQXV3OVVObTV5MUljcDVzSmpSb0hyOTFoNkhUcTlFTGdOX09sTFdBb2FJb3lOUGh3bVVnUTdyNW9wT3U2Z3Y5NmR4LXNNcjNKVVNIM2dxWVo5MzNqUzBGMmNPVUxkY0Q1WnlXTXJzVzhybnlZYmJvM0pUUlpXS0ZYUTNvT3RiYWQ1RkFTMkY0VWtkcHBqazlseER3Zm5va3pYTVB4clZBcWxjSlJYMUwyMlFWMjFaY0E?oc=5)

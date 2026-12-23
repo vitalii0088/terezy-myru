@@ -1,0 +1,28 @@
+---
+id: "politics-ua-2408ea663f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-02-10T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUDVCb0FOWGozX25xZ0JsM1RzQk96bXg0X1NsM0xWR3lDelJCclUyOGlUV2hjS21aTkFsS1ZhaUVNSExTNk4zZmZCWDFja2l1d05KUjVLVF80R05oRmYxU09HeGNVcG5DRzBxRXNJOFB3ZnlBTDFKdjBibDlVYURTMV9ldFk1WV90SUUxVm1lZkJRejVxdVBJbXBKc3o5SVBjSU8xVTNFcFpUVmh2M0F0cG05Skc2elgzMWZKb3hwUkNfcGZ0NDUtNjdTUVNXdVRZMFJGMWVPal9OUdIB3wFBVV95cUxNazg0bEwydFFMOTVTMV9Mbko4V05sQjBsRTdBTnpCOXBRcnB3eUhrNXh6dzgxc2c5QlQ0cDhtS3EtNHVVQW04d0NOaGFwYUlEZnpUSVRNT2RuVXE0eHJnOWtHU3pKUm5xT3luUjBEbmFpYzRaRXZLU1FpNVZtbFZoUHF1Wmg4N3NhZjdYdGZENGQ1YzdfZ1RESG1Tc2t4OXhOdjV2dEJoYTYzODZtSGdZQjk0VjMzY2dVSlktM0xiWTJsbXZHdUxqRVdXNFZDQzZKNWRfVlJKRFdvVUhneWlB?oc=5"
+title: "Організатор земельних схем ексдепутат Київради Комарницький переховується в Україні"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Організатор земельних схем ексдепутат Київради Комарницький переховується в Україні
+
+## Чому на цій шальці
+
+Внутрішня корупційна справа, не пов'язана з перебігом угоди.
+
+## Оригінал
+
+> Організатор земельних схем ексдепутат Київради Комарницький переховується в Україні - Кривонос - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUDVCb0FOWGozX25xZ0JsM1RzQk96bXg0X1NsM0xWR3lDelJCclUyOGlUV2hjS21aTkFsS1ZhaUVNSExTNk4zZmZCWDFja2l1d05KUjVLVF80R05oRmYxU09HeGNVcG5DRzBxRXNJOFB3ZnlBTDFKdjBibDlVYURTMV9ldFk1WV90SUUxVm1lZkJRejVxdVBJbXBKc3o5SVBjSU8xVTNFcFpUVmh2M0F0cG05Skc2elgzMWZKb3hwUkNfcGZ0NDUtNjdTUVNXdVRZMFJGMWVPal9OUdIB3wFBVV95cUxNazg0bEwydFFMOTVTMV9Mbko4V05sQjBsRTdBTnpCOXBRcnB3eUhrNXh6dzgxc2c5QlQ0cDhtS3EtNHVVQW04d0NOaGFwYUlEZnpUSVRNT2RuVXE0eHJnOWtHU3pKUm5xT3luUjBEbmFpYzRaRXZLU1FpNVZtbFZoUHF1Wmg4N3NhZjdYdGZENGQ1YzdfZ1RESG1Tc2t4OXhOdjV2dEJoYTYzODZtSGdZQjk0VjMzY2dVSlktM0xiWTJsbXZHdUxqRVdXNFZDQzZKNWRfVlJKRFdvVUhneWlB?oc=5)

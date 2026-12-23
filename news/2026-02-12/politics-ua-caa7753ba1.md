@@ -1,0 +1,28 @@
+---
+id: "politics-ua-caa7753ba1"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-02-12T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZ1puR3ZQRUMwSC1FNmg4VGVBUWpWWHhlZm9TVDlVRVRjLWdJcjN1Qkwtem9aSHBxOW95ZExhUnFoeVl3NktOZWpSQl9CUzhLei1uWlVvUkFSWXBQcGVLRUZxOUtLTkNSY0ltVjJCRDUtaTVuNG9fZWRNVm1YZ2sxU0t2VmJZY2xDcXRnM3lpSklhNzhrVWQzQ0QyUFhDcUxoMTNBMUVLZWViTlpraFVZLWxycnVjT3F1ZHJrWnJZLWhieUxLNkR4LUN1N1cyZmF1eGVMSmJyb3B0ZGlnTkJHTGZUdzVSQ0Vl0gHuAUFVX3lxTE1MWUoyY25WZ2RCdEthYjVWQ0s2czJaTXRSMDU1WFdadVM4Z19GdUUyOWdHRTRWZ3BDWmtLbTE5OXJDUlQxc1BYbGNLMUYxNUxaYmkyMXpTZE96NHNFWklzWTQ0NHdrendkMmZEMlMtQWl6NVd4bkl2cC1hUXE0bHF5X0NjTUZSNUNrOHBtc2UwOXNWcHZWcUhsMDNMcTFia3ZYMWlFMXVTdXdVTTJsalZIT0IyS0dyeVMzN0IyTGhSOUhOdW1kUXhnT0dUUnBpNWJqV0xsQ2ZvelRCUkZaUGlZa3U3NXFhX3MtcDhiRFE?oc=5"
+title: "У Раді пропонують 18 критеріїв оцінки можливості повоєнних виборів"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У Раді пропонують 18 критеріїв оцінки можливості повоєнних виборів
+
+## Чому на цій шальці
+
+Законодавча пропозиція щодо майбутніх виборів без рішення.
+
+## Оригінал
+
+> Безпека та організація: у Раді пропонують 18 критеріїв оцінки можливості проведення повоєнних виборів
+
+[Джерело](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZ1puR3ZQRUMwSC1FNmg4VGVBUWpWWHhlZm9TVDlVRVRjLWdJcjN1Qkwtem9aSHBxOW95ZExhUnFoeVl3NktOZWpSQl9CUzhLei1uWlVvUkFSWXBQcGVLRUZxOUtLTkNSY0ltVjJCRDUtaTVuNG9fZWRNVm1YZ2sxU0t2VmJZY2xDcXRnM3lpSklhNzhrVWQzQ0QyUFhDcUxoMTNBMUVLZWViTlpraFVZLWxycnVjT3F1ZHJrWnJZLWhieUxLNkR4LUN1N1cyZmF1eGVMSmJyb3B0ZGlnTkJHTGZUdzVSQ0Vl0gHuAUFVX3lxTE1MWUoyY25WZ2RCdEthYjVWQ0s2czJaTXRSMDU1WFdadVM4Z19GdUUyOWdHRTRWZ3BDWmtLbTE5OXJDUlQxc1BYbGNLMUYxNUxaYmkyMXpTZE96NHNFWklzWTQ0NHdrendkMmZEMlMtQWl6NVd4bkl2cC1hUXE0bHF5X0NjTUZSNUNrOHBtc2UwOXNWcHZWcUhsMDNMcTFia3ZYMWlFMXVTdXdVTTJsalZIT0IyS0dyeVMzN0IyTGhSOUhOdW1kUXhnT0dUUnBpNWJqV0xsQ2ZvelRCUkZaUGlZa3U3NXFhX3MtcDhiRFE?oc=5)

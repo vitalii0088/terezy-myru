@@ -1,0 +1,20 @@
+---
+id: "politics-ua-9e3fc8be61"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-02-04T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX1JnUEZ3aWlaTkFpWjdqSEdlNlB2amNIWmxpSzhQb0c1Yk1pRW9CWmtaS2UwTHJaUDNoclB5bE5icDlxeFBndG9wN2pkY3lWZmpHdzZ2TEExWXFnZnNoXzh6bWI3QzFDSWlLdFpPQkJNUkZielhZS3RDTmFXakZUTlA4YTE4Z0NHM2QtQ1RqNHlJeHBIdWfSAZsBQVVfeXFMUHVCQWU3RktqdlFYekdHTHlObUFEOXRfOHUtM2hPaWtqNE04R1VOcjVDdVp1cnowM3hOV3kwNXdyUURQOE01SkRLVzRmblZhdGZ1MWJrcG9TZS1lZE5VZ0JGV05MTWR3SGJOaTMzRUNhOVk2dllsUDRFdkZXVGZwemU2LWZ1aXRUWUQ0WWhNeU11V0dVUDRDYmRCb0E?oc=5"
+title: "За Дейнека внесли 10 мільйонів гривень застави"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> За Дейнека внесли ₴10 мільйонів застави - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMilgFBVV95cUxOX1JnUEZ3aWlaTkFpWjdqSEdlNlB2amNIWmxpSzhQb0c1Yk1pRW9CWmtaS2UwTHJaUDNoclB5bE5icDlxeFBndG9wN2pkY3lWZmpHdzZ2TEExWXFnZnNoXzh6bWI3QzFDSWlLdFpPQkJNUkZielhZS3RDTmFXakZUTlA4YTE4Z0NHM2QtQ1RqNHlJeHBIdWfSAZsBQVVfeXFMUHVCQWU3RktqdlFYekdHTHlObUFEOXRfOHUtM2hPaWtqNE04R1VOcjVDdVp1cnowM3hOV3kwNXdyUURQOE01SkRLVzRmblZhdGZ1MWJrcG9TZS1lZE5VZ0JGV05MTWR3SGJOaTMzRUNhOVk2dllsUDRFdkZXVGZwemU2LWZ1aXRUWUQ0WWhNeU11V0dVUDRDYmRCb0E?oc=5)

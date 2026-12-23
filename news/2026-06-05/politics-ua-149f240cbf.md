@@ -1,0 +1,28 @@
+---
+id: "politics-ua-149f240cbf"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-06-05T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWmt5ZjdnNml3U0tqdlR4eVBKM1c1R0xjc0g0Tk9Rems4ZHhncjNDWUhTcC01cy1QLTRvaUEzc2FoTjFVeHM2MzJKVGt2cU54eE9JeUl4Q1djTU00MWd3bmwteXZLSGktd1RMb1dMcmprdzU5Z1pGT1RTVlNMeTI0WXNkQnBPdm5PU1F1Q2hMV091d09hc0RIXzl3OGNRdG5LZE9ud3p1TFRKcTJuRUNZMy1OMjJ1MXFoaWY3bFpzQkhfQ0UzbWd3MmZ5QnVpckhqTWNaWHdoY1R5cEF2UzZOX3FtVzB4cm9kQkdkRnRn0gHzAUFVX3lxTE9jU2xxOGU4RkI4eS1HclB3ZGFFVVFTM2pjZHJ5Z3dTakgzcmJEYmxqOFZab29DNTM2THc4NDRWbE02V293N0Z0YVBpSTA5WmtUNlQ4TGczV3M5Tk1nellKUHQyVUdqVDEzZ0JOM3FocjJPT1RQdTZ0T1BGSHQtMlY1X0ZCcnVNUFpieHVibGI5YVFYVE1kVU90MTUxeGQzVmxnSFRUSTNyR2pQR0ZQbFNLTFZsVk13VWwxeV8wZTBSRFlPQU9ZLVpPNWhLaFd3NnJfWkYzX0tHVThYUG5FeUZwbHVZdkJQZ01GWlNQOXFKMFNLaw?oc=5"
+title: "Боєць 46-ї бригади Павло Ту повернувся додому з полону"
+pan: "neutral"
+weight: 1
+theme: "captives"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Боєць 46-ї бригади Павло Ту повернувся додому з полону
+
+## Чому на цій шальці
+
+Окрема історія повернення без опису обміну, вплив на переговори не видно.
+
+## Оригінал
+
+> Про полон розповів сім'ї побратим, який був у одній камері: додому повернувся боєць 46-ї бригади Павло Ту - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWmt5ZjdnNml3U0tqdlR4eVBKM1c1R0xjc0g0Tk9Rems4ZHhncjNDWUhTcC01cy1QLTRvaUEzc2FoTjFVeHM2MzJKVGt2cU54eE9JeUl4Q1djTU00MWd3bmwteXZLSGktd1RMb1dMcmprdzU5Z1pGT1RTVlNMeTI0WXNkQnBPdm5PU1F1Q2hMV091d09hc0RIXzl3OGNRdG5LZE9ud3p1TFRKcTJuRUNZMy1OMjJ1MXFoaWY3bFpzQkhfQ0UzbWd3MmZ5QnVpckhqTWNaWHdoY1R5cEF2UzZOX3FtVzB4cm9kQkdkRnRn0gHzAUFVX3lxTE9jU2xxOGU4RkI4eS1HclB3ZGFFVVFTM2pjZHJ5Z3dTakgzcmJEYmxqOFZab29DNTM2THc4NDRWbE02V293N0Z0YVBpSTA5WmtUNlQ4TGczV3M5Tk1nellKUHQyVUdqVDEzZ0JOM3FocjJPT1RQdTZ0T1BGSHQtMlY1X0ZCcnVNUFpieHVibGI5YVFYVE1kVU90MTUxeGQzVmxnSFRUSTNyR2pQR0ZQbFNLTFZsVk13VWwxeV8wZTBSRFlPQU9ZLVpPNWhLaFd3NnJfWkYzX0tHVThYUG5FeUZwbHVZdkJQZ01GWlNQOXFKMFNLaw?oc=5)

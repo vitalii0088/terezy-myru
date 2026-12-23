@@ -1,0 +1,29 @@
+---
+id: "politics-ua-9a40106a1f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-08-30T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnBVNXlla3B0UklESHg3WWFrSUExOU9ueVJWSk5rb1hHQ0RucjRCWThTLTd1dDBLMkpqSUFqN09oYi1oWFZibWZkSGtwQ3djSmRieW9Xem1QUF9LZDhtOFlFV3dCSjVtbGRBWWVQVC1jcEdzOV9UVmNBekpjeERKMWNhbnBGOHB5SG80RUdVamIwSlZOTTJpUEZKRTVFN3BfeW5TMXZ3M3NTdmN4NG9pWW1Da0c2Mml4MVdDRWJ5SFpBU1RfRmJaRjREUmlmMklRZDVhS3Bn0gHbAUFVX3lxTE1sQjZqZloyaC1RMGsydDlTSWJrdlNxVFNEM005eVBzLTZpbVFpLWk1aHdlUjBFY2FHZXVPUlFFTjNOQ0h0WFlWa2FEVlB1ak5MUWJhdHlvSmhrUENjTDNxX1JKc1V5U2F6dUhvSnkyMlhiNXplUm1ZSGVFcHk5dWxmcG5SWHY3dTd4Yko2Skt0cjlXcGNwR3ZzSWtjZjd6VTJyRnpaaXR4c2VOcFhDeEcyYmQtNUE5MVZlUW1XbXNjNmN5OFlNREFwa2ZIZHk0N0hqN0RnZkctaENZRQ?oc=5"
+title: "Посадовці та депутати висловлюють співчуття через смерть Парубія"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+event: "bbc-46d45623d8"
+---
+
+## Суть
+
+Посадовці та депутати висловлюють співчуття через смерть Парубія
+
+## Чому на цій шальці
+
+Ритуальні заяви на той самий резонанс без дії.
+
+## Оригінал
+
+> Посадовці і депутати висловлюють співчуття щодо трагічної смерті Парубія - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbnBVNXlla3B0UklESHg3WWFrSUExOU9ueVJWSk5rb1hHQ0RucjRCWThTLTd1dDBLMkpqSUFqN09oYi1oWFZibWZkSGtwQ3djSmRieW9Xem1QUF9LZDhtOFlFV3dCSjVtbGRBWWVQVC1jcEdzOV9UVmNBekpjeERKMWNhbnBGOHB5SG80RUdVamIwSlZOTTJpUEZKRTVFN3BfeW5TMXZ3M3NTdmN4NG9pWW1Da0c2Mml4MVdDRWJ5SFpBU1RfRmJaRjREUmlmMklRZDVhS3Bn0gHbAUFVX3lxTE1sQjZqZloyaC1RMGsydDlTSWJrdlNxVFNEM005eVBzLTZpbVFpLWk1aHdlUjBFY2FHZXVPUlFFTjNOQ0h0WFlWa2FEVlB1ak5MUWJhdHlvSmhrUENjTDNxX1JKc1V5U2F6dUhvSnkyMlhiNXplUm1ZSGVFcHk5dWxmcG5SWHY3dTd4Yko2Skt0cjlXcGNwR3ZzSWtjZjd6VTJyRnpaaXR4c2VOcFhDeEcyYmQtNUE5MVZlUW1XbXNjNmN5OFlNREFwa2ZIZHk0N0hqN0RnZkctaENZRQ?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-95d422ac25"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-03-20T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMWlySWpOM21rN2NISVpOQ3J2MDFtenFkZVF5QmNHWmc2MkRCd1hQQ0xkRktyRFIyX2xmX1JRdWFpX3dtYU1rQVpVZXJ4dDFUa3YwN1NmX0JmSm90MWM1N2JxV2t3cmFXVFJwbC1sZkRkVm1PZnJNT1pIUC1ZNzR2ZXc0RmRmQVBjSTVMREdUcW9fdGhjOXJBZzRMTWhxNG1jSmxBVHdhNjJORGRESHZ6M3lpWHk1dTV5MFdQY25UUTBrVWRrWURLdlBxZkRMd191MVRGWXFVYnNTYlFOQkJUTUdsQmVSTlVZbElmRzBXUlFXX3PSAfgBQVVfeXFMT3VGUW5Pak1pa3NpUEhud0F2STBIRVNVVG5nTXp4QkkydGlCREVSR2pkTldJckJCb01LaDVzZVRCcnV3cFc3NjlCQ1FCOTc5b2RRRHVST1J5VTRxQVozRjFoa1M0RW9HMVNUTXVWNHhRMDJsQ0Vna1FSZFdmVVhZaG9TdGxROWt0ZFpEeS12Tk1RNG5HbTJnaVFGa0NwZkxyT3BkOTBWRlNfY2IxT1Z3ZUdPLVVQWTVkMDZZZGV4M0twbjdZcG9qNHd5MlhBeVd2S01ULVFMV1Q2NGhLdGZUNDlHZlczSV9MS244ZVVrLWRIS0NFenNkaV8?oc=5"
+title: "НАБУ проводить обшуки в апеляційному суді Києва та в ОГП у справі Іванющенка"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+НАБУ проводить обшуки в апеляційному суді Києва та в ОГП у справі Іванющенка
+
+## Чому на цій шальці
+
+Внутрішня корупційна справа, яка не зсуває терези.
+
+## Оригінал
+
+> НАБУ проводить обшуки в апеляційному суді Києва та працівників ОГП у справі Іванющенка - джерело - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQMWlySWpOM21rN2NISVpOQ3J2MDFtenFkZVF5QmNHWmc2MkRCd1hQQ0xkRktyRFIyX2xmX1JRdWFpX3dtYU1rQVpVZXJ4dDFUa3YwN1NmX0JmSm90MWM1N2JxV2t3cmFXVFJwbC1sZkRkVm1PZnJNT1pIUC1ZNzR2ZXc0RmRmQVBjSTVMREdUcW9fdGhjOXJBZzRMTWhxNG1jSmxBVHdhNjJORGRESHZ6M3lpWHk1dTV5MFdQY25UUTBrVWRrWURLdlBxZkRMd191MVRGWXFVYnNTYlFOQkJUTUdsQmVSTlVZbElmRzBXUlFXX3PSAfgBQVVfeXFMT3VGUW5Pak1pa3NpUEhud0F2STBIRVNVVG5nTXp4QkkydGlCREVSR2pkTldJckJCb01LaDVzZVRCcnV3cFc3NjlCQ1FCOTc5b2RRRHVST1J5VTRxQVozRjFoa1M0RW9HMVNUTXVWNHhRMDJsQ0Vna1FSZFdmVVhZaG9TdGxROWt0ZFpEeS12Tk1RNG5HbTJnaVFGa0NwZkxyT3BkOTBWRlNfY2IxT1Z3ZUdPLVVQWTVkMDZZZGV4M0twbjdZcG9qNHd5MlhBeVd2S01ULVFMV1Q2NGhLdGZUNDlHZlczSV9MS244ZVVrLWRIS0NFenNkaV8?oc=5)

@@ -1,0 +1,20 @@
+---
+id: "politics-ua-7335f52008"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-02-07T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdHJJeTJ1bGxrNmlMNUhKZnZmM1RzQVBkZmRjWUYxM3VTTFdVVWNDbVpMX3R3VVNqZWlkcDZpMXl3WFlTZ1RmajV2N3RVcjJSMTBMRzBuWUVla3lMaHgxc2szaU5qYkQyN1NOZ19qY3FISjRnQVNiWFRoWHN0S19rWEJDRVozRVJ0MTZtVFU1Z09GWVE1bzhfMmlfbVRLb3d1SHI3SjFqVEtpUdIBrwFBVV95cUxNbXgwU3RYMjgtWEJHTlJpMFlNVmR3cWlwcFpGUWlIVHBYS2p4MGJNeERHcVJpcE1JZUREeFhkVGd0eDg1dHY4RWtQX2pPb0s3bXR2RGxJYkNvcWRGbFM1cjZXb0N0cTlzVkFIT0VnVXdVaTN0c3BQazlJaGJWSG9NTjBsZHU5WHlBUnJLMldiWUwzT1kwcFV3UE0tNFZIajd0QnIzLXJLVGtxNWU4cEow?oc=5"
+title: "У Франції знову пройшли протести проти пенсійної реформи"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> У Франції пройшли нові протести проти пенсійної реформи - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdHJJeTJ1bGxrNmlMNUhKZnZmM1RzQVBkZmRjWUYxM3VTTFdVVWNDbVpMX3R3VVNqZWlkcDZpMXl3WFlTZ1RmajV2N3RVcjJSMTBMRzBuWUVla3lMaHgxc2szaU5qYkQyN1NOZ19qY3FISjRnQVNiWFRoWHN0S19rWEJDRVozRVJ0MTZtVFU1Z09GWVE1bzhfMmlfbVRLb3d1SHI3SjFqVEtpUdIBrwFBVV95cUxNbXgwU3RYMjgtWEJHTlJpMFlNVmR3cWlwcFpGUWlIVHBYS2p4MGJNeERHcVJpcE1JZUREeFhkVGd0eDg1dHY4RWtQX2pPb0s3bXR2RGxJYkNvcWRGbFM1cjZXb0N0cTlzVkFIT0VnVXdVaTN0c3BQazlJaGJWSG9NTjBsZHU5WHlBUnJLMldiWUwzT1kwcFV3UE0tNFZIajd0QnIzLXJLVGtxNWU4cEow?oc=5)

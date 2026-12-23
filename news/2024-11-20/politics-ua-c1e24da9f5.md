@@ -1,0 +1,28 @@
+---
+id: "politics-ua-c1e24da9f5"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-11-20T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNzgtbFV6bXNKZHczekJsWkZfRGR0SVNQS0FRT3diQ2xpR0VXc2xpZ2xveHFFWGhOVVdjZlR1bEVNXzJtdHZ1V0lXTE5XV09pVS1lTVpMOHU1Tl8tSHBRM1dXenpuWWVUOGZhTTQ0c0tZYVpWa3doZnJTQk9BeEkzSXUzc29TNzBuS2xHclYzYmxTT0dwQ2MyaDZXa0oxZ00wZkhBQnpjT2FqLWJSM213SXRFYzVJVGJ0NkRlRUY4bmRoVUh4UHphQmJENWxnd9IB0wFBVV95cUxOYVk5TlNvYnpKaHpqT3AzbHZTWkRoVlVrdzdCQU1BU2p0eXpmRHd5SEswN2IzLWNSSzZEUUF4UVhOa0FUUDVjNTBsaHdGMU9WUTg3VnhIdVNJV25pQzZRaDFyUHZ6RHMyR1VLNUQ5QmRaNWN2b25FNkprdTlISWxVSW5IUnQtUTdXSFdoYXc2Y3JrSG1PNl9Ca3lveFNTR0Q0SjhrZ3VLeWxvSzd5TGVpZUpFTVdSelJDM2tKNHo1WkpENXJfOGp2dTJHdVdyTV9kMExn?oc=5"
+title: "Рада надала відстрочку для осіб, чиї родичі загинули або зникли безвісти на війні"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Рада надала відстрочку для осіб, чиї родичі загинули або зникли безвісти на війні
+
+## Чому на цій шальці
+
+Внутрішня законодавча норма без впливу на переговори.
+
+## Оригінал
+
+> Рада надала відстрочку для осіб, чиї родичі загинули або зникли безвісти на війні - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMizgFBVV95cUxPNzgtbFV6bXNKZHczekJsWkZfRGR0SVNQS0FRT3diQ2xpR0VXc2xpZ2xveHFFWGhOVVdjZlR1bEVNXzJtdHZ1V0lXTE5XV09pVS1lTVpMOHU1Tl8tSHBRM1dXenpuWWVUOGZhTTQ0c0tZYVpWa3doZnJTQk9BeEkzSXUzc29TNzBuS2xHclYzYmxTT0dwQ2MyaDZXa0oxZ00wZkhBQnpjT2FqLWJSM213SXRFYzVJVGJ0NkRlRUY4bmRoVUh4UHphQmJENWxnd9IB0wFBVV95cUxOYVk5TlNvYnpKaHpqT3AzbHZTWkRoVlVrdzdCQU1BU2p0eXpmRHd5SEswN2IzLWNSSzZEUUF4UVhOa0FUUDVjNTBsaHdGMU9WUTg3VnhIdVNJV25pQzZRaDFyUHZ6RHMyR1VLNUQ5QmRaNWN2b25FNkprdTlISWxVSW5IUnQtUTdXSFdoYXc2Y3JrSG1PNl9Ca3lveFNTR0Q0SjhrZ3VLeWxvSzd5TGVpZUpFTVdSelJDM2tKNHo1WkpENXJfOGp2dTJHdVdyTV9kMExn?oc=5)

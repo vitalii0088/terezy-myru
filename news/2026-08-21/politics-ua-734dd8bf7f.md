@@ -1,0 +1,28 @@
+---
+id: "politics-ua-734dd8bf7f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-08-21T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdnh3VnZoanVuR0xtaHdvMDRQX21SdHZzSy1Fa3hFM2RRUHRqc1hUZTVLbHZhaDkydGIzeXNYVk9SLVZIR09yZHJEcU9KZnNlRWc4RzFFbmJCdWNBa1NCMnZnS0pSUkdTYmVNTThaUndIc29JV1RjWGpRTEE1ZzJiMnBfNHVMc0E4bUVsWnJDcmRvazJpdWFRTk1rRUx0LVBlSS1ldTZBWmktcGRObEg5RHVFeFpMcWRGaFpLRmY0MFdYU0pCVzl0R0k5VdIB0AFBVV95cUxQZ1ZvVFZMVGFtVU1FYklvUjFhWXZHWmtPd0R1aE9nSF9ST3pnMHIwQWtTMFJFNTFObG5lZEgtWUpuSDhjOF9VZ3ZNSmkyMXZsVkpQQ2RkN1VVMFAyNmNVX3NNRmdTaWRSaG9Tc3hEVnF2WkpjYlRpQm13VzE2QzVWRGxZcWpBY2dORFZ2djZ3bGtCNk4zNE12WWdJSzdsbDI0bVRENnR2bzdNeV9VMndjd2pYSHVSN3RTUEVyY3hVa3R5dF9MRDV2WUtCNHFhek56?oc=5"
+title: "У НАБУ закликають змінити процедуру застави щодо вкраденого"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У НАБУ закликають змінити процедуру застави щодо вкраденого
+
+## Чому на цій шальці
+
+Внутрішня правова процедура, без прямого впливу на війну чи переговори.
+
+## Оригінал
+
+> «Застава не має бути кешбеком від вкраденого»: у НАБУ закликають змінити процедуру - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiywFBVV95cUxQdnh3VnZoanVuR0xtaHdvMDRQX21SdHZzSy1Fa3hFM2RRUHRqc1hUZTVLbHZhaDkydGIzeXNYVk9SLVZIR09yZHJEcU9KZnNlRWc4RzFFbmJCdWNBa1NCMnZnS0pSUkdTYmVNTThaUndIc29JV1RjWGpRTEE1ZzJiMnBfNHVMc0E4bUVsWnJDcmRvazJpdWFRTk1rRUx0LVBlSS1ldTZBWmktcGRObEg5RHVFeFpMcWRGaFpLRmY0MFdYU0pCVzl0R0k5VdIB0AFBVV95cUxQZ1ZvVFZMVGFtVU1FYklvUjFhWXZHWmtPd0R1aE9nSF9ST3pnMHIwQWtTMFJFNTFObG5lZEgtWUpuSDhjOF9VZ3ZNSmkyMXZsVkpQQ2RkN1VVMFAyNmNVX3NNRmdTaWRSaG9Tc3hEVnF2WkpjYlRpQm13VzE2QzVWRGxZcWpBY2dORFZ2djZ3bGtCNk4zNE12WWdJSzdsbDI0bVRENnR2bzdNeV9VMndjd2pYSHVSN3RTUEVyY3hVa3R5dF9MRDV2WUtCNHFhek56?oc=5)

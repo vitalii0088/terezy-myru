@@ -1,0 +1,28 @@
+---
+id: "politics-ua-df02101142"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-11-23T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY1dLY0ZiNkNJajdTUEpGN0Q5RmhsVjdyTG1DMUU5b1pEdE9pakhTZDBsNE83VkxheHg1dHBFeFpTT2dtUXdiQzczOVVxS2tsNl9OTjV4WkpIYk5TeWY5ek1fOENVR2VEM1dqbm1zQXlGVWF6b1hzaU1QQ1JILUtuZTh5dWNrUlpkUHFzWUI5UzR5dzJuOUNwNzNKVmRMZ05QTXVDWDBmVGZvU3RCNVMzcDNSMHMyZngwNTg0NnF0WTVxb2k2ZTNXU0FYTGNsdTTSAdQBQVVfeXFMTUlrR1dIT2dyZDRUUkZ0WVZDa2lCdjk1M1pQV0hoUElqUzlhMjRMaTVRR0p4WEZDVGR1N0MxMW1vT2c2RTZpTzZ1T2NuR2JBVlNSeVk5WHZ0amZjT3RrWlFsWWRhT1BFemU0T3o2Z0VXdHJYMXBJcC1kcEIxSm84QnNBRVdOZXRzTFQwZ1RiUmRhZlNVOUF5dnFCdU5IWTljMDhQb2RGM2pUeTFUTGVPRjdnTmRVUmhfNXBDY1VCS2xSczh6QUJiZmpKd29JN2NHaENVdGM?oc=5"
+title: "Очільники НАБУ і САП не з'явилися на засідання ТСК"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Очільники НАБУ і САП не з'явилися на засідання ТСК
+
+## Чому на цій шальці
+
+Внутрішній конфлікт інституцій без впливу на війну чи переговори.
+
+## Оригінал
+
+> Очільники НАБУ і САП не з’явилися на засідання ТСК, Гончаренко запросив їх повторно - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMizwFBVV95cUxPY1dLY0ZiNkNJajdTUEpGN0Q5RmhsVjdyTG1DMUU5b1pEdE9pakhTZDBsNE83VkxheHg1dHBFeFpTT2dtUXdiQzczOVVxS2tsNl9OTjV4WkpIYk5TeWY5ek1fOENVR2VEM1dqbm1zQXlGVWF6b1hzaU1QQ1JILUtuZTh5dWNrUlpkUHFzWUI5UzR5dzJuOUNwNzNKVmRMZ05QTXVDWDBmVGZvU3RCNVMzcDNSMHMyZngwNTg0NnF0WTVxb2k2ZTNXU0FYTGNsdTTSAdQBQVVfeXFMTUlrR1dIT2dyZDRUUkZ0WVZDa2lCdjk1M1pQV0hoUElqUzlhMjRMaTVRR0p4WEZDVGR1N0MxMW1vT2c2RTZpTzZ1T2NuR2JBVlNSeVk5WHZ0amZjT3RrWlFsWWRhT1BFemU0T3o2Z0VXdHJYMXBJcC1kcEIxSm84QnNBRVdOZXRzTFQwZ1RiUmRhZlNVOUF5dnFCdU5IWTljMDhQb2RGM2pUeTFUTGVPRjdnTmRVUmhfNXBDY1VCS2xSczh6QUJiZmpKd29JN2NHaENVdGM?oc=5)

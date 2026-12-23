@@ -1,0 +1,28 @@
+---
+id: "politics-ua-e59248e82b"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-03-12T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWUYxUVp6aVY4N1ExRXo0WjVqUGVnVnRwNEU1Z1dkRjBnTWZ1bFMwbEhWZURiQl9OVUpVSVQxd1RCM3AtbkE5a3R6aVZvUXp1SDR0bkd1NnF6OElyUGQ4WjZ6eW1UQWdwcEdqVVZGLU9xYll5SW1ZUFYwVEFveDBzaDhTazNHUzRpOE5hNzdyUXVQMnNJUm93WW1BQTl6LUtqc2FMS2RoNTRPNm1scDJSTXRMX3M0SjhBT1NVZEpqWmE0WTFQVzV3bNIBzgFBVV95cUxQRVBhYnVxLUdTT2xxVl9NbVhQaE03RzYzNmg5QmdiY1Nwdk4wT1lBN3I5Vkc0bVpyMkVsYThpaFZhdGZFUWxaRjNsYTFRS0I4b29YMGtVOHFvUHpUb0pIZ1BpUW5CU0dXLUdtRDV0MVBoQVMwVzg0TFFGcnh5bERWMVIwYWpSQ0Rsc2I0NWNrREttazQwMVY0eGpGYU0wdElLVGVqaFFmdVhyZkFoSEVWZ3BWRVg0YWkxckJsWlBSS3JnbG9BYjU4RWJIcjZFZw?oc=5"
+title: "Експерт: брак робочої сили може стати бар'єром для повоєнного відродження"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Експерт: брак робочої сили може стати бар'єром для повоєнного відродження
+
+## Чому на цій шальці
+
+Розмова про повоєнне відновлення без безпосередньої дії.
+
+## Оригінал
+
+> Брак робочої сили може стати бар’єром на шляху повоєнного відродження - експерт - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWUYxUVp6aVY4N1ExRXo0WjVqUGVnVnRwNEU1Z1dkRjBnTWZ1bFMwbEhWZURiQl9OVUpVSVQxd1RCM3AtbkE5a3R6aVZvUXp1SDR0bkd1NnF6OElyUGQ4WjZ6eW1UQWdwcEdqVVZGLU9xYll5SW1ZUFYwVEFveDBzaDhTazNHUzRpOE5hNzdyUXVQMnNJUm93WW1BQTl6LUtqc2FMS2RoNTRPNm1scDJSTXRMX3M0SjhBT1NVZEpqWmE0WTFQVzV3bNIBzgFBVV95cUxQRVBhYnVxLUdTT2xxVl9NbVhQaE03RzYzNmg5QmdiY1Nwdk4wT1lBN3I5Vkc0bVpyMkVsYThpaFZhdGZFUWxaRjNsYTFRS0I4b29YMGtVOHFvUHpUb0pIZ1BpUW5CU0dXLUdtRDV0MVBoQVMwVzg0TFFGcnh5bERWMVIwYWpSQ0Rsc2I0NWNrREttazQwMVY0eGpGYU0wdElLVGVqaFFmdVhyZkFoSEVWZ3BWRVg0YWkxckJsWlBSS3JnbG9BYjU4RWJIcjZFZw?oc=5)

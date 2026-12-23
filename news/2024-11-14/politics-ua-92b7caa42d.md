@@ -1,0 +1,28 @@
+---
+id: "politics-ua-92b7caa42d"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-11-14T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaGJGUVk1dWhmTFIwbWFkdWxpNnBuMTItcFBiV3FSeTFmYXJIU2M1b0VCRTBMbTZfS2RRWENUdGNWbkVHV2hTLUJ3d1pOaThCbHRycU1URjVac2JhUmhTZnplM3dXMjRIdU5IbGlSM096aS0tTXpuRkhNNHIyeWx0MktPTzhXbzlSczVOak91dmFRRUF2SDgtNzlvdHRTU2puVnhSUUk2OU4wRzhiTThuZlBaSGxPWG9FeVhxSDZXNXZCdVFPT1Z4blVQQdIB0AFBVV95cUxQQldpSWlYTmFOVFkxXzUwakJTZkJIaVYyV3BLR0dZYUcyUEtVbWdtb1YzaUJQTzg3NFF4dWpDRTZXdS1JTG14cHFxSVM5dVVwcHIya1V4TldLX25HLXhYelhQcTZjQVplSlhid3J0a1BMbVVOSEFJRUVhTlBxNHFXWTlhX0NiOXJXUFhvZXRfeC1feGUteFBhdnNKRjBrTm1fWWZPeFJ1bVRPZVVIRE1LWjkzb1dpSThfN0FFTk5FaGNhWlRjTjZZRVdMSnk2OE9i?oc=5"
+title: "НАБУ просить Інтерпол оголосити «червону картку» на депутата Одарченка"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+НАБУ просить Інтерпол оголосити «червону картку» на депутата Одарченка
+
+## Чому на цій шальці
+
+Корупційна справа всередині України, не наближає і не віддаляє мир.
+
+## Оригінал
+
+> НАБУ просить Інтерпол виставити на народного депутата Одарченка «червону картку» - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiywFBVV95cUxQaGJGUVk1dWhmTFIwbWFkdWxpNnBuMTItcFBiV3FSeTFmYXJIU2M1b0VCRTBMbTZfS2RRWENUdGNWbkVHV2hTLUJ3d1pOaThCbHRycU1URjVac2JhUmhTZnplM3dXMjRIdU5IbGlSM096aS0tTXpuRkhNNHIyeWx0MktPTzhXbzlSczVOak91dmFRRUF2SDgtNzlvdHRTU2puVnhSUUk2OU4wRzhiTThuZlBaSGxPWG9FeVhxSDZXNXZCdVFPT1Z4blVQQdIB0AFBVV95cUxQQldpSWlYTmFOVFkxXzUwakJTZkJIaVYyV3BLR0dZYUcyUEtVbWdtb1YzaUJQTzg3NFF4dWpDRTZXdS1JTG14cHFxSVM5dVVwcHIya1V4TldLX25HLXhYelhQcTZjQVplSlhid3J0a1BMbVVOSEFJRUVhTlBxNHFXWTlhX0NiOXJXUFhvZXRfeC1feGUteFBhdnNKRjBrTm1fWWZPeFJ1bVRPZVVIRE1LWjkzb1dpSThfN0FFTk5FaGNhWlRjTjZZRVdMSnk2OE9i?oc=5)

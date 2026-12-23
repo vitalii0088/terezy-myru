@@ -1,0 +1,28 @@
+---
+id: "politics-ua-3dc46a22ff"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-08-27T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOGlGTzgzdDlxWW84cUZtVUgxQmduU0ZJMGctNXF4NWloaExVUlJ0WXpPdXhyRWJrVV9nLTZXbml4Z0t0R3YwSHpCZXQ4OVFIZzdhRXpXYjRHdTdWOU4xRUhTdEFwOVV0UUQxdmxEejBoeXJmekcwc2RwcTFvNEh1Z3pxYmthXzRfYW9qR2dCVEVpZkxIOE1wVFgzdm1nVi1YbjhPeURIWVNhOUVxVm5kWjRXZXZGUy1GblHSAb8BQVVfeXFMUG1yd0xaeGN4MHFhUHl3VjRXTG9sTlRtU1NGZFhRaU1uYWNmaWFxd0xXdy01SGFMaWp6My13NUI5a0owdWpDdDRfLTlBeGJiSTZqVVVzcUdsbGVJMHhhWTBpUTZ6bjNEaU5lRW9FYUw1bDBNWUk4Yk5MY3NZaUpSOGl1TjlGQXZrUnhWUWlTcERPS2lPUG9PcGd6QlQ0U0VaRlI5c2xvQ1JxeGdVSFQxa3V6VEREVzk0ODEzaWhXQ00?oc=5"
+title: "Буданов прокоментував згадки про себе в записах у справі Мудрої"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Буданов прокоментував згадки про себе в записах у справі Мудрої
+
+## Чому на цій шальці
+
+Внутрішня судова справа, яка не зсуває переговори чи бойові дії.
+
+## Оригінал
+
+> Буданов прокоментував згадки нібито про нього на записах у справі Мудрої - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiugFBVV95cUxOOGlGTzgzdDlxWW84cUZtVUgxQmduU0ZJMGctNXF4NWloaExVUlJ0WXpPdXhyRWJrVV9nLTZXbml4Z0t0R3YwSHpCZXQ4OVFIZzdhRXpXYjRHdTdWOU4xRUhTdEFwOVV0UUQxdmxEejBoeXJmekcwc2RwcTFvNEh1Z3pxYmthXzRfYW9qR2dCVEVpZkxIOE1wVFgzdm1nVi1YbjhPeURIWVNhOUVxVm5kWjRXZXZGUy1GblHSAb8BQVVfeXFMUG1yd0xaeGN4MHFhUHl3VjRXTG9sTlRtU1NGZFhRaU1uYWNmaWFxd0xXdy01SGFMaWp6My13NUI5a0owdWpDdDRfLTlBeGJiSTZqVVVzcUdsbGVJMHhhWTBpUTZ6bjNEaU5lRW9FYUw1bDBNWUk4Yk5MY3NZaUpSOGl1TjlGQXZrUnhWUWlTcERPS2lPUG9PcGd6QlQ0U0VaRlI5c2xvQ1JxeGdVSFQxa3V6VEREVzk0ODEzaWhXQ00?oc=5)

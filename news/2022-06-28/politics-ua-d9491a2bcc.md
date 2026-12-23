@@ -1,0 +1,20 @@
+---
+id: "politics-ua-d9491a2bcc"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-06-28T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMingFBVV95cUxOOXdhcjF0MTRXcVJaaHY4SVVYbUZZVHBoblV0d3NDVEFaNmxRRkRhY3BvcFVQcE80Yy1SY1lKLWsxdWlIN3FvT3RPcm53WXRMc1NScHgtOVZ1bllJNEdCdUx1MFcyYm1RWHBHMk42UFhMRTFTQzlaN2I2Qy1XanhDUWEzckljNy01ZjRBckd1bG13RzUyaG93bWd0VXlQd9IBowFBVV95cUxPNVp5Zzh3bmNkaXRObV9jM2pvWHZraTVqbEdqaVB4bC0tbWN3SDVOTnJfLUFvRHNtS2hzTnhaczktMm5jMTNiSjA0NXlqYjVXaDR4eW94Z1ZpbzFnbXNRTXd2ak1fNzNnT1FGdGJuSkpjNEVfUDdUUWlxVHdCVk9mNGFxTE1FdnpNeXlDWnQtZGlmWDhpMjB3YjdtM05rS0pMZ3Zn?oc=5"
+title: "Екіпаж «Госпітальєрів» загинув у смертельній ДТП"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Екіпаж Госпітальєрів потрапив у смертельну ДТП - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMingFBVV95cUxOOXdhcjF0MTRXcVJaaHY4SVVYbUZZVHBoblV0d3NDVEFaNmxRRkRhY3BvcFVQcE80Yy1SY1lKLWsxdWlIN3FvT3RPcm53WXRMc1NScHgtOVZ1bllJNEdCdUx1MFcyYm1RWHBHMk42UFhMRTFTQzlaN2I2Qy1XanhDUWEzckljNy01ZjRBckd1bG13RzUyaG93bWd0VXlQd9IBowFBVV95cUxPNVp5Zzh3bmNkaXRObV9jM2pvWHZraTVqbEdqaVB4bC0tbWN3SDVOTnJfLUFvRHNtS2hzTnhaczktMm5jMTNiSjA0NXlqYjVXaDR4eW94Z1ZpbzFnbXNRTXd2ak1fNzNnT1FGdGJuSkpjNEVfUDdUUWlxVHdCVk9mNGFxTE1FdnpNeXlDWnQtZGlmWDhpMjB3YjdtM05rS0pMZ3Zn?oc=5)

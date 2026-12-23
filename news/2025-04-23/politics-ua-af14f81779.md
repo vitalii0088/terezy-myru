@@ -1,0 +1,20 @@
+---
+id: "politics-ua-af14f81779"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-04-23T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONWh3R1ZweGl0bGtDVkhQSXpDVTRNVDROcFhSc2dWdVdQMVpPT1U2czVDTE0yRjFpanBnV19wSDc3M0pjUWdvbmtYdnllRGNxVllDYlc1WGcyQmpCb2tIMDRMVjFnZTduUEpRbjYtRHJzZ25HS1Z0ZklpM3V3bzRCMGZhTTRGT3JHUS1IUVpSUXlvbkhhZmVGS0UxTXdsOFRDS2EzTll5VmQwckFmLW4yd0VRUkRsTkY40gG-AUFVX3lxTFBGLTlleUhWcWhEeFRQWmNkVm0yRXI1dVNFaDFzWU5KVDlwNjdjVlY1VkpQeUpzaHVoaWtZaWtObm9GM0l6ZnB5WG1mRm5jY3VaRGFYYlBSTGhwVWczLV9kQ0dwS19rZTlaSm15MnBDNXZVNS12M0pFMFMtMzhTM3FudDhXVzVxdWNtbG1KN0YxV0IwSEZDR2FfWkFBdXVjdS1ZeklYVDEzV0pYVkhfMUFBU05WV0dOSnkwa3lMMmc?oc=5"
+title: "Чиїми іменами називати вулиці: Винниченко – тест на історичну пам’ять - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Чиїми іменами називати вулиці: Винниченко – тест на історичну пам’ять - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONWh3R1ZweGl0bGtDVkhQSXpDVTRNVDROcFhSc2dWdVdQMVpPT1U2czVDTE0yRjFpanBnV19wSDc3M0pjUWdvbmtYdnllRGNxVllDYlc1WGcyQmpCb2tIMDRMVjFnZTduUEpRbjYtRHJzZ25HS1Z0ZklpM3V3bzRCMGZhTTRGT3JHUS1IUVpSUXlvbkhhZmVGS0UxTXdsOFRDS2EzTll5VmQwckFmLW4yd0VRUkRsTkY40gG-AUFVX3lxTFBGLTlleUhWcWhEeFRQWmNkVm0yRXI1dVNFaDFzWU5KVDlwNjdjVlY1VkpQeUpzaHVoaWtZaWtObm9GM0l6ZnB5WG1mRm5jY3VaRGFYYlBSTGhwVWczLV9kQ0dwS19rZTlaSm15MnBDNXZVNS12M0pFMFMtMzhTM3FudDhXVzVxdWNtbG1KN0YxV0IwSEZDR2FfWkFBdXVjdS1ZeklYVDEzV0pYVkhfMUFBU05WV0dOSnkwa3lMMmc?oc=5)

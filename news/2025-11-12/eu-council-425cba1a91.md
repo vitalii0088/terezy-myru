@@ -1,0 +1,28 @@
+---
+id: "eu-council-425cba1a91"
+source: "eu-council"
+source_name: "Рада ЄС"
+group: "intl"
+published: "2025-11-12T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitwNBVV95cUxNV09ZUWZsYjNhVFd3Q1RLc29NWGU2aUxTQjJJSGlKME9aRDF3ZWtkNW95Qm5mOGs1WHRPWGFOWUJhUjZyaDNPdklTTFRpWnU1Q0pQakVBNGhfZWVYR1lZUUhWZ2p3QkZGYmpZa3ViaWxSVUVRVzF5Z20zVUxpVFY5c3kwX2NnNVJZVjhjS0l2N09LUUxOSkh2OGpCWEd3SkJhOFJ1WmpOc1hmQmFzZ3djWGZfd1luR1FGazV2TEJsT0VlQjZIYWpNNWUwaXZNYnowc0pncFAydWRWZ2sxeUwzN0NUTkZZQmluTkx1el9KTEtWVHBsbnJqbmFBRGN1TzhXNWRwXzRnaU1tTV92ajd6TVd1cUFSeUN3TFlrakE0a0Nqa3puNmFNYnhmc3FUTVRvR2lNODczczlpX2pjd2wtbFVRVGg5VnhqMmpkVmdWRWcyakNMT3ZWVGhJclhvMU5RYnNOeS1WZ3dvNTF1cDV4RXY1LXNleW5WZXhETF9RQnJaZFF2eTk0a1BEdXFtWXZ6UDA4NFdMNkFuX0lYUUtSdDN0MlY1RUwxNFllZDlVRHdNV0NGRE5R?oc=5"
+title: "Заява ЄС про приєднання країн до санкцій через дії проти територіальної цілісності України"
+pan: "neutral"
+weight: 1
+theme: "aid"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Заява ЄС про приєднання країн до санкцій через дії проти територіальної цілісності України
+
+## Чому на цій шальці
+
+Санкційна позиція без зміни перебігу переговорів.
+
+## Оригінал
+
+> Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine
+
+[Джерело](https://news.google.com/rss/articles/CBMitwNBVV95cUxNV09ZUWZsYjNhVFd3Q1RLc29NWGU2aUxTQjJJSGlKME9aRDF3ZWtkNW95Qm5mOGs1WHRPWGFOWUJhUjZyaDNPdklTTFRpWnU1Q0pQakVBNGhfZWVYR1lZUUhWZ2p3QkZGYmpZa3ViaWxSVUVRVzF5Z20zVUxpVFY5c3kwX2NnNVJZVjhjS0l2N09LUUxOSkh2OGpCWEd3SkJhOFJ1WmpOc1hmQmFzZ3djWGZfd1luR1FGazV2TEJsT0VlQjZIYWpNNWUwaXZNYnowc0pncFAydWRWZ2sxeUwzN0NUTkZZQmluTkx1el9KTEtWVHBsbnJqbmFBRGN1TzhXNWRwXzRnaU1tTV92ajd6TVd1cUFSeUN3TFlrakE0a0Nqa3puNmFNYnhmc3FUTVRvR2lNODczczlpX2pjd2wtbFVRVGg5VnhqMmpkVmdWRWcyakNMT3ZWVGhJclhvMU5RYnNOeS1WZ3dvNTF1cDV4RXY1LXNleW5WZXhETF9RQnJaZFF2eTk0a1BEdXFtWXZ6UDA4NFdMNkFuX0lYUUtSdDN0MlY1RUwxNFllZDlVRHdNV0NGRE5R?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-ecfce72592"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-09-01T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeWt6TV9tQjZlZ0ZWZzBvQ2lwRUsxOVBzSHgxM2swMXBseFZOMlJYSFJrQXZZTmhOVmFmVEFzRVc2OENKcGo1dVBFUFc4ekxXaExRenpzdmJ2UWtjSFZ0RFIyZ3huOWxkUDdJOW9kMnFpUGI1dHdfOHhiWGxpaFQ0ZDQ5UTJaR2VBRmxVVEdjS3dJNk5mWVF4VkFrckxvZmdrNi1GeFBadkk5TVNoeDA4TmNUcEZKOU5nM0xES3dncnFDT0s1OG5YVWxiVGxidlY30gHWAUFVX3lxTE03MDBIUFd3VzRCajV2UFZfSy1SY1hvOVdFY2hTcUNZQ1FxODZqYktmWWZwNkVDSFBKRE5xNW13Y0x4TGNpb3BqOHZobFR4MEpCclFIRlpqTms5aHFRRmJRYklybDR3cExOdWtxNFgwRDJUX2luMzZxUUdBSFFYRW1qR1ppb2pNNEw1ZDhDdjlndjRrWlhJbFZHX1RhZ240M3psdV9ibmhWTnI5R2c5WnlSY2lxd3ptLXVLeEVDUGpxbG9TV2p3ZEJIeW9CZ1JsUHB2NnFDTWc?oc=5"
+title: "Апеляція ВАКС залишила Дубовику арешт із заставою 7 мільйонів гривень"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+В операції «Форест Гамп» апеляція ВАКС залишила Дубовику арешт із заставою 7 мільйонів гривень.
+
+## Чому на цій шальці
+
+Внутрішня корупційна справа без впливу на війну чи переговори.
+
+## Оригінал
+
+> Операція «Форест Гамп»: апеляція ВАКС залишила Дубовику арешт із заставою ₴7 мільйонів - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeWt6TV9tQjZlZ0ZWZzBvQ2lwRUsxOVBzSHgxM2swMXBseFZOMlJYSFJrQXZZTmhOVmFmVEFzRVc2OENKcGo1dVBFUFc4ekxXaExRenpzdmJ2UWtjSFZ0RFIyZ3huOWxkUDdJOW9kMnFpUGI1dHdfOHhiWGxpaFQ0ZDQ5UTJaR2VBRmxVVEdjS3dJNk5mWVF4VkFrckxvZmdrNi1GeFBadkk5TVNoeDA4TmNUcEZKOU5nM0xES3dncnFDT0s1OG5YVWxiVGxidlY30gHWAUFVX3lxTE03MDBIUFd3VzRCajV2UFZfSy1SY1hvOVdFY2hTcUNZQ1FxODZqYktmWWZwNkVDSFBKRE5xNW13Y0x4TGNpb3BqOHZobFR4MEpCclFIRlpqTms5aHFRRmJRYklybDR3cExOdWtxNFgwRDJUX2luMzZxUUdBSFFYRW1qR1ppb2pNNEw1ZDhDdjlndjRrWlhJbFZHX1RhZ240M3psdV9ibmhWTnI5R2c5WnlSY2lxd3ptLXVLeEVDUGpxbG9TV2p3ZEJIeW9CZ1JsUHB2NnFDTWc?oc=5)

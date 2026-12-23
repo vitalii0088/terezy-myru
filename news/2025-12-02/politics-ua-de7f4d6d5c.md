@@ -1,0 +1,28 @@
+---
+id: "politics-ua-de7f4d6d5c"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-12-02T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN0VHSEpJbzlwRThrSUw4YURMSTllTWFMQ1ZkUXRuV2ctM1pValNDa09NN0ZvOG9ycWZDQ0p0THU1bEx0YkpadFg4RmYxRGxnSm82aGl4WlBvbTg0REluS0FNOEd2Q3F3Z3JQSWlJWFR1dnNWaU1kUG1vdk1OeVdVaG16ZkY2eERwa2RTbEprQ3JfYktZc2VVaV8xVGVMRmZtcW0wTDBCR0pkMzJvMEpuMVZzS0Rtc05Fb1ZuMWgzQdIBxAFBVV95cUxPTV9QV1I4WEV2Y2ZoXzlqZHAyb2otcmM4MlFkMXpHV1ltR2c2QVJUX19uTjlCQ0o0TnpCME43TlYxcnZPNVQ3NlNOb01hMTJTQ3F0WGVHRFUtZ3dsYWNsclF4VGRpMGlSc2tUM3lHZFFJdTltdVZid1UyeVd3bEVaczhlVGY0THNnM0I3a0lUX2Z3WjFadktaVlE4TWVtN05wTzBJRmk5UXhscEI0REtFeWVBZlpfR0RLOTkydXZycU5TNHFV?oc=5"
+title: "«Євросолідарність» заблокувала трибуну Ради і вимагає відставки уряду"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+«Євросолідарність» заблокувала трибуну Ради і вимагає відставки уряду
+
+## Чому на цій шальці
+
+Внутрішньополітичний конфлікт, який не наближає і не віддаляє угоду.
+
+## Оригінал
+
+> «Євросолідарність» заблокувала трибуну Ради та вимагає відставки уряду - засідання передчасно закрили - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivwFBVV95cUxNN0VHSEpJbzlwRThrSUw4YURMSTllTWFMQ1ZkUXRuV2ctM1pValNDa09NN0ZvOG9ycWZDQ0p0THU1bEx0YkpadFg4RmYxRGxnSm82aGl4WlBvbTg0REluS0FNOEd2Q3F3Z3JQSWlJWFR1dnNWaU1kUG1vdk1OeVdVaG16ZkY2eERwa2RTbEprQ3JfYktZc2VVaV8xVGVMRmZtcW0wTDBCR0pkMzJvMEpuMVZzS0Rtc05Fb1ZuMWgzQdIBxAFBVV95cUxPTV9QV1I4WEV2Y2ZoXzlqZHAyb2otcmM4MlFkMXpHV1ltR2c2QVJUX19uTjlCQ0o0TnpCME43TlYxcnZPNVQ3NlNOb01hMTJTQ3F0WGVHRFUtZ3dsYWNsclF4VGRpMGlSc2tUM3lHZFFJdTltdVZid1UyeVd3bEVaczhlVGY0THNnM0I3a0lUX2Z3WjFadktaVlE4TWVtN05wTzBJRmk5UXhscEI0REtFeWVBZlpfR0RLOTkydXZycU5TNHFV?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-494f97ba3a"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-11-13T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUTBHWmd6bEx3YlBsVVJDVkY5SFNhaG9GUWs2WHpPblhpemFJZ2ZleGNHdXgyVnVDbTY0S3F6X1k4UDNpcjJreVAzUFExZE41ZzZaOThBOEowUUVTY0pmYkgwUzRsZU5UXzkxOFJtdHE2SGRMQUFvM1FBaXUweVREMmw2ZWh1WTZHa1NRcmRMTEpDOEgwelFmeWlraTAzSHR3ZTBxeDVWc2hjOC1VcTZWZmcyTFEyelVYTko2aUloQllueHZkR2F6aFNKSERZRG9LX3pQbmtn0gHbAUFVX3lxTE1WaWZSVDdtOFF2NVljcG10LVp3dHdTa3RHNXpEeFRGLVpuSlg5M19wclhnRmt3aXJmSTltdmZqWndKWFlSUUxLLTlrYmxNRjRBVzVObk42UjU5ZlNqZjZzMUQ4OWFkbmE2OVU2LTVab0I2R00wNkdnMElQQXZwVm5ubDRGX0R2MENwZWdXdzltd3dfSl84M3lLNjR1Q0d6OHMwMzktSTJoMWNOU3ZyWXJaVDBuRTlSemNRUVoxMWlGcTF1QWNjWDF6WkVocjNEVUdXLW5RaDJacFhfcw?oc=5"
+title: "Апеляційна палата ВАКС залишила без змін вирок депутатці Марченко"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Апеляційна палата ВАКС залишила без змін вирок депутатці Марченко
+
+## Чому на цій шальці
+
+Внутрішня корупційна справа, яка не впливає на угоду.
+
+## Оригінал
+
+> Апеляційна палата ВАКС залишила без змін вирок депутатці Марченко - два роки за ґратами - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUTBHWmd6bEx3YlBsVVJDVkY5SFNhaG9GUWs2WHpPblhpemFJZ2ZleGNHdXgyVnVDbTY0S3F6X1k4UDNpcjJreVAzUFExZE41ZzZaOThBOEowUUVTY0pmYkgwUzRsZU5UXzkxOFJtdHE2SGRMQUFvM1FBaXUweVREMmw2ZWh1WTZHa1NRcmRMTEpDOEgwelFmeWlraTAzSHR3ZTBxeDVWc2hjOC1VcTZWZmcyTFEyelVYTko2aUloQllueHZkR2F6aFNKSERZRG9LX3pQbmtn0gHbAUFVX3lxTE1WaWZSVDdtOFF2NVljcG10LVp3dHdTa3RHNXpEeFRGLVpuSlg5M19wclhnRmt3aXJmSTltdmZqWndKWFlSUUxLLTlrYmxNRjRBVzVObk42UjU5ZlNqZjZzMUQ4OWFkbmE2OVU2LTVab0I2R00wNkdnMElQQXZwVm5ubDRGX0R2MENwZWdXdzltd3dfSl84M3lLNjR1Q0d6OHMwMzktSTJoMWNOU3ZyWXJaVDBuRTlSemNRUVoxMWlGcTF1QWNjWDF6WkVocjNEVUdXLW5RaDJacFhfcw?oc=5)

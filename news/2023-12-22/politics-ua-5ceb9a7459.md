@@ -1,0 +1,20 @@
+---
+id: "politics-ua-5ceb9a7459"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-12-22T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLWZfYnRfT1hVQldwUlF4NDBiM1dTTFpKa2wySllNcEV5RkFENkVLVVAyWW9DalFsaUxMNmcyV0FoNzd0N3IzMnVwUTRhQm5iZXZaY3FUcm9QVl9Cd1ZwOUI2VGVWQlpEVGtYMm1ZeXpGb1ZCQXJSU3FwbE8zMFRLVzhlM1RCX2VVNWEyTWU3cVpFdDBqckMwd19SYnl0NHZCcTdwcmxiZkJPVnIyZDhhSG5jd9IBuAFBVV95cUxPSVdCY0dEN3gtZGxZM1Nod0Fac1FhZkExVmtKR2dRRUNVZm5lZl9xS1A5cTZMUlBrT2UzNWZVTE45bkJPbnFqVUdQT2hXNW1XS21qV3pKS1NtQjFWMHV4a0VLWXdtdm5pQmFoWWNlSHVES2owWm50Q1VMMHNzZ2VDMDgzMFNVUXlEaEJBeHBXVG1OVldzUzRVR1Y4M1ZyUDhOaXNyR2dyZlFoVUZLWGNYU1pvSlVEdTNn?oc=5"
+title: "У Києві показали макет храму Трипільської культури"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Археологи представили в Києві макет храму Трипільської культури - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiswFBVV95cUxQLWZfYnRfT1hVQldwUlF4NDBiM1dTTFpKa2wySllNcEV5RkFENkVLVVAyWW9DalFsaUxMNmcyV0FoNzd0N3IzMnVwUTRhQm5iZXZaY3FUcm9QVl9Cd1ZwOUI2VGVWQlpEVGtYMm1ZeXpGb1ZCQXJSU3FwbE8zMFRLVzhlM1RCX2VVNWEyTWU3cVpFdDBqckMwd19SYnl0NHZCcTdwcmxiZkJPVnIyZDhhSG5jd9IBuAFBVV95cUxPSVdCY0dEN3gtZGxZM1Nod0Fac1FhZkExVmtKR2dRRUNVZm5lZl9xS1A5cTZMUlBrT2UzNWZVTE45bkJPbnFqVUdQT2hXNW1XS21qV3pKS1NtQjFWMHV4a0VLWXdtdm5pQmFoWWNlSHVES2owWm50Q1VMMHNzZ2VDMDgzMFNVUXlEaEJBeHBXVG1OVldzUzRVR1Y4M1ZyUDhOaXNyR2dyZlFoVUZLWGNYU1pvSlVEdTNn?oc=5)

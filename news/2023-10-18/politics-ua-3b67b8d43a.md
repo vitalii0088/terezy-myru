@@ -1,0 +1,28 @@
+---
+id: "politics-ua-3b67b8d43a"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-10-18T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcGt1dldVVDF5R3hONk5iUTFTZVdFc1Q0TEVjd3pNeUx1VUxkM0x6YVk4bUlJZ3VrTmFJaG5XVUl3NTh5QktldU94eHR0ekhjcHctTEI4cFdIOXpROVpYTzVOWFdnVmQtZkJJMmdLRGt3b3JFOUlsdHhGVG15b3hmVXo2YzZ1OVA4cUpZaS1EaXAycDZrQjB6MXpDU0kxMmdjRjl6Z0psbDJEQWxCRUFBZU0wTmJ5UUdIb243bU5TdFEyTUJaSi1oLVhTcFp2cU5j0gHWAUFVX3lxTE9Hbi1yMzd2YW1LNGxsZUlNelRJR1pocWc5Ymt2SXJKQ1FJSDZ0RUllcGVBN3Y5V2FnUTlSZllqRFNuc1FUU3VwX0Q2UmNWVTA0VTkyZm5UeGNwTHB1ZFV3empCTWoxWV83LUZNOGdWYk9SdEZrcUlxRzhGTGxsREVWdjVfUm1vYlF6dENpdTZ1VW13Rkx4QmhSdTVpSDlFbEwybVFTTlUxWjBrSXQxNkFuRU5odEMzS01vTWJodW5Nc0lsY0dxM2lJQjA4THpWZjlnSkZzYVE?oc=5"
+title: "Веніславський виступив проти покарання ухилянтів і пояснив зміну позиції"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Веніславський виступив проти покарання ухилянтів і пояснив зміну позиції
+
+## Чому на цій шальці
+
+Внутрішньополітична позиція щодо мобілізації без конкретної дії.
+
+## Оригінал
+
+> Веніславський виступив проти покарання ухилянтів і пояснив, чому змінив свою позицію - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcGt1dldVVDF5R3hONk5iUTFTZVdFc1Q0TEVjd3pNeUx1VUxkM0x6YVk4bUlJZ3VrTmFJaG5XVUl3NTh5QktldU94eHR0ekhjcHctTEI4cFdIOXpROVpYTzVOWFdnVmQtZkJJMmdLRGt3b3JFOUlsdHhGVG15b3hmVXo2YzZ1OVA4cUpZaS1EaXAycDZrQjB6MXpDU0kxMmdjRjl6Z0psbDJEQWxCRUFBZU0wTmJ5UUdIb243bU5TdFEyTUJaSi1oLVhTcFp2cU5j0gHWAUFVX3lxTE9Hbi1yMzd2YW1LNGxsZUlNelRJR1pocWc5Ymt2SXJKQ1FJSDZ0RUllcGVBN3Y5V2FnUTlSZllqRFNuc1FUU3VwX0Q2UmNWVTA0VTkyZm5UeGNwTHB1ZFV3empCTWoxWV83LUZNOGdWYk9SdEZrcUlxRzhGTGxsREVWdjVfUm1vYlF6dENpdTZ1VW13Rkx4QmhSdTVpSDlFbEwybVFTTlUxWjBrSXQxNkFuRU5odEMzS01vTWJodW5Nc0lsY0dxM2lJQjA4THpWZjlnSkZzYVE?oc=5)

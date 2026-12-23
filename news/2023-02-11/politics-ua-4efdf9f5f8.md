@@ -1,0 +1,20 @@
+---
+id: "politics-ua-4efdf9f5f8"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-02-11T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNWtUZ1FyYThfakxrS1hqWDNSelpDV1lPRDR2cF9wZWhVYU4tTlV3OHN1MlFHNTJwS0NVcE5ndGt2cXV2aUVqMUhxaEUya2sxaGhpbTcwVk5xZzQ5UV9aLVlUY21qRTVpbHBuZEJNMFFQODVvektodHVtLWxmS2RrYzZKcm1FMHFEUzhEUDdCbzVVeXh0dlFlQnZ6cVgzYXRocEhZQmpnZ2dpUFYzTGfSAbMBQVVfeXFMUFVNamRQTlVZLUItSEtKWmJ6Qy0xbHRrNUZEclZIX2RCMzE2ckIxUzNjX2hwN0w1WXBiTy1xN3NBdUVXZ0tCT3lXaEVrWV9MN2xMMnhUaksxRHhXWGVxNUotQmt4OG01VmR4bWVhYXIzTDFxRF9FQUM5N2FtcEJwTlQ4RXVLSkpNTk16MEY5aWhFVGhUWWNJYXRuRWJ4M3Q5LXNHVFNmVTJjenliaDNvQmZlMkE?oc=5"
+title: "Вільгельм фон Габсбург: вишиванка під австрійським кітелем"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Вільгельм фон Габсбург. 1. Вишиванка під австрійським кітелем - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNWtUZ1FyYThfakxrS1hqWDNSelpDV1lPRDR2cF9wZWhVYU4tTlV3OHN1MlFHNTJwS0NVcE5ndGt2cXV2aUVqMUhxaEUya2sxaGhpbTcwVk5xZzQ5UV9aLVlUY21qRTVpbHBuZEJNMFFQODVvektodHVtLWxmS2RrYzZKcm1FMHFEUzhEUDdCbzVVeXh0dlFlQnZ6cVgzYXRocEhZQmpnZ2dpUFYzTGfSAbMBQVVfeXFMUFVNamRQTlVZLUItSEtKWmJ6Qy0xbHRrNUZEclZIX2RCMzE2ckIxUzNjX2hwN0w1WXBiTy1xN3NBdUVXZ0tCT3lXaEVrWV9MN2xMMnhUaksxRHhXWGVxNUotQmt4OG01VmR4bWVhYXIzTDFxRF9FQUM5N2FtcEJwTlQ4RXVLSkpNTk16MEY5aWhFVGhUWWNJYXRuRWJ4M3Q5LXNHVFNmVTJjenliaDNvQmZlMkE?oc=5)

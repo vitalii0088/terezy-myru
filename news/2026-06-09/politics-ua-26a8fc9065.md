@@ -1,0 +1,20 @@
+---
+id: "politics-ua-26a8fc9065"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-06-09T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQzZJYVlZR0huRkJXM1llNDZiTHdLdEtuYzhJWm9kY1JjLTUzWHRVWlZXOTdfeTJTTFpNQU9xUTZNSXJnUnJxUThMZE1yUEI4QUoycWRudFBCbXphQ0Y3S3luV01ScDlaOWR6bTJYc1o5akZEZHMxUERjdmRtN2VxTzRxcGJ1a0VMVGdHNXV6NDVEaTFiN2s3cEc5MmVfNW5VR28xVWNRTWxib2Nuc01xZXJubV92Qm01OFBnSTFR0gHDAUFVX3lxTE5PODZweDdMWlpFMGQtRlRSNkd0b0prSlBkZ2YwMDktb0RMNVZnNVpTWXNsVWk1a3hJOS1XUDNfUHZRLTJzZXFqV3hzQ19GNGVVNmJlU2psYWJ0U05tRUxibGIyczNqUjYtQ0YzcWVEejkyMjBjSnMxMktUSjFiWmkzN01kOWJtRlpiVGVEbW8tZi1YTVAzRkRUTVJOV3UxdFg0bkI2bmRqUS0wZHBJUzJKbi1BTGNidHh5eVdQcEN6ZlEzZw?oc=5"
+title: "Рада ухвалила закон про нові правила декларацій доброчесності суддів"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Рада ухвалила закон про нові правила декларацій доброчесності суддів - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivgFBVV95cUxOQzZJYVlZR0huRkJXM1llNDZiTHdLdEtuYzhJWm9kY1JjLTUzWHRVWlZXOTdfeTJTTFpNQU9xUTZNSXJnUnJxUThMZE1yUEI4QUoycWRudFBCbXphQ0Y3S3luV01ScDlaOWR6bTJYc1o5akZEZHMxUERjdmRtN2VxTzRxcGJ1a0VMVGdHNXV6NDVEaTFiN2s3cEc5MmVfNW5VR28xVWNRTWxib2Nuc01xZXJubV92Qm01OFBnSTFR0gHDAUFVX3lxTE5PODZweDdMWlpFMGQtRlRSNkd0b0prSlBkZ2YwMDktb0RMNVZnNVpTWXNsVWk1a3hJOS1XUDNfUHZRLTJzZXFqV3hzQ19GNGVVNmJlU2psYWJ0U05tRUxibGIyczNqUjYtQ0YzcWVEejkyMjBjSnMxMktUSjFiWmkzN01kOWJtRlpiVGVEbW8tZi1YTVAzRkRUTVJOV3UxdFg0bkI2bmRqUS0wZHBJUzJKbi1BTGNidHh5eVdQcEN6ZlEzZw?oc=5)

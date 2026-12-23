@@ -1,0 +1,20 @@
+---
+id: "politics-ua-1fbc0e9004"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-06-04T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaVBKdFBkM1VrVWJxckFaOHpNdnVOSUZxSWRaNnNFY1VISVFyaVlQclc4UDZrVUpRVWlzLWpxRi1pNDZPYTVlWndVUzJnUEVJWEw5RkhRMUNLWlZIMDFvcHpDXzZJelZhN3RnT1RXbUhDTUN6d0lrVDhJenZLdTRtX0stVnQ4YV9HcU5ueE5ZQUN3bHpBdm1hMUV0YlVVcW0wS1dBWXN6N0tWMWZ1cmRvWFln0gG3AUFVX3lxTFBvTThsbW5IRUZUNXBWUzdHRGhpVWZKTkJTTlpldVhmSE9WY0hLWlF2R1VJT21TYmJNZTB0Ym1FTU9SSzFWMFE0ajV3VVZIRGdfYnJVMU9xVXVJelBaZjdVdHprRmo4VFB2aDVCSXA4eHhYcTc1d1U4VXJYTk50eWR4VFpwYzlPOE42NjZOQlpJSUROaXpocG02U2E3UzVEbEF6N19KMUNqcW96YlI2dDNjRjJyaVlyaw?oc=5"
+title: "Вибори нового керівництва Європейського Союзу на 2024–2029 роки"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Вибори нового керівництва Європейського Союзу на 2024-2029 роки - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaVBKdFBkM1VrVWJxckFaOHpNdnVOSUZxSWRaNnNFY1VISVFyaVlQclc4UDZrVUpRVWlzLWpxRi1pNDZPYTVlWndVUzJnUEVJWEw5RkhRMUNLWlZIMDFvcHpDXzZJelZhN3RnT1RXbUhDTUN6d0lrVDhJenZLdTRtX0stVnQ4YV9HcU5ueE5ZQUN3bHpBdm1hMUV0YlVVcW0wS1dBWXN6N0tWMWZ1cmRvWFln0gG3AUFVX3lxTFBvTThsbW5IRUZUNXBWUzdHRGhpVWZKTkJTTlpldVhmSE9WY0hLWlF2R1VJT21TYmJNZTB0Ym1FTU9SSzFWMFE0ajV3VVZIRGdfYnJVMU9xVXVJelBaZjdVdHprRmo4VFB2aDVCSXA4eHhYcTc1d1U4VXJYTk50eWR4VFpwYzlPOE42NjZOQlpJSUROaXpocG02U2E3UzVEbEF6N19KMUNqcW96YlI2dDNjRjJyaVlyaw?oc=5)

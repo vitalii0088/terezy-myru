@@ -1,0 +1,20 @@
+---
+id: "politics-ua-715616127e"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-09T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckFweXRzbGd5R1lGdXBrNUh0NUEyMmMza3hiR1lzWl9ocHhFcXZxXzM4bDJnTnVFUUFwMHVPXzY2SnFVdHpldUFJRjFFM3owa1VGdDROQUJkMzI3aDVxaEFBd09uUDdESVdGaThZMzRwYl92SEZGbUJPMXI3NTViRElmZlpNM3laTlRuT3czcGJ6bEt1Y1J4dVhCNG50ckk4bmhQd3JxWVlnWjQ0WHkxM1ZqMjc5Slcw0gG-AUFVX3lxTFBTRy1nRTJYalpyQ3dEOXpnWDBCYU9Id0VRdGM2UVVQUzZLT0ozZUVuNTY0YjJmSnVZcFZTYmpBbUxsNVdXZlZrVGw4Y1lhSjFYTHhvdmYzRmd0dmJBREIzSFpHdjliQkwyVnVVaTJTT0VqZktMVlRyTzlYUkNDRDZObkdueU5jVXR1UFE2NTVzazRfR1BWME9YQ3NraGQ2aUZWWXdfZkJadnZzTGVYWmFDbFU3cGVNRHNSZGV4Zmc?oc=5"
+title: "У Сербії висунули маловідомого лікаря кандидатом на прем’єра"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> У Сербії маловідомого лікаря висунули кандидатом на посаду прем’єра - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQckFweXRzbGd5R1lGdXBrNUh0NUEyMmMza3hiR1lzWl9ocHhFcXZxXzM4bDJnTnVFUUFwMHVPXzY2SnFVdHpldUFJRjFFM3owa1VGdDROQUJkMzI3aDVxaEFBd09uUDdESVdGaThZMzRwYl92SEZGbUJPMXI3NTViRElmZlpNM3laTlRuT3czcGJ6bEt1Y1J4dVhCNG50ckk4bmhQd3JxWVlnWjQ0WHkxM1ZqMjc5Slcw0gG-AUFVX3lxTFBTRy1nRTJYalpyQ3dEOXpnWDBCYU9Id0VRdGM2UVVQUzZLT0ozZUVuNTY0YjJmSnVZcFZTYmpBbUxsNVdXZlZrVGw4Y1lhSjFYTHhvdmYzRmd0dmJBREIzSFpHdjliQkwyVnVVaTJTT0VqZktMVlRyTzlYUkNDRDZObkdueU5jVXR1UFE2NTVzazRfR1BWME9YQ3NraGQ2aUZWWXdfZkJadnZzTGVYWmFDbFU3cGVNRHNSZGV4Zmc?oc=5)

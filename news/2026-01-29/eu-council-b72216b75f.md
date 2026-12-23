@@ -1,0 +1,20 @@
+---
+id: "eu-council-b72216b75f"
+source: "eu-council"
+source_name: "Рада ЄС"
+group: "intl"
+published: "2026-01-29T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitwNBVV95cUxPcFAwY2NrdGEwTjRkMmE2NnBaR3ppWkxVeVowY01OREY3cFlhRzZZZUIxdUtjOThwZmxDMkJBTE9NaHFydG1NWnhCeWF1MUtsbGdUN3R1cWE4cFdUblppaXZfNGhUVXRqSWJvS2Rwc3Q1MmJrVm95MWVTcWFmVkhhVmlKSnVJWTVoSHY3Y28yZ05LaGw4aVRjZ2VOV2Rhdmw3X2MzWVJZbXpvRHpIb3BqUGFqcWJ4bGQ4VlB6V056a2pIRFRSSmN4cjcwTVoyTEtqa3RDUzIxdlhEdEhBcWQ3dDdCdjdoR1Y3TU83TWpsWDVyWDd4cC1BNVBSalp3X0ZMR0JTYTdNNUFuNHk0TUs4XzhCaUg4UjQ2ckFwdmhRcWtkNkpMWVhoN3FjbGNIOHdZTXNVV21ZWnN0YTMwRG82NDBuUVVYd0tRdGlUX2xvV1hMODBvR0dHbEthaUNybGtFU0JwMktaTGNlaWM0ajBPR1VPbWRTVzRXX0JleldNcUFHS1pxMWhEckhrR21QemhKdWFJS2haWncwdkhUZ0thUjBJeEVhaGxwOEZtU2hBNUZ6OW5FWDRR?oc=5"
+title: "Statement by the High Representative on behalf of the European Union on the alignment of certain countries with Council decision establishing restrictive measures against those who support, facilitate or enable violent actions by Hamas and the Palestinian Isl"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Statement by the High Representative on behalf of the European Union on the alignment of certain countries with Council decision establishing restrictive measures against those who support, facilitate or enable violent actions by Hamas and the Palestinian Isl
+
+[Джерело](https://news.google.com/rss/articles/CBMitwNBVV95cUxPcFAwY2NrdGEwTjRkMmE2NnBaR3ppWkxVeVowY01OREY3cFlhRzZZZUIxdUtjOThwZmxDMkJBTE9NaHFydG1NWnhCeWF1MUtsbGdUN3R1cWE4cFdUblppaXZfNGhUVXRqSWJvS2Rwc3Q1MmJrVm95MWVTcWFmVkhhVmlKSnVJWTVoSHY3Y28yZ05LaGw4aVRjZ2VOV2Rhdmw3X2MzWVJZbXpvRHpIb3BqUGFqcWJ4bGQ4VlB6V056a2pIRFRSSmN4cjcwTVoyTEtqa3RDUzIxdlhEdEhBcWQ3dDdCdjdoR1Y3TU83TWpsWDVyWDd4cC1BNVBSalp3X0ZMR0JTYTdNNUFuNHk0TUs4XzhCaUg4UjQ2ckFwdmhRcWtkNkpMWVhoN3FjbGNIOHdZTXNVV21ZWnN0YTMwRG82NDBuUVVYd0tRdGlUX2xvV1hMODBvR0dHbEthaUNybGtFU0JwMktaTGNlaWM0ajBPR1VPbWRTVzRXX0JleldNcUFHS1pxMWhEckhrR21QemhKdWFJS2haWncwdkhUZ0thUjBJeEVhaGxwOEZtU2hBNUZ6OW5FWDRR?oc=5)

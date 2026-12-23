@@ -1,0 +1,20 @@
+---
+id: "politics-ua-eb7b43847d"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-11-27T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbEZuNllKRkxiS0dhR2NxVS02MjlVQXhRbVRTYWx1Y25xeDQ3cWxRNkRtWEp2MEhHVUU5Vk93UTc4aExacWpQUEZhT3ZfWHhfanV1WVVhZWd2bGZOSmNHWTVoc2ZuLWhJdVlJR0UzT1pISDNCYlNqNkQ2aGNpM2NjSUpEQlRVYk5Bc2xtaWU1TXVFUmswc2NvTDd0NzY1QU5xdXk5TlJqdjdZNXPSAbABQVVfeXFMTlB0NG9QbENRLWRvV3d0d0lvNGluNHozNEVfejNlY2NFZWViQzNBV29YTmVTNUNTc216WEtlT1hGUjhFeUROVUxxQk5FUXhCY0ZZZzR6U2ZMSGthVVprTkFvdG5DeEVVMkZDNWlFSzJSTFVTMkV6NThuSkJjcDZscDBqUXZkXzl0TV9DekRSMHRkZHhFSmg5NDFsaWxXbUVjLU43QmlyblNLMWlySGdxUGo?oc=5"
+title: "Беленюк виграв чемпіонат України з греко-римської боротьби"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Беленюк виграв чемпіонат України з греко-римської боротьби - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbEZuNllKRkxiS0dhR2NxVS02MjlVQXhRbVRTYWx1Y25xeDQ3cWxRNkRtWEp2MEhHVUU5Vk93UTc4aExacWpQUEZhT3ZfWHhfanV1WVVhZWd2bGZOSmNHWTVoc2ZuLWhJdVlJR0UzT1pISDNCYlNqNkQ2aGNpM2NjSUpEQlRVYk5Bc2xtaWU1TXVFUmswc2NvTDd0NzY1QU5xdXk5TlJqdjdZNXPSAbABQVVfeXFMTlB0NG9QbENRLWRvV3d0d0lvNGluNHozNEVfejNlY2NFZWViQzNBV29YTmVTNUNTc216WEtlT1hGUjhFeUROVUxxQk5FUXhCY0ZZZzR6U2ZMSGthVVprTkFvdG5DeEVVMkZDNWlFSzJSTFVTMkV6NThuSkJjcDZscDBqUXZkXzl0TV9DekRSMHRkZHhFSmg5NDFsaWxXbUVjLU43QmlyblNLMWlySGdxUGo?oc=5)

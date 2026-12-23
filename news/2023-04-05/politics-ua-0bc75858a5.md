@@ -1,0 +1,28 @@
+---
+id: "politics-ua-0bc75858a5"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-04-05T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMWhTM0Z3RFV6aXVzM2pSNWVuMGgyby1WZUFBUWxoNlBZNnN3cWdYcU1aTFYtVXlJRC0wbVhJUUJpRVRubkZpSGZMQ0FPU1BGM1RSVDY4SmdDY2tHS0Vyeklra3pEa3d6U09lWWdIMzM3TDJYTC0zYU1VTFhSV0RTRzBZTUVFLVE4eHItRzh3X2lkU3duaXBXZ3NUcXRSMUVWbEhGNGszR3MwZ1hxQml2Ym00dEFwSnpCSXVJczVRc2dERVhCbUcwRTRibHJvcUZEQi1HbFFBR3RiZFFaUkg00gHkAUFVX3lxTFBLeFZLUzA1bWNqTVpIRUhOdU9ZXzdWU05RT0w3aXFpOVFhWlVqQjhRVmZ6U21OcFJsY0pwSzBTVHpvaEJvVjFqTGNYNlQzZDJ1eUJrdlVUSTZZSVNTZjBBT0M3ajN1NnpWMXYyTGJ6RmRuQVEwaEVjODZpd0k1TTl3YWtpUTAydmcwWng4QmxzbUJQLWx4WjVhT0hHWHBSRXQtNDM5aFc5bFJsN3J5YkJWUDgtSExLdDRhZW92b3VrMjk5cERWNnNSTUt0WXcycUtSRlpoNURNbGZETEM0UWFsTW45Sg?oc=5"
+title: "Радіна розповіла про пріоритет у розбудові антикорупційної інфраструктури"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Радіна розповіла про пріоритет у розбудові антикорупційної інфраструктури
+
+## Чому на цій шальці
+
+Внутрішня антикорупційна політика без прямого зв'язку з угодою.
+
+## Оригінал
+
+> Депутатка Радіна розповіла про один із пріоритетів у розбудові антикорупційної інфраструктури - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMWhTM0Z3RFV6aXVzM2pSNWVuMGgyby1WZUFBUWxoNlBZNnN3cWdYcU1aTFYtVXlJRC0wbVhJUUJpRVRubkZpSGZMQ0FPU1BGM1RSVDY4SmdDY2tHS0Vyeklra3pEa3d6U09lWWdIMzM3TDJYTC0zYU1VTFhSV0RTRzBZTUVFLVE4eHItRzh3X2lkU3duaXBXZ3NUcXRSMUVWbEhGNGszR3MwZ1hxQml2Ym00dEFwSnpCSXVJczVRc2dERVhCbUcwRTRibHJvcUZEQi1HbFFBR3RiZFFaUkg00gHkAUFVX3lxTFBLeFZLUzA1bWNqTVpIRUhOdU9ZXzdWU05RT0w3aXFpOVFhWlVqQjhRVmZ6U21OcFJsY0pwSzBTVHpvaEJvVjFqTGNYNlQzZDJ1eUJrdlVUSTZZSVNTZjBBT0M3ajN1NnpWMXYyTGJ6RmRuQVEwaEVjODZpd0k1TTl3YWtpUTAydmcwWng4QmxzbUJQLWx4WjVhT0hHWHBSRXQtNDM5aFc5bFJsN3J5YkJWUDgtSExLdDRhZW92b3VrMjk5cERWNnNSTUt0WXcycUtSRlpoNURNbGZETEM0UWFsTW45Sg?oc=5)

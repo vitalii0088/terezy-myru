@@ -1,0 +1,28 @@
+---
+id: "politics-ua-0bc95b1927"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-10-07T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS3F2M1ctbGpzTGh0RFFRTTR6NU1BYTBYczdidGtENUc5S0Z1a1d1SEZfX0wyTTZsYmkzcy1JV2RiXzZjY1hqZEQtZE5pUXZTaS03cEM3Qm1JamRFdDVodHNiNVVnN0JNT1ZEY2dLTWZxYS0zTjdMV2VJWjRJNHVwWXRQLTdkREhkRkc1Rnp1RFc4N0pkMExvaWhFeUVRVWJKemZWcW9fYkw3ZVZIRXQwMFJCekxhUDZmbkpwOWt2b2c0Y0NyOGlSUXJ30gHPAUFVX3lxTE1fYUlKTDNmcVl5cGFpVDBjVUpjd3Y5VU5hSkxyR0V6ZG03T1FqcWZMOEQyM29qb2lzM1p2Um1Jb2lJSFNUNFdBZktxNmIxSU0za1hTWWxUMEZmX0pLYXctOE1VcTRkV3JKQnFndWhtSVljNVl4WGl0TE03dDhSM2xMOXdvRThjMjNqXzRhSHJtNlBzM0RhYlFETEoyMDAya2RvUkt4VmdDa1B2VktkbVNYam1NZkxMVDVjZDN0ZUMyeFVqc0wwd3YwUlVRT001OA?oc=5"
+title: "Судитимуть нардепку та її помічника за «продаж» санкцій РНБО"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Судитимуть нардепку та її помічника за «продаж» санкцій РНБО
+
+## Чому на цій шальці
+
+Внутрішня корупційна справа, яка не зсуває переговори чи бойові дії.
+
+## Оригінал
+
+> «Продаж» санкцій РНБО за $250 тисяч: судитимуть народну депутатку та її помічника - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiygFBVV95cUxQS3F2M1ctbGpzTGh0RFFRTTR6NU1BYTBYczdidGtENUc5S0Z1a1d1SEZfX0wyTTZsYmkzcy1JV2RiXzZjY1hqZEQtZE5pUXZTaS03cEM3Qm1JamRFdDVodHNiNVVnN0JNT1ZEY2dLTWZxYS0zTjdMV2VJWjRJNHVwWXRQLTdkREhkRkc1Rnp1RFc4N0pkMExvaWhFeUVRVWJKemZWcW9fYkw3ZVZIRXQwMFJCekxhUDZmbkpwOWt2b2c0Y0NyOGlSUXJ30gHPAUFVX3lxTE1fYUlKTDNmcVl5cGFpVDBjVUpjd3Y5VU5hSkxyR0V6ZG03T1FqcWZMOEQyM29qb2lzM1p2Um1Jb2lJSFNUNFdBZktxNmIxSU0za1hTWWxUMEZmX0pLYXctOE1VcTRkV3JKQnFndWhtSVljNVl4WGl0TE03dDhSM2xMOXdvRThjMjNqXzRhSHJtNlBzM0RhYlFETEoyMDAya2RvUkt4VmdDa1B2VktkbVNYam1NZkxMVDVjZDN0ZUMyeFVqc0wwd3YwUlVRT001OA?oc=5)

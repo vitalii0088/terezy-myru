@@ -1,0 +1,28 @@
+---
+id: "politics-ua-77abdb276f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-03-20T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdVpzbmxydGUtbHVwaWhBU1FhSWstVXJVSUMzdVREUkdva3p6WUktY0dSTVF5dVhEQVJzblBtZlBCS19qLUY3eFBpaWE5ZGVaaVJGM1A5YWpLLUdrb2RWOE1YMmRlRTNkeVhhV3NxUmlEaVo4VmR1Zzlhb3BYa2pXZWNGQ0NEanNNbnd3VnRDLXRQMkZ4c0dXb3RYYjBCUzhfbXgwb01ZdXBKWk5rSlhzQlhjSFFib2YxRzEw0gHAAUFVX3lxTFBpejR5VTluV3FVQWN2UUlHTzRNVUpVWExPWUstYnNNUlhNTUdUb0RfQzR0anZmRXc0V0QzMk5zQmx3ZTZPYU4tdDlhUVQ3eDlZWDFqZ1RJb3poNEhUVGt0c3hXR3R4aGhmWDNya3I5X2s1QjF3ZUVQMVhzQjE2N3dNakNNRWpHRDJLeUthNWxCVmktRDF6OUwtaEREZHNmRDZpaFQzb1BYYUpGWVBKZHdlbm42V29IV2Q4Y21jZW5BXw?oc=5"
+title: "Укрінформ: як антиваксери брешуть про мобілізацію в Україні"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Укрінформ: як антиваксери брешуть про мобілізацію в Україні
+
+## Чому на цій шальці
+
+Розвінчання дезінформації; рух терезів немає.
+
+## Оригінал
+
+> Експерти-перевертні: як антиваксери брешуть про мобілізацію в Україні - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdVpzbmxydGUtbHVwaWhBU1FhSWstVXJVSUMzdVREUkdva3p6WUktY0dSTVF5dVhEQVJzblBtZlBCS19qLUY3eFBpaWE5ZGVaaVJGM1A5YWpLLUdrb2RWOE1YMmRlRTNkeVhhV3NxUmlEaVo4VmR1Zzlhb3BYa2pXZWNGQ0NEanNNbnd3VnRDLXRQMkZ4c0dXb3RYYjBCUzhfbXgwb01ZdXBKWk5rSlhzQlhjSFFib2YxRzEw0gHAAUFVX3lxTFBpejR5VTluV3FVQWN2UUlHTzRNVUpVWExPWUstYnNNUlhNTUdUb0RfQzR0anZmRXc0V0QzMk5zQmx3ZTZPYU4tdDlhUVQ3eDlZWDFqZ1RJb3poNEhUVGt0c3hXR3R4aGhmWDNya3I5X2s1QjF3ZUVQMVhzQjE2N3dNakNNRWpHRDJLeUthNWxCVmktRDF6OUwtaEREZHNmRDZpaFQzb1BYYUpGWVBKZHdlbm42V29IV2Q4Y21jZW5BXw?oc=5)

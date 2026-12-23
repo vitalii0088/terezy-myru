@@ -1,0 +1,28 @@
+---
+id: "politics-ua-01a0bd5790"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-19T23:28:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPX1pZWTBpZzZTeW9EdXJlT2ZMRkVYNzVvbzZBNlB2ak5Zc25wY3MycURkYjhnVXJmaUxjUXpMYnZNcGlaT0llUDBpVWhoMkdoLWFmQ01EeHBPT3IxaEx2NnVOekpYX0pxT3RVa1VNUmo1VmllU2hER1pQQWRCc2ZQRXhzX0ZvRjY4T2V5UjVJRlVSSjBxX2dENGJvRlA4OFFvd0ZRRWdWV2Q5MEU2WWg5amdHa3NzLVh0dmRPbUk4TzVHRDdzTmxjZE5tZ0hNWE1oaXdVNDNoelJmeGFmcWhBc0RlYTdoT005WmlDUk5EeVJTV2lUQXV30gH8AUFVX3lxTFB0OXp2RHV3VWtXU01keDB3Zl9MUlFNYkZZVVk0UnNrY3ZaVXRRa3BTMHB4YnhEcXJyMnJOaVlPSUFRUUNEaXVGTTZGaDlmRjcwY0l3a3VGSEF1Z1AxSFhYOF96YlNpeUJsaWZFRi15bDdUUWRVN1ptU0NmR1djN1RPUk52Q2dNLW5OR1V3V3Via0RBemhfLWx2d01Na280TmpNNmhXcW44VzBpOUVnZk1teGR4MHNjNF9OX0NjTGl3RTc3UjBBblRCTWNYOWlaOVhjZWJSdXFQa3E3a3hGQVRORmRESlRlcFgzeE5VeWJvZDU5QW1YQXJsMVJaTQ?oc=5"
+title: "Сейм Польщі підтримав ратифікацію конвенції про комісію з компенсацій для України"
+pan: "neutral"
+weight: 2
+theme: "aid"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Сейм Польщі підтримав ратифікацію конвенції про Міжнародну комісію з розгляду претензій до РФ за збитки України.
+
+## Чому на цій шальці
+
+Правовий механізм відповідальності Росії, але сам по собі не наближає переговорів чи припинення вогню.
+
+## Оригінал
+
+> Сейм Польщі підтримав ратифікацію конвенції про Міжнародну комісію з розгляду претензій до РФ за збитки Україн - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPX1pZWTBpZzZTeW9EdXJlT2ZMRkVYNzVvbzZBNlB2ak5Zc25wY3MycURkYjhnVXJmaUxjUXpMYnZNcGlaT0llUDBpVWhoMkdoLWFmQ01EeHBPT3IxaEx2NnVOekpYX0pxT3RVa1VNUmo1VmllU2hER1pQQWRCc2ZQRXhzX0ZvRjY4T2V5UjVJRlVSSjBxX2dENGJvRlA4OFFvd0ZRRWdWV2Q5MEU2WWg5amdHa3NzLVh0dmRPbUk4TzVHRDdzTmxjZE5tZ0hNWE1oaXdVNDNoelJmeGFmcWhBc0RlYTdoT005WmlDUk5EeVJTV2lUQXV30gH8AUFVX3lxTFB0OXp2RHV3VWtXU01keDB3Zl9MUlFNYkZZVVk0UnNrY3ZaVXRRa3BTMHB4YnhEcXJyMnJOaVlPSUFRUUNEaXVGTTZGaDlmRjcwY0l3a3VGSEF1Z1AxSFhYOF96YlNpeUJsaWZFRi15bDdUUWRVN1ptU0NmR1djN1RPUk52Q2dNLW5OR1V3V3Via0RBemhfLWx2d01Na280TmpNNmhXcW44VzBpOUVnZk1teGR4MHNjNF9OX0NjTGl3RTc3UjBBblRCTWNYOWlaOVhjZWJSdXFQa3E3a3hGQVRORmRESlRlcFgzeE5VeWJvZDU5QW1YQXJsMVJaTQ?oc=5)

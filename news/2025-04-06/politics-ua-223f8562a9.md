@@ -1,0 +1,29 @@
+---
+id: "politics-ua-223f8562a9"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-04-06T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSlpvdUYxRUFTeFhDVlJuZHNJMW00UDdQSTItMnZMSGh0STZma0pVV2UzZEpyZjlnTElyWHh4azNPaWg2akdPN2VtdXk4eG9SUmRRdmN2X3VfNkN6Tm9xUmZid2x5c0ZzamhJU2VBYUZyOTZEOENGZFliWEU0NVQ2a0VLREc3SU1zcE1WcWtKeUtXclRGMHM2ZFhSZUY5VF9IRzBQNFBSejJ5SldfaUp0YjZxMDdKN0lxWWFub2hpMlRDSkFuWExnZ0JQNkZFSXo5a0dzZDlPZk3SAd4BQVVfeXFMT3NUMXhZaXNtLXhOaXNNT2NKT0x1M3dMN2huRzJYbU1BOVI3QkNxWGVGajh6VC02UWNoNEd4YnZLZnFnaFhRRGY0bGFITEMxcWFYRzJBZGVpWWFmSHo2bU1ENURnOVZFclVXZXZpTnpZbV9QeUg1c3haLWFOdlplMERQRmdxSzdoUTdfdG1UZk9ielJCd2lqcFJkM0lZWU00NEdlSVNOWTRRU01KbVJVaVBtdG4wdnJRS00yYlMtR2MxaHN4bUxNQjJXUHEtd3lOQnVVVml1dE5jLWZmaUNR?oc=5"
+title: "Посольство Литви приспустило прапори на знак жалоби за жертвами в Кривому Розі"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+event: "rada-4a52c05f1f"
+---
+
+## Суть
+
+Посольство Литви в Україні приспустило прапори на знак жалоби за жертвами удару в Кривому Розі. Текст новини відсутній.
+
+## Чому на цій шальці
+
+Ритуальний жест солідарності без дій, тому вага мінімальна.
+
+## Оригінал
+
+> Посольство Литви в Україні приспустило прапори на знак жалоби за жертвами у Кривому Розі - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSlpvdUYxRUFTeFhDVlJuZHNJMW00UDdQSTItMnZMSGh0STZma0pVV2UzZEpyZjlnTElyWHh4azNPaWg2akdPN2VtdXk4eG9SUmRRdmN2X3VfNkN6Tm9xUmZid2x5c0ZzamhJU2VBYUZyOTZEOENGZFliWEU0NVQ2a0VLREc3SU1zcE1WcWtKeUtXclRGMHM2ZFhSZUY5VF9IRzBQNFBSejJ5SldfaUp0YjZxMDdKN0lxWWFub2hpMlRDSkFuWExnZ0JQNkZFSXo5a0dzZDlPZk3SAd4BQVVfeXFMT3NUMXhZaXNtLXhOaXNNT2NKT0x1M3dMN2huRzJYbU1BOVI3QkNxWGVGajh6VC02UWNoNEd4YnZLZnFnaFhRRGY0bGFITEMxcWFYRzJBZGVpWWFmSHo2bU1ENURnOVZFclVXZXZpTnpZbV9QeUg1c3haLWFOdlplMERQRmdxSzdoUTdfdG1UZk9ielJCd2lqcFJkM0lZWU00NEdlSVNOWTRRU01KbVJVaVBtdG4wdnJRS00yYlMtR2MxaHN4bUxNQjJXUHEtd3lOQnVVVml1dE5jLWZmaUNR?oc=5)

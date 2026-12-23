@@ -1,0 +1,20 @@
+---
+id: "politics-ua-b7afb5e6d7"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-10-19T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkZNWDBKSnl6b2pGb0hNZm1UemJOdzZhNmxzT1RVbEdPNXNHcHhoUGxNa0pHZ0NwNmZ0U1RuOEczdjQwNjBKdENWb0RWOTVSZkg0SVVsYVJLSlJvUVZBd2ROY0QtaGZyYlJxek9xOTFkR0NUN1VCRG1iZkVheWxESXlmWnlTcWpsNUJBVHBkOGhuZVNLV1o0LVVxdkR1M05fODNR0gGoAUFVX3lxTE9tMzF5dnZwVjJ0RkJyLXpybmhSb1FfN1M1MkZWckYxOEk5eXRQMjB1TVJWaG84X3RoMDdhZlpGQXEtTmVqN3FLY19FZHg1UEE1dnlvNlRrM2xIT0cyUDA0dmxiU09JUHJjRmRHSmZBbzdsV19FMFdYYURBZkNXOG1OazhGWVF1cWhpXzB4RFZ0akpISWtrT0pVUThZY0lZM0xFalZsQVRuUA?oc=5"
+title: "Вибори у США: де і як вирішуватиметься доля Конгресу - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Вибори у США: де і як вирішуватиметься доля Конгресу - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkZNWDBKSnl6b2pGb0hNZm1UemJOdzZhNmxzT1RVbEdPNXNHcHhoUGxNa0pHZ0NwNmZ0U1RuOEczdjQwNjBKdENWb0RWOTVSZkg0SVVsYVJLSlJvUVZBd2ROY0QtaGZyYlJxek9xOTFkR0NUN1VCRG1iZkVheWxESXlmWnlTcWpsNUJBVHBkOGhuZVNLV1o0LVVxdkR1M05fODNR0gGoAUFVX3lxTE9tMzF5dnZwVjJ0RkJyLXpybmhSb1FfN1M1MkZWckYxOEk5eXRQMjB1TVJWaG84X3RoMDdhZlpGQXEtTmVqN3FLY19FZHg1UEE1dnlvNlRrM2xIT0cyUDA0dmxiU09JUHJjRmRHSmZBbzdsV19FMFdYYURBZkNXOG1OazhGWVF1cWhpXzB4RFZ0akpISWtrT0pVUThZY0lZM0xFalZsQVRuUA?oc=5)

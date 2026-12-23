@@ -1,0 +1,20 @@
+---
+id: "eu-council-b3b2f9ea12"
+source: "eu-council"
+source_name: "Рада ЄС"
+group: "intl"
+published: "2026-08-18T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPLXVLc0lHUm9uaHFfQ0lMZ2pNWndqS0QxazJrOHp1LWZTb1h6b1ZfSEQtNzZXQk9XMjg0V09obV95TU1lc2ZTV2s0M1ZxSXFSMDZ3MC1IM0dOc21JX25VNzFUTXJ5UE1zTDhfUjJ1OER5UmxrakpVaFBueE1xV2hycF96MjFXZGl1cnFCMFpoQ1JtSmJBRzNyMGFtbnV3enlEN2VBaS1US2ZhdTNYdVNyUTM4TXlEenRTWGtwXzQ4UzhDMVVQQVg2NktQbHUwdU5rS2RaLVFHVmtteHdCUWo0S0dKRXQxcjZnczAydFJnODlzSS1WeEx0SjVINl80NW5rM2VDajVhV3hpNDF2c3c2dG51TkJiTThiU3RXd1g4TVFIdmpVd1E2U241M2ZMVlBicGQ0bVNjY1lTLURyX294MTFDb3VOQnlMTlh2SlVqRkxPSUswNnpxMFI0MFFheW5WWHE0?oc=5"
+title: "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures against serious human rights violations and abuses"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures against serious human rights violations and abuses
+
+[Джерело](https://news.google.com/rss/articles/CBMi4wJBVV95cUxPLXVLc0lHUm9uaHFfQ0lMZ2pNWndqS0QxazJrOHp1LWZTb1h6b1ZfSEQtNzZXQk9XMjg0V09obV95TU1lc2ZTV2s0M1ZxSXFSMDZ3MC1IM0dOc21JX25VNzFUTXJ5UE1zTDhfUjJ1OER5UmxrakpVaFBueE1xV2hycF96MjFXZGl1cnFCMFpoQ1JtSmJBRzNyMGFtbnV3enlEN2VBaS1US2ZhdTNYdVNyUTM4TXlEenRTWGtwXzQ4UzhDMVVQQVg2NktQbHUwdU5rS2RaLVFHVmtteHdCUWo0S0dKRXQxcjZnczAydFJnODlzSS1WeEx0SjVINl80NW5rM2VDajVhV3hpNDF2c3c2dG51TkJiTThiU3RXd1g4TVFIdmpVd1E2U241M2ZMVlBicGQ0bVNjY1lTLURyX294MTFDb3VOQnlMTlh2SlVqRkxPSUswNnpxMFI0MFFheW5WWHE0?oc=5)

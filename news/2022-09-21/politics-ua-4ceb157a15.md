@@ -1,0 +1,28 @@
+---
+id: "politics-ua-4ceb157a15"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-09-21T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV3ZWRjBtTWREd3MyVmNUWG5WVTNxSEZ2Q0k0bWZTakxJZzZweUlWZEpDRkZCZEdZVV9pZzNRT29UaDdZZlduNmdZckxEQVQwMU9pZmpaR2ozUWJ1a3ltYlcwSWw0Ni1fNmRJd2c0bFN4NmJyYXVKdUpqbTJGNF9XM3dYOTdfRVRTNVFFQW9uSmNDQnZTT3hVcXVhcFBQLW1SLWZWM2xVMVBjVTVKOVNzbE1RV1djZE9VSHNyQ1JGcllGbS1xQ3NpazBGWGx4SGpYWjN0WUU3LXFraHBfRnfSAeMBQVVfeXFMUEZfRjFJMjZEdC1pT0M1UU5WWmFvRE9zTDlpTF9qZ09QRTV0U05jUGZrZ2ZxdHVUZ1VaSlVMN0kwRG56OFoxb1BJdVlQelE0bXlVanpVQ1M2Mkh2Y3pVMG9wZU9FYWgtR0JEWXgzWF8zWnpoUEp1Q09xNU9mNXBmS2JPNjdSbTdaRnBTWmpRQW5HR1FsWFVfcjFneGNsRnR4S3Q1cTlXekJ1VUNiLVVfV3J2d25nQlM1Mzc4XzFqeWM1amcxWm9aRmhBZEhpSkhpb1NDMm9id3lIMWdURThJeWpnY3M?oc=5"
+title: "Переселенців хочуть розмістити в державних санаторіях і готелях, депутати ініціюють аудит"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Переселенців хочуть розмістити в державних санаторіях і готелях, депутати ініціюють аудит
+
+## Чому на цій шальці
+
+Внутрішня політика щодо житла для переселенців, без впливу на переговори.
+
+## Оригінал
+
+> Переселенців хочуть розмістити у державних санаторіях, готелях і дачах - депутати ініціюють аудит - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV3ZWRjBtTWREd3MyVmNUWG5WVTNxSEZ2Q0k0bWZTakxJZzZweUlWZEpDRkZCZEdZVV9pZzNRT29UaDdZZlduNmdZckxEQVQwMU9pZmpaR2ozUWJ1a3ltYlcwSWw0Ni1fNmRJd2c0bFN4NmJyYXVKdUpqbTJGNF9XM3dYOTdfRVRTNVFFQW9uSmNDQnZTT3hVcXVhcFBQLW1SLWZWM2xVMVBjVTVKOVNzbE1RV1djZE9VSHNyQ1JGcllGbS1xQ3NpazBGWGx4SGpYWjN0WUU3LXFraHBfRnfSAeMBQVVfeXFMUEZfRjFJMjZEdC1pT0M1UU5WWmFvRE9zTDlpTF9qZ09QRTV0U05jUGZrZ2ZxdHVUZ1VaSlVMN0kwRG56OFoxb1BJdVlQelE0bXlVanpVQ1M2Mkh2Y3pVMG9wZU9FYWgtR0JEWXgzWF8zWnpoUEp1Q09xNU9mNXBmS2JPNjdSbTdaRnBTWmpRQW5HR1FsWFVfcjFneGNsRnR4S3Q1cTlXekJ1VUNiLVVfV3J2d25nQlM1Mzc4XzFqeWM1amcxWm9aRmhBZEhpSkhpb1NDMm9id3lIMWdURThJeWpnY3M?oc=5)

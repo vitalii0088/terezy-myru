@@ -1,0 +1,28 @@
+---
+id: "politics-ua-82aca019d1"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-05-28T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNU5vTTdraGt6XzE2M2diZUZWZnQ5cjlHVlp3TDdnbjFaOC1nN0tnZ0Z2WmhYSEVmTklpc2ktNlNaYWRVWGtPZ0N1NFBUWHVLMk9LQ2xNUjFOMEttMWRJZU9kTjhpLTg0WlNCaFNId1p6YTBabVRaNDJlMWhqSno5bk9yNEM5MVRUYVoxREVMYkQwdGl2cHg4SUhEQjltR1oxZk9DeklydmNIc3VxaVRNblNhNmJyQVlPQmtfU21URDdHbVVlX3pvbS1CODg5bGNEcVHSAdcBQVVfeXFMT1FPY21yZWx4OHNKSXZhOV9FTy16TFNlQzNvblo3WXAzX3NYVUhvak9xMWE4aDlBcjNYSGFLWmN3X1dZUmRVZ240V0Fod2ZsR0pDM0taYTliQzYwTktqU3JoOE5peDNzYVdTU3UxSkhnX3JhV1QxaUhJZWpXSS1ITUJVU3BvUERzdE5JMnVxVmRBUEtTdUFGWC00QWtkWG9IRU5MWDRwUW9ISW9fa3U0cXNnME5ILWJmNEV4dmRTdGpnR3NDSFJnQlgtREduemFvNkc3cE83eEE?oc=5"
+title: "Україна має внести зміни до КПК щодо скасування правок Лозового, заявляє Мін'юст"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Україна має внести зміни до КПК щодо скасування правок Лозового, заявляє Мін'юст
+
+## Чому на цій шальці
+
+Внутрішня правова політика воєнного часу, сама по собі угоду не зсуває.
+
+## Оригінал
+
+> Україна зобовʼязана внести зміни до КПК у частині скасування правок Лозового - Мінʼюст - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNU5vTTdraGt6XzE2M2diZUZWZnQ5cjlHVlp3TDdnbjFaOC1nN0tnZ0Z2WmhYSEVmTklpc2ktNlNaYWRVWGtPZ0N1NFBUWHVLMk9LQ2xNUjFOMEttMWRJZU9kTjhpLTg0WlNCaFNId1p6YTBabVRaNDJlMWhqSno5bk9yNEM5MVRUYVoxREVMYkQwdGl2cHg4SUhEQjltR1oxZk9DeklydmNIc3VxaVRNblNhNmJyQVlPQmtfU21URDdHbVVlX3pvbS1CODg5bGNEcVHSAdcBQVVfeXFMT1FPY21yZWx4OHNKSXZhOV9FTy16TFNlQzNvblo3WXAzX3NYVUhvak9xMWE4aDlBcjNYSGFLWmN3X1dZUmRVZ240V0Fod2ZsR0pDM0taYTliQzYwTktqU3JoOE5peDNzYVdTU3UxSkhnX3JhV1QxaUhJZWpXSS1ITUJVU3BvUERzdE5JMnVxVmRBUEtTdUFGWC00QWtkWG9IRU5MWDRwUW9ISW9fa3U0cXNnME5ILWJmNEV4dmRTdGpnR3NDSFJnQlgtREduemFvNkc3cE83eEE?oc=5)

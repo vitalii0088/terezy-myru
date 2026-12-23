@@ -1,0 +1,20 @@
+---
+id: "politics-ua-441aa07b11"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-11T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRDNLZTlSaUJCVDFSSmQwMUZ6YWpGOF83eHFaVnBpSlNTd1hUNFQ1c3MydXE5Z2p6UGUzOVZYQWdkUG54QVAxNWE2LTdNWXl1Zm5xNkw1TkxhSDBVTThRbUZPLW1kWTBKY2tYSjI1VnlSSlI1S3FiVVVWNXdOQnhRU1RzUlBZdHNXd2VxcmJpdnJvczZKVTl4RDZvRWk4d283aUxobkttZGY5azlIMDdwQU50Z9IBuAFBVV95cUxNeHBRUDFiQ0lsWkJZbXg2aGtjb1VLQ3Nab1hMUkxEN0tBNURGZ3pPc2xTX05ldWJMNDRQM3U0UXhoVE9QUmphR3kzRkk1RGRkeUxja0FfTmtLUWkzUEpYb1hEUEZmY3hlR0E0MTR2dXplelE2NnFMN2NucGEwdHdLVlZ4MmREUHFBOTdtTy1Sa2J5YWY1X0tsQjJnOFF6T21Da1hoSlJEYmxkVVBGQXhnMG5Ld2t3Y0Yz?oc=5"
+title: "Стефанчук розповів про депутата-рекордсмена з поправками"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> «Поправковий спам»: Стефанчук розповів про депутата-рекордсмена - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiswFBVV95cUxQRDNLZTlSaUJCVDFSSmQwMUZ6YWpGOF83eHFaVnBpSlNTd1hUNFQ1c3MydXE5Z2p6UGUzOVZYQWdkUG54QVAxNWE2LTdNWXl1Zm5xNkw1TkxhSDBVTThRbUZPLW1kWTBKY2tYSjI1VnlSSlI1S3FiVVVWNXdOQnhRU1RzUlBZdHNXd2VxcmJpdnJvczZKVTl4RDZvRWk4d283aUxobkttZGY5azlIMDdwQU50Z9IBuAFBVV95cUxNeHBRUDFiQ0lsWkJZbXg2aGtjb1VLQ3Nab1hMUkxEN0tBNURGZ3pPc2xTX05ldWJMNDRQM3U0UXhoVE9QUmphR3kzRkk1RGRkeUxja0FfTmtLUWkzUEpYb1hEUEZmY3hlR0E0MTR2dXplelE2NnFMN2NucGEwdHdLVlZ4MmREUHFBOTdtTy1Sa2J5YWY1X0tsQjJnOFF6T21Da1hoSlJEYmxkVVBGQXhnMG5Ld2t3Y0Yz?oc=5)

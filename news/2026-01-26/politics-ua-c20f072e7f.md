@@ -1,0 +1,28 @@
+---
+id: "politics-ua-c20f072e7f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-01-26T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0VCNWVXQV82YjlmSUV4bjIyVFRtNXFERExPYVk5SWV3ZGE5U3FwVE5lVlV1RDgxcVd3SXVmdGk1YmRVVmNEZnVhTnV4TTVUeW5FcHcxd3paQThBSUJRbU5LdE5XX1ozTjhxb2hCNGd5MGFjR2hJSmlWMTdlYVRDakZjSHh6X0M2M0dVLUF6NnNFYndkeUdETWt2TGpPX29ZZ0dLRzREa0YxLXNCN1Z6WXBaMnFGa0N3bFdZ0gHAAUFVX3lxTE4wb2dUd1ZMaXQtMjlDcTlzQ3FKT2FEYmJkamppSzlmUjgzV3V4S1pFczlyUGVJTGw5OGFtR0owU2dUMmRFZGpYMEtlaTVFZFJMUlY5NDlnUktkc3g4TFpQTW0xUU9FZGRoMmZxU3dMUTd4Z3BuQ1V6aWVZN1MzQ0FWMVNSQzlRMFg5VjJsakg2OUsyMXpGTzNsbHNhMTJmQW5FYjNPRWNhQ292OGNVQkFzNFh3bVp5NnMtWE0tbXduYQ?oc=5"
+title: "41 чинний депутат отримав підозру у корупційних злочинах, каже Клименко"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+41 чинний депутат отримав підозру у корупційних злочинах, каже Клименко
+
+## Чому на цій шальці
+
+Масштабна корупційна справа є внутрішньою політикою, тож нейтрально.
+
+## Оригінал
+
+> Підозру у корупційних злочинах отримав 41 чинний депутат - Клименко - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNd0VCNWVXQV82YjlmSUV4bjIyVFRtNXFERExPYVk5SWV3ZGE5U3FwVE5lVlV1RDgxcVd3SXVmdGk1YmRVVmNEZnVhTnV4TTVUeW5FcHcxd3paQThBSUJRbU5LdE5XX1ozTjhxb2hCNGd5MGFjR2hJSmlWMTdlYVRDakZjSHh6X0M2M0dVLUF6NnNFYndkeUdETWt2TGpPX29ZZ0dLRzREa0YxLXNCN1Z6WXBaMnFGa0N3bFdZ0gHAAUFVX3lxTE4wb2dUd1ZMaXQtMjlDcTlzQ3FKT2FEYmJkamppSzlmUjgzV3V4S1pFczlyUGVJTGw5OGFtR0owU2dUMmRFZGpYMEtlaTVFZFJMUlY5NDlnUktkc3g4TFpQTW0xUU9FZGRoMmZxU3dMUTd4Z3BuQ1V6aWVZN1MzQ0FWMVNSQzlRMFg5VjJsakg2OUsyMXpGTzNsbHNhMTJmQW5FYjNPRWNhQ292OGNVQkFzNFh3bVp5NnMtWE0tbXduYQ?oc=5)

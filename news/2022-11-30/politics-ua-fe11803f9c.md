@@ -1,0 +1,28 @@
+---
+id: "politics-ua-fe11803f9c"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-11-30T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZjIzamVFQ3k0X1RrbFJ2c0RHNlo0TGFvcEhmc3ZVYXRCWTFacW0wSHY3UTZKZUJGZWNSa3VLUU5uOGVvR1Z3VjJVdU8tTzhmay1xQlg5VHdFNE5feF8xSkRRV0loWV8xdktLeEZpT0p5Q2VNZ1hnZlhZVnNXaloxbm92c0hiUFRjS1hTTWhSWlZyNnBEU1cxamRwMnFwMU42WjFDRzRNc2Uwc3NKa0HSAbMBQVVfeXFMTWVnenl1dUVPRVV4M09zQ2hwX2hpdXBEOFdsUk9RZklDSDhCR3VYTFpBVnBKMktHQ05WeTFCbENNWF9UNW1hZndOQmhTMU9yanpCeG1GMWtJZ0Rxdjg5MTU2cnFaY2ZYbm0xS2ZSSWNDQW1meDFqREtncncxcnlIUm56dG5DSDVGcUJLTUdsa1hHY1VhMGxpQl9WcG85QUdTaEM2M3hVZE10elNBZmNsa3dJQms?oc=5"
+title: "Бундестаг визнав Голодомор геноцидом українського народу"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Бундестаг визнав Голодомор геноцидом українського народу
+
+## Чому на цій шальці
+
+Символічне політичне рішення, яке не наближає і не віддаляє мир.
+
+## Оригінал
+
+> Бундестаг визнав Голодомор геноцидом українського народу - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZjIzamVFQ3k0X1RrbFJ2c0RHNlo0TGFvcEhmc3ZVYXRCWTFacW0wSHY3UTZKZUJGZWNSa3VLUU5uOGVvR1Z3VjJVdU8tTzhmay1xQlg5VHdFNE5feF8xSkRRV0loWV8xdktLeEZpT0p5Q2VNZ1hnZlhZVnNXaloxbm92c0hiUFRjS1hTTWhSWlZyNnBEU1cxamRwMnFwMU42WjFDRzRNc2Uwc3NKa0HSAbMBQVVfeXFMTWVnenl1dUVPRVV4M09zQ2hwX2hpdXBEOFdsUk9RZklDSDhCR3VYTFpBVnBKMktHQ05WeTFCbENNWF9UNW1hZndOQmhTMU9yanpCeG1GMWtJZ0Rxdjg5MTU2cnFaY2ZYbm0xS2ZSSWNDQW1meDFqREtncncxcnlIUm56dG5DSDVGcUJLTUdsa1hHY1VhMGxpQl9WcG85QUdTaEM2M3hVZE10elNBZmNsa3dJQms?oc=5)

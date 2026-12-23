@@ -1,0 +1,28 @@
+---
+id: "politics-ua-27f85944b4"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-04-18T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQXpMNnBzYnZUd1ZfNWlwbWd2a2wyYmtYZktXM1VkLTIyQlNqdDZMYjdITXRMUndTMWJrV2NZTUkyWDU5SDVtNC11cTdNZlBlczJkZjNVYzhuczF6M0pKU3NLWW5SbHdPSXN6OFhmVFVxbVVUZjhLY1MxOUNDeGJkcUZnNlQ4VVhsSlNlLTdERms4MHVlMzBTMklrd3kyRFJIUG03NWw0Zm9QZTgzLUk3YnBxYmltVkxWV3p0MTVvZUZzZTVwVDdlc9IBzgFBVV95cUxORTFpdlJWZ1Y1LUhHTkNnWDZqbjZhNXB0TDMxTzY1b2MtbHVlaXZRSkp0NDlmb0ZsRTJQeXh3MV9yclBOR0I1X0Rlak9Db2hldVJHUlhpcWxQcW5EY1RIUEZmOUdQWFU0UEZ4RElHd0NMNW1KQXZQZUdhOUFPdXdiaU5zcnkybW5xUDJvQWdEV0s3c3paQi1vM3I1bS1fd0FMYkp4Ylo3ZnRnTWRYeEhBcTN3b2NGemtmRUl6VGNvX0U1YkxiY2ZkUjA1SU9HUQ?oc=5"
+title: "На Рівненщині викрили канал незаконного переправлення чоловіків через кордон"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+На Рівненщині викрили канал незаконного переправлення чоловіків через кордон
+
+## Чому на цій шальці
+
+Це правоохоронна новина, пов'язана з воєнним часом, але без впливу на переговори.
+
+## Оригінал
+
+> На Рівненщині викрили канал незаконного переправлення чоловіків через кордон - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQXpMNnBzYnZUd1ZfNWlwbWd2a2wyYmtYZktXM1VkLTIyQlNqdDZMYjdITXRMUndTMWJrV2NZTUkyWDU5SDVtNC11cTdNZlBlczJkZjNVYzhuczF6M0pKU3NLWW5SbHdPSXN6OFhmVFVxbVVUZjhLY1MxOUNDeGJkcUZnNlQ4VVhsSlNlLTdERms4MHVlMzBTMklrd3kyRFJIUG03NWw0Zm9QZTgzLUk3YnBxYmltVkxWV3p0MTVvZUZzZTVwVDdlc9IBzgFBVV95cUxORTFpdlJWZ1Y1LUhHTkNnWDZqbjZhNXB0TDMxTzY1b2MtbHVlaXZRSkp0NDlmb0ZsRTJQeXh3MV9yclBOR0I1X0Rlak9Db2hldVJHUlhpcWxQcW5EY1RIUEZmOUdQWFU0UEZ4RElHd0NMNW1KQXZQZUdhOUFPdXdiaU5zcnkybW5xUDJvQWdEV0s3c3paQi1vM3I1bS1fd0FMYkp4Ylo3ZnRnTWRYeEhBcTN3b2NGemtmRUl6VGNvX0U1YkxiY2ZkUjA1SU9HUQ?oc=5)

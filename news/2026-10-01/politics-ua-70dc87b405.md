@@ -1,0 +1,28 @@
+---
+id: "politics-ua-70dc87b405"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-10-01T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxOem9iN2lsUlVVNTloSHJVLXBOQ0dHZG85b0IyNUg0eF9OMTAtQ0U3ODE4WlppN1FaTmR3cHZTUUlVMU9UZjRna2JYb0g1Q2p3bUhJcDIyT2JmdllBY3p5cV9RODRfbkFMZHZ3TUZxa2U3UF9MMThVaElSTkYxWk43TWFCVjRFS19WZ2w3YjhRMU1oQ0RsUnprRGF1Z1g5Q3hiMjVSeldxTGlKXzJH0gGyAUFVX3lxTE0xVXQ3alZKdTNBd21GSVlWNzdtV1U3dS1uc2dkOG1hdU96VmxpTV81NXVYcUNpTV9OYTIyakwycE1makNCSEVXV2ZCTkw5UDZEbHFWVmRMZGZhM1dWUHNjMmt0d3FJSGJjSGw2T2ZyeEliNFVUcjBiU0tzU21RTFpzYmdLUFlKS2tYZTJyMmFRRVBpcXhxYV9oOVlmRVJqSXdkWXhkaXpxUmoyN21tWEZ1WVE?oc=5"
+title: "ВАКС продовжив підготовче засідання у справі Тимошенко"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+ВАКС продовжив підготовче засідання у справі Тимошенко
+
+## Чому на цій шальці
+
+Процесуальне рішення в судовій справі, не зсуває переговорів.
+
+## Оригінал
+
+> ВАКС продовжив підготовче засідання у справі Тимошенко - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMirAFBVV95cUxOem9iN2lsUlVVNTloSHJVLXBOQ0dHZG85b0IyNUg0eF9OMTAtQ0U3ODE4WlppN1FaTmR3cHZTUUlVMU9UZjRna2JYb0g1Q2p3bUhJcDIyT2JmdllBY3p5cV9RODRfbkFMZHZ3TUZxa2U3UF9MMThVaElSTkYxWk43TWFCVjRFS19WZ2w3YjhRMU1oQ0RsUnprRGF1Z1g5Q3hiMjVSeldxTGlKXzJH0gGyAUFVX3lxTE0xVXQ3alZKdTNBd21GSVlWNzdtV1U3dS1uc2dkOG1hdU96VmxpTV81NXVYcUNpTV9OYTIyakwycE1makNCSEVXV2ZCTkw5UDZEbHFWVmRMZGZhM1dWUHNjMmt0d3FJSGJjSGw2T2ZyeEliNFVUcjBiU0tzU21RTFpzYmdLUFlKS2tYZTJyMmFRRVBpcXhxYV9oOVlmRVJqSXdkWXhkaXpxUmoyN21tWEZ1WVE?oc=5)

@@ -1,0 +1,20 @@
+---
+id: "politics-ua-ff36eafe2f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-03-15T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSXJVZlp5Mnl4MTlVS3phc0p6bTZfdkwzZHJmQlVhM1M5WUgxVmhOekFSTDQ4dVlhcFJSRGw1OGRSbU9nZXN1WXFPX2Z6TjVqT29vZ25Ec0pnTlRLa2o5d29UOW1TQlhUX3lsOWFRSDRyMW1xUE5xUFRYZWQzTTJOblU3MU5wSTRTQU41ZlN3QzFmLW03Wm9YM2lqdFpyUUZSRXfSAacBQVVfeXFMTVBzbXVZS1U1NDNYSTMxRzJZQWhXZ2Y2WWpKUXpYM2l3d3FwZ2hjazFYZWVuZXZtN2RWNEYxQ2RHSzhwVUd4UHhQbGFaWTZVLXlzTWlCX1BQVEN1T0ZlMi1pby0xdE9DTTl0TEhkNFhJdlNiYURneDVRVDJnY1ZLV1EweEtSN1hpOGxxbkxXOWNKZjNlbW45MzRmY0hGajhtMmFlakZFd1E?oc=5"
+title: "Волонтерство у формальній освіті: бути чи не бути?"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Волонтерство у формальній освіті: бути чи не бути? - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiogFBVV95cUxOSXJVZlp5Mnl4MTlVS3phc0p6bTZfdkwzZHJmQlVhM1M5WUgxVmhOekFSTDQ4dVlhcFJSRGw1OGRSbU9nZXN1WXFPX2Z6TjVqT29vZ25Ec0pnTlRLa2o5d29UOW1TQlhUX3lsOWFRSDRyMW1xUE5xUFRYZWQzTTJOblU3MU5wSTRTQU41ZlN3QzFmLW03Wm9YM2lqdFpyUUZSRXfSAacBQVVfeXFMTVBzbXVZS1U1NDNYSTMxRzJZQWhXZ2Y2WWpKUXpYM2l3d3FwZ2hjazFYZWVuZXZtN2RWNEYxQ2RHSzhwVUd4UHhQbGFaWTZVLXlzTWlCX1BQVEN1T0ZlMi1pby0xdE9DTTl0TEhkNFhJdlNiYURneDVRVDJnY1ZLV1EweEtSN1hpOGxxbkxXOWNKZjNlbW45MzRmY0hGajhtMmFlakZFd1E?oc=5)

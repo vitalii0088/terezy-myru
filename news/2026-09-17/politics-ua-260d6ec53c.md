@@ -1,0 +1,28 @@
+---
+id: "politics-ua-260d6ec53c"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-09-17T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX1pNeGRzdkJSc1JRWnFMTzZ4T1B6N0tvd0JzRWI1MWVwbHVwelQtQkVaaVVocHhWdlotelZtYmhwelVHWVdZaUdrT2VzdUpfQ2daazBRUUJ6eThYajhQZ1IzTUJTcTFMRlhleFJlQ1g1ZktiZjVQQzl4aE0yNkJSZkJHTmM0S2JjWVdCbktvOW1HQXd2TGVLT0FRS21oMzhQVzNHeHVKUFJTZEpXbkRtMEc0T3hJdHFpTGxtd05maDZOTFAtMlE0WktVcVVyalhTWmUyVk9MWGEyNDTSAeABQVVfeXFMUE9SWVFEMGROM28yYU9QanoteE1jTDkyWEswcmdGTmJENXBKbjlkWTB5NlpLQ0h4UHA4cS02bWxkNF9IVVN2ZlZGcWVwZG52UFZsb1dRVGdRb1I1aUlnazNudGgweGxiM3kwN1JnQU1SVjBJOHFyV3lSclEwZG15MG9FZVB0ZjFNRks3XzRkZVFUR3ZJeWNWell3RTVVakRUMVd0LVAzbFdVenRxOTNpZm9Kb29yclpSRTNVU1l1NGV0TC0wTTdfQzZidlNYZy1IRkJmQncwM1pmTkptTXVrekg?oc=5"
+title: "Росія включає Слов’янськ, Краматорськ і Святогірськ до виборів у Держдуму"
+pan: "war"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Росія включає Слов’янськ, Краматорськ і Святогірськ до виборів у Держдуму
+
+## Чому на цій шальці
+
+Включення підконтрольних Україні міст до російських виборів закріплює претензії на українські території і віддаляє врегулювання, але це не бойова дія.
+
+## Оригінал
+
+> Росія «записала» на вибори в Держдуму підконтрольні Україні Слов’янськ, Краматорськ і Святогірськ - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX1pNeGRzdkJSc1JRWnFMTzZ4T1B6N0tvd0JzRWI1MWVwbHVwelQtQkVaaVVocHhWdlotelZtYmhwelVHWVdZaUdrT2VzdUpfQ2daazBRUUJ6eThYajhQZ1IzTUJTcTFMRlhleFJlQ1g1ZktiZjVQQzl4aE0yNkJSZkJHTmM0S2JjWVdCbktvOW1HQXd2TGVLT0FRS21oMzhQVzNHeHVKUFJTZEpXbkRtMEc0T3hJdHFpTGxtd05maDZOTFAtMlE0WktVcVVyalhTWmUyVk9MWGEyNDTSAeABQVVfeXFMUE9SWVFEMGROM28yYU9QanoteE1jTDkyWEswcmdGTmJENXBKbjlkWTB5NlpLQ0h4UHA4cS02bWxkNF9IVVN2ZlZGcWVwZG52UFZsb1dRVGdRb1I1aUlnazNudGgweGxiM3kwN1JnQU1SVjBJOHFyV3lSclEwZG15MG9FZVB0ZjFNRks3XzRkZVFUR3ZJeWNWell3RTVVakRUMVd0LVAzbFdVenRxOTNpZm9Kb29yclpSRTNVU1l1NGV0TC0wTTdfQzZidlNYZy1IRkJmQncwM1pmTkptTXVrekg?oc=5)

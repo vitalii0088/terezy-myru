@@ -1,0 +1,20 @@
+---
+id: "politics-ua-7ae8d669c7"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-09-26T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMDljdmxkNkM1Sk1FNUl2dk16VGMwTmVjYkxRRXN3cmVOX1dNOHdFQS1EZjUydEFLR2haM3ZyQVlTNnFpcFplTzNzQ1lhblg2bUVvQVZEeE84NXNXV3ZJWHptczgtemFKdXJialh1TUZ5aS14UXNwRmlITVRsR1hQdXRWMTllOElQSFpqTUhRWU15MXJrcDFyc1c3aEhjRmdTblRZblpzM29uRjlEQnA1ODBubkpISVgzZTdR0gHAAUFVX3lxTE1mb3gteE9paFNRYnZ5ZlVudXEyakNndFFwYlhSdDlOMXl3anFVT0hsRzg1ZTZMZmN0cG0yUUlHQUFhWXRoaVFGaExlN2JFZkZFWmREMkFGQjUySDlRNzdWVHFvNjNSXzBvQVJ5c1BLZTFLajdSN3d3M2JhcmViczE3LUZIVE1tWUUwS05zcXFVc0psYV9pRHZtRDVPSk5BckstcmljOHBudENLX25IME1RQUNVUGtQY0M2ZWEyMV93NQ?oc=5"
+title: "Екзитполи в Італії: праві партії набирають понад 40%"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> На виборах в Італії праві партії набирають понад 40% голосів - екзитполи - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMDljdmxkNkM1Sk1FNUl2dk16VGMwTmVjYkxRRXN3cmVOX1dNOHdFQS1EZjUydEFLR2haM3ZyQVlTNnFpcFplTzNzQ1lhblg2bUVvQVZEeE84NXNXV3ZJWHptczgtemFKdXJialh1TUZ5aS14UXNwRmlITVRsR1hQdXRWMTllOElQSFpqTUhRWU15MXJrcDFyc1c3aEhjRmdTblRZblpzM29uRjlEQnA1ODBubkpISVgzZTdR0gHAAUFVX3lxTE1mb3gteE9paFNRYnZ5ZlVudXEyakNndFFwYlhSdDlOMXl3anFVT0hsRzg1ZTZMZmN0cG0yUUlHQUFhWXRoaVFGaExlN2JFZkZFWmREMkFGQjUySDlRNzdWVHFvNjNSXzBvQVJ5c1BLZTFLajdSN3d3M2JhcmViczE3LUZIVE1tWUUwS05zcXFVc0psYV9pRHZtRDVPSk5BckstcmljOHBudENLX25IME1RQUNVUGtQY0M2ZWEyMV93NQ?oc=5)

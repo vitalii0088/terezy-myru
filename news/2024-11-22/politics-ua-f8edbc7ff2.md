@@ -1,0 +1,20 @@
+---
+id: "politics-ua-f8edbc7ff2"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-11-22T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaGJEekpDMmJTYXJIcXNpQUp2aTNFemlQcVhQaWtOdk56cEZyclEybDJ0VHRjXzdRUjM3N0traW5QSkwyeVAtQ2NMaHctcWtRU201cmpzNmZzOWJiVVUta3JUY2l2dFA1OS1GakdxUENpTmIzWXhBdUY2SGQydTlEWU83V0pQdHFUbndHVF9oRjRCWVI1cWgzNmRYVTI5bk91bVphOXR4NnpHTGk4UEYxVmdMWjhheG5seHNCUFFlUTBFSy1IeHFJ0gHMAUFVX3lxTE16NUhzMzlRdmFHbWlMdUZXWHdobkpPU3RBXzNtaWM5RkFCYmtEZWlnTnFZMTREZkFpYUVaa3M2dlcyTmxSUWcxZ19STFBZamZoaTg4aDdCampiTWpLdkVLcEVleGxzZW5rakhNdEhKSDV0QXpqbEViMk5mTVo2TElvTW1uYlllRGwyVmk3LVJMNzdValNYLW5DbXVteVROVVIyVzJyQ2FQZjBvaWtFMXJrLTBGMG0yMHZVYVVFWVBVX05xckpZTkI1VzFPcg?oc=5"
+title: "Актор Григорій Бакланов озвучив 23 персонажів гри «S.T.A.L.K.E.R. 2: Серце Чорнобиля» - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Актор Григорій Бакланов озвучив 23 персонажів гри «S.T.A.L.K.E.R. 2: Серце Чорнобиля» - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaGJEekpDMmJTYXJIcXNpQUp2aTNFemlQcVhQaWtOdk56cEZyclEybDJ0VHRjXzdRUjM3N0traW5QSkwyeVAtQ2NMaHctcWtRU201cmpzNmZzOWJiVVUta3JUY2l2dFA1OS1GakdxUENpTmIzWXhBdUY2SGQydTlEWU83V0pQdHFUbndHVF9oRjRCWVI1cWgzNmRYVTI5bk91bVphOXR4NnpHTGk4UEYxVmdMWjhheG5seHNCUFFlUTBFSy1IeHFJ0gHMAUFVX3lxTE16NUhzMzlRdmFHbWlMdUZXWHdobkpPU3RBXzNtaWM5RkFCYmtEZWlnTnFZMTREZkFpYUVaa3M2dlcyTmxSUWcxZ19STFBZamZoaTg4aDdCampiTWpLdkVLcEVleGxzZW5rakhNdEhKSDV0QXpqbEViMk5mTVo2TElvTW1uYlllRGwyVmk3LVJMNzdValNYLW5DbXVteVROVVIyVzJyQ2FQZjBvaWtFMXJrLTBGMG0yMHZVYVVFWVBVX05xckpZTkI1VzFPcg?oc=5)

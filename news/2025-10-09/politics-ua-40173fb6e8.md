@@ -1,0 +1,28 @@
+---
+id: "politics-ua-40173fb6e8"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-10-09T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTjludTVZMUlSRmVIQmQyMmVxR3huRVhhbWFrcS1vcHByNDc2Um53dFNVMVJyQXFraTFDMER4cmVZc1R5RUR3dVRuZzMzMXFvLXNUY3loVVAta1E0eFBGdHZGNXo0d0Jfdi1kZDNGc09nSF9uZF9PWm45Rm82WmhScG92c1l3ZlpTZDY2ZVctVjFvMUZtUS1qVFpnVHFTSzZiWUFxRHVac0lRRGtkNXBtclBMZjNIRUtVOWNWbHo4eXdDU0JIN1U3SEh5bmttb21SS2cwdjJ3bUU1ZHRsZFBINkF1RHZqWkJZTmJDedIB8gFBVV95cUxNdlU5MlFKSFZ2dHJwSE8wbUgtNDV6MkVIcFM5QXhaRnhMYmFyU1dPUEZFNDZrcU4tUVVqUXAyR0lWT1BBN2pxSDBmVWdxVGFsMG55dnU4QXZsMktRWEwwdHVTX1VNdGRYUWMtTF9xM0hWMF9FRmc0MHVwd0JDcXRPbl9DUlRqTjRwWFpaNDZWcGFZRXRMOHhGbHp5cmw4amxVSGRtLTdKZmFKcUpITHJnU0FFYnFCYXZMbVVzX3c3c3ViLTlxNXVLZXN4Tlc2VnlOQldlc2R6eklKS0U1VkhRdmROX0gwU3hHWkZMSkd6NHBpdw?oc=5"
+title: "ДБР цього року направила до суду справи понад 6 тисяч осіб, зокрема посадовців і депутатів"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+ДБР цього року направила до суду справи понад 6 тисяч осіб, зокрема посадовців і депутатів
+
+## Чому на цій шальці
+
+Внутрішні корупційні справи, які не зсувають переговори чи бойові дії.
+
+## Оригінал
+
+> ДБР цього року направила до суду справи щодо понад 6 тисяч осіб, серед яких посадовці, урядовці й депутати - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTjludTVZMUlSRmVIQmQyMmVxR3huRVhhbWFrcS1vcHByNDc2Um53dFNVMVJyQXFraTFDMER4cmVZc1R5RUR3dVRuZzMzMXFvLXNUY3loVVAta1E0eFBGdHZGNXo0d0Jfdi1kZDNGc09nSF9uZF9PWm45Rm82WmhScG92c1l3ZlpTZDY2ZVctVjFvMUZtUS1qVFpnVHFTSzZiWUFxRHVac0lRRGtkNXBtclBMZjNIRUtVOWNWbHo4eXdDU0JIN1U3SEh5bmttb21SS2cwdjJ3bUU1ZHRsZFBINkF1RHZqWkJZTmJDedIB8gFBVV95cUxNdlU5MlFKSFZ2dHJwSE8wbUgtNDV6MkVIcFM5QXhaRnhMYmFyU1dPUEZFNDZrcU4tUVVqUXAyR0lWT1BBN2pxSDBmVWdxVGFsMG55dnU4QXZsMktRWEwwdHVTX1VNdGRYUWMtTF9xM0hWMF9FRmc0MHVwd0JDcXRPbl9DUlRqTjRwWFpaNDZWcGFZRXRMOHhGbHp5cmw4amxVSGRtLTdKZmFKcUpITHJnU0FFYnFCYXZMbVVzX3c3c3ViLTlxNXVLZXN4Tlc2VnlOQldlc2R6eklKS0U1VkhRdmROX0gwU3hHWkZMSkd6NHBpdw?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-7b6e7be44d"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-04-25T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdGRkVnBfRmpheEx6WFdSSnJqR2hucUsxdmVOOEwwTjdialBybXI3YTdwVVhDMl8ySnZYZmlBRktUdEsxZkYyNFBFa013Q2JmUl9uUWRNRWxiaFRSUFBueF9hYTFYdkpZZWpIdVFyZlViZmJOMUdNVV80UDBmWTNyVFBTMHBpUi01TlRXMDRQOE5VOW1rdmEwdTNwU3dSZFZYM2hsRmtoelpuYmxBMWRvaHhVOXFBT3Z4aUprWjN0N05xWFJSajktR2w0RzR6c1FxN0w1SmtTVjU2M21i0gHiAUFVX3lxTE5LZ3diZGRaQ3pNWE9pQUtwbnZRcnF1eDZhcE12V0VoVTlyNlBFb25tclRrMm45X1ZSdWswdHEzOTR3RXBDMnZPdko0SklNckNTNDJ6UG5QdE5WR0RhSXJ4ZGJmYlJTOHYyWWxudDBzeWlweWhNMElCd0hVbGIxc2FwZDFrMUlyQzNFbU1zejBRekNMcmp5NF9tSV9VR1ZrMk5SSHdmVDVKVmU1d0RZNUpkanZYd2NBRDZXVW1uaFZaV2hubUtBd045dHJLNjVTODB2Y2tSVS10U2hzSGR5bkNMX0E?oc=5"
+title: "Раді пропонують заборонити ввезення ліків з росії та білорусі"
+pan: "neutral"
+weight: 1
+theme: "aid"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Раді пропонують заборонити ввезення ліків з росії та білорусі
+
+## Чому на цій шальці
+
+Законодавча пропозиція санкційного характеру, ще не ухвалена.
+
+## Оригінал
+
+> Раді пропонують заборонити ввезення і продаж ліків, вироблених на території росії та білорусі
+
+[Джерело](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdGRkVnBfRmpheEx6WFdSSnJqR2hucUsxdmVOOEwwTjdialBybXI3YTdwVVhDMl8ySnZYZmlBRktUdEsxZkYyNFBFa013Q2JmUl9uUWRNRWxiaFRSUFBueF9hYTFYdkpZZWpIdVFyZlViZmJOMUdNVV80UDBmWTNyVFBTMHBpUi01TlRXMDRQOE5VOW1rdmEwdTNwU3dSZFZYM2hsRmtoelpuYmxBMWRvaHhVOXFBT3Z4aUprWjN0N05xWFJSajktR2w0RzR6c1FxN0w1SmtTVjU2M21i0gHiAUFVX3lxTE5LZ3diZGRaQ3pNWE9pQUtwbnZRcnF1eDZhcE12V0VoVTlyNlBFb25tclRrMm45X1ZSdWswdHEzOTR3RXBDMnZPdko0SklNckNTNDJ6UG5QdE5WR0RhSXJ4ZGJmYlJTOHYyWWxudDBzeWlweWhNMElCd0hVbGIxc2FwZDFrMUlyQzNFbU1zejBRekNMcmp5NF9tSV9VR1ZrMk5SSHdmVDVKVmU1d0RZNUpkanZYd2NBRDZXVW1uaFZaV2hubUtBd045dHJLNjVTODB2Y2tSVS10U2hzSGR5bkNMX0E?oc=5)

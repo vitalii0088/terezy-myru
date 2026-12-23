@@ -1,0 +1,28 @@
+---
+id: "politics-ua-87c5337a45"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-08-26T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYzhJZW9MWk9JVm16RkFod3h5cVpGR0xiTXVyVHhRWkRKZE5Ball2MDhoMFR6V3V3WHJadFBXQWhEY0lNZmsxMXhJNFI3enNBMTJkcl9KMk5lNF8xelNQb3piSkdjRU0xV3MzOGI1UHRQME00OEVFd2FLbmdjNkpSdkNuc04wNnRuYm82Y181cDhTUUctZEhzVEYxcU1ua0QxTHJCX3plaWxVZ2ZyLUFhQVpZN1M4S0cwNWVTc3hfMFgzTGlpZVpkTU13eXE5cEt0d1NVbExwbXJLcGJzS3pueNIB5gFBVV95cUxPcGNGWnZHazhpWU5TYmMyZzl3akV1S2hlTmQ0MFdqRk5XalRpa2JxWkFxTVhrZEswQjBMRkQ2LVlUOHA0YzZKMGlTMHdpWHNmek9TRFNvWUtKTElQN1ZVSkZjYTJJdGloTUFpZnRaRlZCNkRnd012YVkxSFZGa2lxQzhoTGg2Y0w1VFVRc1VIZFNfcGVUeG9WSURrTXpWYkphNjBic3R1MjltT0U2V2s3OFA0SEFqcmRBanNFSjVudFpSY1NNSlR2Nzg4ZmFXZGVGX0J6dFNSX0xEXzBvY2RGZ0V6UzhaZw?oc=5"
+title: "У Києві викрили схему з фіктивними інвалідностями, серед затриманих колишній нардеп"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+За повідомленням Укрінформу, у Києві викрили схему з фіктивними інвалідностями за $10 тисяч, серед затриманих колишній нардеп.
+
+## Чому на цій шальці
+
+Внутрішня корупційна справа, яка не зсуває переговори чи бойові дії.
+
+## Оригінал
+
+> У Києві викрили схему з фіктивними інвалідностями за $10 тисяч, серед затриманих - колишній нардеп - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYzhJZW9MWk9JVm16RkFod3h5cVpGR0xiTXVyVHhRWkRKZE5Ball2MDhoMFR6V3V3WHJadFBXQWhEY0lNZmsxMXhJNFI3enNBMTJkcl9KMk5lNF8xelNQb3piSkdjRU0xV3MzOGI1UHRQME00OEVFd2FLbmdjNkpSdkNuc04wNnRuYm82Y181cDhTUUctZEhzVEYxcU1ua0QxTHJCX3plaWxVZ2ZyLUFhQVpZN1M4S0cwNWVTc3hfMFgzTGlpZVpkTU13eXE5cEt0d1NVbExwbXJLcGJzS3pueNIB5gFBVV95cUxPcGNGWnZHazhpWU5TYmMyZzl3akV1S2hlTmQ0MFdqRk5XalRpa2JxWkFxTVhrZEswQjBMRkQ2LVlUOHA0YzZKMGlTMHdpWHNmek9TRFNvWUtKTElQN1ZVSkZjYTJJdGloTUFpZnRaRlZCNkRnd012YVkxSFZGa2lxQzhoTGg2Y0w1VFVRc1VIZFNfcGVUeG9WSURrTXpWYkphNjBic3R1MjltT0U2V2s3OFA0SEFqcmRBanNFSjVudFpSY1NNSlR2Nzg4ZmFXZGVGX0J6dFNSX0xEXzBvY2RGZ0V6UzhaZw?oc=5)

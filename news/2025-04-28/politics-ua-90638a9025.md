@@ -1,0 +1,20 @@
+---
+id: "politics-ua-90638a9025"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-04-28T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSnJRanhudmNfcU9XbWFTNlVIT0t3dG9zVnd3UzN2WTVnQ29QUEZDNHBodkgwNTFRYmdlTnZFNDExblpDbFlrSF9UMlRyTTFzNDJUZHZTSEx0UFlZaGVDWUx0c3laNXFQTS1XQUI2SHZYSXZfMlcwbzBEclJTY1JRZzB4UldZZERDX1g5SGltN21HN2RaNndYeGFzRmdFdHVrZGVXb3pFRnY2UENpU052NmZITlFlSDItc2xIcXQ2U05xZTU0aXlqX01B0gHPAUFVX3lxTFBmZ3hpYWM4cGw3M0xmRUVhZzlCcFBxY1NLdU96Tkl2Q29fLUpEdllHR3NwdjM5UmVpTFc4emdpRG84WGFYSml6ZnU0blI0OVJBcDY3NnhQS0VJNjk4ZTZOaVVjVXhJMmtQeFFteDJfWmtLMU1ZWjhieVBWSjhreXZ6aVRYUzRBb09vcUpJUmZQS2VBcXlmRTVtZlJoSjYyV3ZubnRvbzh1cnpKM25HWjB3YVZjVmZfZ2dMdnZpYUd5M0l4Ti1VVmJiQ21hTXVpVQ?oc=5"
+title: "Вибори у Відні: соціал-демократи перемогли, праві популісти подвоїли результат"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Вибори у Відні: соціал-демократи перемогли, праві популісти подвоїли свій результат - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiygFBVV95cUxOSnJRanhudmNfcU9XbWFTNlVIT0t3dG9zVnd3UzN2WTVnQ29QUEZDNHBodkgwNTFRYmdlTnZFNDExblpDbFlrSF9UMlRyTTFzNDJUZHZTSEx0UFlZaGVDWUx0c3laNXFQTS1XQUI2SHZYSXZfMlcwbzBEclJTY1JRZzB4UldZZERDX1g5SGltN21HN2RaNndYeGFzRmdFdHVrZGVXb3pFRnY2UENpU052NmZITlFlSDItc2xIcXQ2U05xZTU0aXlqX01B0gHPAUFVX3lxTFBmZ3hpYWM4cGw3M0xmRUVhZzlCcFBxY1NLdU96Tkl2Q29fLUpEdllHR3NwdjM5UmVpTFc4emdpRG84WGFYSml6ZnU0blI0OVJBcDY3NnhQS0VJNjk4ZTZOaVVjVXhJMmtQeFFteDJfWmtLMU1ZWjhieVBWSjhreXZ6aVRYUzRBb09vcUpJUmZQS2VBcXlmRTVtZlJoSjYyV3ZubnRvbzh1cnpKM25HWjB3YVZjVmZfZ2dMdnZpYUd5M0l4Ti1VVmJiQ21hTXVpVQ?oc=5)

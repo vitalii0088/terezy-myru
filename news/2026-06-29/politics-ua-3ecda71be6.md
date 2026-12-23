@@ -1,0 +1,28 @@
+---
+id: "politics-ua-3ecda71be6"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-06-29T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDhRd2hSVV9qbkxJaVdlUW1aa2dxaWRyYkVKdnN6dkNRMFNKQ2cxU2tIempUVmJOam9ta0xOT2pFUklkZlAwZUttYnVFWGtCX1FFbFZqMmZWaFBteWROOWlIMFZDcVZITFMyZUVCOF9yZm5EcDVhSVc5ejFPUGNCbGtWcHY5bUtuZ1ZRMGhUWDRBNWNZX1JpOWo2dlRMVXVhYlhTYlE0eFllc3puQ2YzMTFvaUdIVUk2WVBkM9IBwgFBVV95cUxORzRoWXU0WU1mMWJfSF95WVR1ejY2cG1JaGRPa2FiMi1kdkwxTDJycHFFRzNUOVA0Q0o0QUVCb0YwSmM0Mm5qa2VRV21RanhpVUtHUEo1NG1laG9fM3BBWXl1NzU2TmRSTzRKdTc0cTl2dUl4ampZbUtodGl3RGdmVFN3TVFaTk1MeTh6VTBwbHpUXzRRXzlabHdaM0FRbVNJX0l1WnpRY2ItdlVKUFhlMzEtNHdqblA4b1Y3MGp5bG1WZw?oc=5"
+title: "НАБУ затримало народного депутата за одержання хабара"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+НАБУ затримало народного депутата за одержання хабара
+
+## Чому на цій шальці
+
+Корупційна справа з внутрішньої політики, яка не змінює перебіг війни чи переговорів.
+
+## Оригінал
+
+> НАБУ затримало народного депутата, обвинуваченого в одержанні хабаря - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDhRd2hSVV9qbkxJaVdlUW1aa2dxaWRyYkVKdnN6dkNRMFNKQ2cxU2tIempUVmJOam9ta0xOT2pFUklkZlAwZUttYnVFWGtCX1FFbFZqMmZWaFBteWROOWlIMFZDcVZITFMyZUVCOF9yZm5EcDVhSVc5ejFPUGNCbGtWcHY5bUtuZ1ZRMGhUWDRBNWNZX1JpOWo2dlRMVXVhYlhTYlE0eFllc3puQ2YzMTFvaUdIVUk2WVBkM9IBwgFBVV95cUxORzRoWXU0WU1mMWJfSF95WVR1ejY2cG1JaGRPa2FiMi1kdkwxTDJycHFFRzNUOVA0Q0o0QUVCb0YwSmM0Mm5qa2VRV21RanhpVUtHUEo1NG1laG9fM3BBWXl1NzU2TmRSTzRKdTc0cTl2dUl4ampZbUtodGl3RGdmVFN3TVFaTk1MeTh6VTBwbHpUXzRRXzlabHdaM0FRbVNJX0l1WnpRY2ItdlVKUFhlMzEtNHdqblA4b1Y3MGp5bG1WZw?oc=5)

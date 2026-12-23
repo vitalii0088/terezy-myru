@@ -1,0 +1,28 @@
+---
+id: "politics-ua-d098d5e176"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-05-12T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWhPVkNzMWlYanI2SmVVdGwtSEhSRzN6NHdhR09SNGdlbmNlWTJiSXVVZFp0ZlJVdng0SVYzcEM2TmcyQjF4QzgyVjJkQmotSG45OGJoUS1OR3FxX193SFNQTGk3UHpGalBrcDBpc1dWRWlJWm1zOUhXNDl5YTRnLTRscXNBVnRQVjlIV012Y1h2QVE4akRtbGNSYmVMVFl2YlFKTnpmejhJSWt1ZVl2QUt2VVo4eWhYaXA4eXlseTVXam_SAcgBQVVfeXFMUFJhQWtBc3Rod3pISzBXWFVHcXFSUWhWM2l2ZDE1ZHpGMEZtOWJSTUNyODZGTERYbTd5N29lbXNmZWJTSHVuTWtjS0M3MVhoZlJLeS1sWGxNTlFHM3E3VURSSk5TeDRxZmVNRU4tSW5vSGw5NnVic0N0NzFUN2RfMENQRjk0Yzl1RFBEbEpJTjRuTlppTUFFajhrZEpRTmRUWTF5ZHFCaW5xUldld2JmNVR2ZGhYd2s3c0pxY1M4c2s4RTJaTkQ4NVQ?oc=5"
+title: "Клименко: президент не фігурував і не фігурує у досудовому розслідуванні"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Клименко заявляє, що президент не фігурував і не фігурує у досудовому розслідуванні.
+
+## Чому на цій шальці
+
+Заява у внутрішній корупційній справі без впливу на війну чи переговори.
+
+## Оригінал
+
+> Президент не фігурував і не фігурує у досудовому розслідуванні - Клименко - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWhPVkNzMWlYanI2SmVVdGwtSEhSRzN6NHdhR09SNGdlbmNlWTJiSXVVZFp0ZlJVdng0SVYzcEM2TmcyQjF4QzgyVjJkQmotSG45OGJoUS1OR3FxX193SFNQTGk3UHpGalBrcDBpc1dWRWlJWm1zOUhXNDl5YTRnLTRscXNBVnRQVjlIV012Y1h2QVE4akRtbGNSYmVMVFl2YlFKTnpmejhJSWt1ZVl2QUt2VVo4eWhYaXA4eXlseTVXam_SAcgBQVVfeXFMUFJhQWtBc3Rod3pISzBXWFVHcXFSUWhWM2l2ZDE1ZHpGMEZtOWJSTUNyODZGTERYbTd5N29lbXNmZWJTSHVuTWtjS0M3MVhoZlJLeS1sWGxNTlFHM3E3VURSSk5TeDRxZmVNRU4tSW5vSGw5NnVic0N0NzFUN2RfMENQRjk0Yzl1RFBEbEpJTjRuTlppTUFFajhrZEpRTmRUWTF5ZHFCaW5xUldld2JmNVR2ZGhYd2s3c0pxY1M4c2s4RTJaTkQ4NVQ?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-f7a9f0288a"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-03-10T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaGFuZXdGekpfTGFwbHRWOGFkbnZLeXM2RFRUQ0VhNFBPX2hyNG9zbld4dndNMzQ0ekdKUG9nb3dxMzFwME5rZGY3eTE3eWk5c2JjNldwcGVYOHg5ODFjbG5nUURMek5kQzR4WHptT21fOFgyYUU5OHpRTnRFUXNDelhtMjg3eHlVVjVOUElwWjNqZnFsYXkxbnJoS29Jb29RRk5HZGxZdDdyUS1qTDRXWWVTTndnS05nZzlvbDRralZNTkgydG1SbFN1d0pVR3daWmV5QVZrQWd0Qkl5UnE40gHkAUFVX3lxTE1IbGJ2U2lkaGhCY0diOFY1ZnI3R1JEcU5YRjUtcVRmODNuNjRNSVl4QUxaS2FJMVJ5XzNkMnY5MmRlc2V1UzJweEJrTkhmSF9Ba2VWLTF5X1BRVlc4MVN6X2NzSzZ6a0tUOWZzRTA1Q1hVbW96QVJzQ1pFcG8wN3hWMlozd05LdnIyM2V1dEotdGJheVlCZ2hhX0lUOGtSSHlIaFQzb3RDTy1nWFJGZ0tTbTZ3aFhEbG83amhqZlM5Yi1IbFBKU1otRjBJeUpPRGNRR0RleGx2eHAtS0RfczhtRVhFYQ?oc=5"
+title: "Дайджест пропаганди за 7–9 березня 2025 року"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Дайджест пропаганди за 7–9 березня 2025 року
+
+## Чому на цій шальці
+
+Огляд пропаганди без нової дії, тож вага мінімальна.
+
+## Оригінал
+
+> Чи знайде Кремль у Мохаммада Шаріфулли «візитку Яроша»: дайджест пропаганди за 7 – 9 березня 2025
+
+[Джерело](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaGFuZXdGekpfTGFwbHRWOGFkbnZLeXM2RFRUQ0VhNFBPX2hyNG9zbld4dndNMzQ0ekdKUG9nb3dxMzFwME5rZGY3eTE3eWk5c2JjNldwcGVYOHg5ODFjbG5nUURMek5kQzR4WHptT21fOFgyYUU5OHpRTnRFUXNDelhtMjg3eHlVVjVOUElwWjNqZnFsYXkxbnJoS29Jb29RRk5HZGxZdDdyUS1qTDRXWWVTTndnS05nZzlvbDRralZNTkgydG1SbFN1d0pVR3daWmV5QVZrQWd0Qkl5UnE40gHkAUFVX3lxTE1IbGJ2U2lkaGhCY0diOFY1ZnI3R1JEcU5YRjUtcVRmODNuNjRNSVl4QUxaS2FJMVJ5XzNkMnY5MmRlc2V1UzJweEJrTkhmSF9Ba2VWLTF5X1BRVlc4MVN6X2NzSzZ6a0tUOWZzRTA1Q1hVbW96QVJzQ1pFcG8wN3hWMlozd05LdnIyM2V1dEotdGJheVlCZ2hhX0lUOGtSSHlIaFQzb3RDTy1nWFJGZ0tTbTZ3aFhEbG83amhqZlM5Yi1IbFBKU1otRjBJeUpPRGNRR0RleGx2eHAtS0RfczhtRVhFYQ?oc=5)

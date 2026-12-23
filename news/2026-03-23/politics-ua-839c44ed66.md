@@ -1,0 +1,20 @@
+---
+id: "politics-ua-839c44ed66"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-03-23T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWmh6bmZ5bElOZTNpVnZtWDRQRzNNd3RGeGhVankyTWRNZk1fdlgzMmZ4ZU5CWjlXQU96bVJSX19wVGpISzRUbXc5akNmOHNSSGM1S1k3dEJzbHhBYnJYSzJNdzFwT0dZRmp3QVdoam5jbl9Pc2t0TWhzUnVONEhuM2NFWUpSWHFfekotQXV3dnFfMDUzM1RmYmZVUWNSZUZBUGlzbE1nc0d4cllvREI4QTZsMzF5OFFYTERYeNIBwgFBVV95cUxPdnQyX0o2UjZMWWVTb3liTk5wUjZMcE9mY1E0bVNhNUh2SkZ0RVpmaW9lZGxiYWhDVVRrSzJINTZJRDBtMDVRS1NZQUJ0NzdjRVNmOF9sMjcxQmhlNENjV3RzV3h3WlBxVUN4aXJaZWJOMWM1U1lueHZyT0RLSklKUXpnblZ1Q3JnQ0VyYmRjWVlHZXNyYWwydjdubG5xc1NoUDhpaEExbmJwWlhlTzZfQ1FmbWVfdHBkcWh1a29vMnUtZw?oc=5"
+title: "Віта Коваленко, депутатка міської ради Дордрехта"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Віта Коваленко, депутатка міської ради нідерландського міста Дордрехт - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWmh6bmZ5bElOZTNpVnZtWDRQRzNNd3RGeGhVankyTWRNZk1fdlgzMmZ4ZU5CWjlXQU96bVJSX19wVGpISzRUbXc5akNmOHNSSGM1S1k3dEJzbHhBYnJYSzJNdzFwT0dZRmp3QVdoam5jbl9Pc2t0TWhzUnVONEhuM2NFWUpSWHFfekotQXV3dnFfMDUzM1RmYmZVUWNSZUZBUGlzbE1nc0d4cllvREI4QTZsMzF5OFFYTERYeNIBwgFBVV95cUxPdnQyX0o2UjZMWWVTb3liTk5wUjZMcE9mY1E0bVNhNUh2SkZ0RVpmaW9lZGxiYWhDVVRrSzJINTZJRDBtMDVRS1NZQUJ0NzdjRVNmOF9sMjcxQmhlNENjV3RzV3h3WlBxVUN4aXJaZWJOMWM1U1lueHZyT0RLSklKUXpnblZ1Q3JnQ0VyYmRjWVlHZXNyYWwydjdubG5xc1NoUDhpaEExbmJwWlhlTzZfQ1FmbWVfdHBkcWh1a29vMnUtZw?oc=5)

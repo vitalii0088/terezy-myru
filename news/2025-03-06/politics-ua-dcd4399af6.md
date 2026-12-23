@@ -1,0 +1,28 @@
+---
+id: "politics-ua-dcd4399af6"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-03-06T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYVNPNEMwdmxSZDhZanc5Y2E0akhDVENvNzlCWjNZU2t1MVpTTTFyMU5YeG1sY2I5OUdzS25GbXpoTUpDNXpWZFY3WFM3Q0pTMjRSaU9Ed1RTYUQxcm1kZV9zUVlDUzcxWW5KZ3dzUGRUampzMXRYRHUwTy13cFRRMWZKUTM4V2hfdW15VHRHLVdZVHJjVzgweTBSNFdvTUN6ZmtFWC1YQUp2Q1hFRHlzaVRwa1EwdXRQM0t5WTBKdzgzNkFQbFd4RWd1b1lZQdIB0wFBVV95cUxNMVJGekZZM1VYQlhscDVSNEVGVnZFY1lUQ29DOGl3dG9oSXZFOXNVTzVxTmNNbV81dko1aE9JUFVUV3FwLXpmeG1ESTBtdnBhWjcwM2dYM1NwU1kzVERjdmtBM2xmcE13VTNQTk5TcjRFZGxYSGYtckJpUzBJOHJQeHpwS180SVE0TDlPNnZaanRPY3lMWlBjRkJCU1BacWhqZUFHeF9aUnNwRFBRd2d1R244RnlIM3JPakdIMFBPdnljTWJJaVF6bGMtRDZ4QjdwR0pZ?oc=5"
+title: "Юрчишин розповів про відповідь Росії на запит щодо журналістки Рощиної"
+pan: "neutral"
+weight: 1
+theme: "captives"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Юрчишин розповів про відповідь Росії на запит щодо журналістки Рощиної
+
+## Чому на цій шальці
+
+Відповідь на запит без відомого результату.
+
+## Оригінал
+
+> Юрчишин розповів, що в Росії відповіли на запит України про журналістку Рощину - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMizgFBVV95cUxNYVNPNEMwdmxSZDhZanc5Y2E0akhDVENvNzlCWjNZU2t1MVpTTTFyMU5YeG1sY2I5OUdzS25GbXpoTUpDNXpWZFY3WFM3Q0pTMjRSaU9Ed1RTYUQxcm1kZV9zUVlDUzcxWW5KZ3dzUGRUampzMXRYRHUwTy13cFRRMWZKUTM4V2hfdW15VHRHLVdZVHJjVzgweTBSNFdvTUN6ZmtFWC1YQUp2Q1hFRHlzaVRwa1EwdXRQM0t5WTBKdzgzNkFQbFd4RWd1b1lZQdIB0wFBVV95cUxNMVJGekZZM1VYQlhscDVSNEVGVnZFY1lUQ29DOGl3dG9oSXZFOXNVTzVxTmNNbV81dko1aE9JUFVUV3FwLXpmeG1ESTBtdnBhWjcwM2dYM1NwU1kzVERjdmtBM2xmcE13VTNQTk5TcjRFZGxYSGYtckJpUzBJOHJQeHpwS180SVE0TDlPNnZaanRPY3lMWlBjRkJCU1BacWhqZUFHeF9aUnNwRFBRd2d1R244RnlIM3JPakdIMFBPdnljTWJJaVF6bGMtRDZ4QjdwR0pZ?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-375a112f3a"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-08-19T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQWZuSFV3TVNadzFYVkNNY0JLSFRIeTRONDFNamRub3htTnR6TDd2WW1qaWt4MEI2M25rTzZ5a1ZCZmdXYlBHek51OTRUcXlmanZoMWFwZmhKM1NlU004Vjg4RlQ5cENrUUxiaF9EMWtvU0VHQ2ltOTRKeFpkNEZtZ1lkY3A0NUpRYjBoZ0o5ZVJ4LWZmZXJ6RnEyVHVITU1HM2ZsSkx3RW5ZWU5CcTlDM2FHV3Z5MUx4cWVj0gHAAUFVX3lxTE8tbk1hTTdrUEFSLXZtQWlZZzVscUNGQm1sbXhzUVRZUkVXX3NldzRIVU01VU0zZHhhSlZCXzZKUy1qSXVSTVFlU2lYdFNUMmx1bGVnNThkTXdBTjJEM2pDVnVnSXV0ejlfWlphd0pzMXpYaFhDaVgtbUlGVlBNYjZaakpVZDdCMnJmQi1BdWRVenN5ZXQ3ZWFWb1NqdFJxd29wV1RkdExrX0oyRFpuNWlaLVdqTi1qRi1zRDhmSGJqRA?oc=5"
+title: "НАБУ проводить слідчі дії у заступниці керівника ОП Мудрої"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+НАБУ проводить слідчі дії у заступниці керівника ОП Мудрої
+
+## Чому на цій шальці
+
+Корупційна справа у високопосадовиці, важлива для політики, але не для переговорів.
+
+## Оригінал
+
+> НАБУ проводить слідчі дії у заступниці керівника ОП Мудрої - джерело - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQWZuSFV3TVNadzFYVkNNY0JLSFRIeTRONDFNamRub3htTnR6TDd2WW1qaWt4MEI2M25rTzZ5a1ZCZmdXYlBHek51OTRUcXlmanZoMWFwZmhKM1NlU004Vjg4RlQ5cENrUUxiaF9EMWtvU0VHQ2ltOTRKeFpkNEZtZ1lkY3A0NUpRYjBoZ0o5ZVJ4LWZmZXJ6RnEyVHVITU1HM2ZsSkx3RW5ZWU5CcTlDM2FHV3Z5MUx4cWVj0gHAAUFVX3lxTE8tbk1hTTdrUEFSLXZtQWlZZzVscUNGQm1sbXhzUVRZUkVXX3NldzRIVU01VU0zZHhhSlZCXzZKUy1qSXVSTVFlU2lYdFNUMmx1bGVnNThkTXdBTjJEM2pDVnVnSXV0ejlfWlphd0pzMXpYaFhDaVgtbUlGVlBNYjZaakpVZDdCMnJmQi1BdWRVenN5ZXQ3ZWFWb1NqdFJxd29wV1RkdExrX0oyRFpuNWlaLVdqTi1qRi1zRDhmSGJqRA?oc=5)

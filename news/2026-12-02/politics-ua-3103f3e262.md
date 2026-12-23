@@ -1,0 +1,28 @@
+---
+id: "politics-ua-3103f3e262"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-02T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTTRrczBJVnZZb0RQSWZlcHVZVmEtcXVZY2tkNzVSaGtGQWUxUlFLaFRMUlpXUFI4MEdrQWF1Tm1DZ1VWTUVjN1JXa3hCVmx5QWpic2daZVNBWmlXTVVqTjBiUTNRcTQ0NnVFSFc4ZFNYRFJYVXBMcEZJaWE3U2wzaXlZeTRsUm1yR2Ztd2VadUppUi0yVWVDRmJDTy16UlJYQlN5NXpLQkEtNDh0OU9MblpULUdiUE8xUkFxSld4TXZwLWowQ2dwQi1jZ3dHS01vclc00gHYAUFVX3lxTE8tWjVLWktoNnpZN2x4eEhOYWlhWGJDVE5TcmRtSmtIR1hqWjlVeldMZzFoeG9zeFh6eXplNEdEZ3NDZHVaN1pHVjNaRjJPWUEyTjEwdE1mX0VNWnB0NVplcmVRZk5xYWp1SmNNeWt5RXZPNVBJTFhocXRlUTlodjBFWGxJbmxoSlFzdjI1N1Z2R254ZkNjMEdzaUlyWlVnMEVPai1naFM3QUxvSW5VWlY4UjFfYm01SlN3UmlPSjBkYWxWNVRaU2M4MFdENDNlNE94dXdSM0JUaQ?oc=5"
+title: "Рада Європи відзначила прогрес України в боротьбі з корупцією попри війну"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У Раді Європи відзначили прогрес України у реформах боротьби з корупцією попри війну.
+
+## Чому на цій шальці
+
+Оцінка внутрішніх реформ без безпосереднього впливу на переговори, тому нейтрально.
+
+## Оригінал
+
+> Боротьба з корупцією: у Раді Європи відзначили прогрес України у реформах попри війну - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTTRrczBJVnZZb0RQSWZlcHVZVmEtcXVZY2tkNzVSaGtGQWUxUlFLaFRMUlpXUFI4MEdrQWF1Tm1DZ1VWTUVjN1JXa3hCVmx5QWpic2daZVNBWmlXTVVqTjBiUTNRcTQ0NnVFSFc4ZFNYRFJYVXBMcEZJaWE3U2wzaXlZeTRsUm1yR2Ztd2VadUppUi0yVWVDRmJDTy16UlJYQlN5NXpLQkEtNDh0OU9MblpULUdiUE8xUkFxSld4TXZwLWowQ2dwQi1jZ3dHS01vclc00gHYAUFVX3lxTE8tWjVLWktoNnpZN2x4eEhOYWlhWGJDVE5TcmRtSmtIR1hqWjlVeldMZzFoeG9zeFh6eXplNEdEZ3NDZHVaN1pHVjNaRjJPWUEyTjEwdE1mX0VNWnB0NVplcmVRZk5xYWp1SmNNeWt5RXZPNVBJTFhocXRlUTlodjBFWGxJbmxoSlFzdjI1N1Z2R254ZkNjMEdzaUlyWlVnMEVPai1naFM3QUxvSW5VWlY4UjFfYm01SlN3UmlPSjBkYWxWNVRaU2M4MFdENDNlNE94dXdSM0JUaQ?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-d306f4ae61"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-04-10T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNHIxN1BuQkNfSTBGSG5Jcl8zcExnLU9xdkdZbi1lZkxHaEdPMW5iQUFIeXJaNU1FbXhyc3dPaWVNQW43ajEyRllQMS04bWxuZVJmd1U0Y1JLQkdNdmRYcVhGZ3NZSC11SDlBVWVSNjdOWUZtUWVBWF92dHhsWUotVzNrbGZTRFZPZUhuUy05WE9hajlLeURaNEpmd0FVZUxtSWhmbkdXY3g4dXpDMERYdnotd2V6emRoS2JhTzVwcVc0QVRrZGhIWFlfazVrbzBhWl9XVFF6b2_SAd4BQVVfeXFMT3A0eW4wOHNyYU9CNXlGa3M5a2puZXF4NFRMSHVodEdjeGFtVG1ORUxTQzQyUlMtWE02Vng2VTlHUG96SkF4VFNHVUpWYTB3ZUVuQjNMLURxNnpOekN6QVJvdmgtSno5NnkyaVU2ck44ZjlFZkhhYnNwZjhVeU5VVE91RG9vcER0S1BRS0lMSWpPZ2h3MW9FZHNZbDJDSW95ZjBLUDJ5Q0NRQUhDQnlIand5ZWlnS1EzRGRQYjhzUXY3OUJmTFNSMFZVMU11NUJEcDJheWRPUDBQaHBfdW5n?oc=5"
+title: "Веніславський: доплати військовим у 30 тисяч потребують пошуку коштів"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Веніславський: доплати військовим у 30 тисяч потребують пошуку коштів
+
+## Чому на цій шальці
+
+Внутрішнє фінансування армії, що не зсуває терези.
+
+## Оригінал
+
+> 30 тисяч для військових: Веніславський каже, що для доплат треба шукати гроші - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNHIxN1BuQkNfSTBGSG5Jcl8zcExnLU9xdkdZbi1lZkxHaEdPMW5iQUFIeXJaNU1FbXhyc3dPaWVNQW43ajEyRllQMS04bWxuZVJmd1U0Y1JLQkdNdmRYcVhGZ3NZSC11SDlBVWVSNjdOWUZtUWVBWF92dHhsWUotVzNrbGZTRFZPZUhuUy05WE9hajlLeURaNEpmd0FVZUxtSWhmbkdXY3g4dXpDMERYdnotd2V6emRoS2JhTzVwcVc0QVRrZGhIWFlfazVrbzBhWl9XVFF6b2_SAd4BQVVfeXFMT3A0eW4wOHNyYU9CNXlGa3M5a2puZXF4NFRMSHVodEdjeGFtVG1ORUxTQzQyUlMtWE02Vng2VTlHUG96SkF4VFNHVUpWYTB3ZUVuQjNMLURxNnpOekN6QVJvdmgtSno5NnkyaVU2ck44ZjlFZkhhYnNwZjhVeU5VVE91RG9vcER0S1BRS0lMSWpPZ2h3MW9FZHNZbDJDSW95ZjBLUDJ5Q0NRQUhDQnlIand5ZWlnS1EzRGRQYjhzUXY3OUJmTFNSMFZVMU11NUJEcDJheWRPUDBQaHBfdW5n?oc=5)

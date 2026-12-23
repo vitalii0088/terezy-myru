@@ -1,0 +1,20 @@
+---
+id: "politics-ua-c6b25bd092"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-10-27T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUWVWSlNUMkFGWkdKUXhLOVVBd2JPOVNOYWRJZUNHQ0ZfNGhOY3hBSDRqV29jcVRXS2lSd3AzN0ZPNlVKWXpwSFI3enhBOUxlY1pjNlh6enAwS2FndmVJV0N0cWpYall6YmllYUpFd3NTRFB4UVJkeVJIaXh6ZlZ5U0FnWEVRT2xEbHB6V1pCLV9tUWPSAZgBQVVfeXFMTzYtclp1S2FWQkFqY29oaklkMW91R0Zza2NBbXg4TElBMVhZTHR5NlppSEJLOXVUYTVCVmVZS1I2dHlQWmlwLUd6aFJHN1BjRFlIMUNnSHZYS2tUeGFqa3ZubnE3NmVlMTd0SkxOMXdYc2MzWWMzdXgwSjktNTBheXV4ZXlzQldiUDhYeXRuQjY2czNVcUNybUg?oc=5"
+title: "В Ізраїлі пройшли парламентські вибори"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> В Ізраїлі проходять парламентські вибори - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMikwFBVV95cUxNUWVWSlNUMkFGWkdKUXhLOVVBd2JPOVNOYWRJZUNHQ0ZfNGhOY3hBSDRqV29jcVRXS2lSd3AzN0ZPNlVKWXpwSFI3enhBOUxlY1pjNlh6enAwS2FndmVJV0N0cWpYall6YmllYUpFd3NTRFB4UVJkeVJIaXh6ZlZ5U0FnWEVRT2xEbHB6V1pCLV9tUWPSAZgBQVVfeXFMTzYtclp1S2FWQkFqY29oaklkMW91R0Zza2NBbXg4TElBMVhZTHR5NlppSEJLOXVUYTVCVmVZS1I2dHlQWmlwLUd6aFJHN1BjRFlIMUNnSHZYS2tUeGFqa3ZubnE3NmVlMTd0SkxOMXdYc2MzWWMzdXgwSjktNTBheXV4ZXlzQldiUDhYeXRuQjY2czNVcUNybUg?oc=5)

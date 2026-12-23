@@ -1,0 +1,20 @@
+---
+id: "politics-ua-6ffe64bd8f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-12-04T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmw4ZmJ5bHdqeklKTVZueGdiVzkxU2lnd190UVdNRndFR0lscTFfX19FNUNaT2RlUnVlb1h0OEJlUnYwU2s1bDBmS2Q3NlJySmdWWldqMjJrUFFFSEFocXBQRVZxaFF4M2Zuc1lZaWJlMnZIeExVVjZKekoxMy03cm1qRGxHdUZwUnp2V3JEMHdsaGvSAZgBQVVfeXFMT1lBU3Z3dWVGcDAtZ3JWV1h0Y3pQUVB1cldHMlF5M1owR193U0gwSkdRVGxDQWNVcENmVDNWeEJpRWtRLTBfaHhidlljVlFyY3dtUWh1c0hwaXhVSHBLSVJBLXdOQWZyQWNfZzlqS0FMeVROZ19GRGVRSzc4QXhRaFRZbzBaOG1kZlJIWUktd3hqU01lSW5CVlA?oc=5"
+title: "Президентом Намібії вперше стала жінка - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Президентом Намібії вперше стала жінка - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMikwFBVV95cUxNQmw4ZmJ5bHdqeklKTVZueGdiVzkxU2lnd190UVdNRndFR0lscTFfX19FNUNaT2RlUnVlb1h0OEJlUnYwU2s1bDBmS2Q3NlJySmdWWldqMjJrUFFFSEFocXBQRVZxaFF4M2Zuc1lZaWJlMnZIeExVVjZKekoxMy03cm1qRGxHdUZwUnp2V3JEMHdsaGvSAZgBQVVfeXFMT1lBU3Z3dWVGcDAtZ3JWV1h0Y3pQUVB1cldHMlF5M1owR193U0gwSkdRVGxDQWNVcENmVDNWeEJpRWtRLTBfaHhidlljVlFyY3dtUWh1c0hwaXhVSHBLSVJBLXdOQWZyQWNfZzlqS0FMeVROZ19GRGVRSzc4QXhRaFRZbzBaOG1kZlJIWUktd3hqU01lSW5CVlA?oc=5)

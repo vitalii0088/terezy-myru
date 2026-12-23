@@ -1,0 +1,28 @@
+---
+id: "politics-ua-f4125f1d93"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-11-06T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMWlUOVBCajEySUwtNnJOZ1U2aENWUU40T1NTZU9nWTFJaGFtbTJ2eElySHF5MW40M0t2ZEw0Q29Pa1VpXzhNNl9qZ28wQ01tZ1lWcGpWU2s4SmxsX3F2aTA2NExKVktZQUdkMnFFamczd1dSVFJBNzF1MnJFRHItOU9BVzhoTXU5THBxS294b0pGZERZR0x0blpCbkxFODI4SzNsc2JReEg2RnZCSG5VQ2haMVdpekVJVUNkXzVGNVI0QjNjQUc5QVlwZEpHUVBT0gHWAUFVX3lxTFA1eVZkYlFLS05YaXFUUTVQM1IybXhEQ3ozRE5Jc2UyMF9uN25qb0Y1SlFYN3lKaWVmYmlnSHBKQy1QMl9oV2pIUTl6bUdtOGFYNmV6VjFSOHBrMUpTT2ZCQVVGdl9naWp5TjVwQUVwb2Q2R1RkQjJyZFFtWXZBd0pNQldDMDFsQUN6Mk1EQTF5cDhkdE84cnBXblRnVTlRdHVQZ3JmZll2QmRheVJlcUhVV1poVm1wWjZmVXdWWXJGMjd0WU9ITTV1ejRxakZubUdRb3Y0d3c?oc=5"
+title: "НАБУ: нарkokартель «Хімпром» планував підкупити міністра Клименка"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+НАБУ: нарkokартель «Хімпром» планував підкупити міністра Клименка
+
+## Чому на цій шальці
+
+Корупційна справа з можливим підкупом посадовця; внутрішня політика без прямого впливу на угоду.
+
+## Оригінал
+
+> Наркокартель «Хімпром» планував підкупити міністра Клименка через його оточення - НАБУ - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMWlUOVBCajEySUwtNnJOZ1U2aENWUU40T1NTZU9nWTFJaGFtbTJ2eElySHF5MW40M0t2ZEw0Q29Pa1VpXzhNNl9qZ28wQ01tZ1lWcGpWU2s4SmxsX3F2aTA2NExKVktZQUdkMnFFamczd1dSVFJBNzF1MnJFRHItOU9BVzhoTXU5THBxS294b0pGZERZR0x0blpCbkxFODI4SzNsc2JReEg2RnZCSG5VQ2haMVdpekVJVUNkXzVGNVI0QjNjQUc5QVlwZEpHUVBT0gHWAUFVX3lxTFA1eVZkYlFLS05YaXFUUTVQM1IybXhEQ3ozRE5Jc2UyMF9uN25qb0Y1SlFYN3lKaWVmYmlnSHBKQy1QMl9oV2pIUTl6bUdtOGFYNmV6VjFSOHBrMUpTT2ZCQVVGdl9naWp5TjVwQUVwb2Q2R1RkQjJyZFFtWXZBd0pNQldDMDFsQUN6Mk1EQTF5cDhkdE84cnBXblRnVTlRdHVQZ3JmZll2QmRheVJlcUhVV1poVm1wWjZmVXdWWXJGMjd0WU9ITTV1ejRxakZubUdRb3Y0d3c?oc=5)

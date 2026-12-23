@@ -1,0 +1,28 @@
+---
+id: "politics-ua-d32235d098"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-07-20T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSmdjZ3ZZOHNmTWp4dkxSQ0wxZDB3QXg0a2JyQkpfZFVVS0RVZXAxUXpCSXZuMEVObkx3NHlhNm0taUNuZmtZTjlJQ2g4cTd6V1pNVFk2X0VvRUEtcWpKSnNpTnhxVjVUQVNSNlhYa2lVb05tRnVqNGpEMVdpbFoxbzZOVEpMNE50ZVJXbm15S19QMk51TlBzd2UxT25yNE1hRTJhQlZJT3JwazlVRGQxYktpMER3V3Rqak5lUkZqS091dFh4VXVqa2JZTdIB0AFBVV95cUxNTlhjMDdKU0VqYnRJd3VjWEdoRVVqWXRXem1RbktQRjFJd1M1ZmxjeGluTG9UUG5ROVBJTThsbE50RzJDdHNSWVpYcW9xN0I2TmxvRkZHbTlKSlIxMFRyQks2MWs4dXE3Q1hTQ1d0Wi1uemN5SndTOGNubGVZaUVWR19fVjFBVEpEdWR6Z3JBVXJ3WGt3NmQxZmlSeXFoRnVGdmJhNmtZdV9PMjgtc1lkaDhLc1ZTNVRSS1hWd25RSDNEVktYeHRQZW9xSjhyN0Zl?oc=5"
+title: "Корецький представив новопризначеного міністра Вигівського особовому складу МВС"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Новопризначеного міністра внутрішніх справ Вигівського представлено особовому складу відомства.
+
+## Чому на цій шальці
+
+Внутрішня кадрова подія без прямого впливу на переговори чи бойові дії.
+
+## Оригінал
+
+> Корецький представив новопризначеного міністра Вигівського особовому складу МВС - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiywFBVV95cUxQSmdjZ3ZZOHNmTWp4dkxSQ0wxZDB3QXg0a2JyQkpfZFVVS0RVZXAxUXpCSXZuMEVObkx3NHlhNm0taUNuZmtZTjlJQ2g4cTd6V1pNVFk2X0VvRUEtcWpKSnNpTnhxVjVUQVNSNlhYa2lVb05tRnVqNGpEMVdpbFoxbzZOVEpMNE50ZVJXbm15S19QMk51TlBzd2UxT25yNE1hRTJhQlZJT3JwazlVRGQxYktpMER3V3Rqak5lUkZqS091dFh4VXVqa2JZTdIB0AFBVV95cUxNTlhjMDdKU0VqYnRJd3VjWEdoRVVqWXRXem1RbktQRjFJd1M1ZmxjeGluTG9UUG5ROVBJTThsbE50RzJDdHNSWVpYcW9xN0I2TmxvRkZHbTlKSlIxMFRyQks2MWs4dXE3Q1hTQ1d0Wi1uemN5SndTOGNubGVZaUVWR19fVjFBVEpEdWR6Z3JBVXJ3WGt3NmQxZmlSeXFoRnVGdmJhNmtZdV9PMjgtc1lkaDhLc1ZTNVRSS1hWd25RSDNEVktYeHRQZW9xSjhyN0Zl?oc=5)

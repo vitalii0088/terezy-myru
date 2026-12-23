@@ -1,0 +1,28 @@
+---
+id: "politics-ua-e4118db957"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-14T13:35:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQy15RkxMZDI3a3BwOGJRYm9YOWJEbVcyb0tQb25lejY2eGZhZGk1eDd0UF9ySlY2OEJvcXNNa3FSRjBwamVfbEJsNTlZLXRTT2swZDdoVy1fcGg0dmRQUHQwa0tHeG5ZcHE2QXpRMFpqUHpTMEI1eXZuX09xRnNEM0JYM2g3UXg0a0hNdnN0N3lBbWFPWGQzMDBWaFEzamtaMmFOVkN0UVdkTVBwdmJ5ZEpqTW9FS0FPZE55NmVjQnFpUFFIYkd1b3gyUm3SAdIBQVVfeXFMTTBibUdka2Q1V1dfRmdmSXUxZVZEZHF5X0lwLTJBSlVidFNKQl9oWkpsQlNnbnJuNlFrcjB5Zk1oUUppR3V5ZjdxUmVxSGwzdjI3dUdtMDU3b0VrTmZCRURsZEVCQjdjOWZxM3VsOVI1eWIxUHF0SThsOTlyOTB1Vmx5MG4wUmFYT1NxdVUzemRsZGFVTlUzYjA3dV85ZTFVRHZVNFJodzhHVDR5anhMZUJ6QUR2c04zeExmeHJrS2szWVM2UFlGb0J0SGlJeS1sNnF3?oc=5"
+title: "Україна посіла дев'яте місце в індексі конфліктів ACLED"
+pan: "neutral"
+weight: 1
+rubric: 3
+theme: "other"
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Україна посіла дев'яте місце в індексі конфліктів ACLED
+
+## Чому на цій шальці
+
+Статистичний огляд без дій сторін.
+
+## Оригінал
+
+> Україна посіла дев’яте місце у світовому Індексі конфліктів ACLED, на першому М’янма
+
+[Джерело](https://news.google.com/rss/articles/CBMizAFBVV95cUxQQy15RkxMZDI3a3BwOGJRYm9YOWJEbVcyb0tQb25lejY2eGZhZGk1eDd0UF9ySlY2OEJvcXNNa3FSRjBwamVfbEJsNTlZLXRTT2swZDdoVy1fcGg0dmRQUHQwa0tHeG5ZcHE2QXpRMFpqUHpTMEI1eXZuX09xRnNEM0JYM2g3UXg0a0hNdnN0N3lBbWFPWGQzMDBWaFEzamtaMmFOVkN0UVdkTVBwdmJ5ZEpqTW9FS0FPZE55NmVjQnFpUFFIYkd1b3gyUm3SAdIBQVVfeXFMTTBibUdka2Q1V1dfRmdmSXUxZVZEZHF5X0lwLTJBSlVidFNKQl9oWkpsQlNnbnJuNlFrcjB5Zk1oUUppR3V5ZjdxUmVxSGwzdjI3dUdtMDU3b0VrTmZCRURsZEVCQjdjOWZxM3VsOVI1eWIxUHF0SThsOTlyOTB1Vmx5MG4wUmFYT1NxdVUzemRsZGFVTlUzYjA3dV85ZTFVRHZVNFJodzhHVDR5anhMZUJ6QUR2c04zeExmeHJrS2szWVM2UFlGb0J0SGlJeS1sNnF3?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-e2e2afe1dd"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-03-15T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU3plRkdHU3h1MHJtNGg3bGVTZnlPdkxQd1plRzRkVDhNOTJsNTlCc0xqdWdxQktONlRNTFdTWmhTdG1ndl9qbmxMa2VzU3gwRE1fNEdOMFpBSHJ0WXl6MWQzWmRqdkItOHk5aERhS3FkWW9qUVU4UzFtV0ZJQ2U2bTBOUE91MC1tUDhzY29xUGIxTWlRZ1ltWnpUTVVnTEp0bUUzb28wVGRBMjVwUHlUZWdvd3JaQjIzYkc3REVB0gHDAUFVX3lxTE53eXlNOXV1ZFdQOW9wVTlDVExvMm5EMTFYNGt2YnkxeXdKbXMwallGX0VYWTlVamIzLXJvajlnSzlxWDhfN2RrSHZaSHlkc2thNXhfVTR2TkdEQXh3eXZmM1dsZnptSXNvTTJselhaeldSQlhSSHczRWpvUktxRmJHdy0tZV9JcC1mNnZ1Y2hRUDFXNUdqVkVyWTJSWGZLRnpaX2YweUxGOUZramltRzNUa1BGUVdWb29nQnZ1Vk54bTRPTQ?oc=5"
+title: "Рада дозволила скасовувати запобіжний захід особам, які підуть воювати"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Рада дозволила скасовувати запобіжний захід особам, які підуть воювати
+
+## Чому на цій шальці
+
+Внутрішнє рішення щодо вступу до війська, без прямого ефекту на фронт чи переговори.
+
+## Оригінал
+
+> Рада дозволила скасовувати запобіжний захід особам, які підуть воювати - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivgFBVV95cUxNU3plRkdHU3h1MHJtNGg3bGVTZnlPdkxQd1plRzRkVDhNOTJsNTlCc0xqdWdxQktONlRNTFdTWmhTdG1ndl9qbmxMa2VzU3gwRE1fNEdOMFpBSHJ0WXl6MWQzWmRqdkItOHk5aERhS3FkWW9qUVU4UzFtV0ZJQ2U2bTBOUE91MC1tUDhzY29xUGIxTWlRZ1ltWnpUTVVnTEp0bUUzb28wVGRBMjVwUHlUZWdvd3JaQjIzYkc3REVB0gHDAUFVX3lxTE53eXlNOXV1ZFdQOW9wVTlDVExvMm5EMTFYNGt2YnkxeXdKbXMwallGX0VYWTlVamIzLXJvajlnSzlxWDhfN2RrSHZaSHlkc2thNXhfVTR2TkdEQXh3eXZmM1dsZnptSXNvTTJselhaeldSQlhSSHczRWpvUktxRmJHdy0tZV9JcC1mNnZ1Y2hRUDFXNUdqVkVyWTJSWGZLRnpaX2YweUxGOUZramltRzNUa1BGUVdWb29nQnZ1Vk54bTRPTQ?oc=5)

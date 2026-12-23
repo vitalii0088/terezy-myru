@@ -1,0 +1,28 @@
+---
+id: "politics-ua-4c3698372d"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-11-25T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZnctblI4Qi1MMlYtcmlFR2p5ajZyWU0zcXp4RWxycGR0aWh6R1JxbmxzM2NDWl9WSmd0M0Zzc3lNbWhjVXFzUmhjeVB5M0ZiZlZxb1ZuU2JkeFIwWmlHekpPV3A5cEFYQk1EVWhoYi03b3E1ZXNaNUxOcFlVcHpJZlFIeTFnWGpaV2Yya1piQWpnYmZkVGFqVm0tUFhiaER3b1dRanREeW9KbXFzOWtZaTVOZVloUDNWTlg2NXRVRTE1ZzDSAcgBQVVfeXFMUDRUeFdJejE2QnpsWmdjZjJUQy03MUF3UmhfVmpUN0lCb0JGWXJ6UnNfQ21rMndFakdqTFJZUXBkZVg2S2hpQng2VGQ3Ynl5M0RQVkZNUENnRy1GMU5FZFk5ZzFtdTB3a3JsbEVDZy1GTzE4bVFoMW55enZ5LXBaWjFYN3pybkFydlZqbnZEV2NIemlMR2RxcmVnZ3FybzZpVGd5VGdxU1k5QXFpQUcxbTYwcWxxekdrWHVqX183S3NpS0xGUFJMdjM?oc=5"
+title: "Гончаренко заявляє, що Кривонос і Клименко знову не прийшли на засідання ТСК"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Гончаренко заявляє, що Кривонос і Клименко знову не прийшли на засідання ТСК
+
+## Чому на цій шальці
+
+Внутрішньополітична суперечка без впливу на війну чи переговори.
+
+## Оригінал
+
+> Гончаренко каже, що Кривонос і Клименко знову не прийшли на засідання ТСК - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZnctblI4Qi1MMlYtcmlFR2p5ajZyWU0zcXp4RWxycGR0aWh6R1JxbmxzM2NDWl9WSmd0M0Zzc3lNbWhjVXFzUmhjeVB5M0ZiZlZxb1ZuU2JkeFIwWmlHekpPV3A5cEFYQk1EVWhoYi03b3E1ZXNaNUxOcFlVcHpJZlFIeTFnWGpaV2Yya1piQWpnYmZkVGFqVm0tUFhiaER3b1dRanREeW9KbXFzOWtZaTVOZVloUDNWTlg2NXRVRTE1ZzDSAcgBQVVfeXFMUDRUeFdJejE2QnpsWmdjZjJUQy03MUF3UmhfVmpUN0lCb0JGWXJ6UnNfQ21rMndFakdqTFJZUXBkZVg2S2hpQng2VGQ3Ynl5M0RQVkZNUENnRy1GMU5FZFk5ZzFtdTB3a3JsbEVDZy1GTzE4bVFoMW55enZ5LXBaWjFYN3pybkFydlZqbnZEV2NIemlMR2RxcmVnZ3FybzZpVGd5VGdxU1k5QXFpQUcxbTYwcWxxekdrWHVqX183S3NpS0xGUFJMdjM?oc=5)

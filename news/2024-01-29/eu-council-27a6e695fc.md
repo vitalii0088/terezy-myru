@@ -1,0 +1,20 @@
+---
+id: "eu-council-27a6e695fc"
+source: "eu-council"
+source_name: "Рада ЄС"
+group: "intl"
+published: "2024-01-29T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOWVNKZ3RqQ05wREZzQm4wbG9lbVAySmhnQjNDWDNGazVldXZCVzI5MHN1RU9lM3gySDFocHNpbFRuODYyU3F6dlJ1YTlqTDhrczg1Q016TmwxT3hMV1FIVlA1ckloc2ptRGNQbFV5QzBzWV9heU9hZnpkYmZkQ3k1SnF3Tlg0d05GUmp0c2ExazNuQ3J2TGlhWlZJWFR3WkRoZlVuWUdpVk45Yjl4cmxRZ3Q5cThBajUzWkZMb1NOck9JcWlNSEVxYUdkbGlrM3dxcG1ScXRwWFZlX1JBOFJuci1HRFg4czc2MG10T3ptT3UxcERtV1dqMnRTX2xjV1hkSlRrOEpDRmc2Q09rMmNqNDFTMVF4bDk0V01jYUVibkJsV3h3OFRha01HaGtzVzM5X1dUMDZtOVNBTWw2UTN5STNPemJlMllfV1V3MEZZYzFhQUVCRzFB?oc=5"
+title: "Рада ЄС висловила солідарність з Австралією через кібератаки"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Cyber: Statement by the High Representative on behalf of the European Union, expressing solidarity with Australia on the impact of cyber-attacks against its health sector
+
+[Джерело](https://news.google.com/rss/articles/CBMi1wJBVV95cUxOWVNKZ3RqQ05wREZzQm4wbG9lbVAySmhnQjNDWDNGazVldXZCVzI5MHN1RU9lM3gySDFocHNpbFRuODYyU3F6dlJ1YTlqTDhrczg1Q016TmwxT3hMV1FIVlA1ckloc2ptRGNQbFV5QzBzWV9heU9hZnpkYmZkQ3k1SnF3Tlg0d05GUmp0c2ExazNuQ3J2TGlhWlZJWFR3WkRoZlVuWUdpVk45Yjl4cmxRZ3Q5cThBajUzWkZMb1NOck9JcWlNSEVxYUdkbGlrM3dxcG1ScXRwWFZlX1JBOFJuci1HRFg4czc2MG10T3ptT3UxcERtV1dqMnRTX2xjV1hkSlRrOEpDRmc2Q09rMmNqNDFTMVF4bDk0V01jYUVibkJsV3h3OFRha01HaGtzVzM5X1dUMDZtOVNBTWw2UTN5STNPemJlMllfV1V3MEZZYzFhQUVCRzFB?oc=5)

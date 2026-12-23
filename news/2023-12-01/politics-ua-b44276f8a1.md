@@ -1,0 +1,28 @@
+---
+id: "politics-ua-b44276f8a1"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-12-01T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOUh6RGtHM3liYmZhMTMzV0tVZFpERlQybllkQWtVZGo5UkF3QUJOY0VtVk9jaXFjRllTeVBiX0kyMi1CSFN1enhWUngxWmVTTzVHcEpIOTh6anhnWnVqR0NaSlBaZzhlVHpjZ2I0ZHNpTS1IU25PT2YtUndCTnNfdEVxenREYktYdVRFVUwwRWViZEQydHV4OFVLWmxXWng0djE2c0NJUU1aZUUxeVJSbjZESDBTVUtSQzdMR2k5dEbSAcYBQVVfeXFMT1A0bEh4WFF5ZURZeGI2c3U1MVVVQk5sU25sT0tyRVBxZ1R4NVNmVWMtZHNVR0o3cjdLdXdiT05LMDJEZ0huNWFGdWdjRkhuejlFb2E2TEdabW9oQWR2Tkpjdl9WZFo2cURJbm0taEU2OWZXVWQ1T2hIZUVONWlKalBOdFRIaTVCbGRBY1pkblU5c2JTRVQ3ZlF5c0pPY3NpeXJ1MGRFUUxodlR5SGNOWmtMSk9uTjhONEpuQnJudFFiSTQwS0tR?oc=5"
+title: "Депутат Єфімов заявив про складання мандата"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Депутат Єфімов заявив про складання мандата
+
+## Чому на цій шальці
+
+Внутрішньополітична подія без впливу на переговори.
+
+## Оригінал
+
+> Народний депутат Єфімов заявив про складання мандата і назвав причину - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOUh6RGtHM3liYmZhMTMzV0tVZFpERlQybllkQWtVZGo5UkF3QUJOY0VtVk9jaXFjRllTeVBiX0kyMi1CSFN1enhWUngxWmVTTzVHcEpIOTh6anhnWnVqR0NaSlBaZzhlVHpjZ2I0ZHNpTS1IU25PT2YtUndCTnNfdEVxenREYktYdVRFVUwwRWViZEQydHV4OFVLWmxXWng0djE2c0NJUU1aZUUxeVJSbjZESDBTVUtSQzdMR2k5dEbSAcYBQVVfeXFMT1A0bEh4WFF5ZURZeGI2c3U1MVVVQk5sU25sT0tyRVBxZ1R4NVNmVWMtZHNVR0o3cjdLdXdiT05LMDJEZ0huNWFGdWdjRkhuejlFb2E2TEdabW9oQWR2Tkpjdl9WZFo2cURJbm0taEU2OWZXVWQ1T2hIZUVONWlKalBOdFRIaTVCbGRBY1pkblU5c2JTRVQ3ZlF5c0pPY3NpeXJ1MGRFUUxodlR5SGNOWmtMSk9uTjhONEpuQnJudFFiSTQwS0tR?oc=5)

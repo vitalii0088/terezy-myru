@@ -1,0 +1,20 @@
+---
+id: "politics-ua-d77d63899f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-07-28T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxOblVzUjlJRlFCM0VtOFptcl96b01KSm0wWTFHRlhyRmZoWEQ3cjZOUlZYU0JWazBhWUw2MUlubVh2Q0V1cTllblBmVEFmd1Blck9ZMnhlS0NzUUwxTlhZd1RrYjVvMVVkbmJSTml5MG1aTmlyVG82WWlkTEk1NE1oVG9GVzZaZWNSemYtektkRG1aNEE3WWpWbllGSEtuWkFXUVAyYjlmNHZSR1RoRlJHMdIBtgFBVV95cUxPbm11dTI2TWtmbjZ5OTB6MnRvaHNPVV9PMENCODVuNmJSY1pkT0dJVFVJQVFKbmE4NDIyU0pCVmsxREpGb3VscnpQS0lkaVhiQXRlbHVwck9pMVcwbXJ3SnU2NGgweEYxQjlTY0hab1ZUUUxhQ3ktZ2pNUVlpcnJaVlhnTWplWlFkOGsxTHBYX2cwN3ZfaldGRlBqVVZqWnhMVk9mQjl3NkNKZFFhY3dHMHhzeVBkUQ?oc=5"
+title: "Радослав Сікорський, депутат Європарламенту, ексглава МЗС Польщі"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Радослав Сікорський, депутат Європарламенту, ексглава МЗС Польщі - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMisAFBVV95cUxOblVzUjlJRlFCM0VtOFptcl96b01KSm0wWTFHRlhyRmZoWEQ3cjZOUlZYU0JWazBhWUw2MUlubVh2Q0V1cTllblBmVEFmd1Blck9ZMnhlS0NzUUwxTlhZd1RrYjVvMVVkbmJSTml5MG1aTmlyVG82WWlkTEk1NE1oVG9GVzZaZWNSemYtektkRG1aNEE3WWpWbllGSEtuWkFXUVAyYjlmNHZSR1RoRlJHMdIBtgFBVV95cUxPbm11dTI2TWtmbjZ5OTB6MnRvaHNPVV9PMENCODVuNmJSY1pkT0dJVFVJQVFKbmE4NDIyU0pCVmsxREpGb3VscnpQS0lkaVhiQXRlbHVwck9pMVcwbXJ3SnU2NGgweEYxQjlTY0hab1ZUUUxhQ3ktZ2pNUVlpcnJaVlhnTWplWlFkOGsxTHBYX2cwN3ZfaldGRlBqVVZqWnhMVk9mQjl3NkNKZFFhY3dHMHhzeVBkUQ?oc=5)

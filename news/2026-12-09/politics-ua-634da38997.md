@@ -1,0 +1,28 @@
+---
+id: "politics-ua-634da38997"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-09T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizAFBVV95cUxOV0R6aTdhM2phc01fVngxLXBzVGEtRjdZRlRUVW00WjVFQWFfZGhENE1XUThvZm9BaWt0V0ZzUU5OSTZCb0xUYVE4d3VIb1hka0pBSER0bzZ3V29lTWpWSGE4V0VYd2NNQm9pZndOVF9maXRjOEdTb25iWVV6QjJUWGlQc0c5Z1l6ZXY3ZkpfZW1MdXZfNlRPeldTRXZpR1lQenBnV1Iyc2wzNzd6ZzcxQjZqaDVNeTFPRHVHSG9PdVpJZUJuU3R2ZExhY0XSAdIBQVVfeXFMUHJkem5aTUtWbXRqM1ctSDFLQ0tId0lQVF8wWGRlZXJhLTE2ckl3OGl0Rk9VTFRuMGloMHdQd2VuTGhUYnhDYllBNUZ0MWVJUEpsYnhDX3FCMEFrc2RRZ0h2QW9TRUhvcXFZYzlTV2dlTngyRmpFZmVyaU1vX2NIVTlwRUxlOW43eGlOY25KSkxid1BKM3pYX1hkNVU2MFZLMlhKQnNwQmVZd2Fta0FVS0tmWUhNeXRIR21nSFlYbVV0cUtRSVpZSHpUczFndlRFTTRR?oc=5"
+title: "САП просить суд повторно арештувати Галущенка із заставою ₴150 млн"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+САП просить суд повторно арештувати Галущенка із заставою ₴150 млн
+
+## Чому на цій шальці
+
+Корупційна справа у внутрішній політиці, на війну напряму не впливає.
+
+## Оригінал
+
+> САП просить суд знову арештувати Галущенка із заставою у ₴150 мільйонів - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMizAFBVV95cUxOV0R6aTdhM2phc01fVngxLXBzVGEtRjdZRlRUVW00WjVFQWFfZGhENE1XUThvZm9BaWt0V0ZzUU5OSTZCb0xUYVE4d3VIb1hka0pBSER0bzZ3V29lTWpWSGE4V0VYd2NNQm9pZndOVF9maXRjOEdTb25iWVV6QjJUWGlQc0c5Z1l6ZXY3ZkpfZW1MdXZfNlRPeldTRXZpR1lQenBnV1Iyc2wzNzd6ZzcxQjZqaDVNeTFPRHVHSG9PdVpJZUJuU3R2ZExhY0XSAdIBQVVfeXFMUHJkem5aTUtWbXRqM1ctSDFLQ0tId0lQVF8wWGRlZXJhLTE2ckl3OGl0Rk9VTFRuMGloMHdQd2VuTGhUYnhDYllBNUZ0MWVJUEpsYnhDX3FCMEFrc2RRZ0h2QW9TRUhvcXFZYzlTV2dlTngyRmpFZmVyaU1vX2NIVTlwRUxlOW43eGlOY25KSkxid1BKM3pYX1hkNVU2MFZLMlhKQnNwQmVZd2Fta0FVS0tmWUhNeXRIR21nSFlYbVV0cUtRSVpZSHpUczFndlRFTTRR?oc=5)

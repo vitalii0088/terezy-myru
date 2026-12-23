@@ -1,0 +1,20 @@
+---
+id: "politics-ua-760ca08bd5"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-07-10T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWF2Unl6NUlqLUVEZHFaZVViQ0RrQXJMcGN3cUhEQVA0YlgtaC0wUU53QUJEcGZWSXJpRjlUNmJ6bDY4cXBxeGVuaUFvNl9BVXV4ODZkekZQWDVaTk14QmVmdzNfRUpBZHIydmpCRDBhdGF6WERLNDlkM1liTkxXRmpHSDRiWGdvM0VILXBpMEZGVnpMSjBOWnBxWC0wRlJscGd1X9IBqgFBVV95cUxQb2lZUVkzbFhkYjdGSEtSU2lpYlY4OXFiQml1QjFIMWZHUUREX1lkbXNya1RiQjhBX1l1RjRTcGN1Z2UxRlNyQWJJM3B5MUZYblpNVzNNT0xDZzI2a0lrbF9Rb1h6cEdLTHJvVkE1dmRiZm15WUdZWW02d0RkekZfZ2VPeC1TRmwxVFJpWmctSEhzNEJvenFqWTAzM2FfZ2ZSRHQ1ZFFpQnlOZw?oc=5"
+title: "Єгор Чернєв очолює українську делегацію в ПА НАТО"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Єгор Чернєв, глава української делегації в ПА НАТО - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMipAFBVV95cUxQNWF2Unl6NUlqLUVEZHFaZVViQ0RrQXJMcGN3cUhEQVA0YlgtaC0wUU53QUJEcGZWSXJpRjlUNmJ6bDY4cXBxeGVuaUFvNl9BVXV4ODZkekZQWDVaTk14QmVmdzNfRUpBZHIydmpCRDBhdGF6WERLNDlkM1liTkxXRmpHSDRiWGdvM0VILXBpMEZGVnpMSjBOWnBxWC0wRlJscGd1X9IBqgFBVV95cUxQb2lZUVkzbFhkYjdGSEtSU2lpYlY4OXFiQml1QjFIMWZHUUREX1lkbXNya1RiQjhBX1l1RjRTcGN1Z2UxRlNyQWJJM3B5MUZYblpNVzNNT0xDZzI2a0lrbF9Rb1h6cEdLTHJvVkE1dmRiZm15WUdZWW02d0RkekZfZ2VPeC1TRmwxVFJpWmctSEhzNEJvenFqWTAzM2FfZ2ZSRHQ1ZFFpQnlOZw?oc=5)

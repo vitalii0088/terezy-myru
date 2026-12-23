@@ -1,0 +1,20 @@
+---
+id: "politics-ua-6e4daff5a0"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-01-21T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORU16dnhVX3hGQ1JzX3BHRmhWWWNSUEtIWXlQazZnUnVDb0pqQncwcThVQmFKdEFmbG15a2QtWWR5LWt0VEk1TGU0U3BPbTBkMXBwb2lfSVVrXzFrXzhaX2JBUzlOLU9PLU1zRHhiWEhKdFhkUHU2cEJhc3JlczUyX2s3UHhBVEFZREtwNUFwWXlqT3pONG0xZGJyc01kSDdLM3YwYkVUOFdkTlZELWtNUElBcFI0cjVDU29MbDZGam85Z9IBxwFBVV95cUxNc25tNXJDNEo1cVMtdmExSlYwaTNqVVNKWHFVdzVzbHJIRTlmbGQ0WTZHa2lDSU0wVktSTGc3clhiZU4zV2c0cWdUN3FLQXktVnVJVG95OFVpNEFib25uMk1DV21xMkgxVDk3V2lGQ1lCMVNOcDY1UzZreGdPSklqN2dGWHIzdTZLVXZnNUgxX0dHRHhvUXR5NDRfLVdHNTRmcTFtMGtmVEEyeWZwTUxMRE5PcUx4X1BxTWgyempuQm5KVzFqZ1ZZ?oc=5"
+title: "Перші особи держави попрощалися з керівництвом МВС, загиблим у Броварах"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Перші особи держави попрощалися із загиблим у Броварах керівництвом МВС - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwgFBVV95cUxORU16dnhVX3hGQ1JzX3BHRmhWWWNSUEtIWXlQazZnUnVDb0pqQncwcThVQmFKdEFmbG15a2QtWWR5LWt0VEk1TGU0U3BPbTBkMXBwb2lfSVVrXzFrXzhaX2JBUzlOLU9PLU1zRHhiWEhKdFhkUHU2cEJhc3JlczUyX2s3UHhBVEFZREtwNUFwWXlqT3pONG0xZGJyc01kSDdLM3YwYkVUOFdkTlZELWtNUElBcFI0cjVDU29MbDZGam85Z9IBxwFBVV95cUxNc25tNXJDNEo1cVMtdmExSlYwaTNqVVNKWHFVdzVzbHJIRTlmbGQ0WTZHa2lDSU0wVktSTGc3clhiZU4zV2c0cWdUN3FLQXktVnVJVG95OFVpNEFib25uMk1DV21xMkgxVDk3V2lGQ1lCMVNOcDY1UzZreGdPSklqN2dGWHIzdTZLVXZnNUgxX0dHRHhvUXR5NDRfLVdHNTRmcTFtMGtmVEEyeWZwTUxMRE5PcUx4X1BxTWgyempuQm5KVzFqZ1ZZ?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-86d9b38058"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-08-30T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdkJfSmZsU21xOVpqVUFlNG9BYjhTa3JheVdVZFJtZDRWTXBXM0EzblBJUHVxNWFvYnBrbWxkcy1XSm1zemkyYVZHdFFtcGdCSmViRklKS0dvVXZ5c0UxbGVCU2pDZjNpdzJfQTE2VkxmZHk2TTNGTWwyeHNtZEkxX0x2elUzcG1MQV9aZHIyYzl3VzdKd0dEcEhKMWQ3b2lFODR4aEgwQmZZd2RK0gGyAUFVX3lxTE9JNWtxOThHckZjVnR3YWh6Z2hsTXlBRUNfdHctSTV4bno2ZlF5S2YyTVVfa29NZGJ3SnNySXB4SGtESWZkV0tmSUI1bnlQcFU2eWQwUUl4bUxja01ncnBLMEJhS0hfTk5kQUo5OFhtSGxmV0hacnphOEdveWZfM3JNSEw2TDZBZnc1OU8xcERQeHNRM2dxbVAyVDVYWTRWTzZ0NFo3dWR0REFaS2pOb3N5X3c?oc=5"
+title: "Арахамія допускає вибори наступного року"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Арахамія допускає вибори наступного року
+
+## Чому на цій шальці
+
+Очікуваний політичний сигнал без дії, тому нейтрально й з малою вагою.
+
+## Оригінал
+
+> Арахамія припускає можливість виборів у наступному році - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMirAFBVV95cUxOdkJfSmZsU21xOVpqVUFlNG9BYjhTa3JheVdVZFJtZDRWTXBXM0EzblBJUHVxNWFvYnBrbWxkcy1XSm1zemkyYVZHdFFtcGdCSmViRklKS0dvVXZ5c0UxbGVCU2pDZjNpdzJfQTE2VkxmZHk2TTNGTWwyeHNtZEkxX0x2elUzcG1MQV9aZHIyYzl3VzdKd0dEcEhKMWQ3b2lFODR4aEgwQmZZd2RK0gGyAUFVX3lxTE9JNWtxOThHckZjVnR3YWh6Z2hsTXlBRUNfdHctSTV4bno2ZlF5S2YyTVVfa29NZGJ3SnNySXB4SGtESWZkV0tmSUI1bnlQcFU2eWQwUUl4bUxja01ncnBLMEJhS0hfTk5kQUo5OFhtSGxmV0hacnphOEdveWZfM3JNSEw2TDZBZnc1OU8xcERQeHNRM2dxbVAyVDVYWTRWTzZ0NFo3dWR0REFaS2pOb3N5X3c?oc=5)

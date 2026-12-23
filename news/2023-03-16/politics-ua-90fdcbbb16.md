@@ -1,0 +1,28 @@
+---
+id: "politics-ua-90fdcbbb16"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-03-16T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSGlYUm9GSzdkVE81LWp6Rk45YlFOUEllSklTRVl3VWNqa2RReXFOemtsdVcwNm9jUkM0Rkt6ZHAzdmxYTnFRczR3c0ZneENNaE1DRUJ2QWtPc2xjdzBYaVdMWkVGNnRMVV9OREJ2SkE0Y3VfYS1GLXRDbGYwcnFhdjVjclgzZ3FEX0JhVEpOZkROY2hpTTVRYjI0b0VJczN4TmZxTHFBLWc0VHlmWmJZ0gG0AUFVX3lxTE1VMW5JOGdRbmg5WnlLaWMzUVJrb2xfWmk4ampJWkJLUEdwRGRKLThPNnJVb1dYNVBKRWx3Y2NhdmQ5OEFQYlA0dFVDVTlGZ1BuZVI5a2xNRFlKNUZZV1YwYi1RbDVQWnViLUlOVkozZE0ydEJjR09EcWJBV2JVYmpTeHVfcjY5cGJ6OERRRFdBdzB4ajlDQWIwaTNCalU4OHpNYVgwUnFfbmxfX2xsV2tlNkRJTA?oc=5"
+title: "Льовочкін просить відкликати його з оборонного комітету Ради"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Льовочкін просить відкликати його з оборонного комітету Ради
+
+## Чому на цій шальці
+
+Внутрішньополітичний епізод без впливу на угоду.
+
+## Оригінал
+
+> Льовочкін просить відкликати його з оборонного комітету Ради - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSGlYUm9GSzdkVE81LWp6Rk45YlFOUEllSklTRVl3VWNqa2RReXFOemtsdVcwNm9jUkM0Rkt6ZHAzdmxYTnFRczR3c0ZneENNaE1DRUJ2QWtPc2xjdzBYaVdMWkVGNnRMVV9OREJ2SkE0Y3VfYS1GLXRDbGYwcnFhdjVjclgzZ3FEX0JhVEpOZkROY2hpTTVRYjI0b0VJczN4TmZxTHFBLWc0VHlmWmJZ0gG0AUFVX3lxTE1VMW5JOGdRbmg5WnlLaWMzUVJrb2xfWmk4ampJWkJLUEdwRGRKLThPNnJVb1dYNVBKRWx3Y2NhdmQ5OEFQYlA0dFVDVTlGZ1BuZVI5a2xNRFlKNUZZV1YwYi1RbDVQWnViLUlOVkozZE0ydEJjR09EcWJBV2JVYmpTeHVfcjY5cGJ6OERRRFdBdzB4ajlDQWIwaTNCalU4OHpNYVgwUnFfbmxfX2xsV2tlNkRJTA?oc=5)

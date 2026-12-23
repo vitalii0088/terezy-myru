@@ -1,0 +1,20 @@
+---
+id: "politics-ua-0db1f73d21"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-12-30T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYTdYMHF4QWQtb09CLWxOOXpfcldncEFEWGpOdDgtUU9Ja2V5dGlFOFVBaDhjY2tOajNwcUNtSlBMSkVrbkpBdzBTeVlXSy1ERU04a19WRTdzQ0tMRlNTWXEzN0JhTHhXYXNiLVJ3eWxpdWI3c0xYM0E4eXgtSUFTcThnNk9YS0M1Q0kwa0RCLS05RmRsMENfRm9wNNIBoAFBVV95cUxQTjM2eVdPMWNFbE5uS3BMSURnUUZGNEJDSjRvSWRtY095MWc5cWx6MUV6cHc2cXBVTmhiaUtYV1huRHJiV181ZWk0enVmclJkN21ZX2xfcGpydGZDWjI4bGVXbldTSmNWVkJQYkZmYTEwbWtCa3pxSGRva2xwMFltQVM5a2xJNHdZMkUxMExuZEJEV3FSWEgzaEhUckUxakpf?oc=5"
+title: "У Тернополі депутати обрали голову обласної ради"
+pan: "skip"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> У Тернополі депутати обрали голову облради - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMimwFBVV95cUxPYTdYMHF4QWQtb09CLWxOOXpfcldncEFEWGpOdDgtUU9Ja2V5dGlFOFVBaDhjY2tOajNwcUNtSlBMSkVrbkpBdzBTeVlXSy1ERU04a19WRTdzQ0tMRlNTWXEzN0JhTHhXYXNiLVJ3eWxpdWI3c0xYM0E4eXgtSUFTcThnNk9YS0M1Q0kwa0RCLS05RmRsMENfRm9wNNIBoAFBVV95cUxQTjM2eVdPMWNFbE5uS3BMSURnUUZGNEJDSjRvSWRtY095MWc5cWx6MUV6cHc2cXBVTmhiaUtYV1huRHJiV181ZWk0enVmclJkN21ZX2xfcGpydGZDWjI4bGVXbldTSmNWVkJQYkZmYTEwbWtCa3pxSGRva2xwMFltQVM5a2xJNHdZMkUxMExuZEJEV3FSWEgzaEhUckUxakpf?oc=5)

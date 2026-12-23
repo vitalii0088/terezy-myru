@@ -1,0 +1,28 @@
+---
+id: "eu-council-4695cfed5b"
+source: "eu-council"
+source_name: "Рада ЄС"
+group: "intl"
+published: "2026-07-30T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitwNBVV95cUxObmVjOWh1QTJxb3BBN0xiQ3pzZEFiQjhjZjItWDdfX3QxOXp4QVNqNFBMQi1sOWJISjl1dkw5VEZrLTRNUzNYMEhCclVhczlaR1oyM0NrV0FUSVlNVHdDQ1JtckkwRU0xWDFyaVlvVjZsVkZkV3M0SldJcEJvUXB2MTZEVkoyb0RFRU0wTExsdGNuQ05vdkdqZ2dYbTVHZC1PY2tuQUFoWkNvTkkybldmQ0dLSVA3YjJHWjlBcjhkNDVRSzNKcTFWbWpEOUp0ZENYVFkyOVlYb0FUTUNTV2RkWVFBNFNyMHdSZ1JHNXFzcnpXeHpMUjAzRG9XQVZUNDVkc21mVFI2S3BYRGY3RHVFaWxCbzc2WUI0SW1xMVJCRHVDOEwyX09RdEF3dDd3ZFFxeUFuRWlmY2pkVEQwVF9JYVVqNjlHcmNQdU1MS3FBQ2Q1YnZHd1VNanVMMXlwNXdxSHFqbEFOS21TcGhvXzJtVXJScV9oOVJfR0hrRmFtajl1ck5IVk45WGw3V0QwMzRjWEg2b04xb2hzcDJjUUxsRldlRlZTWC1oMFprcENPMXBCaW1JM1pN?oc=5"
+title: "ЄС: приєднання країн до санкцій за порушення територіальної цілісності України"
+pan: "neutral"
+weight: 1
+theme: "aid"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Високий представник ЄС від імені Союзу повідомив про приєднання низки країн до обмежувальних заходів через дії, що підривають суверенітет України.
+
+## Чому на цій шальці
+
+Санкції стосуються війни, але самі по собі не зсувають терези.
+
+## Оригінал
+
+> Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in respect of actions undermining or threatening the territorial integrity, sovereignty and independence of Ukraine
+
+[Джерело](https://news.google.com/rss/articles/CBMitwNBVV95cUxObmVjOWh1QTJxb3BBN0xiQ3pzZEFiQjhjZjItWDdfX3QxOXp4QVNqNFBMQi1sOWJISjl1dkw5VEZrLTRNUzNYMEhCclVhczlaR1oyM0NrV0FUSVlNVHdDQ1JtckkwRU0xWDFyaVlvVjZsVkZkV3M0SldJcEJvUXB2MTZEVkoyb0RFRU0wTExsdGNuQ05vdkdqZ2dYbTVHZC1PY2tuQUFoWkNvTkkybldmQ0dLSVA3YjJHWjlBcjhkNDVRSzNKcTFWbWpEOUp0ZENYVFkyOVlYb0FUTUNTV2RkWVFBNFNyMHdSZ1JHNXFzcnpXeHpMUjAzRG9XQVZUNDVkc21mVFI2S3BYRGY3RHVFaWxCbzc2WUI0SW1xMVJCRHVDOEwyX09RdEF3dDd3ZFFxeUFuRWlmY2pkVEQwVF9JYVVqNjlHcmNQdU1MS3FBQ2Q1YnZHd1VNanVMMXlwNXdxSHFqbEFOS21TcGhvXzJtVXJScV9oOVJfR0hrRmFtajl1ck5IVk45WGw3V0QwMzRjWEg2b04xb2hzcDJjUUxsRldlRlZTWC1oMFprcENPMXBCaW1JM1pN?oc=5)

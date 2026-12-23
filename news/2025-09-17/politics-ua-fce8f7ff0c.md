@@ -1,0 +1,20 @@
+---
+id: "politics-ua-fce8f7ff0c"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-09-17T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUDlMN1JpbTBKNE5ITHRHYnk1U1AteGlFTEEwSXhfY3BLZXExRmhoeGdHcWxXbWk0WWl5TTNyLXZVZFpLZHJlM05JaXl2b3lSaEFLT09XYnVmd0swc0llWXBpUWpwRm1ZZWNMMUxWMUxwdlpRZzVXNHpodHViVnBHN2RQMEVSR0VPRkZFWnNWUUZ5TkFIcC1WYXY0enhpLUFNYVU2MDdMLV8zbERqUGtWbldCdnhBWlFk0gG-AUFVX3lxTE5ESl94N3poVURvblNWcnZxRkQ0RXh5VUpEZENkUTFkNDFGbjlwWTNaOW5INTFxbVMyVUItYU9Xc0dvbWl3RENwd0M2ejZhQU9YdkhRdl8ydExibDdncktub0Nza1pJTnItOUFjSEZ5XzJyU2N2SW1EVk9MaG56ZHc0Y0RIbkRwS3p4WmQySnZnc1cyZzFCNWI4QzNtWnNvS2xVUmx5WXBRMWM4S0tyZUdGcjlrYWJzb1hEZUdjZ3c?oc=5"
+title: "У Раді кажуть, що укрупнення громад найближчим часом не планують"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> У Раді кажуть, що укрупнення громад найближчим часом не планується - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUDlMN1JpbTBKNE5ITHRHYnk1U1AteGlFTEEwSXhfY3BLZXExRmhoeGdHcWxXbWk0WWl5TTNyLXZVZFpLZHJlM05JaXl2b3lSaEFLT09XYnVmd0swc0llWXBpUWpwRm1ZZWNMMUxWMUxwdlpRZzVXNHpodHViVnBHN2RQMEVSR0VPRkZFWnNWUUZ5TkFIcC1WYXY0enhpLUFNYVU2MDdMLV8zbERqUGtWbldCdnhBWlFk0gG-AUFVX3lxTE5ESl94N3poVURvblNWcnZxRkQ0RXh5VUpEZENkUTFkNDFGbjlwWTNaOW5INTFxbVMyVUItYU9Xc0dvbWl3RENwd0M2ejZhQU9YdkhRdl8ydExibDdncktub0Nza1pJTnItOUFjSEZ5XzJyU2N2SW1EVk9MaG56ZHc0Y0RIbkRwS3p4WmQySnZnc1cyZzFCNWI4QzNtWnNvS2xVUmx5WXBRMWM4S0tyZUdGcjlrYWJzb1hEZUdjZ3c?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-9bf720a671"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-08-02T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYVFoamZEQmU2NFhLYjVjdnVSaG1CTDdPYjZVVF96d1ZBVXRFZ1Z4ZDlpOUtCTV9HNDltQVpHUXI2ZXpuTzlYR21OS0MxUWtfUGM0LVZQS0NNWmhJdl9COWlHc25qRkNWcG8xQnAwSV9VNFA1X0xOVGtWX2QwWTJyTkVGbDJPSU5nV2MwWDZ3NzFIaVpRUE01blZ5bFNRdGNRT2FPU1dRSmFBYnQ5MUZZX0hnaTliSVRSb2pDUXRQeFFLS1pYQndyRFdjMGdzb3M3UkllNkNpX1daX3VrRWRXakxEM0kzMlnSAewBQVVfeXFMTzlTOXljY1lYOUxzSHk0RWJZZHpiVkxrSFc4MjM3QTdlcFVTNkRTczhnVF9xWFYxdjVyUVlnNU5TM2dtU0ZVTnU4U1M5cjU0aDFXYXlWRzFDUVhBMUt4eVh0emN4VjROQlVXenMtZGhaOElKc1hPbmFOMndPblF5TkVBZDNPZENsam05UGNEMjNUNzdVMTNQbTJEMkdxQy1nMFRIakk5aU5NaVVpMnMxdmtaYVNlTFloUFFkVDFMSlgtbXVDODBLT2Q1eFhhbXF2YnBiOFM3aXp6eHdNbzZNVU9IVlFoMlJDZ2JBREU?oc=5"
+title: "У логістиці Нацгвардії керівні посади отримають лише бойові офіцери"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У логістиці Нацгвардії керівні посади отримають лише бойові офіцери
+
+## Чому на цій шальці
+
+Кадрове рішення всередині силової структури, без впливу на переговори.
+
+## Оригінал
+
+> У підрозділах логістики Нацгвардії на керівні посади призначатимуть тільки бойових офіцерів - Президент - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYVFoamZEQmU2NFhLYjVjdnVSaG1CTDdPYjZVVF96d1ZBVXRFZ1Z4ZDlpOUtCTV9HNDltQVpHUXI2ZXpuTzlYR21OS0MxUWtfUGM0LVZQS0NNWmhJdl9COWlHc25qRkNWcG8xQnAwSV9VNFA1X0xOVGtWX2QwWTJyTkVGbDJPSU5nV2MwWDZ3NzFIaVpRUE01blZ5bFNRdGNRT2FPU1dRSmFBYnQ5MUZZX0hnaTliSVRSb2pDUXRQeFFLS1pYQndyRFdjMGdzb3M3UkllNkNpX1daX3VrRWRXakxEM0kzMlnSAewBQVVfeXFMTzlTOXljY1lYOUxzSHk0RWJZZHpiVkxrSFc4MjM3QTdlcFVTNkRTczhnVF9xWFYxdjVyUVlnNU5TM2dtU0ZVTnU4U1M5cjU0aDFXYXlWRzFDUVhBMUt4eVh0emN4VjROQlVXenMtZGhaOElKc1hPbmFOMndPblF5TkVBZDNPZENsam05UGNEMjNUNzdVMTNQbTJEMkdxQy1nMFRIakk5aU5NaVVpMnMxdmtaYVNlTFloUFFkVDFMSlgtbXVDODBLT2Q1eFhhbXF2YnBiOFM3aXp6eHdNbzZNVU9IVlFoMlJDZ2JBREU?oc=5)

@@ -1,0 +1,20 @@
+---
+id: "politics-ua-556add6a0c"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-01-30T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNUp0cmIxOGYxaHU5enBPanNLeHBLR05ZZzVyek9Pcm1QcUMtakFHOXhYVU5QYXd5Q1pZb0dyUHZlSGRNMWUyMmFaVFNTZVZRY2JzN3NzZUQwNlVrX2U5YVdtTGZmWlRGWHVyX0I3TDNjN2c0QS1CRzM4QlU2bzNCb3RRUzNDSWwxaTZ2Qm1Dbnc5cHUtdEVJX0hZWmpobGZ6TDBGM0hJTGhJVEE1OFpoa0F5UnFRZTRZNDc0a0duRk9HaTRIX0Y3NVJLTGpYWVFVX2fSAdcBQVVfeXFMTktpMzFPU1RUa0RsV3ZuUzF6cGx0REt6RUlhdTFVTFU2OHVtekhFM05yS0Y0dXEtbGZrajZ0M0hCLVhlUXQ1RmpXRVROZVhNQ1dEbnhXSXNYQVBCUEJxVXN1Wkw0empDZzBlTGVNcFlHZVRUcHlibXZwRTdXOU9rOHp4R29XVDkzTXlwRDVvZXJOV0p3LWpLNHhBb3NtTVlmUGF1Q3Q2bTZaUjJpTE9DNERjb21sYWZEUEdzcVVuYU1Jc1FKRVpoSWllaHJxSmlaZUhObFkzelU?oc=5"
+title: "Потреби виділення російської з-поміж інших мов нацменшин у Конституції немає - В’ятрович - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Потреби виділення російської з-поміж інших мов нацменшин у Конституції немає - В’ятрович - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNUp0cmIxOGYxaHU5enBPanNLeHBLR05ZZzVyek9Pcm1QcUMtakFHOXhYVU5QYXd5Q1pZb0dyUHZlSGRNMWUyMmFaVFNTZVZRY2JzN3NzZUQwNlVrX2U5YVdtTGZmWlRGWHVyX0I3TDNjN2c0QS1CRzM4QlU2bzNCb3RRUzNDSWwxaTZ2Qm1Dbnc5cHUtdEVJX0hZWmpobGZ6TDBGM0hJTGhJVEE1OFpoa0F5UnFRZTRZNDc0a0duRk9HaTRIX0Y3NVJLTGpYWVFVX2fSAdcBQVVfeXFMTktpMzFPU1RUa0RsV3ZuUzF6cGx0REt6RUlhdTFVTFU2OHVtekhFM05yS0Y0dXEtbGZrajZ0M0hCLVhlUXQ1RmpXRVROZVhNQ1dEbnhXSXNYQVBCUEJxVXN1Wkw0empDZzBlTGVNcFlHZVRUcHlibXZwRTdXOU9rOHp4R29XVDkzTXlwRDVvZXJOV0p3LWpLNHhBb3NtTVlmUGF1Q3Q2bTZaUjJpTE9DNERjb21sYWZEUEdzcVVuYU1Jc1FKRVpoSWllaHJxSmlaZUhObFkzelU?oc=5)

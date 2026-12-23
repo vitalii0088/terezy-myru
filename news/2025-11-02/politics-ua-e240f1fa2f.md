@@ -1,0 +1,20 @@
+---
+id: "politics-ua-e240f1fa2f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-11-02T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN2dWTmJVa2gzNlprV2pwVV9IeWZoZEU2Vm8wWFMxdDhmWk94Q2dTZ1ljN2JyeFRnaXlFOG9ibnJkTExhcU42cnJtRlMyOHl3cVJXcHdKcWo1M09xTGNaNHhYMFkzUkRCMkZuVUFVelJrRThITTFSaTJkRmRLaVlCdklabGxESjJUcThNaFJlMXFGTUJBZXFtcGtUZ0gxMnNmdUE3Vk03UEZobFpEVHc1UWFjWDdBeDcxVnY0RdIBwgFBVV95cUxNdUJUMzBGMW9IcnZBbWYtX00tOEZ5UWVkZDRlY2xEYlpNOUtGVl9BQ0ZZWFhNVzc4MzhDTVM2aWNwV1N2b3VFUFYzUEhacjdIal93ODRXYVU1d0lPTUpTaTVEQmo4RDM0bVg4dkItY2JYcW1yLTctYWV4LWxjQ3hoYm8yTkJFZHE5ODlrWEE0S2V6MWdBYV9rZHVGd3FzRDhZTi0wck4zeG1FTVBJb0RBVzdKR3dZVGdTYXU2SGttYnF6UQ?oc=5"
+title: "Мамдані, імовірно, переможе на виборах мера Нью-Йорка"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> На виборах мера Нью-Йорка, найімовірніше, переможе лівий популіст Мамдані - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivAFBVV95cUxPN2dWTmJVa2gzNlprV2pwVV9IeWZoZEU2Vm8wWFMxdDhmWk94Q2dTZ1ljN2JyeFRnaXlFOG9ibnJkTExhcU42cnJtRlMyOHl3cVJXcHdKcWo1M09xTGNaNHhYMFkzUkRCMkZuVUFVelJrRThITTFSaTJkRmRLaVlCdklabGxESjJUcThNaFJlMXFGTUJBZXFtcGtUZ0gxMnNmdUE3Vk03UEZobFpEVHc1UWFjWDdBeDcxVnY0RdIBwgFBVV95cUxNdUJUMzBGMW9IcnZBbWYtX00tOEZ5UWVkZDRlY2xEYlpNOUtGVl9BQ0ZZWFhNVzc4MzhDTVM2aWNwV1N2b3VFUFYzUEhacjdIal93ODRXYVU1d0lPTUpTaTVEQmo4RDM0bVg4dkItY2JYcW1yLTctYWV4LWxjQ3hoYm8yTkJFZHE5ODlrWEE0S2V6MWdBYV9rZHVGd3FzRDhZTi0wck4zeG1FTVBJb0RBVzdKR3dZVGdTYXU2SGttYnF6UQ?oc=5)

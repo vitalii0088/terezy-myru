@@ -1,0 +1,28 @@
+---
+id: "politics-ua-95c15adfb6"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-01-14T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcm1sZ1c1TXB1TDVFZGhzd0d1QzdtWmdhenl2cklkNWdVYmJFc19JZGFTQWY1bFNHY05ORGtMd196OThMTlJWVUlpd0h2Y0d5bUs2TVF5VGJyZUtweUZySWtsT2lJY2ZUakFOU2JOeWJJTFBGYUNZSVczVkszZDhLTExBc3pmU19JajZyenlKdFVXWl9UX044bUpIc2VFTWJ6ZEhrWnZBTWtha0RCYUhMQnZYdGdGVm5TYWl6TVBFY3M0SXBmT2RqOFJhb1ZUSTRDMmhmQ0w3ajNWQW9BZGVMaGl30gHnAUFVX3lxTE1hWTVUUW1EcjgwZHppVWl0WW9WLVF5NlhUV0Y0VG1pNHRwUDhzSHZyYURKUHpuSTRPZW1MRW9ZRXp0SVFOdml6NmJEcGVSdDJkaDZGMmFEOFNuRXFhT3BWMjlKRWdFNkp3ajRNdDFCMVIzMFNHQmI5bmo1elB1a0hNTFlKLVN1ZmxzcDhzSEI2dTRHdW1ucnhqYzR6QUxSNVhNcGMtdmF5emZaYnZKNjBxY1hUYS0zYllkaWRRcEQybl9oVy1wMGM2c0g4VkJSanlZeUMxdnRaTDI3NDN1Wi1rVUZsSEhZNA?oc=5"
+title: "Казахстанський бізнес передав Україні 160 тонн гуманітарної допомоги та 200 тисяч доларів для United24"
+pan: "neutral"
+weight: 1
+theme: "aid"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Казахстанський бізнес за три роки передав Україні 160 тонн гуманітарної допомоги та 200 тисяч доларів для United24.
+
+## Чому на цій шальці
+
+Гуманітарна допомога важлива, але не змінює шлях до миру чи війни.
+
+## Оригінал
+
+> Казахстанський бізнес за три роки передав Україні 160 тонн гумдопомоги та $200 тисяч для United24 - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcm1sZ1c1TXB1TDVFZGhzd0d1QzdtWmdhenl2cklkNWdVYmJFc19JZGFTQWY1bFNHY05ORGtMd196OThMTlJWVUlpd0h2Y0d5bUs2TVF5VGJyZUtweUZySWtsT2lJY2ZUakFOU2JOeWJJTFBGYUNZSVczVkszZDhLTExBc3pmU19JajZyenlKdFVXWl9UX044bUpIc2VFTWJ6ZEhrWnZBTWtha0RCYUhMQnZYdGdGVm5TYWl6TVBFY3M0SXBmT2RqOFJhb1ZUSTRDMmhmQ0w3ajNWQW9BZGVMaGl30gHnAUFVX3lxTE1hWTVUUW1EcjgwZHppVWl0WW9WLVF5NlhUV0Y0VG1pNHRwUDhzSHZyYURKUHpuSTRPZW1MRW9ZRXp0SVFOdml6NmJEcGVSdDJkaDZGMmFEOFNuRXFhT3BWMjlKRWdFNkp3ajRNdDFCMVIzMFNHQmI5bmo1elB1a0hNTFlKLVN1ZmxzcDhzSEI2dTRHdW1ucnhqYzR6QUxSNVhNcGMtdmF5emZaYnZKNjBxY1hUYS0zYllkaWRRcEQybl9oVy1wMGM2c0g4VkJSanlZeUMxdnRaTDI3NDN1Wi1rVUZsSEhZNA?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-668894c9a1"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-07-04T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTVNnSHBLY0IxWWRnRmNadWZVMTNVU1FnRkUtT1diMDg3Y0ZrUzdQa3JiSkJmU05nMDZVNTc0eEtKbDVqQUNKTDBpNjBpdjVPOHZSbU1VTVFJMmRTTjBRS3pISEhVNVFrTTNrdkZVWWI3dzBVNEVIeDVwdng2cWMtaFBJb1BCWUlicDY1UnRjVFVpcFBNOGZIY0pkSDNZSG9heEttRldkTlpIYUVtbEpobkp5Sjg5SnotYi1UUHZQLUVzMlRDbUg00gHMAUFVX3lxTFBERU15OXZWM2dkMmdycGhiUkdJdUVaSEZFSlB2VTQxUVVQQWxTM0haT0cwdkRyZTBYeFAxRi1CSnlqNm84MHRxcHpCQUhRYlNEUGo2aUozQmgxMGEyd3NYbmF3aGJiNkFMbzA2R2FlZkMwNGtreUtYN1FGNDd2dm5jREJoYktqdFlrdEw1dWxKNml3NkttUmd5UTNZS1MxcG9CZDRuTGVmZkczdVhGaUpCTmhmRmZ5dThfNTNkTEVIOE9yUWQ4bXhuTzhIOQ?oc=5"
+title: "Герасим'юк: медіа є однією з головних мішеней російської агресії"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Заява про те, що медіа є однією з головних мішеней російської агресії проти України.
+
+## Чому на цій шальці
+
+Загальна оцінка без дій.
+
+## Оригінал
+
+> Медіа є однією з головних мішеней російської агресії проти України - Герасим'юк - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMixwFBVV95cUxNTVNnSHBLY0IxWWRnRmNadWZVMTNVU1FnRkUtT1diMDg3Y0ZrUzdQa3JiSkJmU05nMDZVNTc0eEtKbDVqQUNKTDBpNjBpdjVPOHZSbU1VTVFJMmRTTjBRS3pISEhVNVFrTTNrdkZVWWI3dzBVNEVIeDVwdng2cWMtaFBJb1BCWUlicDY1UnRjVFVpcFBNOGZIY0pkSDNZSG9heEttRldkTlpIYUVtbEpobkp5Sjg5SnotYi1UUHZQLUVzMlRDbUg00gHMAUFVX3lxTFBERU15OXZWM2dkMmdycGhiUkdJdUVaSEZFSlB2VTQxUVVQQWxTM0haT0cwdkRyZTBYeFAxRi1CSnlqNm84MHRxcHpCQUhRYlNEUGo2aUozQmgxMGEyd3NYbmF3aGJiNkFMbzA2R2FlZkMwNGtreUtYN1FGNDd2dm5jREJoYktqdFlrdEw1dWxKNml3NkttUmd5UTNZS1MxcG9CZDRuTGVmZkczdVhGaUpCTmhmRmZ5dThfNTNkTEVIOE9yUWQ4bXhuTzhIOQ?oc=5)

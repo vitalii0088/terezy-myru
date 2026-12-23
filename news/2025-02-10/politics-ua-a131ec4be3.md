@@ -1,0 +1,28 @@
+---
+id: "politics-ua-a131ec4be3"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-02-10T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRjdpVWEydTBBZ01iQXp2XzhFQnhlelQ5cDFCbkp4VW0zT1ZCUDV0VjZNUUM1NjFqRWZfdFJNNE45WDdMUWZGODJMa2tCa1lGWnFwWW1uZ2NpV2txcEQ1dTIzWlNHdkNuUUdWUlY5SDlhY1RCck1IRjZWblV3SFkzRDFRaEpoR0RyV293amM1UkdlMjJEU2gxT045dXEybW1HY01mYVkzX2h0X04xQUhSQUZsNXhzVEN5d0I4d0FsUng3d9IBxwFBVV95cUxNUXZiY3k3aXdaWFhXd1hRZDkyRUwzQjJxb2ozTXZfeXBMUk82VGtubzBzcDI3eXVCb1hsZHQyZXZBVnZOcm1za3JhbTlzaEFIUTZNY1hzY0JEZ0l2eThnM1V4MjZTZ19oU2pSX1VpcHRLM3dGdVBvX0p4WGVjZ0Z1YXUycjdOUGJad1ZlOHVHQmVFNTd4a0gtbHVvYU5VblFmYzBwRmtBdTkzYVJkRjRCRllhUFlFTFl3TjZGWkRMUFY3Qlh2UE5R?oc=5"
+title: "У справі посадовців Київради виявили мільйони доларів корупційних коштів"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У справі посадовців Київради виявили мільйони доларів корупційних коштів
+
+## Чому на цій шальці
+
+Внутрішня корупційна справа, не впливає на війну чи переговори.
+
+## Оригінал
+
+> У справі посадовців Київради виявили мільйони доларів корупційних коштів - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRjdpVWEydTBBZ01iQXp2XzhFQnhlelQ5cDFCbkp4VW0zT1ZCUDV0VjZNUUM1NjFqRWZfdFJNNE45WDdMUWZGODJMa2tCa1lGWnFwWW1uZ2NpV2txcEQ1dTIzWlNHdkNuUUdWUlY5SDlhY1RCck1IRjZWblV3SFkzRDFRaEpoR0RyV293amM1UkdlMjJEU2gxT045dXEybW1HY01mYVkzX2h0X04xQUhSQUZsNXhzVEN5d0I4d0FsUng3d9IBxwFBVV95cUxNUXZiY3k3aXdaWFhXd1hRZDkyRUwzQjJxb2ozTXZfeXBMUk82VGtubzBzcDI3eXVCb1hsZHQyZXZBVnZOcm1za3JhbTlzaEFIUTZNY1hzY0JEZ0l2eThnM1V4MjZTZ19oU2pSX1VpcHRLM3dGdVBvX0p4WGVjZ0Z1YXUycjdOUGJad1ZlOHVHQmVFNTd4a0gtbHVvYU5VblFmYzBwRmtBdTkzYVJkRjRCRllhUFlFTFl3TjZGWkRMUFY3Qlh2UE5R?oc=5)

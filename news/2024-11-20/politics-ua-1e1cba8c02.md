@@ -1,0 +1,28 @@
+---
+id: "politics-ua-1e1cba8c02"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-11-20T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR0xuMHFfa2dzemhjS3h0MHNnOFNnVmtYMWw1NnFROEFHYnlYMFBkbl9rSldDZ0VrYTE4dnl1cGdKMHRVVU1vbzFGUWtWaXFPbENRMzV6bm5QQzM2SmVGZHNKMDJMdzFXb1dsUEhkT0ZacUpqTHQzMUVwVlY3ZV9Cd3lHSjZldEdWR1Y4dmMzc3pJS1lNMHkzcERXcDZZTWYtZTdCamFNOFpCdlM2VEdRd3ctcmUzenJNeXfSAb8BQVVfeXFMT0daRk9aRU9BTkRuTjBSMHF4cDMxR3E1MjhZTHJYeUw0T0ZRaUJYZHNqLTdGT2Y4a2ZuNTRXVmxSM2hncXJNYk9SbEh6UlpqWm5NaWdybC1BQXNERFpSN0R3TEFmc1BIMGg3VGdtV2FCdGJheVRaV1BDWjN1a2NQVTFfYTVXX0ZINmZlM3I1TThwaUlsWEM2cE11SXNiak0zWk1sdmI0Z1drelZabHJBM1c0VFE3Tlp0bU5xTjZCSjQ?oc=5"
+title: "Використання TikTok для зловмисного впливу на українську аудиторію"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Використання TikTok для зловмисного впливу на українську аудиторію
+
+## Чому на цій шальці
+
+Інформаційна загроза, яка не зсуває переговорів напряму.
+
+## Оригінал
+
+> Використання TikTok для зловмисного впливу на українську аудиторію - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiugFBVV95cUxOR0xuMHFfa2dzemhjS3h0MHNnOFNnVmtYMWw1NnFROEFHYnlYMFBkbl9rSldDZ0VrYTE4dnl1cGdKMHRVVU1vbzFGUWtWaXFPbENRMzV6bm5QQzM2SmVGZHNKMDJMdzFXb1dsUEhkT0ZacUpqTHQzMUVwVlY3ZV9Cd3lHSjZldEdWR1Y4dmMzc3pJS1lNMHkzcERXcDZZTWYtZTdCamFNOFpCdlM2VEdRd3ctcmUzenJNeXfSAb8BQVVfeXFMT0daRk9aRU9BTkRuTjBSMHF4cDMxR3E1MjhZTHJYeUw0T0ZRaUJYZHNqLTdGT2Y4a2ZuNTRXVmxSM2hncXJNYk9SbEh6UlpqWm5NaWdybC1BQXNERFpSN0R3TEFmc1BIMGg3VGdtV2FCdGJheVRaV1BDWjN1a2NQVTFfYTVXX0ZINmZlM3I1TThwaUlsWEM2cE11SXNiak0zWk1sdmI0Z1drelZabHJBM1c0VFE3Tlp0bU5xTjZCSjQ?oc=5)

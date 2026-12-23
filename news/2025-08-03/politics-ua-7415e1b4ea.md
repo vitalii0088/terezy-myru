@@ -1,0 +1,29 @@
+---
+id: "politics-ua-7415e1b4ea"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-08-03T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVRNY05vUjRwUVpOWFlCSEt4a1pNX2c4TXN1ckdBUnFwRDB2Slo2bmljTUtsR2lTUVBtX3NhZUplSkhTTDg5SV8wc1hrd2dGbTFsZ2tiRzhZQ3Jaam12eE40emVTSDNPaElRS3N6dFRKRVQtQVZvRDFXMXdLMU1ITVZCY05xb3ZadDBuYW9heVp6TXNiWkFwMVBNSnNmMjk5eDJGcWxZTmdpTFRabHhoYmtvNGVkTjYyRE14R1dvd1gxd3FFUzRwa0hrbmfSAdIBQVVfeXFMTXo1eV9pR1Vqb0dmdUNhS0JPM1lrSjNhckhTRmIwMHh2MkVnTXVXOWp6VS1BUEpZaThUMWRLN1IwNmkxcW9Xd0tUejNwN1VaMVBTZEVNeWJDRXRMS2tyUV9vUlFqTGtHWXhXUWJXY1ViaFNqdmRsaVdIRFdiTEtBX0xZQVdQdXl5YzAwNnBUVW1KYWNocWZYRE1MeXdWXzAtb0t2MGxiQ0cwWlAwQlJrTHp1SndBS2lsSGZuU01FcU1KZWdNZHYweDJjNk0xZ284YzZB?oc=5"
+title: "Голова НАБУ розповів про «План Б» на випадок нових спроб ліквідувати незалежність бюро"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+event: "bbc-ua-a7960db359"
+---
+
+## Суть
+
+Голова НАБУ розповів про «План Б» на випадок нових спроб ліквідувати незалежність бюро
+
+## Чому на цій шальці
+
+Внутрішня інституційна тема без впливу на війну.
+
+## Оригінал
+
+> Голова НАБУ озвучив «План Б» на випадок нових спроб ліквідації незалежності бюро - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVRNY05vUjRwUVpOWFlCSEt4a1pNX2c4TXN1ckdBUnFwRDB2Slo2bmljTUtsR2lTUVBtX3NhZUplSkhTTDg5SV8wc1hrd2dGbTFsZ2tiRzhZQ3Jaam12eE40emVTSDNPaElRS3N6dFRKRVQtQVZvRDFXMXdLMU1ITVZCY05xb3ZadDBuYW9heVp6TXNiWkFwMVBNSnNmMjk5eDJGcWxZTmdpTFRabHhoYmtvNGVkTjYyRE14R1dvd1gxd3FFUzRwa0hrbmfSAdIBQVVfeXFMTXo1eV9pR1Vqb0dmdUNhS0JPM1lrSjNhckhTRmIwMHh2MkVnTXVXOWp6VS1BUEpZaThUMWRLN1IwNmkxcW9Xd0tUejNwN1VaMVBTZEVNeWJDRXRMS2tyUV9vUlFqTGtHWXhXUWJXY1ViaFNqdmRsaVdIRFdiTEtBX0xZQVdQdXl5YzAwNnBUVW1KYWNocWZYRE1MeXdWXzAtb0t2MGxiQ0cwWlAwQlJrTHp1SndBS2lsSGZuU01FcU1KZWdNZHYweDJjNk0xZ284YzZB?oc=5)

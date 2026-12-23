@@ -1,0 +1,28 @@
+---
+id: "politics-ua-8fb8eefc09"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-01-14T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV0VGSHNkbUwtaXdNZHFlQnJFVUR5bnEzYVQtRzgxSGc1WHBzbmNBUU1JWHh1RHBVY1NvYUp4elJ2TVMwNUdjR2ZFN1FNa1VLazRGeHpHRkxkaGRfZ21hZXRLUnZRNW10bm52SUVCRDJMVS1nLXE4am9KZkh2SlZnTnRzWExPcjZqS29vSl9lanhBa3FHTnZpN3ktNlZnU2U5SXVtWmJCRnFQaEZQb1JQMnBwWWlUbmktVFdvMDFJd2JfS2xnTW9xemk3aVpFb2F6OGJqetIB2gFBVV95cUxPOGpmUkhzcEtfa1lpckhHYlYtZm5Jd1Q3emZUVmpIN2pMSnBJRzBvMmF1TkYzTm1SLXpPU3c5MGVkM0ZIV2t3MDhlSzd0QjJQTnpWdGtDSlBwVEh1RDU4cFVMeWRKX04yWWthNW9vZ0VFbU0tYXZwdFpPTm9yQ2VhLVg1ZnZBRU5CZmVvUWFJV0ZhSjlWWTNfNzRoN2lZNldVS2pDdHkwXzFSWjlJWGVBVDM4dU9tQnR6N0pFemRYMFduM3VGNzNxM210SG8xeGdOb1R5cENnc2ZlQQ?oc=5"
+title: "Тимошенко в Раді назвала підозру НАБУ необґрунтованою і заявила про політичний тиск"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Тимошенко в Раді назвала підозру НАБУ необґрунтованою і заявила про політичний тиск
+
+## Чому на цій шальці
+
+Внутрішньополітична суперечка без впливу на переговори чи фронт.
+
+## Оригінал
+
+> Тимошенко в Раді назвала необґрунтованою підозру НАБУ та заявила про політичний тиск - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV0VGSHNkbUwtaXdNZHFlQnJFVUR5bnEzYVQtRzgxSGc1WHBzbmNBUU1JWHh1RHBVY1NvYUp4elJ2TVMwNUdjR2ZFN1FNa1VLazRGeHpHRkxkaGRfZ21hZXRLUnZRNW10bm52SUVCRDJMVS1nLXE4am9KZkh2SlZnTnRzWExPcjZqS29vSl9lanhBa3FHTnZpN3ktNlZnU2U5SXVtWmJCRnFQaEZQb1JQMnBwWWlUbmktVFdvMDFJd2JfS2xnTW9xemk3aVpFb2F6OGJqetIB2gFBVV95cUxPOGpmUkhzcEtfa1lpckhHYlYtZm5Jd1Q3emZUVmpIN2pMSnBJRzBvMmF1TkYzTm1SLXpPU3c5MGVkM0ZIV2t3MDhlSzd0QjJQTnpWdGtDSlBwVEh1RDU4cFVMeWRKX04yWWthNW9vZ0VFbU0tYXZwdFpPTm9yQ2VhLVg1ZnZBRU5CZmVvUWFJV0ZhSjlWWTNfNzRoN2lZNldVS2pDdHkwXzFSWjlJWGVBVDM4dU9tQnR6N0pFemRYMFduM3VGNzNxM210SG8xeGdOb1R5cENnc2ZlQQ?oc=5)

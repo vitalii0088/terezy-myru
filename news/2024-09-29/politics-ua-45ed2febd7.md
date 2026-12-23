@@ -1,0 +1,20 @@
+---
+id: "politics-ua-45ed2febd7"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-09-29T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaXZDNUZ0SmlPc1FfbHVEOWI3WG91X25OUVNJNkd3UGhtQThVZXdzX3R5VlNkbEg5VFpVVnI5X2FWVjNkWnhPOG1WNDFvYklpUlN5Z1dZRnlhZGxtdTBCbG5pWnVreHBQZE5vajg3UTdMYkRYbXFka1pqNkd3UEF5NmlYUDlWaE5xTl9lSzk4a2NPTWx4eWd1WG5PQWZDY1YtSFNzWEl0dHdEamJDenNGdEp30gG3AUFVX3lxTFBGVm5lYnBuaHBLZEVYbzExeFJJd29VcUYyYnVPbUNaeGRselZieUtMeDVySGJSeEQtTGZKeHltd1dPb09GYy1wOTd0ZlMzd0RObWRfV1M2ZGtjY1hNQURQcjVicFlCYnlEMEo4djdudEU0M3M3b294LXBKbDFlWS1sWW56d0k1WUdqRXBYaG1haWs2Y3cwZUlFU1J6MjI2dl9IYUUwY19BSXBDbjFCZl80N0NhYWw4RQ?oc=5"
+title: "На Рівненщині завершили перевірку стану національних пам'яток"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> На Рівненщині завершили перевірку стану національних пам’яток - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMisgFBVV95cUxNaXZDNUZ0SmlPc1FfbHVEOWI3WG91X25OUVNJNkd3UGhtQThVZXdzX3R5VlNkbEg5VFpVVnI5X2FWVjNkWnhPOG1WNDFvYklpUlN5Z1dZRnlhZGxtdTBCbG5pWnVreHBQZE5vajg3UTdMYkRYbXFka1pqNkd3UEF5NmlYUDlWaE5xTl9lSzk4a2NPTWx4eWd1WG5PQWZDY1YtSFNzWEl0dHdEamJDenNGdEp30gG3AUFVX3lxTFBGVm5lYnBuaHBLZEVYbzExeFJJd29VcUYyYnVPbUNaeGRselZieUtMeDVySGJSeEQtTGZKeHltd1dPb09GYy1wOTd0ZlMzd0RObWRfV1M2ZGtjY1hNQURQcjVicFlCYnlEMEo4djdudEU0M3M3b294LXBKbDFlWS1sWW56d0k1WUdqRXBYaG1haWs2Y3cwZUlFU1J6MjI2dl9IYUUwY19BSXBDbjFCZl80N0NhYWw4RQ?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-c24f4cc917"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-08-10T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcUtTdjVZcWg1SER4R2p2c3hNWEtDLXB5NXJMNjBkdDR2N0o3NlJTeTVzRnFqUTZNeF9LN0hWelBhc3R4QUw0LS1YeVZITUVjVE9aN3ZvdEEzZlRQWm90TFE4TkJqSlFFY2dnUHVocjBNNWRaU3NnbUM4TjhNVk4zXzJ2bTBIaG02a25mcG1naElwSFdHTExxXzNuRkc2cF9MN2dfRFFhYmEwNU0weEUxSjFKeXdud29ROUHSAb8BQVVfeXFMTnp4UktYal9PazV1bmoyT1N3bmJjNkxoeHVtNVdrOHhPTzVmVWNPUURNcXBrXzZKeDd3ajRuMFdtOGU3NGl0RF9ua3p5VUdaTmNSVjZkTlhrU0lOM2NyV1hzLTBOQzJRclg4SEdGbm15bEtFUDZlaUU2T1hjbjZFUWQtUFdLcDdGRDdoNTlOTElHVm94QXdSamI0RTdKTTRzVUVPYW1hQTMxaUVDNnNHRHlMTDZ0OEx1QmZROS1YUm8?oc=5"
+title: "Військові зможуть стати викривачами корупції в ЗСУ, каже нардеп"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Народний депутат повідомив про можливість для військових ставати викривачами корупції в ЗСУ.
+
+## Чому на цій шальці
+
+Внутрішня політика, яка не зсуває переговори.
+
+## Оригінал
+
+> Військові зможуть стати викривачами корупції в ЗСУ - народний депутат - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiugFBVV95cUxPcUtTdjVZcWg1SER4R2p2c3hNWEtDLXB5NXJMNjBkdDR2N0o3NlJTeTVzRnFqUTZNeF9LN0hWelBhc3R4QUw0LS1YeVZITUVjVE9aN3ZvdEEzZlRQWm90TFE4TkJqSlFFY2dnUHVocjBNNWRaU3NnbUM4TjhNVk4zXzJ2bTBIaG02a25mcG1naElwSFdHTExxXzNuRkc2cF9MN2dfRFFhYmEwNU0weEUxSjFKeXdud29ROUHSAb8BQVVfeXFMTnp4UktYal9PazV1bmoyT1N3bmJjNkxoeHVtNVdrOHhPTzVmVWNPUURNcXBrXzZKeDd3ajRuMFdtOGU3NGl0RF9ua3p5VUdaTmNSVjZkTlhrU0lOM2NyV1hzLTBOQzJRclg4SEdGbm15bEtFUDZlaUU2T1hjbjZFUWQtUFdLcDdGRDdoNTlOTElHVm94QXdSamI0RTdKTTRzVUVPYW1hQTMxaUVDNnNHRHlMTDZ0OEx1QmZROS1YUm8?oc=5)

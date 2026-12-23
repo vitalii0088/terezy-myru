@@ -1,0 +1,20 @@
+---
+id: "politics-ua-55126745ff"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-09-30T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOemctRGNIUFNWR0l0ZXdZemdVMFZxZ2xVZEM4cVE3ZWZXSFFZSUF2bl9fN2U4dmhYclZpYkdMVG14cmJoME1QQmRtOUJWZy1rSzVtUlY2WU1MZXlOQ3YyVDE3WVRXcEJ2UGZlT2lvQ1l0X2QzTEZvOHlXa3ZubEdkNXB6MWd5Tzllc1h3OWN0QjZsSlRybk1LcGpYWGpzZFhSS3owMUhmRlFEdHdjXzQ0cVNVaEc0S2pyaWJ6bXpRa2_SAcYBQVVfeXFMTm1tS21UNTlTdkJ6NzJpT2hWVElwWFh0NXp6WkFpVnFMSEJjT2pHZ1g0ODNCSkgycnp2TlpQcE9pUFdNT2tCX2RhcDFjMTJqQXhGeWc5eERvcGxXY2RtZ3VkZFBWUEt1WEl3SWw3SDhIN2x5bWRVaHNiQXNzc21LUkUwNG9tN2JRU2l4QllpUVJIVl81bTdOZzgtZFVZaFRiallpbm0zV21id0R1WVIzdmI3eHJmaWI0VWdLZ2hJUEh2WVJlV2lB?oc=5"
+title: "Пропущено"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> У Румунії третій кандидат у прем’єри не отримав вотум довіри в парламенті - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOemctRGNIUFNWR0l0ZXdZemdVMFZxZ2xVZEM4cVE3ZWZXSFFZSUF2bl9fN2U4dmhYclZpYkdMVG14cmJoME1QQmRtOUJWZy1rSzVtUlY2WU1MZXlOQ3YyVDE3WVRXcEJ2UGZlT2lvQ1l0X2QzTEZvOHlXa3ZubEdkNXB6MWd5Tzllc1h3OWN0QjZsSlRybk1LcGpYWGpzZFhSS3owMUhmRlFEdHdjXzQ0cVNVaEc0S2pyaWJ6bXpRa2_SAcYBQVVfeXFMTm1tS21UNTlTdkJ6NzJpT2hWVElwWFh0NXp6WkFpVnFMSEJjT2pHZ1g0ODNCSkgycnp2TlpQcE9pUFdNT2tCX2RhcDFjMTJqQXhGeWc5eERvcGxXY2RtZ3VkZFBWUEt1WEl3SWw3SDhIN2x5bWRVaHNiQXNzc21LUkUwNG9tN2JRU2l4QllpUVJIVl81bTdOZzgtZFVZaFRiallpbm0zV21id0R1WVIzdmI3eHJmaWI0VWdLZ2hJUEh2WVJlV2lB?oc=5)

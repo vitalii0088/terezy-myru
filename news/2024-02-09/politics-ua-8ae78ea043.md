@@ -1,0 +1,28 @@
+---
+id: "politics-ua-8ae78ea043"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-02-09T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWno0VTRPXzM3OWdhQnRHVU1oYnlNcEhUZGk0ODhLUVhjeFNJc1BXRExXWGt5cWRETlQ1cnAzeWFNN2xsYzJHNTBDY0NVRDJOYXFud1d1VDdEWkZJRnNxbG1mNXhvcC1JTVVGMDB6LXdtazBhR1I0cnBVVzctQzJfNTczY1NZMmlidW9CZVAzT0oxdmtXNlF1dHZhQUUwQUtMalp4US1PSmV5TzJtMnlvejRsNGVRUXRwdWtwVGtvM3R2N3kwVUN0NG5VMm5HN3ctWDhrUmpNTU1DSGZ6XzBuSkV4VdIB6AFBVV95cUxQN0JORzBHWldoUHFEQUhsOHRaSW1rMF9YVUlLWUpxRnBJTTZSNldTQjYwTVNkM2dkQ2JvN3ZuYk1EdWdtaEhBMDhmaFk1Rm1NV3puYUpFcF9pT1FpQ3NKSU5rVjREdGMwQ1FaNG1HdUZSZGVvRzd1ajhqX0FrU1gwRE80dXNwb1ZRand6UUpRMzdacjhjcElSMXk5S0toeGl1dFc5QzRXQV9PbXBBcHdyOGJySGFFMzk4M0FFd0xDcDJHOHdidGVQcG1xU2RlcWhKTTk1WlVxSGVGM1Q2b0VGd0ItLU1BeEtD?oc=5"
+title: "НАБУ оголосило у розшук двох одеських депутатів від ОПЗЖ"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+НАБУ оголосило у розшук двох одеських депутатів від ОПЗЖ
+
+## Чому на цій шальці
+
+Внутрішня корупційна справа без прямого впливу на переговори, тож нейтрально.
+
+## Оригінал
+
+> НАБУ оголосило у розшук двох одеських депутатів від ОПЗЖ, які вкрали баржі Дунайського пароплавства - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWno0VTRPXzM3OWdhQnRHVU1oYnlNcEhUZGk0ODhLUVhjeFNJc1BXRExXWGt5cWRETlQ1cnAzeWFNN2xsYzJHNTBDY0NVRDJOYXFud1d1VDdEWkZJRnNxbG1mNXhvcC1JTVVGMDB6LXdtazBhR1I0cnBVVzctQzJfNTczY1NZMmlidW9CZVAzT0oxdmtXNlF1dHZhQUUwQUtMalp4US1PSmV5TzJtMnlvejRsNGVRUXRwdWtwVGtvM3R2N3kwVUN0NG5VMm5HN3ctWDhrUmpNTU1DSGZ6XzBuSkV4VdIB6AFBVV95cUxQN0JORzBHWldoUHFEQUhsOHRaSW1rMF9YVUlLWUpxRnBJTTZSNldTQjYwTVNkM2dkQ2JvN3ZuYk1EdWdtaEhBMDhmaFk1Rm1NV3puYUpFcF9pT1FpQ3NKSU5rVjREdGMwQ1FaNG1HdUZSZGVvRzd1ajhqX0FrU1gwRE80dXNwb1ZRand6UUpRMzdacjhjcElSMXk5S0toeGl1dFc5QzRXQV9PbXBBcHdyOGJySGFFMzk4M0FFd0xDcDJHOHdidGVQcG1xU2RlcWhKTTk1WlVxSGVGM1Q2b0VGd0ItLU1BeEtD?oc=5)

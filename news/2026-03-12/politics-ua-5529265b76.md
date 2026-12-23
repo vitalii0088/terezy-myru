@@ -1,0 +1,20 @@
+---
+id: "politics-ua-5529265b76"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-03-12T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaEVETHc5ZE5JSUUwblRHc19SMUJ1elNFSVl1cWJ4NElYLU5lWXBybTNFemFSel94bC1iZjdkazA3aGIwM0QyQWFyUExSVXhWRFZ2NUZHUzVESzM3UURrcEgxOFhPeVpDSzZwWU4xUkRPWHJLWVl0ZkZROGE5eEo2T19Oal9PMWw5bWZ1MUJ2MTNtcm9ySFB6ZzBvcFJvMXpDMkgzT1B3QlZRUjBfazVYQ2hzTHFyTXE4bVHSAb8BQVVfeXFMTTdPZE05N1RRSmdQWDFHbTM3NGRDZHlDYzV6NDl2OXpLVGVJa3NmU19zTUx5aWpwcjF0MWd2dDhFbFdkWUJXQXUwSXN3RERhNWxDenpMMVUtZzBSVWF6VzNLUklMb0hLMDBZcTFYUVJEV0owaHlETm1kUmZDYXp5TkRNWlZqVmZkTmkzQW8wM0t0T0hlT25xNi1GeDdGUU5Ya00wNEZZdnFHUjlDSmY1Wm9WaDRtUWhKdmhvWXZGZmc?oc=5"
+title: "Березень 1991 року: історично важливий крок до незалежності України - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Березень 1991 року: історично важливий крок до незалежності України - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiugFBVV95cUxNaEVETHc5ZE5JSUUwblRHc19SMUJ1elNFSVl1cWJ4NElYLU5lWXBybTNFemFSel94bC1iZjdkazA3aGIwM0QyQWFyUExSVXhWRFZ2NUZHUzVESzM3UURrcEgxOFhPeVpDSzZwWU4xUkRPWHJLWVl0ZkZROGE5eEo2T19Oal9PMWw5bWZ1MUJ2MTNtcm9ySFB6ZzBvcFJvMXpDMkgzT1B3QlZRUjBfazVYQ2hzTHFyTXE4bVHSAb8BQVVfeXFMTTdPZE05N1RRSmdQWDFHbTM3NGRDZHlDYzV6NDl2OXpLVGVJa3NmU19zTUx5aWpwcjF0MWd2dDhFbFdkWUJXQXUwSXN3RERhNWxDenpMMVUtZzBSVWF6VzNLUklMb0hLMDBZcTFYUVJEV0owaHlETm1kUmZDYXp5TkRNWlZqVmZkTmkzQW8wM0t0T0hlT25xNi1GeDdGUU5Ya00wNEZZdnFHUjlDSmY1Wm9WaDRtUWhKdmhvWXZGZmc?oc=5)

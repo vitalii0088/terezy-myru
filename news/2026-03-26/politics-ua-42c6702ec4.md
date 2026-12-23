@@ -1,0 +1,20 @@
+---
+id: "politics-ua-42c6702ec4"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-03-26T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM1dTdVk4N1JUWnEyWVhsYXBNUDJ4US1oT3BPUHhhdFFGUklCRkNwTHdRNWFhYlFsSXYwVDJDc1B1Sl9JbDJaVjJOM3Y3Y01sTUQ2d1lwZE5QU19IT2lDaHdxUTJmSU4zeEQtTUJWV05OSmRxUjRJdllyWXpsUGxTMy1YVk44Z0lCdlJ4RnBfdlB4QnpDekZ4ZjhERHBma1pIbjFHam0zOWpaLW9pbGxlSzFZSXRJTzIxTmhlVURvSTlJcDhMaGF1N1l4UUVHUXBBNFHSAdcBQVVfeXFMUEEyeHRMaHFrN1dMTlBDd3JBeUVrMGZHY1pxdWpzZ1RyeDlUUUFtNi1ZX3VXblRCaXMycjBKZTJXZVJvejhxTWtiQXg4ZWtNU21MOHdNV056b2labUpDZG15cEJsMU1TRHJjc1VQMkM5dVI0clJRV251cGpYb1JsaGZ0cjRwM05MRjJlUGlTNGVaTWhyNmt6ZjhXaTVXb2lsVEVfRG0xcXVkSlkxeDE1SG5uU2ZrUFBtNHZlZklMWXRTSWVfVXpRdXNvOUcwbFBvc25wNmpjd1U?oc=5"
+title: "«Київського патріархату» юридично не існує, а «обрання» нового очільника незаконне - експерт - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> «Київського патріархату» юридично не існує, а «обрання» нового очільника незаконне - експерт - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM1dTdVk4N1JUWnEyWVhsYXBNUDJ4US1oT3BPUHhhdFFGUklCRkNwTHdRNWFhYlFsSXYwVDJDc1B1Sl9JbDJaVjJOM3Y3Y01sTUQ2d1lwZE5QU19IT2lDaHdxUTJmSU4zeEQtTUJWV05OSmRxUjRJdllyWXpsUGxTMy1YVk44Z0lCdlJ4RnBfdlB4QnpDekZ4ZjhERHBma1pIbjFHam0zOWpaLW9pbGxlSzFZSXRJTzIxTmhlVURvSTlJcDhMaGF1N1l4UUVHUXBBNFHSAdcBQVVfeXFMUEEyeHRMaHFrN1dMTlBDd3JBeUVrMGZHY1pxdWpzZ1RyeDlUUUFtNi1ZX3VXblRCaXMycjBKZTJXZVJvejhxTWtiQXg4ZWtNU21MOHdNV056b2labUpDZG15cEJsMU1TRHJjc1VQMkM5dVI0clJRV251cGpYb1JsaGZ0cjRwM05MRjJlUGlTNGVaTWhyNmt6ZjhXaTVXb2lsVEVfRG0xcXVkSlkxeDE1SG5uU2ZrUFBtNHZlZklMWXRTSWVfVXpRdXNvOUcwbFBvc25wNmpjd1U?oc=5)

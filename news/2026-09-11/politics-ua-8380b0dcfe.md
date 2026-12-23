@@ -1,0 +1,28 @@
+---
+id: "politics-ua-8380b0dcfe"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-09-11T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORnJEZ3VmNGxpSm5iMDZGSDB3Nm5PY1poeVpwTUhWOV9KallNVldQTG1ucl9WOVFKdnRvWEJaMEpGSXVKNS01UGNHSUM1WXl6c2wwVDdRbUtiUEVESU5qQmpjXzJfRkdxMTlxeUFIRHVqYjAxR3ZwUjRmOWRxQ1JpcENJdUcwVnpLRTlaN21UaDljRG1VVWpQdU5sd3IzYkxiZTdsX0NLT2hVajZxbzhzSXVzUmVhdlhrRldKRWZjM3NoVi1BM1VDQlVrbnByakQ0UzM5M1dHTdIB3AFBVV95cUxNVlNsYUlDSGo2UlMzY0NZOHMyWEVPQVNPSFRaY2lqb2ZzaHpTbFlYQks0ZVE3SktKZGJ0ZDM1QXhQeHR1eGxYU0YwMC1GRnhraUxwNThySmpTNm94YUphRlUwQ0U3cXRUX0pFeTNaSXpOZldoS3pGVzNNVm0yVG45UmZ4a2lzS2JLZlNZMnFOWFEwbFpCRFh3SXUwelBUdl9rdjE0S0JnTk9kWHhNVDBiLVFJTGw4MlYwNFA3dWJ4UGJXNlFEQVVvRk5uelhLTlRqWDNOa29kZWJoR1dl?oc=5"
+title: "У парламенті Болгарії вимагають перевірити інформацію про підготовку військових РФ у країні"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У парламенті Болгарії вимагають перевірити інформацію про підготовку військових РФ у країні
+
+## Чому на цій шальці
+
+Це внутрішня вимога в іншій державі без прямого впливу на переговори чи бої.
+
+## Оригінал
+
+> У парламенті Болгарії вимагають перевірити інформацію про підготовку військових РФ у країні
+
+[Джерело](https://news.google.com/rss/articles/CBMi1wFBVV95cUxORnJEZ3VmNGxpSm5iMDZGSDB3Nm5PY1poeVpwTUhWOV9KallNVldQTG1ucl9WOVFKdnRvWEJaMEpGSXVKNS01UGNHSUM1WXl6c2wwVDdRbUtiUEVESU5qQmpjXzJfRkdxMTlxeUFIRHVqYjAxR3ZwUjRmOWRxQ1JpcENJdUcwVnpLRTlaN21UaDljRG1VVWpQdU5sd3IzYkxiZTdsX0NLT2hVajZxbzhzSXVzUmVhdlhrRldKRWZjM3NoVi1BM1VDQlVrbnByakQ0UzM5M1dHTdIB3AFBVV95cUxNVlNsYUlDSGo2UlMzY0NZOHMyWEVPQVNPSFRaY2lqb2ZzaHpTbFlYQks0ZVE3SktKZGJ0ZDM1QXhQeHR1eGxYU0YwMC1GRnhraUxwNThySmpTNm94YUphRlUwQ0U3cXRUX0pFeTNaSXpOZldoS3pGVzNNVm0yVG45UmZ4a2lzS2JLZlNZMnFOWFEwbFpCRFh3SXUwelBUdl9rdjE0S0JnTk9kWHhNVDBiLVFJTGw4MlYwNFA3dWJ4UGJXNlFEQVVvRk5uelhLTlRqWDNOa29kZWJoR1dl?oc=5)

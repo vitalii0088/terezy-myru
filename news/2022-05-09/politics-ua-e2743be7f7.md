@@ -1,0 +1,28 @@
+---
+id: "politics-ua-e2743be7f7"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-05-09T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeGs2SjZTNnB3ZkEyWEVZU3c5ZWlyb21raEhvaDUxdTNvZ1NKenZBLS1zMHpRVm5KSURrWnJEV2p1U3gzZTBnbXByMTlOT1VMREU0S0pMWG5zLWY4a3o1bWRHWXowUkJNUkxzMzRGbjdNdXVLUDhJR1djN3NOQnFWUy1UTzF3Q3dRenBvRTJoVTJSbnVOYlJYLVJFVjFjVUhCVmttVEJQSE1aUE4zcno5YXljRUs5cWtFM19CQ3JmMGlENE1ERGxKa1NDc0hFWDVXTFNqQ9IB2gFBVV95cUxNaUJDcGhCdWdzVmRDb3phUkhLQklxcS1Ncnd0enpNbmVhWkhOXzZFa1RYbUJNdEdNcHV3dUdmNnNkZlVsalNLQUZsdHZPMW4tMW4xdHkwYTZwUk9JSnJ4aG0zNWxkdTVUSUFXYmplWEZjb2VJT1RZVWk5TFhpa1cwXzVTYlNCNGgxN0lCVzNOTVVJYTMweUM5RThNaTYzdnBkUllEbmNCLW5YWHBVTnhFemJSNlZ4V2VZWWRnUC1kYUR4LTF5LWZyNERmSU43a0FuTUV0RGFaZ2Jmdw?oc=5"
+title: "Марки з підписом автора фрази про російський корабель підуть на благодійний аукціон"
+pan: "neutral"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Марки з підписом автора відомої фрази про російський корабель продадуть на благодійному аукціоні.
+
+## Чому на цій шальці
+
+Благодійний збір без впливу на переговори або бойові дії.
+
+## Оригінал
+
+> Марки з підписом автора фрази про російський корабель продадуть на благодійному аукціоні - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeGs2SjZTNnB3ZkEyWEVZU3c5ZWlyb21raEhvaDUxdTNvZ1NKenZBLS1zMHpRVm5KSURrWnJEV2p1U3gzZTBnbXByMTlOT1VMREU0S0pMWG5zLWY4a3o1bWRHWXowUkJNUkxzMzRGbjdNdXVLUDhJR1djN3NOQnFWUy1UTzF3Q3dRenBvRTJoVTJSbnVOYlJYLVJFVjFjVUhCVmttVEJQSE1aUE4zcno5YXljRUs5cWtFM19CQ3JmMGlENE1ERGxKa1NDc0hFWDVXTFNqQ9IB2gFBVV95cUxNaUJDcGhCdWdzVmRDb3phUkhLQklxcS1Ncnd0enpNbmVhWkhOXzZFa1RYbUJNdEdNcHV3dUdmNnNkZlVsalNLQUZsdHZPMW4tMW4xdHkwYTZwUk9JSnJ4aG0zNWxkdTVUSUFXYmplWEZjb2VJT1RZVWk5TFhpa1cwXzVTYlNCNGgxN0lCVzNOTVVJYTMweUM5RThNaTYzdnBkUllEbmNCLW5YWHBVTnhFemJSNlZ4V2VZWWRnUC1kYUR4LTF5LWZyNERmSU43a0FuTUV0RGFaZ2Jmdw?oc=5)

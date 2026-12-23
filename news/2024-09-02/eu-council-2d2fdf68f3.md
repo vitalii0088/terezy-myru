@@ -1,0 +1,20 @@
+---
+id: "eu-council-2d2fdf68f3"
+source: "eu-council"
+source_name: "Рада ЄС"
+group: "intl"
+published: "2024-09-02T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMilgNBVV95cUxQeGlLNVIwZTdFb2w0V1kySjlpNlpkaklNQklMVDRaNFRwbmRqZ1VEVXNacVF3ZkFFYjkwRUZVSUpVX28tWnozdzdCNkw0clFPUnVuYlhNVFNCb1RQeWp1OWpTYXBBeWg2ejZLVVVobHZySTVJRlljcVg4cnlVT1NSZk1JbDJURGkyc0czazI5Ni1sOTE1M2dxSDJ2SExuZDFEakhKczRSZ2d5Q0Y1VFBFRWxRX3hYSTZocjZ6TV93c183Y0hoeUppS1Y1ckFQNXJ5OENKTF9ZVXZGM3lwZ3ZULU5zMTJXYU9zSFlVeE5NeDNrT1dYQnI2YnpkeU5oUEkyYmhVQmNCeExHdHhIejBvbGE3Rk5jQU4tSDU5Y2Y5d0psbmFpSzZJQzJjbEdQaGdycEtIWS1ObGl5M0NtcGI5RWRMd2N5WEhfQnlMcXRkbGEyVUZvQjNSaTdrMkNnQXJyMzVXOUx3a0d0QVE3eGVtdGgtS1o5eV9qWjBQZmlOWFdFMHprV25hZFFSa1F4OUw5ZE9wRXJR?oc=5"
+title: "President of the European Council Charles Michel welcomes the appointment of his Chief Diplomatic Advisor Magdalena Grono as the European Union Special Representative for the South Caucasus and the crisis in Georgia"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> President of the European Council Charles Michel welcomes the appointment of his Chief Diplomatic Advisor Magdalena Grono as the European Union Special Representative for the South Caucasus and the crisis in Georgia
+
+[Джерело](https://news.google.com/rss/articles/CBMilgNBVV95cUxQeGlLNVIwZTdFb2w0V1kySjlpNlpkaklNQklMVDRaNFRwbmRqZ1VEVXNacVF3ZkFFYjkwRUZVSUpVX28tWnozdzdCNkw0clFPUnVuYlhNVFNCb1RQeWp1OWpTYXBBeWg2ejZLVVVobHZySTVJRlljcVg4cnlVT1NSZk1JbDJURGkyc0czazI5Ni1sOTE1M2dxSDJ2SExuZDFEakhKczRSZ2d5Q0Y1VFBFRWxRX3hYSTZocjZ6TV93c183Y0hoeUppS1Y1ckFQNXJ5OENKTF9ZVXZGM3lwZ3ZULU5zMTJXYU9zSFlVeE5NeDNrT1dYQnI2YnpkeU5oUEkyYmhVQmNCeExHdHhIejBvbGE3Rk5jQU4tSDU5Y2Y5d0psbmFpSzZJQzJjbEdQaGdycEtIWS1ObGl5M0NtcGI5RWRMd2N5WEhfQnlMcXRkbGEyVUZvQjNSaTdrMkNnQXJyMzVXOUx3a0d0QVE3eGVtdGgtS1o5eV9qWjBQZmlOWFdFMHprV25hZFFSa1F4OUw5ZE9wRXJR?oc=5)

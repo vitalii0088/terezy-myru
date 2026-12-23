@@ -1,0 +1,20 @@
+---
+id: "politics-ua-795efda728"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-06-28T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNXzQxYUhKM1U3STJHbEREeE5KWEZ2bU5HY1Y3YV9iNXVuSWEyY3I0ZTNkU1hFc0NRRjhpN1cxb1VVS0VKRzdPRmpSQUN4TV9feF8tTWFLa214V3pwLThGdGt1bURlaEVTODluR250cU5jd1pCZHVKRVdPN1EtVk1oNmVsMnlrWXh5emhRQ3o0clY1TVdkenFON01yQWZzZ3ZTb0p1YU0xTHjSAa4BQVVfeXFMUDdXTEUwa3lyX1l5SThka1lUbVl3QkY3LXpFcUJIQ2FBYjgyeHZCWTlZZWlOOGFScjJLX3JnVW1IeUhJYVVtcXVJSkNxZGFsdTE1NGZXWVRmSGxHdTV5WEZEamE4TnNGVWMtSGpleE81TnpPdVVqYUF2YUlBdkRJak84T2QyRFdHMEE2dlBuREdteGVxdExkVllzRy1ucHZzckNwWkV5YTZ0d2ZZU3R3?oc=5"
+title: "Парламентські вибори в Австрії призначили на 29 вересня"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Парламентські вибори в Австрії призначили на 29 вересня - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNXzQxYUhKM1U3STJHbEREeE5KWEZ2bU5HY1Y3YV9iNXVuSWEyY3I0ZTNkU1hFc0NRRjhpN1cxb1VVS0VKRzdPRmpSQUN4TV9feF8tTWFLa214V3pwLThGdGt1bURlaEVTODluR250cU5jd1pCZHVKRVdPN1EtVk1oNmVsMnlrWXh5emhRQ3o0clY1TVdkenFON01yQWZzZ3ZTb0p1YU0xTHjSAa4BQVVfeXFMUDdXTEUwa3lyX1l5SThka1lUbVl3QkY3LXpFcUJIQ2FBYjgyeHZCWTlZZWlOOGFScjJLX3JnVW1IeUhJYVVtcXVJSkNxZGFsdTE1NGZXWVRmSGxHdTV5WEZEamE4TnNGVWMtSGpleE81TnpPdVVqYUF2YUlBdkRJak84T2QyRFdHMEE2dlBuREdteGVxdExkVllzRy1ucHZzckNwWkV5YTZ0d2ZZU3R3?oc=5)

@@ -1,0 +1,20 @@
+---
+id: "politics-ua-e7a4f55833"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-11-09T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd0Jac0R1UnFkNjhQemRLYUZhcGlzLUNMZkduTk13TnhRdTZOcmJVdldtN2p1dmk1cmVGZml6WlRqakN4Z1pXNW5lV01Mc1prcFBfc1lrUmFnUlBqLU1tWENDeXlYcUZ5VklxWGJ4ZVhKUENfaGxXS1h3LTBaVzlCelg2S0o3NjlQcy1QadIBkgFBVV95cUxPTzRwODRNQ0l1bkNOLThTbWFlTVpMVE1xN2pKSEdYUGwtREtvRjM0dmV2OFFkRWs4ZTlkRUdyaHQtUnRTWjhIUmwtTFhKZ21ESEV1N05FdVE3MDZiTXZGcFJwdjhuZmRUM2NTUVFDc3JmT3dpMzJ6cGVTSWpLQm1YQnozZ1BQV2JmVkQyd2lUSk1DZw?oc=5"
+title: "Помер ексдепутат Юрій Кармазін"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Помер ексдепутат Юрій Кармазін - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMijAFBVV95cUxNd0Jac0R1UnFkNjhQemRLYUZhcGlzLUNMZkduTk13TnhRdTZOcmJVdldtN2p1dmk1cmVGZml6WlRqakN4Z1pXNW5lV01Mc1prcFBfc1lrUmFnUlBqLU1tWENDeXlYcUZ5VklxWGJ4ZVhKUENfaGxXS1h3LTBaVzlCelg2S0o3NjlQcy1QadIBkgFBVV95cUxPTzRwODRNQ0l1bkNOLThTbWFlTVpMVE1xN2pKSEdYUGwtREtvRjM0dmV2OFFkRWs4ZTlkRUdyaHQtUnRTWjhIUmwtTFhKZ21ESEV1N05FdVE3MDZiTXZGcFJwdjhuZmRUM2NTUVFDc3JmT3dpMzJ6cGVTSWpLQm1YQnozZ1BQV2JmVkQyd2lUSk1DZw?oc=5)

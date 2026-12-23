@@ -1,0 +1,28 @@
+---
+id: "politics-ua-8e24bee77a"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-03-27T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ0R6eVdJYndhVHNhUzRDLS1CMTZxUjBvOWwxNkRpLXJOYmtnTzVjTnZ5OVdKWDRDOUd4VVJJMl9wS2xHMWE2Si1ad1JRTWltaVdHcG13aXlseWJoM080MkJVTFd6SUJEZXN3eEZobEx5dXBfQ0thMUIyN2d5bTdPN0FiUV9relNMYjB5S1NRb01INkg2UmZHVGxRVWk1X1A3cjJVWG5feG0waEV4VHNRTUEwVGN6RHFFYWdKdHR4UnZ6akRvMTlHZVpvamXSAdIBQVVfeXFMTlBwT1ZqUVhtOEh2alVyUVFGbkx5WHNOak9CQXJoUXFJZ0tlVXQ5MG1taThjSXNZU2lZVjV2NGJoN1NpQ0RJbDFOX1NJUUp3THBYampNRE8yODNDNW9RT0xrV1lUTHBnLU9QaENqSV81YjdVM0ZWWjdGNTVvTWxjYnNZbmRPVDVnWjdJcldQbm5xYUhqVG44czBCaExjQ2k4NHUtb3JHWWlEMXZQazNyRE9HLXBCcXNnODhaX1FCR2xwNTBmVjE2RWcxTzdPZFRlOUdn?oc=5"
+title: "Рада створила ТСК для розслідування військових та корупційних порушень в обороні"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Рада створила ТСК для розслідування військових та корупційних порушень в обороні
+
+## Чому на цій шальці
+
+Внутрішній контроль над обороною і корупцією; сам по собі не зсуває терези до миру чи війни.
+
+## Оригінал
+
+> Рада створила ТСК для розслідування військових та корупційних порушень в обороні - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMizAFBVV95cUxOZ0R6eVdJYndhVHNhUzRDLS1CMTZxUjBvOWwxNkRpLXJOYmtnTzVjTnZ5OVdKWDRDOUd4VVJJMl9wS2xHMWE2Si1ad1JRTWltaVdHcG13aXlseWJoM080MkJVTFd6SUJEZXN3eEZobEx5dXBfQ0thMUIyN2d5bTdPN0FiUV9relNMYjB5S1NRb01INkg2UmZHVGxRVWk1X1A3cjJVWG5feG0waEV4VHNRTUEwVGN6RHFFYWdKdHR4UnZ6akRvMTlHZVpvamXSAdIBQVVfeXFMTlBwT1ZqUVhtOEh2alVyUVFGbkx5WHNOak9CQXJoUXFJZ0tlVXQ5MG1taThjSXNZU2lZVjV2NGJoN1NpQ0RJbDFOX1NJUUp3THBYampNRE8yODNDNW9RT0xrV1lUTHBnLU9QaENqSV81YjdVM0ZWWjdGNTVvTWxjYnNZbmRPVDVnWjdJcldQbm5xYUhqVG44czBCaExjQ2k4NHUtb3JHWWlEMXZQazNyRE9HLXBCcXNnODhaX1FCR2xwNTBmVjE2RWcxTzdPZFRlOUdn?oc=5)

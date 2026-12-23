@@ -1,0 +1,28 @@
+---
+id: "politics-ua-20740cb2db"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-02-10T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbldTaG1IWUtSWGhQU1JYamsxYXRfd3ZMeVI4dE41VnhZLUpBRThQNUs3U1BSY0F4RVNmZHNVSlVfSFBNTDJUNHJvWWdFVDFUbFJHR0x3UU0tWnZpaEhjOV9OSU9kMC1qLXppSWRhOHBwN3doeFBDSXBwaHFHZmxLSWNQeXRPWk80RmcyakozaWc2UkN5SFRTdDFYMmJFcHMyWEJxMzQ5OTNpYXJUTUpEbEN0SUlmZWlvQWItVm12Y9IBxAFBVV95cUxOZXh1ZmQ0dGFiYTFWamo4NTB4T3ZFN2lIdmxycGxMWnN1b3lETUhmMG40OWpqdUg3WnNLT0Eyck16dVZYeUVQSzJYWE1OamJEZWQ0TnNqVFJ3Y01FbUlrZFRQNm92aGNSRWhxUXJlUFY4c0JfVXNrdE1fZlNPUEVhcGhmRklGYXR2eGRJNHEycDFnQXVBV1dkRzhZZ3pUZDZEeWQ3U1NnOEJiZDIwazNnaTJLNmg0YzBSd0w3aUtud0V5N3lX?oc=5"
+title: "Клименко: торік у справах НАБУ і САП винесли 108 обвинувальних вироків"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Клименко: торік у справах НАБУ і САП винесли 108 обвинувальних вироків
+
+## Чому на цій шальці
+
+Внутрішня правоохоронна статистика воєнного часу без прямого впливу на переговори.
+
+## Оригінал
+
+> Торік винесли 108 обвинувальних вироків у справах НАБУ і САП - Клименко - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMivwFBVV95cUxPbldTaG1IWUtSWGhQU1JYamsxYXRfd3ZMeVI4dE41VnhZLUpBRThQNUs3U1BSY0F4RVNmZHNVSlVfSFBNTDJUNHJvWWdFVDFUbFJHR0x3UU0tWnZpaEhjOV9OSU9kMC1qLXppSWRhOHBwN3doeFBDSXBwaHFHZmxLSWNQeXRPWk80RmcyakozaWc2UkN5SFRTdDFYMmJFcHMyWEJxMzQ5OTNpYXJUTUpEbEN0SUlmZWlvQWItVm12Y9IBxAFBVV95cUxOZXh1ZmQ0dGFiYTFWamo4NTB4T3ZFN2lIdmxycGxMWnN1b3lETUhmMG40OWpqdUg3WnNLT0Eyck16dVZYeUVQSzJYWE1OamJEZWQ0TnNqVFJ3Y01FbUlrZFRQNm92aGNSRWhxUXJlUFY4c0JfVXNrdE1fZlNPUEVhcGhmRklGYXR2eGRJNHEycDFnQXVBV1dkRzhZZ3pUZDZEeWQ3U1NnOEJiZDIwazNnaTJLNmg0YzBSd0w3aUtud0V5N3lX?oc=5)

@@ -1,0 +1,20 @@
+---
+id: "politics-ua-bbe0d0e903"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-10-05T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY3prbEQ0MjIwb1Q5aXRpNzcyRlVVSmJEaWFpaXpheXYxbElxLXJBV0tPWkRPOGtjZE5BWHFGWHNaMEFCWUNfMndYM3hUUWtncE4zd09ENHBIMl9UWFJBbWZJR2RGeHZzRE9jdnZfR1pOY0hPY2o2SHVVaTJUeTBZel84NUltejlxN09MeG93SGpEc25aaGJpUjJLbHB3TGRDWnZabGZvZVnSAa4BQVVfeXFMTktyWVJwNVNWOHZKR0NPdzlucktuTGpwMHFwc1BfcmR0QXA4TXFaM3dXNWxqZ1QwdVhtNzRJSGNJZERVVzZMbDJoTHAyUkJTeWZIWV9iZVVkM3hPWDRCQjRaMXdKSmRJZmlDV2luZ05QcWFjZTBlendzRUZ2X0RFY05pZm10aGREclRmM2JGWGxQLWpWYkZUZFdWUERxOTlDYWdFalItNjRscnhSVi1B?oc=5"
+title: "Прем'єр Іспанії оголосив дострокові парламентські вибори"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Прем'єр Іспанії оголосив дострокові парламентські вибори - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY3prbEQ0MjIwb1Q5aXRpNzcyRlVVSmJEaWFpaXpheXYxbElxLXJBV0tPWkRPOGtjZE5BWHFGWHNaMEFCWUNfMndYM3hUUWtncE4zd09ENHBIMl9UWFJBbWZJR2RGeHZzRE9jdnZfR1pOY0hPY2o2SHVVaTJUeTBZel84NUltejlxN09MeG93SGpEc25aaGJpUjJLbHB3TGRDWnZabGZvZVnSAa4BQVVfeXFMTktyWVJwNVNWOHZKR0NPdzlucktuTGpwMHFwc1BfcmR0QXA4TXFaM3dXNWxqZ1QwdVhtNzRJSGNJZERVVzZMbDJoTHAyUkJTeWZIWV9iZVVkM3hPWDRCQjRaMXdKSmRJZmlDV2luZ05QcWFjZTBlendzRUZ2X0RFY05pZm10aGREclRmM2JGWGxQLWpWYkZUZFdWUERxOTlDYWdFalItNjRscnhSVi1B?oc=5)

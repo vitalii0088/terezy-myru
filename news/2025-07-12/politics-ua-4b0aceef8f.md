@@ -1,0 +1,20 @@
+---
+id: "politics-ua-4b0aceef8f"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-07-12T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSGt1R00zMUktenZOSmZqV0RnZlBnd190a1AzS0hjbnFzSk9IUnJHODFqMDFBYk10bnVEQ21vNjAzQ1hQRTUwNTlaZUpfaGVjZXFIemdmRXZvQzRJYVo5ZUtTUndhMm1MR21XUTF6Q044WWZwVGRZS3NiMG9UT0xuVlRacjJjRGZubEhLeXJ6RVA5bHJFdmVrQzlseDJqQzJTN0pjMWFhSUdBV0RYWkZCLXlfeGZYTUM5SXfSAb8BQVVfeXFMTXhYMWotNWRQbXRTaF95OEdaVjdtTWUyMk9YRzVtdl9yeXVSd2ZMc2NPZXBJYkdIUTVka0kzV2tXZTRBRFlqWDFUdl81MG5JU0JQMFFUc2J5cE9JRy1nOE83Z2F3RzdSaHlrOUprWHhScWJObjVXMjNMSWE0M3Z3bzJQQXZEaHppY2p2TXNIc2NOX1paSDd5VVhiamlyV0doQkFYWHlKMFNHZ3g0WHZsY0FSN2UzTFkzTmVXRW9wM1U?oc=5"
+title: "Олександр Алфьоров, голова Українського інституту національної пам’яті - Укрінформ"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Олександр Алфьоров, голова Українського інституту національної пам’яті - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSGt1R00zMUktenZOSmZqV0RnZlBnd190a1AzS0hjbnFzSk9IUnJHODFqMDFBYk10bnVEQ21vNjAzQ1hQRTUwNTlaZUpfaGVjZXFIemdmRXZvQzRJYVo5ZUtTUndhMm1MR21XUTF6Q044WWZwVGRZS3NiMG9UT0xuVlRacjJjRGZubEhLeXJ6RVA5bHJFdmVrQzlseDJqQzJTN0pjMWFhSUdBV0RYWkZCLXlfeGZYTUM5SXfSAb8BQVVfeXFMTXhYMWotNWRQbXRTaF95OEdaVjdtTWUyMk9YRzVtdl9yeXVSd2ZMc2NPZXBJYkdIUTVka0kzV2tXZTRBRFlqWDFUdl81MG5JU0JQMFFUc2J5cE9JRy1nOE83Z2F3RzdSaHlrOUprWHhScWJObjVXMjNMSWE0M3Z3bzJQQXZEaHppY2p2TXNIc2NOX1paSDd5VVhiamlyV0doQkFYWHlKMFNHZ3g0WHZsY0FSN2UzTFkzTmVXRW9wM1U?oc=5)

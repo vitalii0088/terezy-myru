@@ -1,0 +1,28 @@
+---
+id: "politics-ua-13a0fca0fa"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-07-16T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQmhBak9zWG5fR3dJY0xlSmVTSVUweVZIQUcwOU1UYUw3N0k1NXFfTV9VNmh5N2RaZ21YQTJHa3NkNGxzbVNCQjFueVQ0RXd1UHZENk5xVldpZXM5OXdaREFkdTBpaFpWTzRoX1UzRFVRdUVLUzhGcTJRcm5Bc1dDcWRQMktsa0JETTJZdEVkOEdGYnVBcy1CcUNQMGNDemZaa25pSXBiOERFSTJKZVg5YzdMWl9tWGtSMW9uR2F0LVNkbkdZNFhKcEVNZFRFQdIB0wFBVV95cUxOYmtRbkVfRndrNzRjWjZnWV96M1JfOUU1ZkFwMmFZaUhaams2dW1QNGdqZm9mTHZjRHBOR25wOXQ1dV9nLW05RDVoSi1pX1RJcmJMSjl2NHFyaV9Ya0ZZckhOWlVrOTZmYk9JcERRUDFEM2xTZHdSMV80VUM0UXdEUVFpLXdITHAtWGRENXFtcUVIdENNTzBtZHhCZTE0M01ISjlMdHU3WlpPSlVORjVTM0xjTi1GbXU5ZG9HMDZmY0xQMGZaaUZLaDU3Q19MNTVlNW1r?oc=5"
+title: "Драпатий заявив, що реформа армії має тривати попри зміни керівництва Міноборони"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Драпатий заявив, що реформа армії має тривати попри зміни керівництва Міноборони
+
+## Чому на цій шальці
+
+Внутрішня політика і заява про тяглість реформ без впливу на шалькі миру чи війни.
+
+## Оригінал
+
+> Драпатий заявив, що реформа армії має тривати попри зміни керівництва Міноборони - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMizgFBVV95cUxPQmhBak9zWG5fR3dJY0xlSmVTSVUweVZIQUcwOU1UYUw3N0k1NXFfTV9VNmh5N2RaZ21YQTJHa3NkNGxzbVNCQjFueVQ0RXd1UHZENk5xVldpZXM5OXdaREFkdTBpaFpWTzRoX1UzRFVRdUVLUzhGcTJRcm5Bc1dDcWRQMktsa0JETTJZdEVkOEdGYnVBcy1CcUNQMGNDemZaa25pSXBiOERFSTJKZVg5YzdMWl9tWGtSMW9uR2F0LVNkbkdZNFhKcEVNZFRFQdIB0wFBVV95cUxOYmtRbkVfRndrNzRjWjZnWV96M1JfOUU1ZkFwMmFZaUhaams2dW1QNGdqZm9mTHZjRHBOR25wOXQ1dV9nLW05RDVoSi1pX1RJcmJMSjl2NHFyaV9Ya0ZZckhOWlVrOTZmYk9JcERRUDFEM2xTZHdSMV80VUM0UXdEUVFpLXdITHAtWGRENXFtcUVIdENNTzBtZHhCZTE0M01ISjlMdHU3WlpPSlVORjVTM0xjTi1GbXU5ZG9HMDZmY0xQMGZaaUZLaDU3Q19MNTVlNW1r?oc=5)

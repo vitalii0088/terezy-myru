@@ -1,0 +1,28 @@
+---
+id: "politics-ua-2e0e08c250"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-08-19T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1h0YzFDLXg2WDZuYXR1REJyUHd1WmVtTjFqbDJvX0hKZTV0ZHhrclBlTC1NaDN1UE1VS3AwQTlCRE9CcWZULVlyRjctVFBfVGV4TlJWXzJoeUttMHZmSHdLRTR4ZXFVUlgtdFpTT250QmE3WTkxN0YwSzhKZXI2WUtSb2lGckswWmZiaWdIWVB2ZHpDR0pBMHJMRU1lVHgyMVFCZDVJRVRTNDNnalV5SlpyV3JURmx6VWIyRHRGbG13M1B4bHh2QtIBzgFBVV95cUxQRlZhZXJzajllcXNKbW9SclJaeUJ6MWRnOVlpOXc5a0hPZWx1eUhGZ0tYUlJLSmxpbk40ZUMyMjluaDZkMjRnQ3o2X0JadXJDUE85b3VndVpzZGo4MDlGM2FYTWZCRXJjZDVGVk1qblVfcTVuSHlhWmIyTklMby16ajg1T3VoSGdVVWRZZUk1VmNaRkFSemV4SE5od0pUX0p5RGNpSEdfdUJNX3AxTFJyUjlSZGwtbGZJQTlzNkQzdm9uSlV4QWlmdDdtLUgwQQ?oc=5"
+title: "Нардеп Столар підтвердив слідчі дії НАБУ щодо себе"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Нардеп Столар підтвердив слідчі дії НАБУ щодо себе
+
+## Чому на цій шальці
+
+Корупційна справа, що не зсуває угоду напряму.
+
+## Оригінал
+
+> Нардеп Столар підтвердив, що НАБУ проводить у нього слідчі дії - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1h0YzFDLXg2WDZuYXR1REJyUHd1WmVtTjFqbDJvX0hKZTV0ZHhrclBlTC1NaDN1UE1VS3AwQTlCRE9CcWZULVlyRjctVFBfVGV4TlJWXzJoeUttMHZmSHdLRTR4ZXFVUlgtdFpTT250QmE3WTkxN0YwSzhKZXI2WUtSb2lGckswWmZiaWdIWVB2ZHpDR0pBMHJMRU1lVHgyMVFCZDVJRVRTNDNnalV5SlpyV3JURmx6VWIyRHRGbG13M1B4bHh2QtIBzgFBVV95cUxQRlZhZXJzajllcXNKbW9SclJaeUJ6MWRnOVlpOXc5a0hPZWx1eUhGZ0tYUlJLSmxpbk40ZUMyMjluaDZkMjRnQ3o2X0JadXJDUE85b3VndVpzZGo4MDlGM2FYTWZCRXJjZDVGVk1qblVfcTVuSHlhWmIyTklMby16ajg1T3VoSGdVVWRZZUk1VmNaRkFSemV4SE5od0pUX0p5RGNpSEdfdUJNX3AxTFJyUjlSZGwtbGZJQTlzNkQzdm9uSlV4QWlmdDdtLUgwQQ?oc=5)

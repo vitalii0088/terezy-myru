@@ -1,0 +1,28 @@
+---
+id: "politics-ua-f959c1b611"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-05-22T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVlh1OEhfV2ZzUWhQT19jQUs2d3RMMUJ3WEY2T2lCSVV0TUFsWTNndFNGdlNZTWQtZmV1a3lTWW9RRWJUbVMyZDNvNnNqUThKMWFUaFdaTkI4aW5UVy1LOVdaYXBNUnJoTHNJVkR0ZXIwVFZuaGVpY1B1dkJkaGF2X1pJQTFibWZzYzJkcjgzenRPVHJIeVg2QjY4OUNwb2w0M2dBRENOR3N5RlREblFoc1h2VVhObUlUWXM2azNUb1prUUw0NTNfeVJmbFR5d3pEeHJ0d0tSdGdOdmlhRkNr0gHkAUFVX3lxTE9iRXd3Q0FaZjUtUEhYYXBRVFVtczJybGlnUmxiVkt5WTVXVklFUnRQTUcwYVQ0eE1KQUdncWFYdlljZUwzWWdzMkZvUW55YU9tT0NZcEg0WmZOOUJ5RTljSE5ZTUNzVVJvWWZJdjNzaEVabnVGRlVocGZrWGVwM1luUGpyUTZGbUlKRDBNdHV3QXZOcS0xLTVtcjVwNVdoR1lQaUFRb2hXbkpwMFBsZjFqUHlqRXlyZkRYR0YwQVBQeURYRG11bnNvTlVLR1AwSTJveFp6Z28xM1h3dkRpSTF3SHNZRA?oc=5"
+title: "Кремлівська операція «Узурпація» і сумніви щодо легітимності Зеленського"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Кремлівська операція «Узурпація» і сумніви щодо легітимності Зеленського
+
+## Чому на цій шальці
+
+Аналітика про інформаційну кампанію, яка сама по собі не змінює переговорних позицій.
+
+## Оригінал
+
+> Операція «Узурпація»: Як і навіщо Кремль намагається поставити під сумнів легітимність Зеленського - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVlh1OEhfV2ZzUWhQT19jQUs2d3RMMUJ3WEY2T2lCSVV0TUFsWTNndFNGdlNZTWQtZmV1a3lTWW9RRWJUbVMyZDNvNnNqUThKMWFUaFdaTkI4aW5UVy1LOVdaYXBNUnJoTHNJVkR0ZXIwVFZuaGVpY1B1dkJkaGF2X1pJQTFibWZzYzJkcjgzenRPVHJIeVg2QjY4OUNwb2w0M2dBRENOR3N5RlREblFoc1h2VVhObUlUWXM2azNUb1prUUw0NTNfeVJmbFR5d3pEeHJ0d0tSdGdOdmlhRkNr0gHkAUFVX3lxTE9iRXd3Q0FaZjUtUEhYYXBRVFVtczJybGlnUmxiVkt5WTVXVklFUnRQTUcwYVQ0eE1KQUdncWFYdlljZUwzWWdzMkZvUW55YU9tT0NZcEg0WmZOOUJ5RTljSE5ZTUNzVVJvWWZJdjNzaEVabnVGRlVocGZrWGVwM1luUGpyUTZGbUlKRDBNdHV3QXZOcS0xLTVtcjVwNVdoR1lQaUFRb2hXbkpwMFBsZjFqUHlqRXlyZkRYR0YwQVBQeURYRG11bnNvTlVLR1AwSTJveFp6Z28xM1h3dkRpSTF3SHNZRA?oc=5)

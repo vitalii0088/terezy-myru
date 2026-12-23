@@ -1,0 +1,20 @@
+---
+id: "politics-ua-740c2a54fb"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2024-01-24T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY29jNTNnbUNDS2hGWi10MEU0bmFrM05hSkhWdlhjSXlDTjRPd2tVMTN5QTZHX1RtSHFOV2RNWVhzcmQ4WTYtVG0yYy1Oc21YQmJhTkVrSHJkYzlnWWdkWkdzUHNOZ29YOFV2aVJQRUpvTHVtYmlPMllYdGdhZEUyTEh5QV9hNUtrX1F0QWpLYW9kNWtRTXpJb2JGSVh1cTFvVHp1bU9RaFXSAa4BQVVfeXFMTmVUT2xadWZxeVZ2czBKR2w5WFpNMWU4TWFWRVdnc1NsVUk0UDVRWGRQVnBMRG8za3lTZWNXdVNmanNFMldUeDREU0ZHTGdzaF9ZVHBQX212YW05cEVBUVQtZERlLXpsT1M0aW03LUJOWnNqXzMxeng5b0p1eHdVT195NFhxUjlKVEVmQ0FTU3dhOFpEMXZwRjR4d3dERDhIZ2MzdklHM1NWT3ZFNlZn?oc=5"
+title: "Борис Надєждін як остання «надєжда» Росії на виборах-2024"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Борис Надєждін як остання «надєжда» Росії на «виборах»-2024 - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY29jNTNnbUNDS2hGWi10MEU0bmFrM05hSkhWdlhjSXlDTjRPd2tVMTN5QTZHX1RtSHFOV2RNWVhzcmQ4WTYtVG0yYy1Oc21YQmJhTkVrSHJkYzlnWWdkWkdzUHNOZ29YOFV2aVJQRUpvTHVtYmlPMllYdGdhZEUyTEh5QV9hNUtrX1F0QWpLYW9kNWtRTXpJb2JGSVh1cTFvVHp1bU9RaFXSAa4BQVVfeXFMTmVUT2xadWZxeVZ2czBKR2w5WFpNMWU4TWFWRVdnc1NsVUk0UDVRWGRQVnBMRG8za3lTZWNXdVNmanNFMldUeDREU0ZHTGdzaF9ZVHBQX212YW05cEVBUVQtZERlLXpsT1M0aW03LUJOWnNqXzMxeng5b0p1eHdVT195NFhxUjlKVEVmQ0FTU3dhOFpEMXZwRjR4d3dERDhIZ2MzdklHM1NWT3ZFNlZn?oc=5)

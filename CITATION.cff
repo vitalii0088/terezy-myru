@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use the data or the benchmark, please cite this project and the pack identifier of the benchmark (bench/contexts.json, "id").
+title: 'Терези миру (Scales of Peace): AI-weighed official news of the Russian-Ukrainian war and an open benchmark of political forecasting'
+type: dataset
+authors:
+  - name: Терези миру contributors
+repository-code: https://github.com/vitalii0088/terezy-myru
+url: https://vitalii0088.github.io/terezy-myru/
+version: 0.1.0
+date-released: 2026-12-23
+license: CC-BY-4.0

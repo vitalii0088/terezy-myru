@@ -1,0 +1,28 @@
+---
+id: "politics-ua-5ea3e54e2d"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-09-01T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMkR0UVA5U2Y1Zjk5RHFQUFZuVjBOTVZTaktZY25tNUozWlZwejRCUmxSMFFpRFd2djRZdWxkOWtHdzdSNTRLQW5pSVA5Mks1VnNRN1BvVUlPM2VJTk9nMHo0dGxzZ3dUU2VXZUx6Q1pPQmJxc0F2OTlhQVpmUU1ibEhhV1RqTXBMMXk1ZWlYOXNxdllMZk9wWWsxWkkyQnNiTElsYkFTb1gwQUZJbzFuZ0NGQmpEdlRTV3NHak85Sld4ZHBKRVNaUTlYbG14eTVWU0d3R21yamFZY2poVmtfV9IB5gFBVV95cUxPV2VoR0oycjhiZjhIcWlReHl3OGNILUhiWHhFZEc4aGJsWWI2aHJ2ZHlVeS00N3FCUkpNQVZ4QnM5dGVDR0VKTVFvWVVKenNoRlI3TUxmTVlzQlcxeGhZaDF6UXpyb2VPSUtzUm1QMHowVU5FVU9ScC03R0ZINjRNeDJJQS10MFJfcmFMa2hEM25TMGV5YU1hRHp0NG5oeUplYjVfaXRfT1hudFhfSnA4dTFKLVJvMVRpbnA2MjdKUmxjODhZN1AyYjJhMlJZX1g1U01NWTNsY1l3S2hJR2NCcjdYZUEwdw?oc=5"
+title: "САП про заставу Микитасю: мав можливість оплатити навчання доньки"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Спеціалізована прокуратура вказує, що Микитась мав можливість оплатити навчання доньки у Нью-Йорку, у справі про заставу в 200 мільйонів гривень.
+
+## Чому на цій шальці
+
+Корупційна справа всередині країни, без впливу на переговори.
+
+## Оригінал
+
+> Микитась мав можливість оплатити навчання доньки Мудрої у Нью-Йорку - САП про заставу в ₴200 мільйонів - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMkR0UVA5U2Y1Zjk5RHFQUFZuVjBOTVZTaktZY25tNUozWlZwejRCUmxSMFFpRFd2djRZdWxkOWtHdzdSNTRLQW5pSVA5Mks1VnNRN1BvVUlPM2VJTk9nMHo0dGxzZ3dUU2VXZUx6Q1pPQmJxc0F2OTlhQVpmUU1ibEhhV1RqTXBMMXk1ZWlYOXNxdllMZk9wWWsxWkkyQnNiTElsYkFTb1gwQUZJbzFuZ0NGQmpEdlRTV3NHak85Sld4ZHBKRVNaUTlYbG14eTVWU0d3R21yamFZY2poVmtfV9IB5gFBVV95cUxPV2VoR0oycjhiZjhIcWlReHl3OGNILUhiWHhFZEc4aGJsWWI2aHJ2ZHlVeS00N3FCUkpNQVZ4QnM5dGVDR0VKTVFvWVVKenNoRlI3TUxmTVlzQlcxeGhZaDF6UXpyb2VPSUtzUm1QMHowVU5FVU9ScC03R0ZINjRNeDJJQS10MFJfcmFMa2hEM25TMGV5YU1hRHp0NG5oeUplYjVfaXRfT1hudFhfSnA4dTFKLVJvMVRpbnA2MjdKUmxjODhZN1AyYjJhMlJZX1g1U01NWTNsY1l3S2hJR2NCcjdYZUEwdw?oc=5)

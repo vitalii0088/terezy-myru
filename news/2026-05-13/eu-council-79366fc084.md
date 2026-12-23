@@ -1,0 +1,28 @@
+---
+id: "eu-council-79366fc084"
+source: "eu-council"
+source_name: "Рада ЄС"
+group: "intl"
+published: "2026-05-13T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMisANBVV95cUxOOE9nSFp5SHU3UFV4ZEFfZkFOc3V5TUV5ME5ZOXBWcVpwQlNUVG9sTmhSajVjOTdvN2ZCSVNsVF9zYk5XbjczVDJTMkE0UEEySFpHZndrQ3dEMDc3WWIzcGdDMUJZYW1ya3lCcjV3ZGNoTXZHNWdNNXhYZ0ROd1A0YWIzcGIzR1cwM1A3TldZWUc1ZXpodkRiSHZ2a09vdG5JdjZCcVpQQ1dOM1R3LTljT0xFak03TDVIT0NsUWhIeERQcFp2OUhwX0lseEVPNk5kSnR4TFJhUUV3VWJFeE1RVkg0WGJtbm5kS2xPc1Ytb2dmS3F3VEpWeDZPUTdKMnFsZzA2VVZmQkZveG1SSFp1N0hFUWJGZ3ZNS3djcXVTQndSQmpxRzNMRGljT1lBSm1UQS1ZTUpsOGFYYVRScjBGc2ZzdGtfMG9TMzVDZDFiQTN2NHFPaURyV0c4Mkd3ZTZ4WW0tRGYyand4WkcyZEl5MWJ3VHo2M2xKQlRDM21KVmdjWkc4QzRNVlFYNmJSMTgyY2ZQZExINEcyZG9yMlRQRmpsZmpKQVZoalRCamIxUC0?oc=5"
+title: "ЄС: заява про приєднання третіх країн до санкцій через дестабілізацію ситуації в Україні з боку Росії"
+pan: "neutral"
+weight: 1
+theme: "aid"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+ЄС: заява про приєднання третіх країн до санкцій через дестабілізацію ситуації в Україні з боку Росії
+
+## Чому на цій шальці
+
+Санкційна рутина, яка сама не зсуває переговори.
+
+## Оригінал
+
+> Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures in view of Russia’s actions destabilising the situation in Ukraine
+
+[Джерело](https://news.google.com/rss/articles/CBMisANBVV95cUxOOE9nSFp5SHU3UFV4ZEFfZkFOc3V5TUV5ME5ZOXBWcVpwQlNUVG9sTmhSajVjOTdvN2ZCSVNsVF9zYk5XbjczVDJTMkE0UEEySFpHZndrQ3dEMDc3WWIzcGdDMUJZYW1ya3lCcjV3ZGNoTXZHNWdNNXhYZ0ROd1A0YWIzcGIzR1cwM1A3TldZWUc1ZXpodkRiSHZ2a09vdG5JdjZCcVpQQ1dOM1R3LTljT0xFak03TDVIT0NsUWhIeERQcFp2OUhwX0lseEVPNk5kSnR4TFJhUUV3VWJFeE1RVkg0WGJtbm5kS2xPc1Ytb2dmS3F3VEpWeDZPUTdKMnFsZzA2VVZmQkZveG1SSFp1N0hFUWJGZ3ZNS3djcXVTQndSQmpxRzNMRGljT1lBSm1UQS1ZTUpsOGFYYVRScjBGc2ZzdGtfMG9TMzVDZDFiQTN2NHFPaURyV0c4Mkd3ZTZ4WW0tRGYyand4WkcyZEl5MWJ3VHo2M2xKQlRDM21KVmdjWkc4QzRNVlFYNmJSMTgyY2ZQZExINEcyZG9yMlRQRmpsZmpKQVZoalRCamIxUC0?oc=5)

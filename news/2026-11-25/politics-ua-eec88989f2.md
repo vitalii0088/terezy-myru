@@ -1,0 +1,28 @@
+---
+id: "politics-ua-eec88989f2"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-11-25T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUdWUW5NakpQRUpkU1JldXRnbnh0VW13d00zMkpLdE1BNFpmZDJwMl9XdTB3SXZkYkxyOUd2UzB3RjFZN2hDTXZfS0l2djVDb01Ea05vVldXWjBCQ2UtZC1xUFlsQUVmb19jTXVEY21RNnVZNUR4Z1JpQk5wX25SeGllTHpjVVZtSzViSTk0X05VbWpGaVFJZWZPRFZDaW5uWU9WSFZrN0FpT1lDTjI5VjVSN3lQZFlBWjZRYVgxb0lyVDJaUkhNMUljT3QzbXR4cmlYSjRmWdIB3AFBVV95cUxOTHBNYTlKeUs3UFNrejZqYWlEMDlLTDAzQTJIWXhHZ096dmViVUl3SkhQandKR0ItTGhaNHlyTHlONzlaZS03RWpXWkZnWEJnOTlZSDkxSXlPNThMSUFpVGwxOERURGRaeDQzdncxTGh6Qk80ZzlzWTg4dVptWEJMbEJkdHFaOVJaRmYzMmJpZkVOS2preWtRWXd3UlFQX05tNFVULXdkMjliQ09ZVWYyWm1fVGYwNkFRMUZpRUpia2ZNUzFRYkpYdzBhVUx4WFRCVlc0QUFyTXpwMG9n?oc=5"
+title: "САП: гроші в «конвертах» депутатам могли йти з доходів шахрайських кол-центрів"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+САП: гроші в «конвертах» депутатам могли йти з доходів шахрайських кол-центрів
+
+## Чому на цій шальці
+
+Корупційна справа всередині країни, яка не змінює переговорну ситуацію.
+
+## Оригінал
+
+> Гроші в «конвертах» депутатам могли виплачувати з надходжень від шахрайських кол-центрів - САП - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMUdWUW5NakpQRUpkU1JldXRnbnh0VW13d00zMkpLdE1BNFpmZDJwMl9XdTB3SXZkYkxyOUd2UzB3RjFZN2hDTXZfS0l2djVDb01Ea05vVldXWjBCQ2UtZC1xUFlsQUVmb19jTXVEY21RNnVZNUR4Z1JpQk5wX25SeGllTHpjVVZtSzViSTk0X05VbWpGaVFJZWZPRFZDaW5uWU9WSFZrN0FpT1lDTjI5VjVSN3lQZFlBWjZRYVgxb0lyVDJaUkhNMUljT3QzbXR4cmlYSjRmWdIB3AFBVV95cUxOTHBNYTlKeUs3UFNrejZqYWlEMDlLTDAzQTJIWXhHZ096dmViVUl3SkhQandKR0ItTGhaNHlyTHlONzlaZS03RWpXWkZnWEJnOTlZSDkxSXlPNThMSUFpVGwxOERURGRaeDQzdncxTGh6Qk80ZzlzWTg4dVptWEJMbEJkdHFaOVJaRmYzMmJpZkVOS2preWtRWXd3UlFQX05tNFVULXdkMjliQ09ZVWYyWm1fVGYwNkFRMUZpRUpia2ZNUzFRYkpYdzBhVUx4WFRCVlc0QUFyTXpwMG9n?oc=5)

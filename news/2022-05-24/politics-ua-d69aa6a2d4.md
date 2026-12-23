@@ -1,0 +1,28 @@
+---
+id: "politics-ua-d69aa6a2d4"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-05-24T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcXR4TnFwZmljNkRkUE1PcHU4OHhXYmRPaExrcE1YdjU4LU9oRjdoN3hmSHl2SHc5cDlkd0NCcnc2THo0Yl96OTBfWkFkYkM1cTlSdi1MenBOZFNnQjFtckgtWjRLQjVCNEVRNzlBOGtUbmNsaXhiaDRIQWIyWWJ0VkZ6UmF4emhVcjlfVEYzMDh2LVJaUUphdDRCeFIwRE9MeVJONzdhcVlkVXphOEtNOExhdVhyQWZaSWU3QTZZbUNDSml30gHKAUFVX3lxTE9ZTTNoRWRZOVNDOTU2TkdiVlMyUmQ0dm1EYl90ODFHN25GOHRfbnRQUXZnUHFfX2EtVEpnd0RaNVZnbk12ZV9YRlAtSUNUYjczQnBzOVVKdE9mN1RfTWtwOEg2dTItR3BtQkRfbHFGV3UyeGF4NU5ubzlmSGk1NXNpb19wcnRUOHA3b0NJdFF6bklUMU5kNnZVWXBUdGo1YjBFdnR3ZnVWdjNFM1FJQjY0bnE4dHdDOF9jaGFhR2pMNmJTVkdIQjBSdEE?oc=5"
+title: "У Харкові запустили метро; обстріли пошкодили багато вагонів і депо"
+pan: "war"
+weight: 2
+theme: "strikes"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+У Харкові запустили метро; обстріли пошкодили багато вагонів і депо
+
+## Чому на цій шальці
+
+Обстріли пошкодили інфраструктуру в місті, що є ознакою ударів по тилу.
+
+## Оригінал
+
+> У Харкові запустили метро - через обстріли пошкоджені багато вагонів і депо - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMixAFBVV95cUxQcXR4TnFwZmljNkRkUE1PcHU4OHhXYmRPaExrcE1YdjU4LU9oRjdoN3hmSHl2SHc5cDlkd0NCcnc2THo0Yl96OTBfWkFkYkM1cTlSdi1MenBOZFNnQjFtckgtWjRLQjVCNEVRNzlBOGtUbmNsaXhiaDRIQWIyWWJ0VkZ6UmF4emhVcjlfVEYzMDh2LVJaUUphdDRCeFIwRE9MeVJONzdhcVlkVXphOEtNOExhdVhyQWZaSWU3QTZZbUNDSml30gHKAUFVX3lxTE9ZTTNoRWRZOVNDOTU2TkdiVlMyUmQ0dm1EYl90ODFHN25GOHRfbnRQUXZnUHFfX2EtVEpnd0RaNVZnbk12ZV9YRlAtSUNUYjczQnBzOVVKdE9mN1RfTWtwOEg2dTItR3BtQkRfbHFGV3UyeGF4NU5ubzlmSGk1NXNpb19wcnRUOHA3b0NJdFF6bklUMU5kNnZVWXBUdGo1YjBFdnR3ZnVWdjNFM1FJQjY0bnE4dHdDOF9jaGFhR2pMNmJTVkdIQjBSdEE?oc=5)

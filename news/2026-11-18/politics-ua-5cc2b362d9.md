@@ -1,0 +1,28 @@
+---
+id: "politics-ua-5cc2b362d9"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-11-18T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkxLQUt6WUJNV2dNcVp2WjFRc1Y1TVhNM3lTNUxzMDY4cGpVaGpXNTRMOTdmbGJxbzA5UDZqeUgwUk9hS1ZzUE05ZWVQNkVwblpXZWdQRVZhbDNGT0w2ck5mcmNpeXlpNGlsVml3YjVaU0Z5T2ZDc2JQRlp3dmlsZFl2TElMQWl3MU9jMVF6MVk3R05NMTdNNGc3dTNLVS1pekcyOHRUMWZFR1VqLVltanNfeUFnd9IBuwFBVV95cUxOcVdhNGdnRVY0dDVXWkJ4Q2dYTWE5TmZjWTNqZkxBXzBFajVQc1NSVXluOXUtSFU0OE5GeWNlVGdkQXFXenNNbFRsMzRINlVxb0pwTFZrTmRMVGIzREJKOUhJcG1lTmNJSnRsLTFXRDI1aUFkMVQ2cEY2dVBfNC1SbHRNMnlvZ01la0FKLXg4bkR5X3VWaXZxa09aTWE5c0Q1SDVJZ3pJM2kyOGkxVUdwdVVVRzRyNzlpRWhN?oc=5"
+title: "В Україні не планують змінювати мобілізаційний вік, заявив Веніславський"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+В Україні не планують змінювати мобілізаційний вік, заявив Веніславський
+
+## Чому на цій шальці
+
+Заява депутата про незмінну політику, без дій.
+
+## Оригінал
+
+> В Україні не планують змінювати мобілізаційний вік - Веніславський - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkxLQUt6WUJNV2dNcVp2WjFRc1Y1TVhNM3lTNUxzMDY4cGpVaGpXNTRMOTdmbGJxbzA5UDZqeUgwUk9hS1ZzUE05ZWVQNkVwblpXZWdQRVZhbDNGT0w2ck5mcmNpeXlpNGlsVml3YjVaU0Z5T2ZDc2JQRlp3dmlsZFl2TElMQWl3MU9jMVF6MVk3R05NMTdNNGc3dTNLVS1pekcyOHRUMWZFR1VqLVltanNfeUFnd9IBuwFBVV95cUxOcVdhNGdnRVY0dDVXWkJ4Q2dYTWE5TmZjWTNqZkxBXzBFajVQc1NSVXluOXUtSFU0OE5GeWNlVGdkQXFXenNNbFRsMzRINlVxb0pwTFZrTmRMVGIzREJKOUhJcG1lTmNJSnRsLTFXRDI1aUFkMVQ2cEY2dVBfNC1SbHRNMnlvZ01la0FKLXg4bkR5X3VWaXZxa09aTWE5c0Q1SDVJZ3pJM2kyOGkxVUdwdVVVRzRyNzlpRWhN?oc=5)

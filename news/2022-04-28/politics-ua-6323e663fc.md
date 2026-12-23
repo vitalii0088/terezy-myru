@@ -1,0 +1,20 @@
+---
+id: "politics-ua-6323e663fc"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2022-04-28T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWE9aUmZ0RUVJa1VpTUpZT3ZTZVBjQ3l5eFpZZ19PYUp5aGxIRm16N2pHc09vR0NyOGpxakdkU2FpdWp1NTF0QkhZWGZUeUU4RlZBWXBWY2J1cTEyS0phM2hwSGdNbWYtZ0czTXhZN05NS3llYlVEZkNRQmdNOXh4a3BCaTFHUkpwY3p3TTg5eWpEVVlOY2NPbXRBeS1NWTl3NGJjeWpmX3FIRFloamhnbmRiMNIBuAFBVV95cUxPU01leUp3Y1lKaDh4c0lSMzcyV29aNEZKMG5vbFRiVW1fbDlxblQtLURnWGJ0TVRCTzJXSm1rNkJjZXcwQVY1VV9fUm1ucUNQUThSWVJQc2RtUm9sUXRzcG92Y2JEOFBlSTl0NE52VlZEaUpQTjYtQVVRWDh0eFlvQUQzVC1lZzRPR0JGVE52SV95RURRTFZhRVVNY19iUkxfcVlQVWIzVUhzanVDVF93dV83T0EtQ3Zn?oc=5"
+title: "AVER LEX більше не захищатиме Януковича"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Адвокатське об’єднання AVER LEX більше не захищатиме Януковича - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMiswFBVV95cUxOWE9aUmZ0RUVJa1VpTUpZT3ZTZVBjQ3l5eFpZZ19PYUp5aGxIRm16N2pHc09vR0NyOGpxakdkU2FpdWp1NTF0QkhZWGZUeUU4RlZBWXBWY2J1cTEyS0phM2hwSGdNbWYtZ0czTXhZN05NS3llYlVEZkNRQmdNOXh4a3BCaTFHUkpwY3p3TTg5eWpEVVlOY2NPbXRBeS1NWTl3NGJjeWpmX3FIRFloamhnbmRiMNIBuAFBVV95cUxPU01leUp3Y1lKaDh4c0lSMzcyV29aNEZKMG5vbFRiVW1fbDlxblQtLURnWGJ0TVRCTzJXSm1rNkJjZXcwQVY1VV9fUm1ucUNQUThSWVJQc2RtUm9sUXRzcG92Y2JEOFBlSTl0NE52VlZEaUpQTjYtQVVRWDh0eFlvQUQzVC1lZzRPR0JGVE52SV95RURRTFZhRVVNY19iUkxfcVlQVWIzVUhzanVDVF93dV83T0EtQ3Zn?oc=5)

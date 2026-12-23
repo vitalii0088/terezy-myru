@@ -1,0 +1,28 @@
+---
+id: "politics-ua-da859d8e04"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-10-09T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVEJycnNnSi12aEE4WnIyaFFXOEtjakJlTTFEZnJDYnZERUpNckc1b0lZaWczb1F0c18zWVd1MlB3c3FxSUlOY3pvX1RWRGFabG9VRXlyNVo4aHAxWG1TbEgzNFZmMExkclRYenhCck85NTl0XzNwalhodVBOM2dzOUdncHBicXpPTzJPNmVCYmRyVE1lZ3I1cUdvczkwZm1hd1FrMVZTQkdRNlFzTEFKeTliWEN0a0ZXZE9MblBvbWg0c3Q5VTBXVUhQeDJPaDFaaXB4LUo4WdIB3AFBVV95cUxPeURkOFBGNWRudklkT3lBSkd6b3Q1NXNleVlsdXEzT29iamdCNEVqMnFYcFVDSXJ1aGdOZTVTTVd0RGRnZzAzX0tkLWtUWHJ6SHFVUVJ3MXJxT1ExMllVRENGX3RXQUE3Z0JXYXpMcXZEcW1kcHRlb3diRlNfSHo2RWltWEdhV25rVjdTRTVPSVBmRmtQNnJRTTd3Y2FLMVYwZU5rMmVidGplSHZ4Q29sTGlLeTRvb0Y3QWppemJfWEdTVjlOWURFakg2bmczUlpkdmkzeWRhMkNqX094?oc=5"
+title: "Рада ухвалила закон про виплату звільненим із полону 50 тисяч на місяць під час лікування"
+pan: "neutral"
+weight: 1
+theme: "captives"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Рада ухвалила закон про виплату звільненим із полону 50 тисяч на місяць під час лікування
+
+## Чому на цій шальці
+
+Соціальна підтримка звільнених, внутрішнє рішення без впливу на переговори.
+
+## Оригінал
+
+> Рада ухвалила закон про виплату звільненим із полону 50 тисяч на місяць під час лікування - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVEJycnNnSi12aEE4WnIyaFFXOEtjakJlTTFEZnJDYnZERUpNckc1b0lZaWczb1F0c18zWVd1MlB3c3FxSUlOY3pvX1RWRGFabG9VRXlyNVo4aHAxWG1TbEgzNFZmMExkclRYenhCck85NTl0XzNwalhodVBOM2dzOUdncHBicXpPTzJPNmVCYmRyVE1lZ3I1cUdvczkwZm1hd1FrMVZTQkdRNlFzTEFKeTliWEN0a0ZXZE9MblBvbWg0c3Q5VTBXVUhQeDJPaDFaaXB4LUo4WdIB3AFBVV95cUxPeURkOFBGNWRudklkT3lBSkd6b3Q1NXNleVlsdXEzT29iamdCNEVqMnFYcFVDSXJ1aGdOZTVTTVd0RGRnZzAzX0tkLWtUWHJ6SHFVUVJ3MXJxT1ExMllVRENGX3RXQUE3Z0JXYXpMcXZEcW1kcHRlb3diRlNfSHo2RWltWEdhV25rVjdTRTVPSVBmRmtQNnJRTTd3Y2FLMVYwZU5rMmVidGplSHZ4Q29sTGlLeTRvb0Y3QWppemJfWEdTVjlOWURFakg2bmczUlpkdmkzeWRhMkNqX094?oc=5)

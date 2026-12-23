@@ -1,0 +1,29 @@
+---
+id: "politics-ua-a33bac8881"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-10-26T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQWh1ZkZydXYzYnBLTWg1RGdzS0F0dHY1QkxST2NFYUtUaHN1ZF9kNzVXZ3RKbUpUSjl6SnhBcDVnZTE4U3l6UHJpMExBLWx2YVRYSHVvUjRULVhnMEk5WmtsazhyVHhLRTZUTWI1ek1UcFcxblVWOERCNEtfTVExcGx5b3h2NXgwaDZ5RzFaUzRxTHgtSC1EZHpVYnQyUXRVOExFSjZ6b2oyZDJJRF93SThJNTRScF9uVE5JXzYwV1FGaUpNTXJBbEEzeU43dHBadkpOcVMwMW9sSFRZ0gHiAUFVX3lxTE9BSHRwWTgyOU9HNEpHQXJkTUVjV09fNm4tMmgyeFFvOGI0V0xIaU5SRnVydEMwY2wtNzVnSTZ5WGJaWXpmZWhueWxKeGZXMHVDZHIzNEQxOXpuYjFIbi0zNGxzdjY1bU1PRWdpWlQ3bmVacE5XQXVLRC1WaFRSWGpGeE04VkpjLXh0d2hCbUozTGNfTUFrcjlCdEp4aDV2NEhybE5PVDRzbXpVSzZSWHJjclI4dkYwYnRQNllSN1BQMEY2Q1ktdzZUcVZLUS1rUW9zenptaEplOGEtd0RBR2ktUGc?oc=5"
+title: "Воєнний стан і мобілізацію продовжено до 29 січня: Зеленський підписав закони"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+event: "politics-ua-3ee4849a9f"
+---
+
+## Суть
+
+Воєнний стан і мобілізацію продовжено до 29 січня: Зеленський підписав закони
+
+## Чому на цій шальці
+
+Те саме продовження, що й у попередньому записі, тепер із підписаними законами.
+
+## Оригінал
+
+> Воєнний стан і мобілізацію продовжили до 29 січня - Зеленський підписав закони - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQWh1ZkZydXYzYnBLTWg1RGdzS0F0dHY1QkxST2NFYUtUaHN1ZF9kNzVXZ3RKbUpUSjl6SnhBcDVnZTE4U3l6UHJpMExBLWx2YVRYSHVvUjRULVhnMEk5WmtsazhyVHhLRTZUTWI1ek1UcFcxblVWOERCNEtfTVExcGx5b3h2NXgwaDZ5RzFaUzRxTHgtSC1EZHpVYnQyUXRVOExFSjZ6b2oyZDJJRF93SThJNTRScF9uVE5JXzYwV1FGaUpNTXJBbEEzeU43dHBadkpOcVMwMW9sSFRZ0gHiAUFVX3lxTE9BSHRwWTgyOU9HNEpHQXJkTUVjV09fNm4tMmgyeFFvOGI0V0xIaU5SRnVydEMwY2wtNzVnSTZ5WGJaWXpmZWhueWxKeGZXMHVDZHIzNEQxOXpuYjFIbi0zNGxzdjY1bU1PRWdpWlQ3bmVacE5XQXVLRC1WaFRSWGpGeE04VkpjLXh0d2hCbUozTGNfTUFrcjlCdEp4aDV2NEhybE5PVDRzbXpVSzZSWHJjclI4dkYwYnRQNllSN1BQMEY2Q1ktdzZUcVZLUS1rUW9zenptaEplOGEtd0RBR2ktUGc?oc=5)

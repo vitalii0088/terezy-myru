@@ -1,0 +1,20 @@
+---
+id: "politics-ua-ba307b568c"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-11-01T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMingFBVV95cUxNdkhqV1lQbzFjM1RNbUc3RC1yU1d6MFhGc1pxRl9LWmtLdWxZTkY0UnQxa0ZrQzBWMXZZY2tZOE9maEdTMm53R0ljdWZfSzk1cXh2NjZ6T1JKZGQ2UFh4WkdGNUJWRml4dlBBenUxazk3Wk1HcGdBSk5hRUUyYU5Rc3cwUTFCNjh2SXBZdGpGWWZaYTlRRWtoZkd2LXhOUdIBowFBVV95cUxPeW82c1FYM2tmRGVnTlhHQVZvYWNmYk8tUGFiRF9VTnh4a3VYbm1naWRVYVQ1T05wVktUT1hDZFJfR2lTdHNQOUVfbFc3WUxnaXJMcUZIMThVb3JucHJZLTd4ZkhYbFFIRVFHWnZzLTUxY2xiNDRkRDU1VHFCMkU1Tm9pVFlvOUF2WkVaODIxX3I4S0tHOV9tczg0U1hLMXM1LWVv?oc=5"
+title: "У Коломиї відкрили пам'ятник Василю Стефанику"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> У Коломиї відкрили пам’ятник Василю Стефанику - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMingFBVV95cUxNdkhqV1lQbzFjM1RNbUc3RC1yU1d6MFhGc1pxRl9LWmtLdWxZTkY0UnQxa0ZrQzBWMXZZY2tZOE9maEdTMm53R0ljdWZfSzk1cXh2NjZ6T1JKZGQ2UFh4WkdGNUJWRml4dlBBenUxazk3Wk1HcGdBSk5hRUUyYU5Rc3cwUTFCNjh2SXBZdGpGWWZaYTlRRWtoZkd2LXhOUdIBowFBVV95cUxPeW82c1FYM2tmRGVnTlhHQVZvYWNmYk8tUGFiRF9VTnh4a3VYbm1naWRVYVQ1T05wVktUT1hDZFJfR2lTdHNQOUVfbFc3WUxnaXJMcUZIMThVb3JucHJZLTd4ZkhYbFFIRVFHWnZzLTUxY2xiNDRkRDU1VHFCMkU1Tm9pVFlvOUF2WkVaODIxX3I4S0tHOV9tczg0U1hLMXM1LWVv?oc=5)

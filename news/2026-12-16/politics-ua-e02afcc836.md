@@ -1,0 +1,28 @@
+---
+id: "politics-ua-e02afcc836"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-15T23:43:34.000Z"
+url: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSGd4OUk0QzI2WWZXLVUxWlNrQjdyRGNGdnJHaGZ3UUdCa1AwWUN1TFQwcUxUMWxvTGhzSDczdDlpVEVLNVJ2Q2JYeko4czh1ZU10aURqSkZ0aXpKZXMwZUJOV0M4TldTQzJ6d1B6Ykc0RFdfRDNncXEweEpkOFk4REc3dWVFREdDRTdUNjZiQXQ3SzJvQ0psbmFVRHdtUEEta1l6d0dZMFlCbkFmU0tOMTEzRThERTBtSnJVbklrSTQyMVFJenlZS3VFNkxNZFA3VmpSVUo0NTJtMU13dFHSAeMBQVVfeXFMTjJVYmlnS0FlSkprS19sMFBYZEhGU01uVjdNWF9Jbnh2NEJTS0VFcUFUYzlRYy1TNTc5QUIxUDhFVkNlMVUybUlHNkxzZlo4OGxMUVhzNWEyaXVDWFB4d1gxRXBoMFctZ2hQcUN1LVc1T2oyNFZtN196dDhKZUYzYXU2bzZWLTZlMjRwQXdzSWtXQzJQcms4c29qcWN1NTJIUGFqT2xQYXdKaDQzWlRLS2Nic2tIMTFPeUlWVVJkb2U2LVFfVWE1YXJVOUJQVlI5ZFVobHBmT1Z1Ry1HMndZY25QMTA?oc=5"
+title: "Трамп відреагував на слова Зеленського про готовність піти з посади"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Укрінформ повідомляє, що Трамп відреагував на слова Зеленського про готовність піти з посади, якщо Путін припинить війну.
+
+## Чому на цій шальці
+
+Реакція на політичну заяву без дії, тож нейтрально.
+
+## Оригінал
+
+> Трамп відреагував на слова Зеленського про готовність піти з посади, якщо Путін припинить війну - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSGd4OUk0QzI2WWZXLVUxWlNrQjdyRGNGdnJHaGZ3UUdCa1AwWUN1TFQwcUxUMWxvTGhzSDczdDlpVEVLNVJ2Q2JYeko4czh1ZU10aURqSkZ0aXpKZXMwZUJOV0M4TldTQzJ6d1B6Ykc0RFdfRDNncXEweEpkOFk4REc3dWVFREdDRTdUNjZiQXQ3SzJvQ0psbmFVRHdtUEEta1l6d0dZMFlCbkFmU0tOMTEzRThERTBtSnJVbklrSTQyMVFJenlZS3VFNkxNZFA3VmpSVUo0NTJtMU13dFHSAeMBQVVfeXFMTjJVYmlnS0FlSkprS19sMFBYZEhGU01uVjdNWF9Jbnh2NEJTS0VFcUFUYzlRYy1TNTc5QUIxUDhFVkNlMVUybUlHNkxzZlo4OGxMUVhzNWEyaXVDWFB4d1gxRXBoMFctZ2hQcUN1LVc1T2oyNFZtN196dDhKZUYzYXU2bzZWLTZlMjRwQXdzSWtXQzJQcms4c29qcWN1NTJIUGFqT2xQYXdKaDQzWlRLS2Nic2tIMTFPeUlWVVJkb2U2LVFfVWE1YXJVOUJQVlI5ZFVobHBmT1Z1Ry1HMndZY25QMTA?oc=5)

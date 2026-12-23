@@ -1,0 +1,28 @@
+---
+id: "politics-ua-efbffc77d5"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-11-14T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYnlJeDBfWkxLaWhlTS1ldlVNMkVFVFVEY3EwX3o1b1E3Vzl1d2ZTR1JidjEzV1dGOW84aU1mcjB0Mi05dnZqZ0g3Uk4yLU5RZUpmMm5OazNQa01TWjBuSGFob2ZoYjR4dUNLSGw3b1pDc0xwWmtvS2hJOXR0QjJwSHU5WmFZamN6QWRqYWJYQjYwRjhNN3FVa1dSRFBxYmd0TnpMZUdfQnBOTjFGUXFvVEdkc25QM21yUlBVSXh0Ym00eHRkWmJuRll6RzhOX0V5UHlIN2pCQlVOUdIB3wFBVV95cUxPYUNENTlyV2ltTVB2cnpsQ2Z3QnIxT3hHekItQmFOemNpMUNtVGxnemRYd0RESGVtSWRxNmFvMl9vTWRkLW1uNVVsOFcyUFdsS0VRX2dXdWd1cVAwTDVMUXZpWWdLbkdlY3ZPa1NwWmVTRUJLTFJNZHpOYWJGblhjcG5KaTJVWVBfUXdRWE9iNVViTE5UMlI1eWR6ZFpmTHU3emdPZUpJMnN0NkUxSU8wMTdOdmVSUnV3VDNyYWlsaXAxMG14RzhmR0dOS2U2eHhQR0RpclNxaUpraW9fZ0Yw?oc=5"
+title: "Железняк анонсував засідання ТСК щодо корупції в енергетиці"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Депутат Железняк анонсував засідання ТСК, присвячене викриттю корупції у сфері енергетики.
+
+## Чому на цій шальці
+
+Внутрішній парламентський контроль без прямого впливу на війну чи мир.
+
+## Оригінал
+
+> Депутат Железняк анонсував засідання ТСК, присвячене викриттю корупції у сфері енергетики - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYnlJeDBfWkxLaWhlTS1ldlVNMkVFVFVEY3EwX3o1b1E3Vzl1d2ZTR1JidjEzV1dGOW84aU1mcjB0Mi05dnZqZ0g3Uk4yLU5RZUpmMm5OazNQa01TWjBuSGFob2ZoYjR4dUNLSGw3b1pDc0xwWmtvS2hJOXR0QjJwSHU5WmFZamN6QWRqYWJYQjYwRjhNN3FVa1dSRFBxYmd0TnpMZUdfQnBOTjFGUXFvVEdkc25QM21yUlBVSXh0Ym00eHRkWmJuRll6RzhOX0V5UHlIN2pCQlVOUdIB3wFBVV95cUxPYUNENTlyV2ltTVB2cnpsQ2Z3QnIxT3hHekItQmFOemNpMUNtVGxnemRYd0RESGVtSWRxNmFvMl9vTWRkLW1uNVVsOFcyUFdsS0VRX2dXdWd1cVAwTDVMUXZpWWdLbkdlY3ZPa1NwWmVTRUJLTFJNZHpOYWJGblhjcG5KaTJVWVBfUXdRWE9iNVViTE5UMlI1eWR6ZFpmTHU3emdPZUpJMnN0NkUxSU8wMTdOdmVSUnV3VDNyYWlsaXAxMG14RzhmR0dOS2U2eHhQR0RpclNxaUpraW9fZ0Yw?oc=5)

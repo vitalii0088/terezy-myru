@@ -1,0 +1,28 @@
+---
+id: "politics-ua-e6a85c199a"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-08-01T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNazdYMDRoX1J4aFpBRll2bk01ZzI4VHJYUTZCcjlHRFkwZ1dHMmRtOEJ2cDlHc1F0N3B0T1hiNnY5Y25PMktNZkl4ZWF6am11V3g0MWRmLUQ5aGI4b3dkSWV5NEpBdEtzalB3SnphM0dMWkEtUEUwYVR1X0hvdnZIN0x3cllFa3RSVnIwUU1JclhmZTVibTFwQjBlZzh4dXp0QVAwTVB6UHRyZnRoUkROdGZaUzNXOG5YUlJmZVUxY1hJWFRzcEFKcXFocVRqTkJYbWtxeGtSLWhPZGdMY080UmZfUGTSAeoBQVVfeXFMTzUtTDhFcWQzYXNQdTFSNHFiUWEtLVU2ZXR6SWVXZDZHQ0xTSUNPYkJjYW1qaDBrU1JGaFg5b0llZ2tWQWZsVnl6UXB0TmtoTEk5LTNabWxJZ0pXRVJFXzczS3NwSGE5Smc4Vmk4cEFtV2ExMmNpelNKSHhrNllFZ1BfVjFIeWdJNVdWRW1ORUFvVjFBSG8xUUNHaHdFRy01c0Z3MGJTOU0tVTZyYU8xSGgwTjJnN0F4U2tJNEliQld5WDlfMUg3U2ROYVRuRXpGM2RIWk1JeFE4bjYtMXZZcXB3SEwya0VJQ3dn?oc=5"
+title: "Закон про відновлення незалежності НАБУ і САП ліквідує втручання генпрокурора"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Закон про відновлення незалежності НАБУ і САП ліквідує втручання генпрокурора
+
+## Чому на цій шальці
+
+Внутрішня політика воєнного часу, яка не зсуває переговорів.
+
+## Оригінал
+
+> Закон про відновлення незалежності НАБУ і САП ліквідує можливість втручання генпрокурора - Кривонос - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNazdYMDRoX1J4aFpBRll2bk01ZzI4VHJYUTZCcjlHRFkwZ1dHMmRtOEJ2cDlHc1F0N3B0T1hiNnY5Y25PMktNZkl4ZWF6am11V3g0MWRmLUQ5aGI4b3dkSWV5NEpBdEtzalB3SnphM0dMWkEtUEUwYVR1X0hvdnZIN0x3cllFa3RSVnIwUU1JclhmZTVibTFwQjBlZzh4dXp0QVAwTVB6UHRyZnRoUkROdGZaUzNXOG5YUlJmZVUxY1hJWFRzcEFKcXFocVRqTkJYbWtxeGtSLWhPZGdMY080UmZfUGTSAeoBQVVfeXFMTzUtTDhFcWQzYXNQdTFSNHFiUWEtLVU2ZXR6SWVXZDZHQ0xTSUNPYkJjYW1qaDBrU1JGaFg5b0llZ2tWQWZsVnl6UXB0TmtoTEk5LTNabWxJZ0pXRVJFXzczS3NwSGE5Smc4Vmk4cEFtV2ExMmNpelNKSHhrNllFZ1BfVjFIeWdJNVdWRW1ORUFvVjFBSG8xUUNHaHdFRy01c0Z3MGJTOU0tVTZyYU8xSGgwTjJnN0F4U2tJNEliQld5WDlfMUg3U2ROYVRuRXpGM2RIWk1JeFE4bjYtMXZZcXB3SEwya0VJQ3dn?oc=5)

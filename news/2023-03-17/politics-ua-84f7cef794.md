@@ -1,0 +1,20 @@
+---
+id: "politics-ua-84f7cef794"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-03-17T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNDJJMEdTRjFwZlhNLV8wbjlQYzdoZUVmaVBscnV0SkpCWWdVNDNqRndsMlFSTXpvQ3NkOWRlTmcyTEk5andfX1ZNSDBQcVFUUUVrOXNPNy0weTRnUzRvRjAtVF9sc3dwMlJvRFMtSVhFQTFCNlVUVkdQZHRLZDJJU3FjVGtOSlJqWHZrbE9WZFVlQXfSAZgBQVVfeXFMTU5rVkdGOXp0ZEtvb1dld19UdXNQemFhYmp1SV9Gb3lPazVRckxob0NuWndXWkpuaUhoSFYyQ1pxREZKeE9VLTVsS1Zlb3NhNmZ3MGo3M3VqdjR5Zms0TmljQVNRT3BtZk9rX1ZZLUZYYzZVaHF5SkgzYWF3bXQ0OF9FZTZuUHhFLXNaMW9CbGx6bENNckJkYmQ?oc=5"
+title: "Бундестаг скоротить чисельність депутатів"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Бундестаг скоротить чисельність депутатів - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMikwFBVV95cUxNNDJJMEdTRjFwZlhNLV8wbjlQYzdoZUVmaVBscnV0SkpCWWdVNDNqRndsMlFSTXpvQ3NkOWRlTmcyTEk5andfX1ZNSDBQcVFUUUVrOXNPNy0weTRnUzRvRjAtVF9sc3dwMlJvRFMtSVhFQTFCNlVUVkdQZHRLZDJJU3FjVGtOSlJqWHZrbE9WZFVlQXfSAZgBQVVfeXFMTU5rVkdGOXp0ZEtvb1dld19UdXNQemFhYmp1SV9Gb3lPazVRckxob0NuWndXWkpuaUhoSFYyQ1pxREZKeE9VLTVsS1Zlb3NhNmZ3MGo3M3VqdjR5Zms0TmljQVNRT3BtZk9rX1ZZLUZYYzZVaHF5SkgzYWF3bXQ0OF9FZTZuUHhFLXNaMW9CbGx6bENNckJkYmQ?oc=5)

@@ -1,0 +1,28 @@
+---
+id: "politics-ua-ae73e4ce0a"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2025-07-16T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdndnSEFWcmx0R1k5UEtOUEgwSGtZVGdqcU10d3hsSWVSSmFUY0V1UTAyWnpSajlnZm9hUFNUQkpXZWFYRVBZaDNmOHYzSl9FZzFBRFdnMVdoRFpPUGs0R2xZZDQxNmgyZzBQWnphMGp6X3lEd3I0ZXBSX3FHOEhRclRsa0Z5NnRVWVZNUzZaeXNyaW9tYmxEdDVjZGMyazFNUmhBSmw2VThRMUx5dExuaDJxcUNzSzdNRkpkLXVhNHdMazgyTE03UmZqRzBDdWdMTmJrRkFhTnZJYmfSAeABQVVfeXFMTWRQS0gxTlJxSmE5Y1dqdzl1RnFiSmZBX2YxQnh5YVVldThpcWZwUlMyMU8yYXdMSjlyR1Z5dEs5dG43amhzcWtwQU84bkRkY3ExWXZEVnkxN0xSZ3VQWTBuaWhyRy13OU9xLUs2T0ZGaDZDbXNUVENKaUxKUG5rOXFubW41MGJUc3NZYjg3a1FXVl85UE1NSXBIeVNGaFFRUGxfdlhGNmx4dHYyR01Lckl6ZW9ZUE9wYi1tdVdKSWVVbEhHQ1E5akdlRjIyZ3pLc0NjaWxGcS1FM2FyWERMZy0?oc=5"
+title: "САП відкрила справу після журналістського розслідування за участю Стефанішиної"
+pan: "neutral"
+weight: 2
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+САП відкрила справу після журналістського розслідування за участю Стефанішиної
+
+## Чому на цій шальці
+
+Корупційна справа у внутрішній політиці, не наближає і не віддаляє угоду.
+
+## Оригінал
+
+> САП порушила справу після виходу журналістського розслідування, в якому фігурує Стефанішина - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdndnSEFWcmx0R1k5UEtOUEgwSGtZVGdqcU10d3hsSWVSSmFUY0V1UTAyWnpSajlnZm9hUFNUQkpXZWFYRVBZaDNmOHYzSl9FZzFBRFdnMVdoRFpPUGs0R2xZZDQxNmgyZzBQWnphMGp6X3lEd3I0ZXBSX3FHOEhRclRsa0Z5NnRVWVZNUzZaeXNyaW9tYmxEdDVjZGMyazFNUmhBSmw2VThRMUx5dExuaDJxcUNzSzdNRkpkLXVhNHdMazgyTE03UmZqRzBDdWdMTmJrRkFhTnZJYmfSAeABQVVfeXFMTWRQS0gxTlJxSmE5Y1dqdzl1RnFiSmZBX2YxQnh5YVVldThpcWZwUlMyMU8yYXdMSjlyR1Z5dEs5dG43amhzcWtwQU84bkRkY3ExWXZEVnkxN0xSZ3VQWTBuaWhyRy13OU9xLUs2T0ZGaDZDbXNUVENKaUxKUG5rOXFubW41MGJUc3NZYjg3a1FXVl85UE1NSXBIeVNGaFFRUGxfdlhGNmx4dHYyR01Lckl6ZW9ZUE9wYi1tdVdKSWVVbEhHQ1E5akdlRjIyZ3pLc0NjaWxGcS1FM2FyWERMZy0?oc=5)

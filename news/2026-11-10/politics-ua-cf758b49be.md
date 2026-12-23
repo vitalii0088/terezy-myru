@@ -1,0 +1,28 @@
+---
+id: "politics-ua-cf758b49be"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-11-10T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWlVhTk5IRDNBV0ItdmNyYVZ1dW5GSXNTSGRDa3kyMWdjNmRtdi1fNlpGY1l3WTFfT3oyVTJaaU5vbktCUjJIbndJTXJBbHlQaGVTdlU2OGxuMm82R0hWekpWZ0dqc05LWXZhMkk5aFRYZDY4SFpkNVdaNnlXMnRxMTM0d201UFdpZlJwc3VYbWEtajZLTGtpeHBSTlRSOEREVXdLRGxmWUpTYXNZQ1haRzQ5OUEwbVFVQjZEY041MzdaVmJZeHJoNVpkU21VTElicDdYdzg2b9IB3AFBVV95cUxNX1NySHZ6eDZoWWk4ZC05d3B1aGlsdVNIQWZ6U0o4UTdYdXFfMkxCc2haVE1tZWN0VlF4RjUtZTVoRWFiSWJETTNOMC1iRHJ4YXV1eF9IZ3lrZEw4Mnh0VWtwVmF1NkpueWdnWjc3RkNmWFVaT0JrUXd4a2N1LVh3SXh0enBBaWpaa0VLMDdCdnNROFYtaWZFMzZfa3k0YXZKTUVoQlhvNElIUGdJVk5tMkRnb0pXUXdFb0xKNzhlNnRoZTEwdEJVT1cyQXlUakVwNUhsX3dhWGp4THBQ?oc=5"
+title: "На Кіровоградщині депутата засудили за ухилення від мобілізації та неподання декларацій"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+На Кіровоградщині депутата засудили за ухилення від мобілізації та неподання декларацій
+
+## Чому на цій шальці
+
+Внутрішня судова справа, яка не зсуває ні переговорів, ні війни.
+
+## Оригінал
+
+> На Кіровоградщині депутата засудили за ухилення від мобілізації та неподання декларацій - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWlVhTk5IRDNBV0ItdmNyYVZ1dW5GSXNTSGRDa3kyMWdjNmRtdi1fNlpGY1l3WTFfT3oyVTJaaU5vbktCUjJIbndJTXJBbHlQaGVTdlU2OGxuMm82R0hWekpWZ0dqc05LWXZhMkk5aFRYZDY4SFpkNVdaNnlXMnRxMTM0d201UFdpZlJwc3VYbWEtajZLTGtpeHBSTlRSOEREVXdLRGxmWUpTYXNZQ1haRzQ5OUEwbVFVQjZEY041MzdaVmJZeHJoNVpkU21VTElicDdYdzg2b9IB3AFBVV95cUxNX1NySHZ6eDZoWWk4ZC05d3B1aGlsdVNIQWZ6U0o4UTdYdXFfMkxCc2haVE1tZWN0VlF4RjUtZTVoRWFiSWJETTNOMC1iRHJ4YXV1eF9IZ3lrZEw4Mnh0VWtwVmF1NkpueWdnWjc3RkNmWFVaT0JrUXd4a2N1LVh3SXh0enBBaWpaa0VLMDdCdnNROFYtaWZFMzZfa3k0YXZKTUVoQlhvNElIUGdJVk5tMkRnb0pXUXdFb0xKNzhlNnRoZTEwdEJVT1cyQXlUakVwNUhsX3dhWGp4THBQ?oc=5)

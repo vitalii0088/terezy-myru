@@ -1,0 +1,28 @@
+---
+id: "politics-ua-61540b775a"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-04-10T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQ0VCUnRVbUVneVhJOE1oYzkzUUF0aDhaSzRKMjlqVGZZYWsyRmttdExTRjZtanh6X2dSMTh3aldkTDRFR1BYRXNxb0wzSDJyenJWZlJqbFd5YVFkYl9ILWc4NlNqZ1hWcDZWN0FfbGJiV2k4azZTVnBWOTg4SzFsc2dZXzJMU1NGcWZ1Nk5fWGp5U3hRbEVaenV5UEpTNGJGX1RtU2dmcjJYWmxnNGE5UjFsMVhWMmZGOTBnLW9iRklVVUQtV3VlbnRvQnpOajNUcnByaGtqeTM1bWh0cUFPXzM0RTBEWUI1bUHSAe8BQVVfeXFMTXN0WHpTSlJsWkZpTmwzZGRjZzgzV3hhYUhGb3Y5VmdMZHB3eHQ0V1B4cUVtc1Z2ZElOSWVYNDhXcDRLel92TzZMNnlDeXN6ZlhnbVJJVHZScXlwTkVYQ05HMHQwYWlyNGx1S3JYekgwcm43aHRMcDJYM2pZczUyU1hjTzFpZjNSUlItN3ptbTNBOU5VSHBfdkh6cHNxNTRsOVIzcm00TjQ1YVVETkdxd3hZVDg5VjZWbnB6ODZqVm5MbU1QejhyQkp3WElMaDBEVzlGalNFTDZGVkEtVjE3OW5OU1A5U2oxUnNhdlhxWXM?oc=5"
+title: "Буданов про співпрацю з Радою: домовилися про наступну зустріч"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Буданов про співпрацю з Радою: домовилися про наступну зустріч
+
+## Чому на цій шальці
+
+Внутрішня політика без впливу на переговори.
+
+## Оригінал
+
+> Буданов - про співпрацю з Радою: Діалог має бути системний, домовились із депутатами про наступну зустріч
+
+[Джерело](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQ0VCUnRVbUVneVhJOE1oYzkzUUF0aDhaSzRKMjlqVGZZYWsyRmttdExTRjZtanh6X2dSMTh3aldkTDRFR1BYRXNxb0wzSDJyenJWZlJqbFd5YVFkYl9ILWc4NlNqZ1hWcDZWN0FfbGJiV2k4azZTVnBWOTg4SzFsc2dZXzJMU1NGcWZ1Nk5fWGp5U3hRbEVaenV5UEpTNGJGX1RtU2dmcjJYWmxnNGE5UjFsMVhWMmZGOTBnLW9iRklVVUQtV3VlbnRvQnpOajNUcnByaGtqeTM1bWh0cUFPXzM0RTBEWUI1bUHSAe8BQVVfeXFMTXN0WHpTSlJsWkZpTmwzZGRjZzgzV3hhYUhGb3Y5VmdMZHB3eHQ0V1B4cUVtc1Z2ZElOSWVYNDhXcDRLel92TzZMNnlDeXN6ZlhnbVJJVHZScXlwTkVYQ05HMHQwYWlyNGx1S3JYekgwcm43aHRMcDJYM2pZczUyU1hjTzFpZjNSUlItN3ptbTNBOU5VSHBfdkh6cHNxNTRsOVIzcm00TjQ1YVVETkdxd3hZVDg5VjZWbnB6ODZqVm5MbU1QejhyQkp3WElMaDBEVzlGalNFTDZGVkEtVjE3OW5OU1A5U2oxUnNhdlhxWXM?oc=5)

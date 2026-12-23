@@ -1,0 +1,28 @@
+---
+id: "politics-ua-e2bef5f69c"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-09-11T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSnJwcHJyc1RNV0R0SHZNWkJDVjFZWkRjMXZYOUlZZV9oamV6dzdkbFBpblhxVVN0NXQxMjdBcm5JSDdLd0otb0FGRll5WjF4YUdXTjhDTmk0WWdUNkQxdlB6SHRLRUlLdkpyWWpQVm5RWVZGXy1KeVpzRUZmWUxYTFFVczVQSHZKUjM5bkg5WmdjT0ZfWWpWZHI0dXgxWF9aeHZiQkZvUjRqSGlLUnpWRF9fTTJscFNRY3RFbmE4V2dFVkx3SW82MVU5UXJBNmppS1c4TzFOV03SAd4BQVVfeXFMTTRkcVFNeTEzNHFLZG5aa01oSGhrdjB3TlJQTnFWc3RmZ0NOd0NnTzUxUnJxeXZScmM3dTc5enp2NGk1dk1LeWZmT0RtMjRsaUVqNDZnM1lNczRCR0FvWXBydVItS0RqUTRaZVZzRXEzdGNBWlFDWmV1eXpRdl9jMWRlSGd3cV9ucnNzZEdPRl9oRWJ3WlFGVTU2V1ZZVnVoV0F2Z2xzNEw5Z1lKUEZ1U2pJeFFkOVdfYXRJSDlWODZqWEhLRldSVnh3M2FvcEo5b0djVXVXTmpaRlFGR0lR?oc=5"
+title: "Справа «Феміда»: ВАКС призначив депутату Столару заставу 300 млн гривень"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Справа «Феміда»: ВАКС призначив депутату Столару заставу 300 млн гривень
+
+## Чому на цій шальці
+
+Це внутрішня корупційна справа, яка не наближає і не віддаляє угоду.
+
+## Оригінал
+
+> Справа «Феміда»: ВАКС призначив депутату Столару заставу ₴300 мільйонів - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSnJwcHJyc1RNV0R0SHZNWkJDVjFZWkRjMXZYOUlZZV9oamV6dzdkbFBpblhxVVN0NXQxMjdBcm5JSDdLd0otb0FGRll5WjF4YUdXTjhDTmk0WWdUNkQxdlB6SHRLRUlLdkpyWWpQVm5RWVZGXy1KeVpzRUZmWUxYTFFVczVQSHZKUjM5bkg5WmdjT0ZfWWpWZHI0dXgxWF9aeHZiQkZvUjRqSGlLUnpWRF9fTTJscFNRY3RFbmE4V2dFVkx3SW82MVU5UXJBNmppS1c4TzFOV03SAd4BQVVfeXFMTTRkcVFNeTEzNHFLZG5aa01oSGhrdjB3TlJQTnFWc3RmZ0NOd0NnTzUxUnJxeXZScmM3dTc5enp2NGk1dk1LeWZmT0RtMjRsaUVqNDZnM1lNczRCR0FvWXBydVItS0RqUTRaZVZzRXEzdGNBWlFDWmV1eXpRdl9jMWRlSGd3cV9ucnNzZEdPRl9oRWJ3WlFGVTU2V1ZZVnVoV0F2Z2xzNEw5Z1lKUEZ1U2pJeFFkOVdfYXRJSDlWODZqWEhLRldSVnh3M2FvcEo5b0djVXVXTmpaRlFGR0lR?oc=5)

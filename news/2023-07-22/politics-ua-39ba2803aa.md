@@ -1,0 +1,20 @@
+---
+id: "politics-ua-39ba2803aa"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-07-22T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa2JvblFSNW4tX210NGpKXzBLN2FLN1lONTlfNHY2SUd5a04wNEs2bHBTV085SGhidGtlUFdKV3o3d252aTlkVjYyTUIxd2VHMHlZRVViQ2VLckotQlpRQXZ0S0NZVEZ3YkRhZmlVX3JFQXlvakZyVlQzRFlDYlQ5NzJEMFJyR3JjaVlyd2s3UTBBektLYmVJMGZxeVY1dlA1TDllaW130gGrAUFVX3lxTFBDRzhEblc2QkVCcG9PWGRjUFJVbDRuQzUxcTl6Q2lBZ1lKR3BTbEQwQXEwSEktZ0VydWVUZHQ5SWJneS04WTdxdmtKYVItbm5DUXY2UDM3UTQ1VjBQeUlsYmZ0VjVocVJDbVoySHBUUkl1cDE4X1puV2J5bmppZmFWRTBIb3A4cWdyMzYwbl9kVjg5V20zUnVEdFVQYU5CV3BuSlVZbTNfd2xVTQ?oc=5"
+title: "Родина Крушельницьких. Sanctorum patrum"
+pan: "skip"
+weight: 1
+theme: "other"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Родина Крушельницьких. 1. Sanctorum patrum, Cвяті батьки - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMipgFBVV95cUxPa2JvblFSNW4tX210NGpKXzBLN2FLN1lONTlfNHY2SUd5a04wNEs2bHBTV085SGhidGtlUFdKV3o3d252aTlkVjYyTUIxd2VHMHlZRVViQ2VLckotQlpRQXZ0S0NZVEZ3YkRhZmlVX3JFQXlvakZyVlQzRFlDYlQ5NzJEMFJyR3JjaVlyd2s3UTBBektLYmVJMGZxeVY1dlA1TDllaW130gGrAUFVX3lxTFBDRzhEblc2QkVCcG9PWGRjUFJVbDRuQzUxcTl6Q2lBZ1lKR3BTbEQwQXEwSEktZ0VydWVUZHQ5SWJneS04WTdxdmtKYVItbm5DUXY2UDM3UTQ1VjBQeUlsYmZ0VjVocVJDbVoySHBUUkl1cDE4X1puV2J5bmppZmFWRTBIb3A4cWdyMzYwbl9kVjg5V20zUnVEdFVQYU5CV3BuSlVZbTNfd2xVTQ?oc=5)

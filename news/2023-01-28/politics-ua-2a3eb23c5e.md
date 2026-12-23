@@ -1,0 +1,28 @@
+---
+id: "politics-ua-2a3eb23c5e"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2023-01-28T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVTdJV1dyZmhwZjlYdC1HZzk1aVR0dFZYSXhPX0VuRTBzN19lSW1SemlLSWxDX01TSUdobW5aN041aDNKZDhYTXlNYWpENEZjOXRIZ0dkbUtmcUpYTVlWU3EyaFdPR0pLRnlONW05NHBndzVvMHRBVnVJYy1mUHNWSnFvT1NCN0xVZzRfZTJ5VGFFaFdHZnRlbmNBVUNORmp6QkQ2VUZ0bzN0UW1yeHg2SjY4eHpKUVpuSTlOdzZCR0ZYWEgxVjlaR1BDMkEyR2fSAdQBQVVfeXFMUDN0X0VRcWNmVW1pVWl6Y2hiSWcwY291SW1pNkJYZkVHQ2dVcVhFdUE3cTYzZzRXQlAwMU54OV9XcTJNblVzRFNiVmhfWmpLTmVEV0pNZWNEVEJkdE5WcGRVTVBNMHdxZ0tremE2VGNFemhMYUJxS2xGYXNlTWhTYVhpRF9kZzRURnVVTFFkSDBiM3pjY1JNZV9GNmFoVTZvYzNPTjBfYjJYSXhuSDFuLXFidU16QnVqZmVkMzE5QkZkNjFlbUVIVVVZckQwR3VNa3ZtMmY?oc=5"
+title: "Закарпатські угорці відповіли на заяву Сійярто про нібито примусову мобілізацію"
+pan: "neutral"
+weight: 1
+theme: "politics"
+rubric: 3
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Закарпатські угорці відповіли на заяву Сійярто про нібито примусову мобілізацію
+
+## Чому на цій шальці
+
+Внутрішньополітична суперечка, яка не наближає і не віддаляє мир.
+
+## Оригінал
+
+> Закарпатські угорці відповіли на заяву Сійярто про нібито їх примусову мобілізацію - Укрінформ
+
+[Джерело](https://news.google.com/rss/articles/CBMizwFBVV95cUxQVTdJV1dyZmhwZjlYdC1HZzk1aVR0dFZYSXhPX0VuRTBzN19lSW1SemlLSWxDX01TSUdobW5aN041aDNKZDhYTXlNYWpENEZjOXRIZ0dkbUtmcUpYTVlWU3EyaFdPR0pLRnlONW05NHBndzVvMHRBVnVJYy1mUHNWSnFvT1NCN0xVZzRfZTJ5VGFFaFdHZnRlbmNBVUNORmp6QkQ2VUZ0bzN0UW1yeHg2SjY4eHpKUVpuSTlOdzZCR0ZYWEgxVjlaR1BDMkEyR2fSAdQBQVVfeXFMUDN0X0VRcWNmVW1pVWl6Y2hiSWcwY291SW1pNkJYZkVHQ2dVcVhFdUE3cTYzZzRXQlAwMU54OV9XcTJNblVzRFNiVmhfWmpLTmVEV0pNZWNEVEJkdE5WcGRVTVBNMHdxZ0tremE2VGNFemhMYUJxS2xGYXNlTWhTYVhpRF9kZzRURnVVTFFkSDBiM3pjY1JNZV9GNmFoVTZvYzNPTjBfYjJYSXhuSDFuLXFidU16QnVqZmVkMzE5QkZkNjFlbUVIVVVZckQwR3VNa3ZtMmY?oc=5)
