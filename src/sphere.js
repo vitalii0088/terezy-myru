@@ -105,8 +105,7 @@ async function download(url) {
 }
 
 /** AVIF is less than half the size; browsers that cannot read it get the JPEG. */
-const photograph = (file) =>
-  download(`photos/${file.replace(/\.jpg$/, '.avif')}`).catch(() => download(`photos/${file}`));
+const photograph = (file) => download(file.replace(/\.jpg$/, '.avif')).catch(() => download(file));
 
 /** Tells which photograph hangs at a place: the one whose other copies are farthest away. */
 function hanger(count) {

@@ -200,7 +200,6 @@ const uk = {
 /** What reads differently when the scales hold the conflict between the United States and Cuba. */
 const ukCuba = {
   chanceOf: 'Шанси на угоду США й Куби за рік, зі 100',
-  dataName: ['Дані', 'Дані'],
   lead: (view, days) =>
     `${view === 'now' ? `Кожна піщинка — новина про США й Кубу за останні ${days} днів.` : view === 'all' ? 'Кожна піщинка — новина про конфлікт США й Куби від початку паливної блокади 29 січня 2026 року.' : `Кожна піщинка — новина про конфлікт США й Куби за ${view} рік.`} Наблизьте, щоб прочитати.`,
   all: 'Увесь конфлікт',
@@ -384,7 +383,6 @@ const en = {
 };
 const enCuba = {
   chanceOf: 'Chance of a US–Cuba deal within a year, out of 100',
-  dataName: ['Data', 'Data'],
   lead: (view, days) =>
     `${view === 'now' ? `Each grain is a news item about the US and Cuba over the last ${days} days.` : view === 'all' ? 'Each grain is a news item about the US–Cuba conflict since the fuel blockade began on 29 January 2026.' : `Each grain is a news item about the US–Cuba conflict in ${view}.`} Zoom in to read.`,
   all: 'Whole conflict',

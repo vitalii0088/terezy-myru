@@ -4,6 +4,7 @@ import { lang, war } from './i18n.js';
 
 const own = lang === 'en' ? 'en/' : ''; // texts have an English copy, coordinates do not need one
 export const DATA = war === 'ukraine' ? 'data/' : `data/${war}/`;
+const PHOTOS = war === 'ukraine' ? 'photos/' : `photos/${war}/`;
 const pending = new Map();
 const kyivYear = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Kyiv', year: 'numeric' });
 let version = '';
@@ -53,6 +54,8 @@ export async function loadGrainText(grain) {
 
 export const loadBenchmark = () => once(`bench/${own}results.json`);
 
-/** Titles and authors of the photographs. The scene can do without them: those we have show Ukraine only. */
-export const loadPhotos = async () =>
-  war !== 'ukraine' ? [] : json(fetch(own ? 'data/en/photos.json' : 'photos/photos.json')).catch(() => []);
+/** Titles, authors and addresses of the photographs. The scene can do without them. */
+export const loadPhotos = async () => {
+  const list = await json(fetch(own ? `${DATA}en/photos.json` : `${PHOTOS}photos.json`)).catch(() => []);
+  return list.map((p) => ({ ...p, file: PHOTOS + p.file }));
+};

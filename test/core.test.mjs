@@ -254,3 +254,23 @@ test('every conflict has its own words, and each source a known group', () => {
   const cuba = configOf('cuba').groups;
   assert.equal(cuba.us.trust, cuba.cuba.trust); // both governments are parties to the conflict
 });
+
+test('every photograph is there, openly licensed and has an English caption', () => {
+  for (const conflict of CONFLICTS) {
+    const dir = path.join('site', 'photos', conflict === 'ukraine' ? '' : conflict);
+    const photos = JSON.parse(fs.readFileSync(path.join(dir, 'photos.json'), 'utf8'));
+    const english = JSON.parse(
+      fs.readFileSync(path.join(homeOf(conflict), 'translations', 'en', 'texts.json'), 'utf8'),
+    );
+    assert.deepEqual(
+      fs.readdirSync(dir).filter((f) => f.endsWith('.jpg')),
+      photos.map((p) => p.file),
+    );
+    for (const p of photos) {
+      assert.ok(fs.existsSync(path.join(dir, p.file.replace('.jpg', '.avif'))), p.file);
+      assert.match(p.license, /^(CC BY \d\.\d|CC0|суспільне надбання)$/, p.file); // no NC, ND or SA
+      assert.ok(p.author && p.page.startsWith('https://commons.wikimedia.org/wiki/File:'), p.file);
+      assert.ok(english[p.title], p.title);
+    }
+  }
+});

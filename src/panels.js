@@ -224,12 +224,18 @@ export class Panels {
   }
 }
 
+/** "CC BY 4.0" with a link to its text, which the licence asks for. */
+const licence = (name) => {
+  const version = name.match(/^CC BY (\d\.\d)$/)?.[1];
+  return version ? link(name, `https://creativecommons.org/licenses/by/${version}/`) : name;
+};
+
 const credits = (photos) =>
   wrap(
     'ul',
     'credits',
     ...photos.map((p) =>
-      wrap('li', '', link(p.title, p.page), el('span', 'dim', ` ${p.author}, ${p.license}`)),
+      wrap('li', '', link(p.title, p.page), wrap('span', 'dim', ` ${p.author}, `, licence(p.license))),
     ),
   );
 

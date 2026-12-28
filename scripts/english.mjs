@@ -7,7 +7,16 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
-import { HOME, ROOT, SITE_DATA as DATA, isMain, keepsNumbers, loadNews, originalOf } from './lib.mjs';
+import {
+  CONFLICT,
+  HOME,
+  ROOT,
+  SITE_DATA as DATA,
+  isMain,
+  keepsNumbers,
+  loadNews,
+  originalOf,
+} from './lib.mjs';
 import { words } from './words.mjs';
 import { ask, meter, pool } from './agent.mjs';
 
@@ -21,7 +30,8 @@ fs.mkdirSync(DIR, { recursive: true });
 
 const index = json(DATA, 'index.json'),
   results = isMain ? json(BENCH, 'results.json') : null, // the benchmark is about Ukraine
-  photos = isMain ? json(ROOT, 'site', 'photos', 'photos.json') : null;
+  PHOTOS = path.join(ROOT, 'site', 'photos', isMain ? '' : CONFLICT, 'photos.json'),
+  photos = fs.existsSync(PHOTOS) ? json(PHOTOS) : [];
 const texts = fs.existsSync(TEXTS) ? json(TEXTS) : {};
 const whyFile = (y) => path.join(DIR, `why-${y}.jsonl`),
   known = new Map(),
@@ -155,10 +165,8 @@ if (process.argv.includes('--translate')) await translate();
 for (const d of [DATA, BENCH]) fs.mkdirSync(path.join(d, 'en'), { recursive: true });
 const write = (d, f, v) => fs.writeFileSync(path.join(d, 'en', f), JSON.stringify(v));
 write(DATA, 'index.json', english(index));
-if (isMain) {
-  write(DATA, 'photos.json', english(photos));
-  write(BENCH, 'results.json', english(results));
-}
+write(DATA, 'photos.json', english(photos));
+if (isMain) write(BENCH, 'results.json', english(results));
 // The words of the source, when they are English: its headline and, if there is one, the beginning of the text.
 const clip = (s, k) => (s.length <= k ? s : `${s.slice(0, s.lastIndexOf(' ', k - 1))}…`),
   shown = new Set(items.map((n) => n.id)),
