@@ -1,0 +1,28 @@
+---
+id: "aljazeera-eb141222e5"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-05-21T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxNREdSNTBveUhSQ3VVSWZwTkdCOHhIOEhwNlpWWnpYRndwdzBuSmhpeGhncHIza2FRV2dRN1JlZTlsdUYxUUo2bWc3ZV93ck5JRS1CdHM0b1lvSGJOYUp6c3A5LUxlUExKdGpPV1dFMjdVMVg3YU01dGZXSERsMTZhNFUxMWIzOUdOOXVUN2xnU29nSURtX3JWbjFhaERvQUZkU1k2ejZMY0hpYmNmUUcyLTlPUWdOWXlTVlHSAb8BQVVfeXFMT0pRQzNidTZoNEVlWk15YU5lb1dUbTJDRDY5QlJHNGZsQVBNcEt6OTk2cXRKVnFTVVQxT2pBbDVnSEdBMWlIaEVaZ21oVWdsUGZFZkk5WTluMHNFUE5JLVFTZ0ZOMGsyWm9pQlRHeFZiazVZbVJ6ME9FalJCSXA0dzVsQXQ5SElLanRqWUdXZjlITnZwdHpyem1GbllHNHhobF9paG1BSVp3dWQ5SVF3d2M0WHJ6cEdzLXZPT2l2SG8?oc=5"
+title: "Трамп каже, що після обвинувачення Кастро не очікує ескалації з Кубою"
+pan: "neutral"
+weight: 2
+rubric: 3
+theme: "other"
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Трамп каже, що після обвинувачення Кастро не очікує ескалації з Кубою
+
+## Чому на цій шальці
+
+Заспокійлива заява без жодних кроків.
+
+## Оригінал
+
+> Trump says no escalation expected with Cuba after Castro indictment
+
+[Джерело](https://news.google.com/rss/articles/CBMiugFBVV95cUxNREdSNTBveUhSQ3VVSWZwTkdCOHhIOEhwNlpWWnpYRndwdzBuSmhpeGhncHIza2FRV2dRN1JlZTlsdUYxUUo2bWc3ZV93ck5JRS1CdHM0b1lvSGJOYUp6c3A5LUxlUExKdGpPV1dFMjdVMVg3YU01dGZXSERsMTZhNFUxMWIzOUdOOXVUN2xnU29nSURtX3JWbjFhaERvQUZkU1k2ejZMY0hpYmNmUUcyLTlPUWdOWXlTVlHSAb8BQVVfeXFMT0pRQzNidTZoNEVlWk15YU5lb1dUbTJDRDY5QlJHNGZsQVBNcEt6OTk2cXRKVnFTVVQxT2pBbDVnSEdBMWlIaEVaZ21oVWdsUGZFZkk5WTluMHNFUE5JLVFTZ0ZOMGsyWm9pQlRHeFZiazVZbVJ6ME9FalJCSXA0dzVsQXQ5SElLanRqWUdXZjlITnZwdHpyem1GbllHNHhobF9paG1BSVp3dWQ5SVF3d2M0WHJ6cEdzLXZPT2l2SG8?oc=5)

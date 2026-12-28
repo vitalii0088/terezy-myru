@@ -1,0 +1,28 @@
+---
+id: "aljazeera-09b4969bcc"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-05-22T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxORGtZZkF3MHMwUVJzVzBoMTRXZGtaTlZHaW95akcyNElCYU1LblVnUnp4UHA5YWdSeEZjQ3QtTWVSYm9jeWdxWFZ6M3RKbDRMaDBGMEtSV3hteTY5QlNUUk5vc0VVaEFfNmJfUFRnTUh5QmJNNm9pc0EyOFU3dHg1ZENleE9IbUlwcXRVYjRQejNLRmJreU9Va1RoT1ctNENPeFdpUWR5UnktNk9oWVJ6VHdlQ1dQUdIBuwFBVV95cUxOZm1acVJ4eHFsVFQ0VEZ1XzVIWXl4WkhEdkZyTjN6NUZYWnFwdVV3MEl4bUJHN0Z4WXVHbXZYUkhOQk1wRnJQMjctdzY1TkVmODlheFBid0QweW45VlZSX1dtZ08yY1E3REN4ZHhsT1ZyUmRtWWtkLWE3UF91Um5DbFZhVDRPcHFIMjl3YU90cGRPRlpBTXVmX0NCSmV1ZDNiZ09CdzNpVnZMM0oxTnp3WjlyV3F0U2hIMHdv?oc=5"
+title: "Тисячі людей на Кубі вийшли на мітинг на підтримку Рауля Кастро"
+pan: "neutral"
+weight: 1
+rubric: 3
+theme: "politics"
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Тисячі людей на Кубі вийшли на мітинг на підтримку Рауля Кастро
+
+## Чому на цій шальці
+
+Протестна підтримка без впливу на переговори.
+
+## Оригінал
+
+> Thousands in Cuba rally for Raul Castro to protest US indictment
+
+[Джерело](https://news.google.com/rss/articles/CBMitgFBVV95cUxORGtZZkF3MHMwUVJzVzBoMTRXZGtaTlZHaW95akcyNElCYU1LblVnUnp4UHA5YWdSeEZjQ3QtTWVSYm9jeWdxWFZ6M3RKbDRMaDBGMEtSV3hteTY5QlNUUk5vc0VVaEFfNmJfUFRnTUh5QmJNNm9pc0EyOFU3dHg1ZENleE9IbUlwcXRVYjRQejNLRmJreU9Va1RoT1ctNENPeFdpUWR5UnktNk9oWVJ6VHdlQ1dQUdIBuwFBVV95cUxOZm1acVJ4eHFsVFQ0VEZ1XzVIWXl4WkhEdkZyTjN6NUZYWnFwdVV3MEl4bUJHN0Z4WXVHbXZYUkhOQk1wRnJQMjctdzY1TkVmODlheFBid0QweW45VlZSX1dtZ08yY1E3REN4ZHhsT1ZyUmRtWWtkLWE3UF91Um5DbFZhVDRPcHFIMjl3YU90cGRPRlpBTXVmX0NCSmV1ZDNiZ09CdzNpVnZMM0oxTnp3WjlyV3F0U2hIMHdv?oc=5)

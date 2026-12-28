@@ -1,0 +1,20 @@
+---
+id: "aljazeera-5fc468f9d2"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-06-21T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNm5NWE4xYWdlZlZ6enBneUFmX0x4QlVxbHd3czhiWmxsb1Z3Q0dZSzZ1YTJlalhpYzFLOS1vYkVNSFFveTB3MGtFRnNMMzZpSGVPeFFyaTFqenZ1RURxRVhZTlcydFRINGk3T2VjaU5IQlh3Slk4N09IRDhBRElQenRIUXRtY0J3VmUwRWpLSjFPM1RrZDl5bkh3UjZqU1BDNS1sSDEzZGVnTmhObVpzc1NB0gG3AUFVX3lxTE9sbzJSNzAtb0xkdzBlemJJVnY3N3dTVGRIU3BfN0dFa3A0UklHSXUwRU15QlN2aENLNHREMWVuSzVpZHpFOWtpbFdjMmRHYWV6ZlQ0YzRhSGdYSVBkU0JLOTFlR040ejJtMFFLZDZDNElIM1JOVnlkM2ZQVU9vSlFET2l4RUVqYUdReFVMRFhiaXFaUTVkMVp2dFVHVy1YOXhOU2NJd0J4QnF2dFdjMXREYlBqQWtLSQ?oc=5"
+title: "Ramiro Valdes, one of Cuba’s last living revolutionary figures, dies at 94"
+pan: "skip"
+weight: 1
+rubric: 3
+theme: "other"
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Ramiro Valdes, one of Cuba’s last living revolutionary figures, dies at 94
+
+[Джерело](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNm5NWE4xYWdlZlZ6enBneUFmX0x4QlVxbHd3czhiWmxsb1Z3Q0dZSzZ1YTJlalhpYzFLOS1vYkVNSFFveTB3MGtFRnNMMzZpSGVPeFFyaTFqenZ1RURxRVhZTlcydFRINGk3T2VjaU5IQlh3Slk4N09IRDhBRElQenRIUXRtY0J3VmUwRWpLSjFPM1RrZDl5bkh3UjZqU1BDNS1sSDEzZGVnTmhObVpzc1NB0gG3AUFVX3lxTE9sbzJSNzAtb0xkdzBlemJJVnY3N3dTVGRIU3BfN0dFa3A0UklHSXUwRU15QlN2aENLNHREMWVuSzVpZHpFOWtpbFdjMmRHYWV6ZlQ0YzRhSGdYSVBkU0JLOTFlR040ejJtMFFLZDZDNElIM1JOVnlkM2ZQVU9vSlFET2l4RUVqYUdReFVMRFhiaXFaUTVkMVp2dFVHVy1YOXhOU2NJd0J4QnF2dFdjMXREYlBqQWtLSQ?oc=5)

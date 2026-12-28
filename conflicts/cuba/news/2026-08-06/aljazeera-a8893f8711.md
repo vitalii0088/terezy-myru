@@ -1,0 +1,28 @@
+---
+id: "aljazeera-a8893f8711"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-08-06T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQjZkZlFBYXVnVUlvOGVzWjFveXFDU01ZVnQ3WTkxTmNOZkdhQ21XUEd2NHRiME5XYk9DUUJZcEVzcEluRFlIRmxKS09sZmFqYkZQbjdoTDR2NjRoS0t3eDFENFRrQ0pwNjU5N2x0Nl92eUQ2NHBkVERnaHFaUjF6cmFNS2RUa3ZINW4zT0dyMzNmU2NaaUpPb2pZVTRxWDRQWmFHQ2E1bzJ4dWpQaTFLV1JEONIBuAFBVV95cUxNT21jRHRaOW1uYW93VHZqdWZjNWpqTHlIdTM3cWRPaUxMVDgzQlY0RXJLT0E5b2k4RFZRSTM3N2FRVFhyN2Z6WWNaZUtRRHdyM3BOaE1Ucl9kcEFtQUJnemRfQWNvLTZ2TEM1NHRKM2NvdHlxQkVFaTNKX2ltQVdwc19Id3pvWTlyVGR5bEN1NVhVdnhjSHc2cm1rNzNleWNpTWNyN3pMUUtzeW5DeXpPekZhTS02WWFG?oc=5"
+title: "Рубіо оголосив санкції проти військових посадовців і компаній Куби"
+pan: "neutral"
+weight: 2
+rubric: 3
+theme: "aid"
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Рубіо оголосив санкції проти військових посадовців і компаній Куби
+
+## Чому на цій шальці
+
+Санкції за правилами нейтральні, хоча цілять у військових структури.
+
+## Оригінал
+
+> US diplomat Rubio targets Cuban military officials, companies in sanctions
+
+[Джерело](https://news.google.com/rss/articles/CBMiswFBVV95cUxNQjZkZlFBYXVnVUlvOGVzWjFveXFDU01ZVnQ3WTkxTmNOZkdhQ21XUEd2NHRiME5XYk9DUUJZcEVzcEluRFlIRmxKS09sZmFqYkZQbjdoTDR2NjRoS0t3eDFENFRrQ0pwNjU5N2x0Nl92eUQ2NHBkVERnaHFaUjF6cmFNS2RUa3ZINW4zT0dyMzNmU2NaaUpPb2pZVTRxWDRQWmFHQ2E1bzJ4dWpQaTFLV1JEONIBuAFBVV95cUxNT21jRHRaOW1uYW93VHZqdWZjNWpqTHlIdTM3cWRPaUxMVDgzQlY0RXJLT0E5b2k4RFZRSTM3N2FRVFhyN2Z6WWNaZUtRRHdyM3BOaE1Ucl9kcEFtQUJnemRfQWNvLTZ2TEM1NHRKM2NvdHlxQkVFaTNKX2ltQVdwc19Id3pvWTlyVGR5bEN1NVhVdnhjSHc2cm1rNzNleWNpTWNyN3pMUUtzeW5DeXpPekZhTS02WWFG?oc=5)

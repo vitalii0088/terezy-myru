@@ -2,6 +2,7 @@
 //   npm run daily                  update now if the last estimate is older than 24 hours
 //   npm run daily -- --force       update now in any case
 //   npm run daily -- --status      when it last ran and when it is due
+//   VAGA_CONFLICT=cuba npm run daily   only this conflict; without it every conflict takes its turn
 //   npm run daily -- --install     let macOS start it by itself; --uninstall stops that
 // The system asks every hour, and this script decides whether it is time. A Mac that slept, a lost connection
 // or a usage limit therefore only delays an update; the next hour tries again, and finished work is kept.
@@ -10,24 +11,29 @@ import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { ROOT, FORECASTS, fromMd } from './lib.mjs';
+import { ROOT, fromMd, homeOf } from './lib.mjs';
+import { chosenConflicts, runOn, siteSteps } from './site.mjs';
 
 const PERIOD = 24 * 3600e3,
   SLACK = 20 * 60e3,
   LABEL = 'local.terezy-myru.daily',
   DATA = path.join(ROOT, 'data'),
-  LOCK = path.join(DATA, 'daily.lock'),
-  UNFINISHED = path.join(DATA, 'unfinished'); // how many times the site could not be finished after an estimate
+  LOCK = path.join(DATA, 'daily.lock');
+// How many times the site could not be finished after an estimate.
+const unfinished = (conflict) =>
+  path.join(DATA, conflict === 'ukraine' ? 'unfinished' : `unfinished-${conflict}`);
 const has = (k) => process.argv.includes(`--${k}`),
   say = (s) => console.log(`${new Date().toLocaleString('uk-UA', { timeZone: 'Europe/Kyiv' })}  ${s}`);
 export const isDue = (last, now = Date.now()) => !last || now - last >= PERIOD - SLACK; // hourly checks must not push the time of day forward
-const lastEstimate = () => {
+const lastEstimate = (conflict) => {
+  const dir = path.join(homeOf(conflict), 'forecasts');
+  if (!fs.existsSync(dir)) return 0;
   const f = fs
-    .readdirSync(FORECASTS)
+    .readdirSync(dir)
     .filter((x) => x.endsWith('.md'))
     .sort()
     .at(-1);
-  return f ? Date.parse(fromMd(fs.readFileSync(path.join(FORECASTS, f), 'utf8')).meta.created) : 0;
+  return f ? Date.parse(fromMd(fs.readFileSync(path.join(dir, f), 'utf8')).meta.created) : 0;
 };
 const kyiv = (t) =>
   new Date(t).toLocaleString('uk-UA', { timeZone: 'Europe/Kyiv', dateStyle: 'long', timeStyle: 'short' });
@@ -59,47 +65,47 @@ export function holds(content, age) {
   }
 }
 
-const step = (file, ...args) => {
-  say(`▸ ${file} ${args.join(' ')}`.trim());
-  const done = spawnSync(process.execPath, [path.join(ROOT, file), ...args], { cwd: ROOT, stdio: 'inherit' });
-  return done.status === 0;
+const step = (conflict, command) => {
+  say(`▸ ${conflict}: ${command}`);
+  return runOn(conflict, command);
 };
 
 /** Rebuilds everything that is made from the news and the forecasts. */
-function finish() {
-  const attempts = fs.existsSync(UNFINISHED) ? +fs.readFileSync(UNFINISHED, 'utf8') || 0 : 0;
-  const done = [
-    'scripts/build.mjs',
-    'scripts/export.mjs',
-    'bench/score.mjs',
-    'scripts/english.mjs --translate',
-    'scripts/piles.mjs',
-    'scripts/report.mjs',
-  ].map((s) => step(...s.split(' ')));
+function finish(conflict) {
+  const mark = unfinished(conflict);
+  const attempts = fs.existsSync(mark) ? +fs.readFileSync(mark, 'utf8') || 0 : 0;
+  const steps = [...siteSteps(conflict, { translate: true }), 'scripts/report.mjs'];
+  const done = steps.map((s) => step(conflict, s));
   if (done.every(Boolean)) {
-    fs.rmSync(UNFINISHED, { force: true });
+    fs.rmSync(mark, { force: true });
     say('✓ Оцінку доповнено, сайт оновлено.');
     return 0;
   }
-  fs.writeFileSync(UNFINISHED, String(attempts + 1));
+  fs.writeFileSync(mark, String(attempts + 1));
   say('✗ Оцінку додано, але сайт зібрано не повністю. Наступна спроба за годину або вручну: npm run daily');
   return 1;
 }
-const isUnfinished = () => fs.existsSync(UNFINISHED) && +fs.readFileSync(UNFINISHED, 'utf8') < 5;
+const isUnfinished = (conflict) =>
+  fs.existsSync(unfinished(conflict)) && +fs.readFileSync(unfinished(conflict), 'utf8') < 5;
 
-function update(estimate) {
+function updateOne(conflict, estimate) {
+  // Without fresh, fully weighed news there is no new estimate: better a late one than one made blind.
+  for (const s of estimate ? ['scripts/collect.mjs', 'scripts/analyze.mjs', 'scripts/forecast.mjs'] : [])
+    if (!step(conflict, s)) {
+      say(`✗ ${s} не завершився. Наступна спроба за годину або вручну: npm run daily`);
+      return 1;
+    }
+  return finish(conflict);
+}
+
+/** Conflicts take turns, and trouble with one does not stop the others. */
+function update(jobs) {
   if (!lock()) {
     say('Оновлення вже триває.');
     return 0;
   }
   try {
-    // Without fresh, fully weighed news there is no new estimate: better a late one than one made blind.
-    for (const s of estimate ? ['scripts/collect.mjs', 'scripts/analyze.mjs', 'scripts/forecast.mjs'] : [])
-      if (!step(s)) {
-        say(`✗ ${s} не завершився. Наступна спроба за годину або вручну: npm run daily`);
-        return 1;
-      }
-    return finish();
+    return Math.max(...jobs.map(({ conflict, estimate }) => updateOne(conflict, estimate)));
   } finally {
     fs.rmSync(LOCK, { force: true });
   }
@@ -164,15 +170,25 @@ function uninstall() {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const last = lastEstimate();
+  const chosen = chosenConflicts();
+  const jobs = chosen
+    .map((conflict) => ({ conflict, estimate: has('force') || isDue(lastEstimate(conflict)) }))
+    .filter((j) => j.estimate || isUnfinished(j.conflict));
   if (has('install')) process.exitCode = install();
   else if (has('uninstall')) process.exitCode = uninstall();
-  else if (has('status'))
+  else if (has('status')) {
+    for (const conflict of chosen) {
+      const last = lastEstimate(conflict);
+      console.log(
+        `${conflict}: остання оцінка ${last ? kyiv(last) : 'ще не зроблена'}, наступна ${isDue(last) ? 'вже на часі' : kyiv(last + PERIOD)}`,
+      );
+    }
     console.log(
-      `Остання оцінка: ${last ? kyiv(last) : 'ще немає'}\nНаступна: ${isDue(last) ? 'час уже настав' : kyiv(last + PERIOD)}\nСамостійний запуск: ${installed() ? 'увімкнено' : 'вимкнено, увімкнути: npm run daily -- --install'}`,
+      `Самостійний запуск: ${installed() ? 'увімкнено' : 'вимкнено, увімкнути: npm run daily -- --install'}`,
     );
-  else if (has('force') || isDue(last)) process.exitCode = update(true);
-  else if (isUnfinished()) process.exitCode = update(false);
+  } else if (jobs.length) process.exitCode = update(jobs);
   else if (process.stdout.isTTY)
-    console.log(`Ще рано: наступна оцінка ${kyiv(last + PERIOD)}. Не чекати: npm run daily -- --force`);
+    console.log(
+      `Ще рано: наступна оцінка ${kyiv(Math.min(...chosen.map(lastEstimate)) + PERIOD)}. Не чекати: npm run daily -- --force`,
+    );
 }

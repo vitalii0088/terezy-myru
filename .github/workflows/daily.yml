@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add news forecasts reports translations bench/results.json DISCLAIMER.md
+          git add news forecasts reports translations conflicts bench/results.json DISCLAIMER.md
           git diff --cached --quiet && exit 0
           git commit -m "Daily update $(date -u +%F)"
           git pull --rebase

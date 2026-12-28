@@ -1,0 +1,20 @@
+---
+id: "aljazeera-595aaad0ac"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-09-05T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnZ6bXdiT0dyX0M3ZzFOdVdtUHI5NjM0M2JQRzFzblZWTW5nR1NfS05ybkVLbXFhbDhyS3RQN3hGa2x2cW82a3N2N0kycmNUVU5rRlAya3MxcXJDblgxeWU4a1NFeENhTUZwa3F0Zm1NbXNMcGF5djFzUHZFeGZGMHZOMGUtanFtNjRjNFVqb2dzbV9sMkdfaUg1Tzc1R3VmZ0ZKdjRTQTZrRHR3azdqbjRRY9IBuAFBVV95cUxPSFdjTmh3RUFhRlhpSF9rejhzRllnZXNMcV9GTlJtR0xreVMtdnpfTzc4MzlTSGdveHllWHlCb0g4eXFoTHh2Q2NzdUEwUXktUkVmSWFSZzRtVWdIaXJHTnhBQUY4SmFXUlhrcENxLVdUVzg2blpDVE9yT1JkeXJmbDQ2dTVUTkdUZE1PY3dXWFVOZE12Z1ZFZ2dXNWxTTnRQVjhaWlNyY3ZMaTljcUotTXpfTlhRT01T?oc=5"
+title: "Cuban and Afghan immigrants deported from US under Trump arrive in Guyana"
+pan: "skip"
+weight: 1
+rubric: 3
+theme: "other"
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Cuban and Afghan immigrants deported from US under Trump arrive in Guyana
+
+[Джерело](https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnZ6bXdiT0dyX0M3ZzFOdVdtUHI5NjM0M2JQRzFzblZWTW5nR1NfS05ybkVLbXFhbDhyS3RQN3hGa2x2cW82a3N2N0kycmNUVU5rRlAya3MxcXJDblgxeWU4a1NFeENhTUZwa3F0Zm1NbXNMcGF5djFzUHZFeGZGMHZOMGUtanFtNjRjNFVqb2dzbV9sMkdfaUg1Tzc1R3VmZ0ZKdjRTQTZrRHR3azdqbjRRY9IBuAFBVV95cUxPSFdjTmh3RUFhRlhpSF9rejhzRllnZXNMcV9GTlJtR0xreVMtdnpfTzc4MzlTSGdveHllWHlCb0g4eXFoTHh2Q2NzdUEwUXktUkVmSWFSZzRtVWdIaXJHTnhBQUY4SmFXUlhrcENxLVdUVzg2blpDVE9yT1JkeXJmbDQ2dTVUTkdUZE1PY3dXWFVOZE12Z1ZFZ2dXNWxTTnRQVjhaWlNyY3ZMaTljcUotTXpfTlhRT01T?oc=5)

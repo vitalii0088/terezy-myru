@@ -1,0 +1,28 @@
+---
+id: "aljazeera-57eb367ee1"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-02-06T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxPXzBQbm9haVRGMVN6OGoxbWFZckNvZUxZencwUXA3SE5JQ3dBbXV5dUxCR21xRVZ4VlZWWS1pZzdGQWt0VEJ2dE9ILUhmUllEUHJsZVUwUVo1N0VMZGgwTFVMVjZSUE1oRnN0VWFTck1EZVM5eUM2eVdRWmRjcDZjVDlYRmR0dmhiMWtWLVF0OGZGSkNTQTBNb09qTk9LbEFrNWNxUERUTmxNYm80LXUzT2dFTWFFZ9IBuwFBVV95cUxQY19ibG5VVXgySmt2bTF5ckk1X0tQXzNoWVNwbDFrLXBxX1Z0LWJQLTRiZFBDUjcwQk9YcTZUbXpHQnBXU1hCODhYejV5M1psblBBZGxuV0V6dHpCM2pQaGJwN21XbHpla3JpZDFBRFQ3ZUFoamNodHhWZktUV2lPbDZtREE4bk9ldk42Y0NVTUg0eXpReXJ0T3Z2eXVHc2xhNHdGTG5VMU4zQklaQzlzbDV6MENLM2Rzd1Zz?oc=5"
+title: "Мексика обіцяє продовольчу підтримку Кубі"
+pan: "neutral"
+weight: 1
+rubric: 3
+theme: "aid"
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Мексика обіцяє продовольчу підтримку Кубі
+
+## Чому на цій шальці
+
+Гуманітарна обіцянка третьої країни.
+
+## Оригінал
+
+> Mexico promises food support for Cuba as US stifles the island’s fuel supply
+
+[Джерело](https://news.google.com/rss/articles/CBMitgFBVV95cUxPXzBQbm9haVRGMVN6OGoxbWFZckNvZUxZencwUXA3SE5JQ3dBbXV5dUxCR21xRVZ4VlZWWS1pZzdGQWt0VEJ2dE9ILUhmUllEUHJsZVUwUVo1N0VMZGgwTFVMVjZSUE1oRnN0VWFTck1EZVM5eUM2eVdRWmRjcDZjVDlYRmR0dmhiMWtWLVF0OGZGSkNTQTBNb09qTk9LbEFrNWNxUERUTmxNYm80LXUzT2dFTWFFZ9IBuwFBVV95cUxQY19ibG5VVXgySmt2bTF5ckk1X0tQXzNoWVNwbDFrLXBxX1Z0LWJQLTRiZFBDUjcwQk9YcTZUbXpHQnBXU1hCODhYejV5M1psblBBZGxuV0V6dHpCM2pQaGJwN21XbHpla3JpZDFBRFQ3ZUFoamNodHhWZktUV2lPbDZtREE4bk9ldk42Y0NVTUg0eXpReXJ0T3Z2eXVHc2xhNHdGTG5VMU4zQklaQzlzbDV6MENLM2Rzd1Zz?oc=5)

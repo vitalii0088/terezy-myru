@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
-import { ROOT } from './lib.mjs';
+import { REPORTS } from './lib.mjs';
 
 const CUSTOM = process.env.VAGA_AGENT;
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -220,7 +220,8 @@ export function meter(task) {
     end(extra = {}) {
       if (!s.calls) return s;
       Object.assign(s, extra, { seconds: Math.round((Date.now() - t0) / 1000) });
-      fs.appendFileSync(path.join(ROOT, 'reports', 'usage.jsonl'), JSON.stringify(s) + '\n');
+      fs.mkdirSync(REPORTS, { recursive: true });
+      fs.appendFileSync(path.join(REPORTS, 'usage.jsonl'), JSON.stringify(s) + '\n');
       return s;
     },
   };

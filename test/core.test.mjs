@@ -1,10 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import path from 'node:path';
+import { createHash } from 'node:crypto';
+import { spawnSync } from 'node:child_process';
 import { check, findJson, run } from '../scripts/agent.mjs';
 import { holds, isDue } from '../scripts/daily.mjs';
 import {
-  config,
+  CONFLICTS,
+  configOf,
+  homeOf,
   loadNews,
   fromMd,
   keepsNumbers,
@@ -18,7 +23,7 @@ import {
 import { rss, thin } from '../scripts/fetch.mjs';
 import { settle } from '../scripts/piles.mjs';
 import { PAN_R, filesOf, newsOf, pourOrder } from '../src/grains.js';
-import { isTitleOnly, schema, slip, usable } from '../scripts/rubric.mjs';
+import { RUBRIC, isTitleOnly, schema, slip, system, usable } from '../scripts/rubric.mjs';
 import { modelName, texts } from '../src/i18n.js';
 import { readAnswer } from '../src/models.js';
 
@@ -111,8 +116,11 @@ test('both languages have the same interface texts', () => {
         ? v.length
         : typeof v;
   assert.deepEqual(shape(texts.en), shape(texts.uk));
+  const merged = (base, own) => shape({ ...base, ...own });
+  assert.deepEqual(merged(texts.en, texts.enCuba), shape(texts.en));
+  assert.deepEqual(merged(texts.uk, texts.ukCuba), shape(texts.uk));
   assert.doesNotMatch(
-    JSON.stringify(texts.en, (k, v) => (typeof v === 'function' ? String(v) : v)),
+    JSON.stringify([texts.en, texts.enCuba], (k, v) => (typeof v === 'function' ? String(v) : v)),
     /[Ѐ-ӿ]/,
   );
 });
@@ -121,19 +129,21 @@ test('model names are readable', () => {
   assert.equal(modelName('llama3.1'), 'llama3.1');
 });
 test('translations hold no Ukrainian and keep every number', () => {
-  const dir = new URL('../translations/en/', import.meta.url),
-    t = JSON.parse(fs.readFileSync(new URL('texts.json', dir), 'utf8'));
-  for (const [uk, en] of Object.entries(t)) {
-    assert.doesNotMatch(en, /[Ѐ-ӿ]/);
-    assert.ok(keepsNumbers(uk, en), `${uk}\n${en}`);
+  for (const conflict of CONFLICTS) {
+    const dir = path.join(homeOf(conflict), 'translations', 'en'),
+      t = JSON.parse(fs.readFileSync(path.join(dir, 'texts.json'), 'utf8'));
+    for (const [uk, en] of Object.entries(t)) {
+      assert.doesNotMatch(en, /[Ѐ-ӿ]/);
+      assert.ok(keepsNumbers(uk, en), `${uk}\n${en}`);
+    }
+    for (const f of fs.readdirSync(dir))
+      if (f.endsWith('.jsonl'))
+        for (const l of fs.readFileSync(path.join(dir, f), 'utf8').trim().split('\n')) {
+          const x = JSON.parse(l);
+          assert.ok(x.id && x.of && x.why, l);
+          assert.doesNotMatch(l, /[Ѐ-ӿ]/);
+        }
   }
-  for (const f of fs.readdirSync(dir))
-    if (f.endsWith('.jsonl'))
-      for (const l of fs.readFileSync(new URL(f, dir), 'utf8').trim().split('\n')) {
-        const x = JSON.parse(l);
-        assert.ok(x.id && x.of && x.why, l);
-        assert.doesNotMatch(l, /[Ѐ-ӿ]/);
-      }
 });
 test('a new estimate is due once in 24 hours', () => {
   const h = 3600e3,
@@ -149,9 +159,15 @@ test('a quotation is short and ends between words', () => {
   assert.ok(q.length <= 300 && q.endsWith('слово…'), q);
   assert.equal(quote('коротко', 300), 'коротко');
   assert.ok(quote('а'.repeat(400), 300).length <= 300);
-  if (config.open)
-    for (const n of loadNews())
-      assert.ok(originalOf(n.body).length <= (config.groups[n.meta.group]?.openText ?? Infinity), n.meta.id);
+  for (const conflict of CONFLICTS) {
+    const config = configOf(conflict);
+    if (config.open)
+      for (const n of loadNews(path.join(homeOf(conflict), 'news')))
+        assert.ok(
+          originalOf(n.body).length <= (config.groups[n.meta.group]?.openText ?? Infinity),
+          n.meta.id,
+        );
+  }
 });
 
 test('a translation may group digits but not lose a number', () => {
@@ -215,4 +231,26 @@ test('a view takes its own files and news', () => {
   assert.deepEqual(newsOf('all', news), [news[0], news[2]]);
   assert.deepEqual(newsOf('now', news), [news[1], news[2]]);
   assert.deepEqual(newsOf('2026', news), [news[0]]);
+});
+test('the weighing rules of the benchmark have not changed', () => {
+  // Runs of different models are comparable only under the same words. New words need a new RUBRIC.
+  assert.equal(RUBRIC, 3);
+  assert.equal(createHash('sha1').update(system).digest('hex'), 'd36252857a4b67e66d8dc6d5d90afb187934ef15');
+});
+test('every conflict has its own words, and each source a known group', () => {
+  for (const conflict of CONFLICTS) {
+    const { groups, sources } = configOf(conflict);
+    assert.equal(new Set(sources.map((s) => s.id)).size, sources.length);
+    for (const s of sources) assert.ok(groups[s.group] && s.perDay > 0 && s.perMonth > 0, s.id);
+    const r = spawnSync(
+      process.execPath,
+      ['-e', "import('./scripts/rubric.mjs').then((m) => process.stdout.write(m.system))"],
+      { encoding: 'utf8', env: { ...process.env, VAGA_CONFLICT: conflict } },
+    );
+    assert.equal(r.status, 0, r.stderr);
+    assert.doesNotMatch(r.stdout, /undefined/);
+    assert.equal(/США та Кубою/.test(r.stdout), conflict === 'cuba');
+  }
+  const cuba = configOf('cuba').groups;
+  assert.equal(cuba.us.trust, cuba.cuba.trust); // both governments are parties to the conflict
 });

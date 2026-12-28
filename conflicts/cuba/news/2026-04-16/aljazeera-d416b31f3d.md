@@ -1,0 +1,28 @@
+---
+id: "aljazeera-d416b31f3d"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-04-16T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxONWhxZlp3YTZNRjZZak45cjlYVFpwY3pEUW94OS1LRzNGbUpZNFc1VVh3dlNRcWhreTZOZWdsQ2thMzJvZ0ROcURzNURmYi1zUTVqcGl0MnV5X0E0djhNNVoxd3Z0NHhGczQ0bVVjck9aLUJsNk1sSVdwSFU3MkMzV2JzYmxOalJoUWFrVzlqYm5kM0V4WkNDbzRzV3VlWTZzUG4xQmxTay1CWktUX0HSAbMBQVVfeXFMTTlGbWJMdFR5UkNYOXZDVGhoLUhZbHRnMzRuMDBQNU9JSkJ2eGp0ZVVyOW1oUFRIOFNLRHdmRXhOQ3ZvV2RJZ0FkZTh2N0dmd18wa3BtMXNUblVLd1ctLXJWcDBfdU1nNDYtR01SZ0ZGTnNuUTVKSHZqVWVyVUdwUHhLMUlCeldQY1NMdTdGbTR6VmVsNC02MW5JcVM4a3ZCRjNfbmtvZkxNYjc2WWhtYml5dTQ?oc=5"
+title: "Díaz-Canel непохитний попри тиск США і загрози енергетичної блокади"
+pan: "neutral"
+weight: 1
+rubric: 3
+theme: "politics"
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Díaz-Canel непохитний попри тиск США і загрози енергетичної блокади
+
+## Чому на цій шальці
+
+Погрози без підтвердженої дії в тексті.
+
+## Оригінал
+
+> Cuban president defiant amid US pressure and energy blockade threats
+
+[Джерело](https://news.google.com/rss/articles/CBMirgFBVV95cUxONWhxZlp3YTZNRjZZak45cjlYVFpwY3pEUW94OS1LRzNGbUpZNFc1VVh3dlNRcWhreTZOZWdsQ2thMzJvZ0ROcURzNURmYi1zUTVqcGl0MnV5X0E0djhNNVoxd3Z0NHhGczQ0bVVjck9aLUJsNk1sSVdwSFU3MkMzV2JzYmxOalJoUWFrVzlqYm5kM0V4WkNDbzRzV3VlWTZzUG4xQmxTay1CWktUX0HSAbMBQVVfeXFMTTlGbWJMdFR5UkNYOXZDVGhoLUhZbHRnMzRuMDBQNU9JSkJ2eGp0ZVVyOW1oUFRIOFNLRHdmRXhOQ3ZvV2RJZ0FkZTh2N0dmd18wa3BtMXNUblVLd1ctLXJWcDBfdU1nNDYtR01SZ0ZGTnNuUTVKSHZqVWVyVUdwUHhLMUlCeldQY1NMdTdGbTR6VmVsNC02MW5JcVM4a3ZCRjNfbmtvZkxNYjc2WWhtYml5dTQ?oc=5)

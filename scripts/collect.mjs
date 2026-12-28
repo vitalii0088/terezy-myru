@@ -1,6 +1,6 @@
 // Collects recent posts from sources.json and stores each one as news/<day>/<id>.md
 import { DAY, config, dayOf, loadNews, originalOf, reportKey } from './lib.mjs';
-import { TOPIC, rss, save, telegram, thin } from './fetch.mjs';
+import { concerns, rss, save, telegram, thin } from './fetch.mjs';
 
 const since = Date.now() - config.windowDays * DAY;
 const known = new Map(); // source|day -> count
@@ -29,7 +29,7 @@ async function run(src) {
     .filter((i) => {
       const t = Date.parse(i.published);
       if (!(t >= since && t <= Date.now()) || !/^https?:\/\//.test(i.url) || i.text.length < 30) return false;
-      if (seen.has(i.url) || (src.filter && !TOPIC.test(i.text))) return false;
+      if (seen.has(i.url) || !concerns(src, i.text)) return false;
       const key = reportKey(src.id, i.published, i.text);
       if (reports.has(key)) return false;
       reports.add(key);

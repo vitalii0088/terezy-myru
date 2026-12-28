@@ -7,7 +7,18 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
-import { ROOT, config, fromMd, quote, section, toMd, newsBody, originalOf } from './lib.mjs';
+import {
+  CONFLICTS,
+  ROOT,
+  config,
+  configOf,
+  fromMd,
+  quote,
+  section,
+  toMd,
+  newsBody,
+  originalOf,
+} from './lib.mjs';
 
 const OUT = path.resolve(
     process.argv.slice(2).find((a) => !a.startsWith('--')) ?? path.join(ROOT, '..', 'vaga-open'),
@@ -35,7 +46,7 @@ const stop = (reason, list = []) => {
 };
 
 // Only what git already knows is published, besides the records that the daily update adds by itself.
-const RECORDS = /^(news|forecasts|reports|translations)\/.*\.(md|jsonl?)$/;
+const RECORDS = /^(?:conflicts\/[^/]+\/)?(news|forecasts|reports|translations)\/.*\.(md|jsonl?)$/;
 const untracked = git('ls-files', '-o', '--exclude-standard');
 const strangers = untracked.filter((f) => !RECORDS.test(f));
 if (strangers.length)
@@ -78,17 +89,19 @@ if (fs.existsSync(OUT) && fs.readdirSync(OUT).length) {
   old = there.filter((f) => !known.has(f));
 }
 
-const limit = (group) => config.groups[group]?.openText ?? Infinity;
+const configs = Object.fromEntries(CONFLICTS.map((c) => [c, configOf(c)]));
+const conflictOf = (f) => f.match(/^conflicts\/([^/]+)\//)?.[1] ?? 'ukraine';
+const limit = (group, conflict = 'ukraine') => configs[conflict].groups[group]?.openText ?? Infinity;
 let cut = 0,
   bench = 0;
 for (const f of files) {
   const from = path.join(ROOT, f),
     to = path.join(OUT, f);
   fs.mkdirSync(path.dirname(to), { recursive: true });
-  if (/^news\/.*\.md$/.test(f)) {
+  if (/^(conflicts\/[^/]+\/)?news\/.*\.md$/.test(f)) {
     const n = fromMd(fs.readFileSync(from, 'utf8')),
       text = originalOf(n.body),
-      short = quote(text, limit(n.meta.group));
+      short = quote(text, limit(n.meta.group, conflictOf(f)));
     if (short !== text) {
       cut++;
       fs.writeFileSync(
@@ -121,7 +134,7 @@ for (const f of files) {
         .join('\n') + '\n',
     );
     continue;
-  } else if (f === 'sources.json') {
+  } else if (/^(conflicts\/[^/]+\/)?sources\.json$/.test(f)) {
     fs.writeFileSync(to, fs.readFileSync(from, 'utf8').replace('{', `{\n  ${MARK},`));
     continue;
   }

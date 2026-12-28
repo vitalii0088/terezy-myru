@@ -1,0 +1,28 @@
+---
+id: "aljazeera-ad8ae09506"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-06-10T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNk9yNHNNQi1LYUozVHlVTk9aVk5hVGgyeXVGUDFRbkJ1cFJvR3JTdkxGUTZTUHZDUWxpaGVYSVBONEV4MlZockJLRkpjckdzenBxMnZxZzdTTmZvUGtnaFNkakNqeGtfS1ZfcFJuZk12cFdvZnN6dkt3WXhrN0ZiOHplR3k5dEJwU0Y2RWF3b196QVV0aE50bmVtMTRVYl9jRElFUE4xUjhWTkF6VWfSAbMBQVVfeXFMUDNmSnU2emh4ZXEwRFYtV2xiX0dvb0xYRXpvNURsYXpwTWxzc0hhWWg1cXMzVzNMYzFOS0VNXzhYaFhrSFRTNnZ6a3JDeW1McmdRQUdPZ0U1dko4N3ExNjU0cmJmcHJ4RFlLX1g4NE5tTHNodnJiQjF6dUpoQ3BfanFrNmQxTk9TXzFTVkxBUjhYT3dkVzJhOUo3YmlYQlgwZTl6blJzOUNNUEdMSlNma2lTTm8?oc=5"
+title: "Гегсет попереджає Кубу проти придбання військової зброї"
+pan: "neutral"
+weight: 2
+rubric: 3
+theme: "front"
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Гегсет попереджає Кубу проти придбання військової зброї
+
+## Чому на цій шальці
+
+Попередження без підтвердженої дії, але від керівника військового відомства.
+
+## Оригінал
+
+> US military chief Hegseth warns Cuba against acquiring military arms
+
+[Джерело](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNk9yNHNNQi1LYUozVHlVTk9aVk5hVGgyeXVGUDFRbkJ1cFJvR3JTdkxGUTZTUHZDUWxpaGVYSVBONEV4MlZockJLRkpjckdzenBxMnZxZzdTTmZvUGtnaFNkakNqeGtfS1ZfcFJuZk12cFdvZnN6dkt3WXhrN0ZiOHplR3k5dEJwU0Y2RWF3b196QVV0aE50bmVtMTRVYl9jRElFUE4xUjhWTkF6VWfSAbMBQVVfeXFMUDNmSnU2emh4ZXEwRFYtV2xiX0dvb0xYRXpvNURsYXpwTWxzc0hhWWg1cXMzVzNMYzFOS0VNXzhYaFhrSFRTNnZ6a3JDeW1McmdRQUdPZ0U1dko4N3ExNjU0cmJmcHJ4RFlLX1g4NE5tTHNodnJiQjF6dUpoQ3BfanFrNmQxTk9TXzFTVkxBUjhYT3dkVzJhOUo3YmlYQlgwZTl6blJzOUNNUEdMSlNma2lTTm8?oc=5)

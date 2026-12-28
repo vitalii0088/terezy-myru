@@ -2,9 +2,9 @@
 // The site offers the same table for download.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, dayOf, loadNews, section } from './lib.mjs';
+import { CONFLICT, ROOT, SITE_DATA, dayOf, isMain, loadNews, section } from './lib.mjs';
 
-const OUT = path.join(ROOT, 'data');
+const OUT = path.join(ROOT, 'data', isMain ? '' : CONFLICT);
 fs.mkdirSync(OUT, { recursive: true });
 const rows = loadNews()
   .sort((a, b) => a.meta.published.localeCompare(b.meta.published))
@@ -37,6 +37,6 @@ fs.writeFileSync(
   '\ufeff' + [head.join(','), ...rows.map((r) => head.map((h) => cell(r[h])).join(','))].join('\n') + '\n',
 );
 fs.writeFileSync(path.join(OUT, 'news.jsonl'), rows.map((r) => JSON.stringify(r)).join('\n') + '\n');
-fs.mkdirSync(path.join(ROOT, 'site', 'data'), { recursive: true });
-fs.copyFileSync(path.join(OUT, 'news.csv'), path.join(ROOT, 'site', 'data', 'news.csv'));
+fs.mkdirSync(SITE_DATA, { recursive: true });
+fs.copyFileSync(path.join(OUT, 'news.csv'), path.join(SITE_DATA, 'news.csv'));
 console.log(`data/: ${rows.length} новин`);

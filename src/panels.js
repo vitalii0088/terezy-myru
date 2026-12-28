@@ -1,7 +1,7 @@
 // The panel at the side (on a phone, at the bottom): a grain, the forecast, the models, the data, the policy.
-import { loadBenchmark, loadGrainText } from './data.js';
+import { DATA, loadBenchmark, loadGrainText } from './data.js';
 import { $, button, el, inOwnWords, link, section, table, wrap } from './dom.js';
-import { dates, modelName, t } from './i18n.js';
+import { dates, modelName, t, war } from './i18n.js';
 import { modelsPanel } from './models.js';
 
 const day = (date) => dates.long(`${date}T12:00:00Z`);
@@ -85,7 +85,7 @@ export class Panels {
         inOwnWords('h2', g.title),
         summary && inOwnWords('p', summary),
         why && section(t.whyHere, text(why)),
-        g.group === 'russia' && dim(t.russia),
+        this.data.groups[g.group]?.trust < 1 && dim(t.party),
         dim(`${g.source}, ${dates.stamp(g.at)}`),
         wrap(
           'div',
@@ -171,8 +171,8 @@ export class Panels {
     this.leaveGrain();
     const { stats: s, made } = this.data;
     const download = el('a', 'out', t.download);
-    download.href = 'data/news.csv';
-    download.download = 'terezy-news.csv';
+    download.href = `${DATA}news.csv`;
+    download.download = `terezy-news${war === 'ukraine' ? '' : `-${war}`}.csv`;
     const total = (counts) => Object.values(counts).reduce((a, b) => a + b, 0);
     const names = (counts) =>
       Object.keys(counts)
@@ -184,12 +184,7 @@ export class Panels {
       text(t.sample(s.sources.length, day(s.from), day(s.to))),
       text(t.headlines),
       t.translated && text(t.translated),
-      wrap(
-        'div',
-        'row',
-        download,
-        button(t.testModel, () => this.openModels()),
-      ),
+      wrap('div', 'row', download, war === 'ukraine' ? button(t.testModel, () => this.openModels()) : ''),
       section(
         t.byYear,
         table(

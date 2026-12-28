@@ -2,7 +2,7 @@
 // Used by the "data" panel of the site and by reports/tools.md.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, FORECASTS, fromMd } from './lib.mjs';
+import { ROOT, FORECASTS, REPORTS, fromMd, isMain } from './lib.mjs';
 import { modelName } from '../src/i18n.js';
 
 const lines = (f) =>
@@ -35,16 +35,16 @@ const TOOLS = [
 ];
 export function made(news) {
   const usage = {}; // calls and tokens are known since the counter was added
-  for (const u of lines(path.join(ROOT, 'reports', 'usage.jsonl'))) {
+  for (const u of lines(path.join(REPORTS, 'usage.jsonl'))) {
     const t = (usage[u.task] ??= { calls: 0, tokens_in: 0, tokens_out: 0 });
     for (const k of Object.keys(t)) t[k] += u[k] ?? 0;
   }
-  const runs = fs
-    .readdirSync(path.join(ROOT, 'bench', 'runs'))
+  // The benchmark is about Ukraine.
+  const runs = (isMain ? fs.readdirSync(path.join(ROOT, 'bench', 'runs')) : [])
     .filter((f) => f.endsWith('.json'))
     .map((f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'bench', 'runs', f), 'utf8')));
   const translated = {};
-  for (const u of lines(path.join(ROOT, 'reports', 'usage.jsonl')))
+  for (const u of lines(path.join(REPORTS, 'usage.jsonl')))
     if (u.task === 'translate')
       for (const [m, n] of Object.entries(u.models))
         translated[modelName(m)] = (translated[modelName(m)] ?? 0) + n;

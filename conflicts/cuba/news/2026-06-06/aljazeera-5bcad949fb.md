@@ -1,0 +1,28 @@
+---
+id: "aljazeera-5bcad949fb"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-06-06T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmlIaUhsV01fSk9DcVoyMmstRTlIaERsOW9mc2hjN28yek04WE5raG1nVUZvQ3UxaWY3Yy1ydm5kR2wyN1MtV09QZENlNXZYTTNYOUFlRWhuWE50enJPNmJUTFhwRHFuMGhMazFkdXJ5bmJFQXFIYzRMMnNGMWVzV1haOEhFTF9BNS1faEk1eGttVmZ0dktVajFqM1VfU2pmYVRNcm03THAxSzBSSDRCMjB1ei3SAboBQVVfeXFMTXFWMlc5WGViZjFHT2ZlcDZwdWhwV0Q1cUZEUjFrTXUzVEFrVTBLbWYtMFl0SFpkRVBkQVFfdWhwbXgteHhXZW14eHBmVWdLYTRXT2lmUFp6b2ZVX3JWY1ZRdFV2Uzc4QmZCREgxQjNKd2pvaVIwOEFyaXp0WkhkNTBabWdFcVFBajVtQTU4MlJ0Q2hIMHBCOTc0ME5VajVLSnVZOXRZVzRuaXpxRWFtUmRodU9fTGFOU3VB?oc=5"
+title: "Рауль Кастро вперше публічно з'явився після обвинувачень США на святкуванні дня народження"
+pan: "neutral"
+weight: 1
+rubric: 3
+theme: "politics"
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Рауль Кастро вперше публічно з'явився після обвинувачень США на святкуванні дня народження
+
+## Чому на цій шальці
+
+Символічна поява без дії щодо переговорів чи блокади.
+
+## Оригінал
+
+> Cuba’s Raul Castro makes first public appearance since US charges
+
+[Джерело](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmlIaUhsV01fSk9DcVoyMmstRTlIaERsOW9mc2hjN28yek04WE5raG1nVUZvQ3UxaWY3Yy1ydm5kR2wyN1MtV09QZENlNXZYTTNYOUFlRWhuWE50enJPNmJUTFhwRHFuMGhMazFkdXJ5bmJFQXFIYzRMMnNGMWVzV1haOEhFTF9BNS1faEk1eGttVmZ0dktVajFqM1VfU2pmYVRNcm03THAxSzBSSDRCMjB1ei3SAboBQVVfeXFMTXFWMlc5WGViZjFHT2ZlcDZwdWhwV0Q1cUZEUjFrTXUzVEFrVTBLbWYtMFl0SFpkRVBkQVFfdWhwbXgteHhXZW14eHBmVWdLYTRXT2lmUFp6b2ZVX3JWY1ZRdFV2Uzc4QmZCREgxQjNKd2pvaVIwOEFyaXp0WkhkNTBabWdFcVFBajVtQTU4MlJ0Q2hIMHBCOTc0ME5VajVLSnVZOXRZVzRuaXpxRWFtUmRodU9fTGFOU3VB?oc=5)

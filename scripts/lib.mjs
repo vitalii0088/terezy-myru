@@ -3,9 +3,27 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-export const NEWS = path.join(ROOT, 'news');
-export const FORECASTS = path.join(ROOT, 'forecasts');
-export const config = JSON.parse(fs.readFileSync(path.join(ROOT, 'sources.json'), 'utf8'));
+// Ukraine lives in the root of the project, every other conflict in conflicts/<name> with folders of the same names.
+// A script works on one of them: VAGA_CONFLICT=cuba npm run update
+const OTHERS = path.join(ROOT, 'conflicts');
+export const CONFLICTS = [
+  'ukraine',
+  ...(fs.existsSync(OTHERS) ? fs.readdirSync(OTHERS) : []).filter((d) =>
+    fs.existsSync(path.join(OTHERS, d, 'sources.json')),
+  ),
+];
+export const CONFLICT = process.env.VAGA_CONFLICT || 'ukraine';
+if (!CONFLICTS.includes(CONFLICT)) throw new Error(`VAGA_CONFLICT: ${CONFLICTS.join(', ')}`);
+export const isMain = CONFLICT === 'ukraine';
+export const homeOf = (conflict) => (conflict === 'ukraine' ? ROOT : path.join(OTHERS, conflict));
+export const HOME = homeOf(CONFLICT);
+export const NEWS = path.join(HOME, 'news');
+export const FORECASTS = path.join(HOME, 'forecasts');
+export const REPORTS = path.join(HOME, 'reports');
+export const SITE_DATA = path.join(ROOT, 'site', 'data', isMain ? '' : CONFLICT);
+export const configOf = (conflict) =>
+  JSON.parse(fs.readFileSync(path.join(homeOf(conflict), 'sources.json'), 'utf8'));
+export const config = configOf(CONFLICT);
 export const DAY = 86400e3;
 
 const kyivDay = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Kyiv' });
@@ -75,11 +93,11 @@ export function originalOf(body) {
     .trim();
 }
 
-export function loadNews() {
+export function loadNews(from = NEWS) {
   const list = [];
-  if (!fs.existsSync(NEWS)) return list;
-  for (const day of fs.readdirSync(NEWS).sort()) {
-    const dir = path.join(NEWS, day);
+  if (!fs.existsSync(from)) return list;
+  for (const day of fs.readdirSync(from).sort()) {
+    const dir = path.join(from, day);
     if (!fs.statSync(dir).isDirectory()) continue;
     for (const f of fs.readdirSync(dir)) {
       if (!f.endsWith('.md')) continue;

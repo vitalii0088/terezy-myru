@@ -27,6 +27,10 @@ A blindfolded robot Themis holds antique scales. Every grain on them is a real n
 2. **Weigh.** AI puts an item on the war pan or the peace pan, gives it a weight from 1 to 5 and explains why. Statements by the Russian authorities weigh half as much.
 3. **Estimate.** Separately, AI answers one question: will a full ceasefire lasting at least 30 days begin within a year? Every daily estimate is dated and stays in the archive.
 
+## A second conflict: the US and Cuba
+
+[Separate scales](https://vitalii0088.github.io/terezy-myru/?war=cuba&lang=en) hold the news about the conflict between the US and Cuba since the fuel blockade began on 29 January 2026. Here AI estimates the chance of a deal that stops the strikes and the blockade. Statements by both governments weigh half as much as other news. [Data](conflicts/cuba/reports/data.md) · [Forecasts](conflicts/cuba/forecasts), in Ukrainian
+
 ## Year by year
 
 | Year | News on the war pan | News on the peace pan | Chance of a ceasefire within a year, out of 100 |

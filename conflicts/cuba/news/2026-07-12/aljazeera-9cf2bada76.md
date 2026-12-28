@@ -1,0 +1,20 @@
+---
+id: "aljazeera-9cf2bada76"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-07-12T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTzQ0bnhGT1J1ZVo2UDhHR2szelB0SkktelJVdjZvWVhNT3hSN2E1VnBSNDZoZzExQUJjMlFNNlphM05EYlVBc04wZUhOSXVTZEppRWg2WGJUaXdFamQyVHhKZTVveENyTWduU3J0WWdPbllVZ1lFZ21zcG9MUzJfUkRDWEhRSDFXMjg1TFJvQXU0bllRSnM4YUluc3dVMWRVSmstZEVqZ0tZZHRCTmNNeXNnWUMtSUVOZTJfM1lBalFlOTZS0gHKAUFVX3lxTE84Z1hMMTNtX3lIc3JZZ2JjXzE2VVdqbmpzMERmOEFMb0hXR1NfQlhBTVBpQWsxd1huczRKNEVkUWtzZDF4RWo2OHQzQUxaYWZwbHFUbWp6R3BPdFN5a3NGa1AxTlREdy1meVpQMzVqNDZvSG5QazhBUmtlaG56MWo4cUFqeS1TNmRGd1R5VzdNQ0kwcjB6cUZqQTk3U1poT3JJaVAxVDFOanVXRWpmWktEbDRQeDFSWm9LVjFEcHc5YTBqbDRsbnpnbXc?oc=5"
+title: "Meet the Cubans stuck in Mexico under Donald Trump’s deportation campaign"
+pan: "skip"
+weight: 1
+rubric: 3
+theme: "other"
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Meet the Cubans stuck in Mexico under Donald Trump’s deportation campaign
+
+[Джерело](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTzQ0bnhGT1J1ZVo2UDhHR2szelB0SkktelJVdjZvWVhNT3hSN2E1VnBSNDZoZzExQUJjMlFNNlphM05EYlVBc04wZUhOSXVTZEppRWg2WGJUaXdFamQyVHhKZTVveENyTWduU3J0WWdPbllVZ1lFZ21zcG9MUzJfUkRDWEhRSDFXMjg1TFJvQXU0bllRSnM4YUluc3dVMWRVSmstZEVqZ0tZZHRCTmNNeXNnWUMtSUVOZTJfM1lBalFlOTZS0gHKAUFVX3lxTE84Z1hMMTNtX3lIc3JZZ2JjXzE2VVdqbmpzMERmOEFMb0hXR1NfQlhBTVBpQWsxd1huczRKNEVkUWtzZDF4RWo2OHQzQUxaYWZwbHFUbWp6R3BPdFN5a3NGa1AxTlREdy1meVpQMzVqNDZvSG5QazhBUmtlaG56MWo4cUFqeS1TNmRGd1R5VzdNQ0kwcjB6cUZqQTk3U1poT3JJaVAxVDFOanVXRWpmWktEbDRQeDFSWm9LVjFEcHc5YTBqbDRsbnpnbXc?oc=5)

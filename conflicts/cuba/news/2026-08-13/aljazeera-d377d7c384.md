@@ -1,0 +1,20 @@
+---
+id: "aljazeera-d377d7c384"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-08-13T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2dhb3JoZUVWMTIzMjFRVVdtbGFXZU00NlVZWHExS2hkWndtajVNWEplLThIV0Zua3dxcE9lMm5NYzItVTk0d1hJNUxhbDJySmxDSTNKalpOb2VZSlhkUlNTYV9SaURRZ2hLQkk2YkVnQ0VYVVl2cW50WjE1emF4dEIyaTFzYUJwc2FzS3BEYlF4aWZB0gGaAUFVX3lxTFBJZ1VreUlSSllzN1dWQlFaaVdYZGFLaGh2TFZrMF9oand5Q2V5VUdiS1JGTVNvSFZ6TnBQWi16Q0Y1NEhiNWhSSzhFUGVBY0pUdjFTTHhwcVQzdkxlY2QxN0pWYU9DQWQwMTJRU29EMWpVVjcwU2szRVVqSkExckNfMkVYcEd3bW1zTkVPa0w2dGlTQnhCMFE1MEE?oc=5"
+title: "Photos: Cuba marks Fidel Castro’s 100th birthday"
+pan: "skip"
+weight: 1
+rubric: 3
+theme: "other"
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Photos: Cuba marks Fidel Castro’s 100th birthday
+
+[Джерело](https://news.google.com/rss/articles/CBMilAFBVV95cUxQY2dhb3JoZUVWMTIzMjFRVVdtbGFXZU00NlVZWHExS2hkWndtajVNWEplLThIV0Zua3dxcE9lMm5NYzItVTk0d1hJNUxhbDJySmxDSTNKalpOb2VZSlhkUlNTYV9SaURRZ2hLQkk2YkVnQ0VYVVl2cW50WjE1emF4dEIyaTFzYUJwc2FzS3BEYlF4aWZB0gGaAUFVX3lxTFBJZ1VreUlSSllzN1dWQlFaaVdYZGFLaGh2TFZrMF9oand5Q2V5VUdiS1JGTVNvSFZ6TnBQWi16Q0Y1NEhiNWhSSzhFUGVBY0pUdjFTTHhwcVQzdkxlY2QxN0pWYU9DQWQwMTJRU29EMWpVVjcwU2szRVVqSkExckNfMkVYcEd3bW1zTkVPa0w2dGlTQnhCMFE1MEE?oc=5)

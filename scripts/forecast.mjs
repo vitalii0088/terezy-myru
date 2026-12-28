@@ -3,7 +3,8 @@
 //   node scripts/forecast.mjs --years [2023 2024]   redo only the past years, all or those named
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, FORECASTS, DAY, config, loadNews, massOf, dayOf, toMd, fromMd, section } from './lib.mjs';
+import { HOME, FORECASTS, DAY, config, loadNews, massOf, dayOf, toMd, fromMd, section } from './lib.mjs';
+import { words } from './words.mjs';
 import { ask, meter, pool } from './agent.mjs';
 
 const MODEL = process.env.VAGA_FORECAST_MODEL || 'opus';
@@ -15,8 +16,8 @@ if (!all.length) {
   console.error('Немає зважених новин. Спершу запустіть: npm run analyze');
   process.exit(1);
 }
-const topics = fs.existsSync(path.join(ROOT, 'context.md'))
-  ? fs.readFileSync(path.join(ROOT, 'context.md'), 'utf8')
+const topics = fs.existsSync(path.join(HOME, 'context.md'))
+  ? fs.readFileSync(path.join(HOME, 'context.md'), 'utf8')
   : '';
 
 const str = { type: 'string' };
@@ -50,10 +51,10 @@ const rules = (
   until,
   retro,
   compare,
-) => `Ти робиш обережний прогноз щодо російсько-української війни на основі зважених новин. Сьогодні для тебе ${asOf}.
-Питання: чи почне діяти до ${until} повне припинення вогню вздовж усієї лінії фронту, яке протримається щонайменше 30 днів?
+) => `Ти робиш обережний прогноз щодо ${words.forecast.about} на основі зважених новин. Сьогодні для тебе ${asOf}.
+Питання: ${words.forecast.question(until)}
 ${retro ? `Це ретроспективна оцінка. Ти можеш пам'ятати, що сталося після ${asOf}, але не маєш права на це спиратися, натякати чи згадувати. Міркуй так, як обережний аналітик міркував би того дня лише з цими новинами.\n` : ''}
-probability — ціле число від 1 до 99, у відсотках. Почни з базової частоти: такі війни рідко зупиняються в конкретний рік, а перемовини часто зриваються. Далі зсувай оцінку на основі новин. Не підлаштовуйся під бажане.
+probability — ціле число від 1 до 99, у відсотках. Почни з базової частоти: ${words.forecast.base}. Далі зсувай оцінку на основі новин. Не підлаштовуйся під бажане.
 story — 1–2 короткі речення: що головне відбулося за ${retro ? 'цей рік' : 'останні місяці'}.
 reasons — рівно 3 причини, від найвагомішої. Кожна: text (1–2 короткі речення простою українською) і ids (1–4 id новин зі списку, на яких вона тримається).
 undercurrents — від 0 до 4 пунктів про те, що лежить під поверхнею: вибори, відставки, боротьба за владу, поведінка еліт, інтереси лідерів, гра на публіку, розрив між словами й діями. Врахуй це і в probability. Кожен пункт має спиратися на новини з ids. Де йдеться про мотив, пиши як припущення: «схоже», «може», «вигідно тим, що». Не звинувачуй конкретних людей у тому, чого немає в новинах. Якщо підстав немає, лиши список порожнім.
@@ -126,7 +127,7 @@ async function forecast({ asOf, until, news, focus, retro, file, extra }) {
       meta,
       `# ${retro ? 'Ретроспективна оцінка на' : 'Прогноз від'} ${asOf}: ${r.probability}%
 
-Ймовірність того, що до ${until} почне діяти повне припинення вогню, яке протримається щонайменше 30 днів.
+Ймовірність того, що ${words.forecast.event(until)}
 
 ${r.story}
 ${r.changed ? `\n## Що змінилося\n\n${r.changed}\n` : ''}

@@ -1,0 +1,4 @@
+{"task":"weigh","started":"2026-12-28T11:59:18.737Z","models":{"claude-haiku-5-5":43},"calls":43,"tokens_in":243730,"tokens_out":294516,"items":1063,"seconds":132}
+{"task":"weigh","started":"2026-12-28T12:01:41.502Z","models":{"claude-haiku-5-5":1},"calls":1,"tokens_in":3023,"tokens_out":1039,"items":4,"seconds":6}
+{"task":"forecast","started":"2026-12-28T12:01:47.677Z","models":{"claude-opus-5-6":1},"calls":1,"tokens_in":11199,"tokens_out":1490,"seconds":13}
+{"task":"translate","started":"2026-12-28T12:02:13.966Z","models":{"claude-sonnet-5-6":2,"claude-haiku-5-5":14},"calls":16,"tokens_in":62041,"tokens_out":47255,"seconds":32}

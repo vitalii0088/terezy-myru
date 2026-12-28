@@ -1,0 +1,29 @@
+---
+id: "aljazeera-4cb6c4e5e3"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-09-19T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1RmNC1EUWZlaWJ3Xy1WY0JHa3FtdXF5Szk3eUpVYUh5UWU3M0NfX2VGcFdWY2N6Uy1NR2gycV81ckt6djBZTDFHZVJ0VlBoa0tkSnVmWWZJR0wyekVabjloN1JjZmRqVEJjNXVhSmJ3YWdFNVNNTHVqeEM5T0pfb2JSeDI2a0p6QjI2aHhDcm9NYW92MGZ1andHYV9FTmVQZG9GLXJDU2F6Skhy0gGyAUFVX3lxTE1NdU9XbW5SX1gtRng0WGtHS2Z2cTNPb0RnQTBKMUlLQ2hQRkdJOFdnX1lXYWZLLU9ldGpBMDJHSUFRTzdzVHEtTVBxaFlyVHB1SkNLZUU1OU1UY0ZzYmZXSWJiTmVrMUVvUTl4dDFaTEw5SWJ6VE9KSzJ5RFZoOU1TSkQ3V08tQkRlaHZob3NpWmxzU21uTUlVZzBtRWxJeFJWd3VFMGRiaXRZOEhRZl91eXc?oc=5"
+title: "Куба відновлює електропостачання після чергового загальнонаціонального блекауту"
+pan: "neutral"
+weight: 1
+rubric: 3
+theme: "other"
+model: "claude-haiku-5-5"
+event: "ap-f94aab3712"
+---
+
+## Суть
+
+Куба відновлює електропостачання після чергового загальнонаціонального блекауту
+
+## Чому на цій шальці
+
+Відновлення після того самого блекауту; без впливу на конфлікт.
+
+## Оригінал
+
+> Cuba works to restore power after another major nationwide blackout
+
+[Джерело](https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1RmNC1EUWZlaWJ3Xy1WY0JHa3FtdXF5Szk3eUpVYUh5UWU3M0NfX2VGcFdWY2N6Uy1NR2gycV81ckt6djBZTDFHZVJ0VlBoa0tkSnVmWWZJR0wyekVabjloN1JjZmRqVEJjNXVhSmJ3YWdFNVNNTHVqeEM5T0pfb2JSeDI2a0p6QjI2aHhDcm9NYW92MGZ1andHYV9FTmVQZG9GLXJDU2F6Skhy0gGyAUFVX3lxTE1NdU9XbW5SX1gtRng0WGtHS2Z2cTNPb0RnQTBKMUlLQ2hQRkdJOFdnX1lXYWZLLU9ldGpBMDJHSUFRTzdzVHEtTVBxaFlyVHB1SkNLZUU1OU1UY0ZzYmZXSWJiTmVrMUVvUTl4dDFaTEw5SWJ6VE9KSzJ5RFZoOU1TSkQ3V08tQkRlaHZob3NpWmxzU21uTUlVZzBtRWxJeFJWd3VFMGRiaXRZOEhRZl91eXc?oc=5)

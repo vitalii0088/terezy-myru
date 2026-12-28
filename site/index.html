@@ -31,8 +31,12 @@
         } catch {}
         window.LANG = l === 'en' ? 'en' : 'uk';
         document.documentElement.lang = LANG;
+        // Which conflict lies on the scales: ?war=cuba, otherwise Ukraine.
+        window.WAR = new URLSearchParams(location.search).get('war') === 'cuba' ? 'cuba' : 'ukraine';
         // Asked for before the code arrives: it names every other file.
-        window.earlyIndex = fetch(`data/${LANG === 'en' ? 'en/' : ''}index.json`);
+        window.earlyIndex = fetch(
+          `data/${WAR === 'cuba' ? 'cuba/' : ''}${LANG === 'en' ? 'en/' : ''}index.json`,
+        );
       })();
     </script>
     <link rel="preload" href="fonts/forum-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
@@ -82,6 +86,10 @@
 
     <header>
       <h1 data-en="Scales of Peace">Терези миру</h1>
+      <div id="wars" role="navigation" aria-label="Конфлікт" data-en-aria-label="Conflict">
+        <a href="./" data-war="ukraine" data-en="Ukraine">Україна</a>
+        <a href="?war=cuba" data-war="cuba" data-en="US and Cuba">США й Куба</a>
+      </div>
       <p id="lead"></p>
       <a id="lang" href="?lang=en" lang="en"
         ><span class="long" data-en="Українською">English</span
@@ -127,6 +135,15 @@
           for (const e of document.querySelectorAll(`[data-en-${a}]`))
             e.setAttribute(a, e.getAttribute(`data-en-${a}`));
         document.getElementById('lang').lang = 'uk';
+      }
+      for (const a of document.querySelectorAll('#wars a')) {
+        const here = a.dataset.war === WAR;
+        if (here) a.setAttribute('aria-current', 'page');
+        if (here && WAR !== 'ukraine') document.title += `: ${a.textContent}`;
+        a.search = new URLSearchParams({
+          ...(a.dataset.war === 'cuba' ? { war: 'cuba' } : {}),
+          ...(LANG === 'en' ? { lang: 'en' } : {}),
+        });
       }
     </script>
     <script type="module" src="app.js"></script>

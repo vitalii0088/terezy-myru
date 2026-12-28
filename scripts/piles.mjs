@@ -3,10 +3,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import RAPIER from '@dimforge/rapier3d-compat';
-import { ROOT } from './lib.mjs';
+import { SITE_DATA as DATA } from './lib.mjs';
 import { PAN_R, bowlProfile, filesOf, massOf, newsOf, pourOrder, unitRadius } from '../src/grains.js';
 
-const DATA = path.join(ROOT, 'site', 'data');
 const POUR_SECONDS = 11;
 const SETTLE_SECONDS = 3.2;
 const OFFSET = { war: -10, peace: 10 }; // the pans stand far apart in one world

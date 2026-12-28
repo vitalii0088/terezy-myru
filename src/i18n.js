@@ -1,6 +1,8 @@
 // Interface texts in both languages. Static texts of the page live in site/index.html (data-en attributes);
 // forecasts, questions and explanations are translated by scripts/english.mjs into site/data/en and site/bench/en.
 export const lang = globalThis.LANG === 'en' ? 'en' : 'uk';
+/** Which conflict lies on the scales: ?war=cuba, otherwise Ukraine. */
+export const war = globalThis.WAR === 'cuba' ? 'cuba' : 'ukraine';
 const few = (n, one, some, many) => {
   const a = n % 10,
     b = n % 100;
@@ -30,6 +32,8 @@ export const modelName = (id) =>
     : id;
 
 const uk = {
+  chanceOf: 'Шанси на припинення вогню за рік, зі 100',
+  dataName: ['Дані й фото', 'Дані'],
   news: (n) => `${n} ${few(n, 'новина', 'новини', 'новин')}`,
   chances: (n) => `${n} ${few(n, 'шанс', 'шанси', 'шансів')} зі 100`,
   collecting: 'Збираємо новини…',
@@ -54,7 +58,7 @@ const uk = {
   weight: (w) => `вага ${w} із 5`,
   noText: "Текст цієї новини не завантажився. Перевірте з'єднання та відкрийте її ще раз.",
   whyHere: 'Чому вона тут',
-  russia: 'Це заява сторони, яка веде війну проти України, тому вона важить удвічі менше.',
+  party: 'Це заява сторони, яка веде війну проти України, тому вона важить удвічі менше.',
   source: 'Відкрити джерело',
   also: (x) => `Про це ж: ${x}`,
   prev: 'Попередня',
@@ -193,7 +197,29 @@ const uk = {
     repo: 'Повний тест із 300 новинами й питаннями про минуле запускається з коду проєкту: ',
   },
 };
+/** What reads differently when the scales hold the conflict between the United States and Cuba. */
+const ukCuba = {
+  chanceOf: 'Шанси на угоду США й Куби за рік, зі 100',
+  dataName: ['Дані', 'Дані'],
+  lead: (view, days) =>
+    `${view === 'now' ? `Кожна піщинка — новина про США й Кубу за останні ${days} днів.` : view === 'all' ? 'Кожна піщинка — новина про конфлікт США й Куби від початку паливної блокади 29 січня 2026 року.' : `Кожна піщинка — новина про конфлікт США й Куби за ${view} рік.`} Наблизьте, щоб прочитати.`,
+  all: 'Увесь конфлікт',
+  verdictPast: (y, c, no) =>
+    `Наприкінці ${y} року AI дав би ${c}, що протягом року США й Куба дійдуть угоди.${no ? ' Цього не сталося.' : ''}`,
+  verdict: (c, d) =>
+    `AI дає ${c}, що до ${d} США й Куба оголосять угоду, яка зупинить удари й паливну блокаду.`,
+  party: 'Це заява сторони конфлікту. Заяви влади США й влади Куби важать удвічі менше за інші новини.',
+  forecast: (p) => `${p} зі 100 за угоду`,
+  askedPast: (y, d) =>
+    `Так AI оцінив би наприкінці ${y} року шанси, що до ${d} США й Куба оголосять угоду, яка припинить удари й паливну блокаду щонайменше на 30 днів.`,
+  askedNow: (d) =>
+    `AI оцінив, чи оголосять США й Куба до ${d} угоду, за якою удари й паливна блокада припиняться щонайменше на 30 днів. Перерва в ударах без угоди не рахується.`,
+  headlines:
+    'Від Reuters, AP, BBC, Al Jazeera, відомств США та міжнародних органів AI здебільшого бачив лише заголовки. Правдивість самих повідомлень окремо ніхто не перевіряв.',
+};
 const en = {
+  chanceOf: 'Chance of a ceasefire within a year, out of 100',
+  dataName: ['Data and photos', 'Data'],
   news: (n) => `${n} ${s(n, 'news item', 'news items')}`,
   chances: (n) => `a ${n} in 100 chance`,
   collecting: 'Gathering the news…',
@@ -218,7 +244,7 @@ const en = {
   weight: (w) => `weight ${w} of 5`,
   noText: 'The text of this item did not load. Check your connection and open it again.',
   whyHere: 'Why it is here',
-  russia: 'This is a statement by the side waging war on Ukraine, so it weighs half as much.',
+  party: 'This is a statement by the side waging war on Ukraine, so it weighs half as much.',
   source: 'Open the source',
   also: (x) => `Also reported by ${x}`,
   prev: 'Previous',
@@ -356,5 +382,28 @@ const en = {
     repo: 'The full test, with 300 news items and questions about the past, runs from the project’s code: ',
   },
 };
-export const t = lang === 'en' ? en : uk;
-export const texts = { uk, en };
+const enCuba = {
+  chanceOf: 'Chance of a US–Cuba deal within a year, out of 100',
+  dataName: ['Data', 'Data'],
+  lead: (view, days) =>
+    `${view === 'now' ? `Each grain is a news item about the US and Cuba over the last ${days} days.` : view === 'all' ? 'Each grain is a news item about the US–Cuba conflict since the fuel blockade began on 29 January 2026.' : `Each grain is a news item about the US–Cuba conflict in ${view}.`} Zoom in to read.`,
+  all: 'Whole conflict',
+  verdictPast: (y, c, no) =>
+    `At the end of ${y}, AI would have given ${c} of a deal between the US and Cuba within a year.${no ? ' It did not happen.' : ''}`,
+  verdict: (c, d) =>
+    `AI gives ${c} that by ${d} the US and Cuba will announce a deal that stops the strikes and the fuel blockade.`,
+  party:
+    'This is a statement by a party to the conflict. Statements by the US and Cuban authorities weigh half as much as other news.',
+  forecast: (p) => `${p} in 100 for a deal`,
+  askedPast: (y, d) =>
+    `This is how AI would have judged, at the end of ${y}, the chance that by ${d} the US and Cuba would announce a deal stopping the strikes and the fuel blockade for at least 30 days.`,
+  askedNow: (d) =>
+    `AI judged whether by ${d} the US and Cuba will announce a deal that stops the strikes and the fuel blockade for at least 30 days. A pause in the strikes without a deal does not count.`,
+  headlines:
+    'From Reuters, AP, BBC, Al Jazeera, US departments and international bodies AI mostly saw only the headlines. Nobody checked separately whether the reports themselves are true.',
+  translated:
+    'News is not translated: reports in English and Spanish are shown word for word. Only the analysis was translated, by AI. The downloadable table is in Ukrainian.',
+};
+export const texts = { uk, en, ukCuba, enCuba };
+const base = lang === 'en' ? en : uk;
+export const t = war === 'cuba' ? { ...base, ...(lang === 'en' ? enCuba : ukCuba) } : base;

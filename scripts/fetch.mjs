@@ -3,13 +3,14 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { NEWS, config, dayOf, quote, toMd, newsBody } from './lib.mjs';
+import { words } from './words.mjs';
 
 const UA =
   'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36';
 export const MAX_PAGES = 60;
-// Broad sources write about everything; keep only what concerns the war.
-export const TOPIC =
-  /укра[їи]н|ukrain|росі|росси|russia|kyiv|київ|киев|перемир|мирн|переговор|ceasefire|peace talk|санкц|всу|зсу|putin|путін|путин|zelensk|зеленськ|зеленск|zaporizhzh|запоріз/i;
+/** Whether a post concerns the conflict. A source may name a narrower list of words: "filter": "us". */
+export const concerns = (src, text) =>
+  !src.filter || (words.topics[src.filter] ?? words.topics.main).test(text);
 
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 

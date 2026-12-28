@@ -1,0 +1,28 @@
+---
+id: "aljazeera-5bee740116"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-05-24T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxORi1KNEowdjlPekNVdTZ6ZTl1SEYyaXkyMUFYT09GSzZJZmpHQkgtVF9rVWxoZzBrZXlCN19QWWNHRzBLQm1mX2w4bmNWR2lkUzZ3Y3pkSHc1TXVPWnRfNTZfTjBxTEtrcXhneTFBTzJCajNfV2kwdFJjaXotTWpCWW02cWF4SjdiX3k1VjJPckREVGp4cExlUWZTaHFyUHJnT0ZRY0FfNjZrc005c09UY0lLTWxqUdIBuwFBVV95cUxOYnB3Q3RRYkxHYWdTeWJIMHl2aGhMTl9HRl95SkI1d3RsTzVaai1fbjdnX2xlWW95anlyUFpVLUxlckdSODFpOU81X1V6UzQxcWg1TjJNSm9zOVZDRXNNVEYyQ1oteDdaWGJ3T194WjhhMF9VdktBNkhsZ1R0amlLbmFIQ1Nld2NEc1dhQmQ3R0tTSHlTcmNMRTduSW5sSWFYYTN4eXhCU2o5YUpWUzZwZHcxUkJYbC1xbGdF?oc=5"
+title: "Куба подякувала Китаю за партію рису на тлі погіршення гуманітарної ситуації"
+pan: "neutral"
+weight: 1
+rubric: 3
+theme: "aid"
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Куба подякувала Китаю за партію рису. Новина описує погіршення гуманітарних умов.
+
+## Чому на цій шальці
+
+Гуманітарна допомога без впливу на угоду чи військові приготування.
+
+## Оригінал
+
+> Cuba thanks China for rice shipment amid worsening humanitarian conditions
+
+[Джерело](https://news.google.com/rss/articles/CBMitgFBVV95cUxORi1KNEowdjlPekNVdTZ6ZTl1SEYyaXkyMUFYT09GSzZJZmpHQkgtVF9rVWxoZzBrZXlCN19QWWNHRzBLQm1mX2w4bmNWR2lkUzZ3Y3pkSHc1TXVPWnRfNTZfTjBxTEtrcXhneTFBTzJCajNfV2kwdFJjaXotTWpCWW02cWF4SjdiX3k1VjJPckREVGp4cExlUWZTaHFyUHJnT0ZRY0FfNjZrc005c09UY0lLTWxqUdIBuwFBVV95cUxOYnB3Q3RRYkxHYWdTeWJIMHl2aGhMTl9HRl95SkI1d3RsTzVaai1fbjdnX2xlWW95anlyUFpVLUxlckdSODFpOU81X1V6UzQxcWg1TjJNSm9zOVZDRXNNVEYyQ1oteDdaWGJ3T194WjhhMF9VdktBNkhsZ1R0amlLbmFIQ1Nld2NEc1dhQmQ3R0tTSHlTcmNMRTduSW5sSWFYYTN4eXhCU2o5YUpWUzZwZHcxUkJYbC1xbGdF?oc=5)

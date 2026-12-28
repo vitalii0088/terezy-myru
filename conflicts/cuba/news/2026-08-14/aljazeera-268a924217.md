@@ -1,0 +1,28 @@
+---
+id: "aljazeera-268a924217"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-08-14T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVGI4dlktNnhMbFYxZ0g2cko2MWUwQTRmYWNPTi1tV21oeTZhcmNkUTE2QXh6ODJXMGVYWW5YNDR2QkZGVFpmQ0cyR0hBNDR5c0hON0RSeDEwV3BxOGRoWVh6cm83dmVPb3ZNZVlwc0g2VWNhUkdvbHJFV29kRl9tNjZ0b3RGUmRaY1JZVWtmc2pfaFQxOXoxSGxvMFAtUE1Ka21PZUppbm5ZWHZ3NEwxM0lVVmhWS2g0b2R6UG1BONIBxAFBVV95cUxPMHMxSEl6X2tQYllELVdXcDJVek9Dc0ZvU0pneE5aZzhSMGtUZ0xGalQ3VEJ4LTlzVmhKYkx1Z0R6NDNqLUdoMU1hbXdPdlZuYUJTa2tmN05vTjRlUFJwTC1uaW0yTmxIelROcVJmc1VEUWNnM0VNQWpIVVoxS3FtNGRoQlliUWxkcVNUUWxLLUJlUGVTNEVscV96N3pTTUg4MC10Skx1YWwzVEpma3dON2NOVzFzQUVKWFJNcnhjMzBab2lh?oc=5"
+title: "Республіканці боролися за голоси кубинської діаспори в Південній Флориді"
+pan: "neutral"
+weight: 1
+rubric: 3
+theme: "politics"
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Al Jazeera розповідає, як республіканці залучали ключовий електорат Південної Флориди.
+
+## Чому на цій шальці
+
+Внутрішньополітична боротьба в США перед виборами, тому нейтрально.
+
+## Оригінал
+
+> ‘The party of the Cubans’: How Republicans courted a key South Florida vote
+
+[Джерело](https://news.google.com/rss/articles/CBMivwFBVV95cUxOVGI4dlktNnhMbFYxZ0g2cko2MWUwQTRmYWNPTi1tV21oeTZhcmNkUTE2QXh6ODJXMGVYWW5YNDR2QkZGVFpmQ0cyR0hBNDR5c0hON0RSeDEwV3BxOGRoWVh6cm83dmVPb3ZNZVlwc0g2VWNhUkdvbHJFV29kRl9tNjZ0b3RGUmRaY1JZVWtmc2pfaFQxOXoxSGxvMFAtUE1Ka21PZUppbm5ZWHZ3NEwxM0lVVmhWS2g0b2R6UG1BONIBxAFBVV95cUxPMHMxSEl6X2tQYllELVdXcDJVek9Dc0ZvU0pneE5aZzhSMGtUZ0xGalQ3VEJ4LTlzVmhKYkx1Z0R6NDNqLUdoMU1hbXdPdlZuYUJTa2tmN05vTjRlUFJwTC1uaW0yTmxIelROcVJmc1VEUWNnM0VNQWpIVVoxS3FtNGRoQlliUWxkcVNUUWxLLUJlUGVTNEVscV96N3pTTUg4MC10Skx1YWwzVEpma3dON2NOVzFzQUVKWFJNcnhjMzBab2lh?oc=5)

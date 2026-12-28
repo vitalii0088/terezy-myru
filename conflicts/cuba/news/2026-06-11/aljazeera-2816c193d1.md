@@ -1,0 +1,28 @@
+---
+id: "aljazeera-2816c193d1"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-06-11T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOURxbjBwbTcxM1I2N3ZlbjExdVJmXy1DcE5OMkdNVXFzWVY3c0pSMHdYeFZuOVlRUHRPM1h2cEpqZTVIMHlnTTd4ZlhqQm5iYktKcjFkOFN1RkI5YV9EQ1FwYTlVMGdMUE1RdjFERkVPRnY3NEljTXlHaW9Pb2NCX3ZtSWJxZGJDOF9HWEU2TTNJZFpLRjRHZ1pjY3BuQks0WmtJYVE0VHNVTGsyc1Y3NVNoWdIBuAFBVV95cUxORjhndmVzRjdYM2RweEREMU1fc3JxYXhGNGdvMUs0dHZfSVdfR3VqaUwzWEVzVThWc2NNUmtlX2lXR3lmN3ZjMGZpZ3hVbFh5bjU4dVhqYkR5aEEzTXZ3c2wxWlB1alpoZkhzbHJkMElxR21rWEdhcjhCZHdSNFdud2dQWGp1amxOZFhjR09XN2ZXWGE1OTJnakg0YWN4Y1ZTMlB6dm1MMWxYWjFLMW5ybGJ2clMxREx6?oc=5"
+title: "Адміністрація Трампа санкціонувала державну нафтову компанію Куби"
+pan: "war"
+weight: 3
+rubric: 3
+theme: "aid"
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Адміністрація Трампа санкціонувала державну нафтову компанію Куби
+
+## Чому на цій шальці
+
+Санкції проти паливної компанії, які, за повідомленням Al Jazeera, загострюють тиск на Кубу.
+
+## Оригінал
+
+> Trump administration sanctions Cuba’s national oil company, blasts Castros
+
+[Джерело](https://news.google.com/rss/articles/CBMiswFBVV95cUxOOURxbjBwbTcxM1I2N3ZlbjExdVJmXy1DcE5OMkdNVXFzWVY3c0pSMHdYeFZuOVlRUHRPM1h2cEpqZTVIMHlnTTd4ZlhqQm5iYktKcjFkOFN1RkI5YV9EQ1FwYTlVMGdMUE1RdjFERkVPRnY3NEljTXlHaW9Pb2NCX3ZtSWJxZGJDOF9HWEU2TTNJZFpLRjRHZ1pjY3BuQks0WmtJYVE0VHNVTGsyc1Y3NVNoWdIBuAFBVV95cUxORjhndmVzRjdYM2RweEREMU1fc3JxYXhGNGdvMUs0dHZfSVdfR3VqaUwzWEVzVThWc2NNUmtlX2lXR3lmN3ZjMGZpZ3hVbFh5bjU4dVhqYkR5aEEzTXZ3c2wxWlB1alpoZkhzbHJkMElxR21rWEdhcjhCZHdSNFdud2dQWGp1amxOZFhjR09XN2ZXWGE1OTJnakg0YWN4Y1ZTMlB6dm1MMWxYWjFLMW5ybGJ2clMxREx6?oc=5)

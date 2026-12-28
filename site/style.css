@@ -117,6 +117,28 @@ h1 {
   line-height: 0.95;
   letter-spacing: -0.01em;
 }
+#wars {
+  display: flex;
+  gap: 0.3rem;
+  margin: 0.7rem 0 0.5rem -0.6rem;
+  pointer-events: auto;
+}
+#wars a {
+  padding: 0.25rem 0.6rem;
+  border-radius: 3px;
+  color: inherit;
+  text-decoration: none;
+}
+#wars a:hover {
+  background: rgb(255 255 255 / 0.14);
+}
+#wars a[aria-current] {
+  background: var(--chalk);
+  color: #000;
+}
+.loading #wars {
+  visibility: hidden;
+}
 #lead {
   margin-top: 0.6rem;
 }
@@ -785,7 +807,7 @@ body:not(.loading) #loader svg {
   }
   #shade {
     background:
-      linear-gradient(rgb(0 0 0 / 0.8) 10%, transparent 24%),
+      linear-gradient(rgb(0 0 0 / 0.82) 21%, transparent 33%),
       linear-gradient(to top, rgb(0 0 0 / 0.9) 22%, rgb(0 0 0 / 0.72) 32%, transparent 42%);
   }
   #chances p {

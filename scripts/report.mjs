@@ -1,12 +1,12 @@
 // Writes reports/: what was checked, from where, and the complete list of news with verdicts.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, config, dayOf, loadNews, section } from './lib.mjs';
+import { CONFLICT, REPORTS as OUT, ROOT, config, dayOf, isMain, loadNews, section } from './lib.mjs';
+import { words } from './words.mjs';
 import { stats, THEMES, PANS } from './stats.mjs';
 import { made } from './made.mjs';
 import { texts } from '../src/i18n.js';
 
-const OUT = path.join(ROOT, 'reports');
 fs.mkdirSync(OUT, { recursive: true });
 const news = loadNews().sort((a, b) => a.meta.published.localeCompare(b.meta.published));
 const s = stats(news),
@@ -16,6 +16,7 @@ const shortened = Object.values(config.groups)
   .filter((g) => g.openText)
   .map((g) => `У відкритій версії тексти групи «${g.name}» скорочено до ${g.openText} знаків.`)
   .join(' ');
+const COMMAND = `${isMain ? '' : `VAGA_CONFLICT=${CONFLICT} `}npm run report`;
 const cell = (t) =>
   String(t ?? '')
     .replace(/\s+/g, ' ')
@@ -35,7 +36,7 @@ for (const y of s.years) {
     path.join(OUT, `news-${y.year}.md`),
     `# Перевірені новини, ${y.year} рік
 
-Усього ${list.length}. Файл створено автоматично командою \`npm run report\`.
+Усього ${list.length}. Файл створено автоматично командою \`${COMMAND}\`.
 
 ${table(
   ['Дата', 'Джерело', 'Шалька', 'Вага', 'Тема', 'Новина', 'Суть'],
@@ -57,7 +58,7 @@ fs.writeFileSync(
   path.join(OUT, 'data.md'),
   `# Які дані перевірено
 
-Станом на ${dayOf(new Date())}. Файл створено автоматично командою \`npm run report\`.
+Станом на ${dayOf(new Date())}. Файл створено автоматично командою \`${COMMAND}\`.
 
 ## Коротко
 
@@ -69,11 +70,11 @@ fs.writeFileSync(
 
 ## Що це за дані
 
-Це **вибірка, а не всі новини війни**. Для кожного джерела діє стала місячна квота, щоб роки можна було порівнювати. Останні ${config.windowDays} днів зібрано щільніше.
+Це **вибірка, а не всі новини ${isMain ? 'війни' : 'конфлікту'}**. Для кожного джерела діє стала місячна квота, щоб роки можна було порівнювати. Останні ${config.windowDays} днів зібрано щільніше.
 
 - **Telegram-канали** відомств: дописи з двох відрізків кожного місяця, текст до 1500 знаків. ${shortened}
-- **Reuters, AP, BBC, ООН, НАТО, Держдеп, Рада ЄС, Інтерфакс-Україна, Укрінформ (політика)**: найрелевантніші за місяць у пошуку Google News. Архівні записи мають лише заголовок, тож AI оцінював заголовок, а не статтю.
-- **Російська влада** — це заяви сторони, що веде війну. Вони важать удвічі менше.
+- **${words.report.searched}**: найрелевантніші за місяць у пошуку Google News. Архівні записи мають лише заголовок, тож AI оцінював заголовок, а не статтю.
+- ${words.report.parties}
 
 Перевірка тут означає, що AI прочитав кожен запис, визначив шальку, вагу й тему та пояснив чому. **Правдивість самих повідомлень ніхто окремо не перевіряв**, і вибірково людина рішення AI ще не звіряла.
 
@@ -114,6 +115,8 @@ ${s.years.map((y) => `- [${y.year}](news-${y.year}.md): ${y.total}`).join('\n')}
 `,
 );
 console.log(`reports/data.md: ${s.total} новин, ${s.sources.length} джерел`);
+
+if (!isMain) process.exit(); // models, tools and the policy are described once, for the whole project
 
 const m = made(news),
   n = (x) => (x == null ? '–' : x.toLocaleString('uk-UA').replace(/\s/g, ' ')),

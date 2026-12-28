@@ -3,7 +3,7 @@ import * as THREE from 'three';
 import { loadIndex, loadPhotos, loadView } from './data.js';
 import { $, button, el } from './dom.js';
 import { filesOf } from './grains.js';
-import { dates, lang, t } from './i18n.js';
+import { dates, lang, t, war } from './i18n.js';
 import { Labels } from './labels.js';
 import { Panels } from './panels.js';
 import { ARM, DROP, PIVOT_Y, buildScale } from './scale.js';
@@ -191,15 +191,17 @@ function start(data, content, photos) {
     const b = button('', () => showPeriod(period));
     b.dataset.view = period;
     b.append(el('span', '', name));
-    const estimate = data.past[period] ?? (period === currentYear ? data.forecast : null);
+    const estimate = data.past[period] ?? (period === (oneYear ? 'all' : currentYear) ? data.forecast : null);
     if (estimate) {
       b.append(el('span', 'chance', String(estimate.probability)));
       b.setAttribute('aria-label', `${name}, ${t.chances(estimate.probability)}`);
     }
     $('years').append(b);
   }
+  // A conflict within one year needs no list of years: the whole of it and that year are the same.
+  const oneYear = data.years.length === 1;
   addPeriod('all', t.all);
-  for (const year of data.years) addPeriod(year, year);
+  if (!oneYear) for (const year of data.years) addPeriod(year, year);
   addPeriod('now', t.days(data.windowDays));
 
   // ---------- pointer and keys ----------
@@ -279,6 +281,10 @@ function start(data, content, photos) {
     const { origin, direction } = aim(pointer.x, pointer.y);
     return gaze.copy(origin).addScaledVector(direction, camera.position.distanceTo(HEAD) * 0.72);
   }
+
+  $('chances').firstElementChild.textContent = t.chanceOf;
+  for (const [i, e] of [...$('data').children].entries()) e.textContent = t.dataName[i];
+  $('models').hidden = war !== 'ukraine'; // the benchmark is about Ukraine
 
   $('about').onclick = () => panels.openAbout();
   $('data').onclick = () => panels.openData();

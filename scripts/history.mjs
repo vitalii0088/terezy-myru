@@ -1,9 +1,10 @@
-// Fills the archive back to the first day of the invasion: a fixed quota per source per month,
+// Fills the archive back to the first day of the conflict: a fixed quota per source per month,
 // so that every year is sampled the same way. Safe to stop and run again: a month is topped up to its quota,
 // so raising perMonth in sources.json extends the archive instead of starting over.
 // Usage: node scripts/history.mjs [from YYYY-MM] [to YYYY-MM] [--only=source-id,...]
 import { DAY, config, dayOf, loadNews, originalOf, reportKey } from './lib.mjs';
-import { TOPIC, rss, save, sleep, telegramPage, thin } from './fetch.mjs';
+import { concerns, rss, save, sleep, telegramPage, thin } from './fetch.mjs';
+import { words } from './words.mjs';
 
 const START = Date.parse(config.warStart + 'T00:00:00Z'),
   END = Date.now() - config.windowDays * DAY;
@@ -49,7 +50,7 @@ const good = (i, a, b, src) => {
     i.text.length >= 30 &&
     !seen.has(i.url) &&
     /^https?:\/\//.test(i.url) &&
-    (src.query || !src.filter || TOPIC.test(i.text))
+    concerns(src, i.text)
   );
 };
 let total = 0;
@@ -73,8 +74,10 @@ function keep(src, list, limit) {
 async function searchMonth(src, m, need) {
   const [a, b] = bounds(m),
     day = (t) => new Date(t).toISOString().slice(0, 10);
-  const q = `${src.query ?? 'ukraine'} site:${src.site} after:${day(a - DAY)} before:${day(b + DAY)}`;
-  const loc = src.lang === 'uk' ? 'hl=uk&gl=UA&ceid=UA:uk' : 'hl=en-US&gl=US&ceid=US:en';
+  const q = `${src.query ?? words.query} site:${src.site} after:${day(a - DAY)} before:${day(b + DAY)}`;
+  const loc =
+    { uk: 'hl=uk&gl=UA&ceid=UA:uk', es: 'hl=es-419&gl=MX&ceid=MX:es-419' }[src.lang] ??
+    'hl=en-US&gl=US&ceid=US:en';
   const items = await rss({
     ...src,
     titleOnly: true,
@@ -82,7 +85,7 @@ async function searchMonth(src, m, need) {
   });
   return keep(
     src,
-    items.filter((i) => good(i, a, b, { ...src, filter: false })),
+    items.filter((i) => good(i, a, b, { ...src, filter: config.strict && src.filter })),
     need,
   );
 }

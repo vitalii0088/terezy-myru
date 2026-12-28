@@ -1,0 +1,28 @@
+---
+id: "aljazeera-9390ef1a21"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-02-26T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS29waXZZMF95c0ZJaWVXbjBYd1d5M1MyNlNqLXNXRmNVeGRXVTFGZDIydFVYdXBTNkpYSnRIYXB3Q1hiS3prZkg5Qk1uaGZKamJYMFpmOWFWcFZVVnR0dnZkTDk2c1pxZTZaVzhOZjREMGFxazRRdmhGQjl3YkthbWhVS09JbFB1SXpqZGRsa0ZrVkNwMGVwZXl2QTkwdzd6WGVKSEpOZ1ZFUVVXMmlPRtIBtgFBVV95cUxPUnRZNXp0ZllwczhtZjZDZnNXLVZjSTcxaEl4RU1HazkxUVo5dGxWMm01RU5TQnRhMFNiazJybEs1NG54bW5rMUtSdE1FdktkdDFRNGNiRUVLSWFZQWJRUHV6YmNYTmY3SXpWcGVRazF5dUVKajZnS3ZRVU1uc3V1bmpHSmN0Undpc0Z1ZmE0NVNzczdEcTN1NXdnRThOeDQ3bVJnZVlmcUx2Z2J2S1BpeUZqTk4xQQ?oc=5"
+title: "Як економічна війна США довела Кубу до гуманітарного колапсу"
+pan: "neutral"
+weight: 1
+rubric: 3
+theme: "aid"
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Як економічна війна США довела Кубу до гуманітарного колапсу
+
+## Чому на цій шальці
+
+Аналітичний матеріал про наслідки санкцій, новой дії немає.
+
+## Оригінал
+
+> How US economic warfare pushed Cuba to humanitarian collapse
+
+[Джерело](https://news.google.com/rss/articles/CBMisAFBVV95cUxNS29waXZZMF95c0ZJaWVXbjBYd1d5M1MyNlNqLXNXRmNVeGRXVTFGZDIydFVYdXBTNkpYSnRIYXB3Q1hiS3prZkg5Qk1uaGZKamJYMFpmOWFWcFZVVnR0dnZkTDk2c1pxZTZaVzhOZjREMGFxazRRdmhGQjl3YkthbWhVS09JbFB1SXpqZGRsa0ZrVkNwMGVwZXl2QTkwdzd6WGVKSEpOZ1ZFUVVXMmlPRtIBtgFBVV95cUxPUnRZNXp0ZllwczhtZjZDZnNXLVZjSTcxaEl4RU1HazkxUVo5dGxWMm01RU5TQnRhMFNiazJybEs1NG54bW5rMUtSdE1FdktkdDFRNGNiRUVLSWFZQWJRUHV6YmNYTmY3SXpWcGVRazF5dUVKajZnS3ZRVU1uc3V1bmpHSmN0Undpc0Z1ZmE0NVNzczdEcTN1NXdnRThOeDQ3bVJnZVlmcUx2Z2J2S1BpeUZqTk4xQQ?oc=5)

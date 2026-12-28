@@ -1,0 +1,32 @@
+{
+  "open": true,
+  "repo": "https://github.com/vitalii0088/terezy-myru",
+  "windowDays": 14,
+  "strict": true,
+  "groups": {"us": {"name": "Влада США", "trust": 0.5}, "cuba": {"name": "Влада Куби й державні медіа", "trust": 0.5}, "intl": {"name": "Міжнародні органи", "trust": 1}, "agency": {"name": "Інформагентства", "trust": 1, "openText": 300}},
+  "sources": [
+    {"id": "whitehouse", "name": "Білий дім", "group": "us", "type": "rss", "url": "https://www.whitehouse.gov/news/feed/", "perDay": 4, "filter": "main", "perMonth": 6, "site": "whitehouse.gov"},
+    {"id": "state", "name": "Держдепартамент США", "group": "us", "type": "rss", "url": "https://news.google.com/rss/search?q=cuba%20site%3Astate.gov%20when%3A14d&hl=en-US&gl=US&ceid=US:en", "perDay": 4, "filter": "main", "titleOnly": true, "perMonth": 12, "site": "state.gov"},
+    {"id": "treasury", "name": "Мінфін США", "group": "us", "type": "rss", "url": "https://news.google.com/rss/search?q=cuba%20site%3Atreasury.gov%20when%3A14d&hl=en-US&gl=US&ceid=US:en", "perDay": 3, "filter": "main", "titleOnly": true, "perMonth": 5, "site": "treasury.gov"},
+    {"id": "embassy", "name": "Посольство США на Кубі", "group": "us", "type": "rss", "url": "https://news.google.com/rss/search?q=cuba%20site%3Acu.usembassy.gov%20when%3A14d&hl=en-US&gl=US&ceid=US:en", "perDay": 2, "filter": "main", "titleOnly": true, "perMonth": 4, "site": "cu.usembassy.gov"},
+    {"id": "war-dept", "name": "Міністерство війни США", "group": "us", "type": "rss", "url": "https://news.google.com/rss/search?q=cuba%20site%3Awar.gov%20when%3A14d&hl=en-US&gl=US&ceid=US:en", "perDay": 3, "filter": "main", "titleOnly": true, "perMonth": 5, "site": "war.gov"},
+    {"id": "trump", "name": "Дональд Трамп", "group": "us", "type": "telegram", "channel": "real_DonaldJTrump", "perDay": 4, "filter": "main", "perMonth": 10},
+    {"id": "presidencia", "name": "Президентство Куби", "group": "cuba", "type": "telegram", "channel": "PresidenciaCuba", "perDay": 2, "filter": "us", "perMonth": 5},
+    {"id": "minrex", "name": "МЗС Куби", "group": "cuba", "type": "telegram", "channel": "MinrexCuba", "perDay": 2, "filter": "us", "perMonth": 5},
+    {"id": "cubadebate", "name": "Cubadebate", "group": "cuba", "type": "telegram", "channel": "cubadebate", "perDay": 2, "filter": "us", "perMonth": 4},
+    {"id": "granma", "name": "Granma", "group": "cuba", "type": "rss", "url": "https://news.google.com/rss/search?q=cuba%20site%3Agranma.cu%20when%3A14d&hl=en-US&gl=US&ceid=US:en", "perDay": 1, "filter": "us", "titleOnly": true, "perMonth": 3, "site": "granma.cu"},
+    {"id": "un", "name": "Новини ООН", "group": "intl", "type": "rss", "url": "https://news.un.org/feed/subscribe/en/news/region/americas/feed/rss.xml", "perDay": 4, "filter": "main", "perMonth": 8, "site": "news.un.org"},
+    {"id": "un-press", "name": "Пресслужба ООН", "group": "intl", "type": "rss", "url": "https://news.google.com/rss/search?q=cuba%20site%3Apress.un.org%20when%3A14d&hl=en-US&gl=US&ceid=US:en", "perDay": 3, "filter": "main", "titleOnly": true, "perMonth": 4, "site": "press.un.org"},
+    {"id": "ohchr", "name": "Управління ООН з прав людини", "group": "intl", "type": "rss", "url": "https://news.google.com/rss/search?q=cuba%20site%3Aohchr.org%20when%3A14d&hl=en-US&gl=US&ceid=US:en", "perDay": 2, "filter": "main", "titleOnly": true, "perMonth": 3, "site": "ohchr.org"},
+    {"id": "oas", "name": "Організація американських держав", "group": "intl", "type": "rss", "url": "https://news.google.com/rss/search?q=cuba%20site%3Aoas.org%20when%3A14d&hl=en-US&gl=US&ceid=US:en", "perDay": 2, "filter": "main", "titleOnly": true, "perMonth": 3, "site": "oas.org"},
+    {"id": "vatican", "name": "Vatican News", "group": "intl", "type": "rss", "url": "https://news.google.com/rss/search?q=cuba%20site%3Avaticannews.va%20when%3A14d&hl=en-US&gl=US&ceid=US:en", "perDay": 2, "filter": "main", "titleOnly": true, "perMonth": 4, "site": "vaticannews.va"},
+    {"id": "eu", "name": "Європейський Союз", "group": "intl", "type": "rss", "url": "https://news.google.com/rss/search?q=cuba%20site%3Aeuropa.eu%20when%3A14d&hl=en-US&gl=US&ceid=US:en", "perDay": 2, "filter": "main", "titleOnly": true, "perMonth": 3, "site": "europa.eu"},
+    {"id": "reuters", "name": "Reuters", "group": "agency", "type": "rss", "url": "https://news.google.com/rss/search?q=cuba%20site%3Areuters.com%20when%3A14d&hl=en-US&gl=US&ceid=US:en", "perDay": 7, "filter": "main", "titleOnly": true, "perMonth": 36, "site": "reuters.com"},
+    {"id": "ap", "name": "Associated Press", "group": "agency", "type": "rss", "url": "https://news.google.com/rss/search?q=cuba%20site%3Aapnews.com%20when%3A14d&hl=en-US&gl=US&ceid=US:en", "perDay": 7, "filter": "main", "titleOnly": true, "perMonth": 30, "site": "apnews.com"},
+    {"id": "bbc", "name": "BBC News", "group": "agency", "type": "rss", "url": "https://news.google.com/rss/search?q=cuba%20site%3Abbc.com%20when%3A14d&hl=en-US&gl=US&ceid=US:en", "perDay": 5, "filter": "main", "titleOnly": true, "perMonth": 16, "site": "bbc.com"},
+    {"id": "aljazeera", "name": "Al Jazeera", "group": "agency", "type": "rss", "url": "https://news.google.com/rss/search?q=cuba%20site%3Aaljazeera.com%20when%3A14d&hl=en-US&gl=US&ceid=US:en", "perDay": 6, "filter": "main", "titleOnly": true, "perMonth": 22, "site": "aljazeera.com"},
+    {"id": "talks", "name": "Reuters", "group": "agency", "type": "rss", "url": "https://news.google.com/rss/search?q=cuba%20%28talks%20OR%20negotiations%20OR%20deal%20OR%20blockade%20OR%20military%29%20site%3Areuters.com%20when%3A14d&hl=en-US&gl=US&ceid=US:en", "perDay": 4, "filter": "main", "titleOnly": true, "perMonth": 14, "site": "reuters.com", "query": "cuba (talks OR negotiations OR deal OR blockade OR military)", "topic": "переговори й блокада"}
+  ],
+  "warStart": "2026-01-29",
+  "outcomes": {}
+}

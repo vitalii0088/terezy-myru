@@ -1,0 +1,28 @@
+---
+id: "aljazeera-3c83949dcc"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-10-12T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxNblcwTlFBZTZVb1F0WG5fdUw3SFdndDlENGc3RFZXRkZ5ZllBSjlXLTJEUGpZRUZxaTUxdUFlZUZIdmJNUk1LRnV0cHFNdS1DQ0ctdlZ2RDlKamtMQ0hETDlwc3ZjVDNpTDVlWXhVc0VkUTA4NDl6czRCSm1GdTd4ZDItUkh6WTZuSjU5MWVuZmY4c2xpdkFzcXBVMmVxNkNscTRKQzBDX0VaMGl6cWJJLdIBtgFBVV95cUxQUktvRjhzNFdBNkVFQXNDNW5EZktPa0NqRHg3M2Z5VEhmYkFmNmNxUF9wbURxNHVJNFZnSHV3UldYdXlCOEF1QzZDbWx2Z21KUVJ1VHpGcThFNDJ6LXNJa2ViSjItd2tibVdKWEViMXAzUjl6ZzRpQ05vdEFUR3JsNnlxV09BbVRpSW5NelluWUdlWHVwanNQTnJKOFZjQloxdWFNSGdNVDUwbkdiT3JoamhqOWtsdw?oc=5"
+title: "Куба розвиває відновлювану енергетику попри блокаду США"
+pan: "neutral"
+weight: 1
+rubric: 3
+theme: "other"
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Куба розвиває відновлювану енергетику попри блокаду США
+
+## Чому на цій шальці
+
+Економічна політика, яка не наближає і не віддаляє угоду.
+
+## Оригінал
+
+> Cuba forges ahead with renewable energy plans amid US oil blockade
+
+[Джерело](https://news.google.com/rss/articles/CBMisAFBVV95cUxNblcwTlFBZTZVb1F0WG5fdUw3SFdndDlENGc3RFZXRkZ5ZllBSjlXLTJEUGpZRUZxaTUxdUFlZUZIdmJNUk1LRnV0cHFNdS1DQ0ctdlZ2RDlKamtMQ0hETDlwc3ZjVDNpTDVlWXhVc0VkUTA4NDl6czRCSm1GdTd4ZDItUkh6WTZuSjU5MWVuZmY4c2xpdkFzcXBVMmVxNkNscTRKQzBDX0VaMGl6cWJJLdIBtgFBVV95cUxQUktvRjhzNFdBNkVFQXNDNW5EZktPa0NqRHg3M2Z5VEhmYkFmNmNxUF9wbURxNHVJNFZnSHV3UldYdXlCOEF1QzZDbWx2Z21KUVJ1VHpGcThFNDJ6LXNJa2ViSjItd2tibVdKWEViMXAzUjl6ZzRpQ05vdEFUR3JsNnlxV09BbVRpSW5NelluWUdlWHVwanNQTnJKOFZjQloxdWFNSGdNVDUwbkdiT3JoamhqOWtsdw?oc=5)

@@ -1,8 +1,9 @@
 // Everything the page downloads: site/data and site/bench, made by "npm run build".
 import { filesOf, newsOf } from './grains.js';
-import { lang } from './i18n.js';
+import { lang, war } from './i18n.js';
 
 const own = lang === 'en' ? 'en/' : ''; // texts have an English copy, coordinates do not need one
+export const DATA = war === 'ukraine' ? 'data/' : `data/${war}/`;
 const pending = new Map();
 const kyivYear = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Kyiv', year: 'numeric' });
 let version = '';
@@ -27,7 +28,7 @@ function once(url) {
 
 /** The list of views, forecasts and statistics. The page starts this request before the code has arrived. */
 export async function loadIndex() {
-  const index = await json(globalThis.earlyIndex ?? fetch(`data/${own}index.json`));
+  const index = await json(globalThis.earlyIndex ?? fetch(`${DATA}${own}index.json`));
   // Files of one build belong together: a new build gets new addresses, past any cache.
   version = `?v=${Date.parse(index.built)}`;
   return index;
@@ -35,9 +36,9 @@ export async function loadIndex() {
 
 /** The news of a view and the places where its grains lie. */
 export async function loadView(view, years, onFile = () => {}) {
-  const pile = once(`data/pile-${view}.json${version}`);
+  const pile = once(`${DATA}pile-${view}.json${version}`);
   const files = filesOf(view, years).map(async (year) => {
-    const news = await once(`data/${own}${year}.json${version}`);
+    const news = await once(`${DATA}${own}${year}.json${version}`);
     onFile(year);
     return news;
   });
@@ -47,11 +48,11 @@ export async function loadView(view, years, onFile = () => {}) {
 
 export async function loadGrainText(grain) {
   const year = kyivYear.format(new Date(grain.at));
-  return (await once(`data/${own}${year}.text.json${version}`))[grain.id];
+  return (await once(`${DATA}${own}${year}.text.json${version}`))[grain.id];
 }
 
 export const loadBenchmark = () => once(`bench/${own}results.json`);
 
-/** Titles and authors of the photographs. The scene can do without them. */
-export const loadPhotos = () =>
-  json(fetch(own ? 'data/en/photos.json' : 'photos/photos.json')).catch(() => []);
+/** Titles and authors of the photographs. The scene can do without them: those we have show Ukraine only. */
+export const loadPhotos = async () =>
+  war !== 'ukraine' ? [] : json(fetch(own ? 'data/en/photos.json' : 'photos/photos.json')).catch(() => []);

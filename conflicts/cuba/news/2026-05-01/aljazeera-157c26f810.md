@@ -1,0 +1,20 @@
+---
+id: "aljazeera-157c26f810"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-05-01T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQThncGk4Qk1sTVRLRW1wbFNBYXZyRnNDcVB3UkNER1JwZ2p0aURjV3F5WHJZdWtaLXFXdlc3MThuMEZwVGlSNFZiQTh2cEpZNnJvczMzYWtCenI0amtubW9UdVVSTWhUaUt5bjFHWk8wQjdVZmxWckMyaGhkZlNNd3Nnb2xfOXMzYU8xaHRDTUZiZlZ1RkwzMmFfemd2Tlg5WW5OV2ZFcEVQUGPSAbABQVVfeXFMTUV3NEh6ekdDVnpRTWRLcVFqRVBIaS1weEJ3WTczdWpsVFM0aWVLVGU2QUlsVWp2TzFXellwMmtaMVNGbnoyTDctd19wSG9QcFhNUkN4VVM0NDM4LXZsbFBOZlFZaVZvV3Y3eEJDSVBvRHdhWEE5aC1xVHlDMU1vYi1mOHpXejlzeENuSWhpdjZLZ29JRHN5WDZCUTNta09SODJ5Z3lPdVE5Q0RrZUVwUng?oc=5"
+title: "Cuban man is 18th person to die in US ICE custody this year: Monitor"
+pan: "skip"
+weight: 1
+rubric: 3
+theme: "other"
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Cuban man is 18th person to die in US ICE custody this year: Monitor
+
+[Джерело](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQThncGk4Qk1sTVRLRW1wbFNBYXZyRnNDcVB3UkNER1JwZ2p0aURjV3F5WHJZdWtaLXFXdlc3MThuMEZwVGlSNFZiQTh2cEpZNnJvczMzYWtCenI0amtubW9UdVVSTWhUaUt5bjFHWk8wQjdVZmxWckMyaGhkZlNNd3Nnb2xfOXMzYU8xaHRDTUZiZlZ1RkwzMmFfemd2Tlg5WW5OV2ZFcEVQUGPSAbABQVVfeXFMTUV3NEh6ekdDVnpRTWRLcVFqRVBIaS1weEJ3WTczdWpsVFM0aWVLVGU2QUlsVWp2TzFXellwMmtaMVNGbnoyTDctd19wSG9QcFhNUkN4VVM0NDM4LXZsbFBOZlFZaVZvV3Y3eEJDSVBvRHdhWEE5aC1xVHlDMU1vYi1mOHpXejlzeENuSWhpdjZLZ29JRHN5WDZCUTNta09SODJ5Z3lPdVE5Q0RrZUVwUng?oc=5)

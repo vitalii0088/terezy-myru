@@ -3,7 +3,6 @@ import fs from 'node:fs';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import {
-  ROOT,
   FORECASTS,
   DAY,
   config,
@@ -13,12 +12,13 @@ import {
   fromMd,
   originalOf,
   reportKey,
+  SITE_DATA,
 } from './lib.mjs';
 import { thin } from './fetch.mjs';
 import { stats } from './stats.mjs';
 import { made } from './made.mjs';
 
-const OUT = path.join(ROOT, 'site', 'data');
+const OUT = SITE_DATA;
 fs.mkdirSync(OUT, { recursive: true });
 const archive = loadNews().sort((a, b) => a.meta.published.localeCompare(b.meta.published));
 // The window ends with the newest news, not with the build: a site rebuilt a month later still shows its last days.

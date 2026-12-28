@@ -1,0 +1,20 @@
+---
+id: "aljazeera-7d0c59dc98"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-06-10T07:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUW05YUYwbG1wWXVSeGVFY0plXzA0WnpIb1V5OHRTS3NZLU9hbDJOTHVkbVQxWXE1TDdRY2RRWUVFSFdSYk5XTXhXX1NFZURkUEhZOHRldjdYcmtETVpvaE4tcjNwbV8yclZCV00xWEFqQ1dHbDJtUmptbWxwNFdJbndPdDFfSnFQZnR0THd4eGRhRzRZUFFXcXpiNDg5QjNOTk9Cc2sxdDJtWFhNX01DT0RR0gG3AUFVX3lxTFBrTHc2QmxzeGlMZFdJWndjMnh0QlAya1F3aDB0bk4weWN0aTh6Q3liaDMwdF9mSEhJbWc2RkZRMjZLb1RLa3pycUIzdFlGWWFaRnBRWVhETm1fSDJGLTYtLTZ3QXNLZlZNYXpydF9lTEJfU2ZERHdvM0tUaWtIMlFKaXd5ZjBGaDFaelRiemhBRjlLMFZWS25ZaEUteDd5aXpnS1NhXzdUZU80cFJ6XzkzOHplbk9fYw?oc=5"
+title: "Brazil intercepts 108 Cuban immigrants amid growing asylum applications"
+pan: "skip"
+weight: 1
+rubric: 3
+theme: "other"
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Brazil intercepts 108 Cuban immigrants amid growing asylum applications
+
+[Джерело](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUW05YUYwbG1wWXVSeGVFY0plXzA0WnpIb1V5OHRTS3NZLU9hbDJOTHVkbVQxWXE1TDdRY2RRWUVFSFdSYk5XTXhXX1NFZURkUEhZOHRldjdYcmtETVpvaE4tcjNwbV8yclZCV00xWEFqQ1dHbDJtUmptbWxwNFdJbndPdDFfSnFQZnR0THd4eGRhRzRZUFFXcXpiNDg5QjNOTk9Cc2sxdDJtWFhNX01DT0RR0gG3AUFVX3lxTFBrTHc2QmxzeGlMZFdJWndjMnh0QlAya1F3aDB0bk4weWN0aTh6Q3liaDMwdF9mSEhJbWc2RkZRMjZLb1RLa3pycUIzdFlGWWFaRnBRWVhETm1fSDJGLTYtLTZ3QXNLZlZNYXpydF9lTEJfU2ZERHdvM0tUaWtIMlFKaXd5ZjBGaDFaelRiemhBRjlLMFZWS25ZaEUteDd5aXpnS1NhXzdUZU80cFJ6XzkzOHplbk9fYw?oc=5)

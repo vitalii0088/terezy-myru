@@ -1,0 +1,28 @@
+---
+id: "aljazeera-968954ff16"
+source: "aljazeera"
+source_name: "Al Jazeera"
+group: "agency"
+published: "2026-02-12T08:00:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUJDdFJ5R3c1czJLUmpDcFpURWJodEc0YzQ1RUJPNkE5UllDdE5BcG9taUFweWd1R2NUcm92cGhndmZNRHpCd28ySUM3TEpxdVhGYkFlMVBLOHJQbUcxc0doOEJPY1NrOEFBRUZGMzhLcTFMb0NXYlRFOHdaNThNT2xzemo2VDlOSGpBVFpsc2xIOHRlWVV2Z2s2UDNrTDYtQ2k4b0FHMEd4MDVrSGdvT0puTTnSAboBQVVfeXFMTmJiaklBaGxURlB4WV93UmdBbHV3ZklKNW5EVjNVRnRPN25aa1NMWWdIQXFiOFpQUU56Q0dQZlM4NUxKd2ZRaE9VRWpvYTRkTlJ3Um9GakpfR1BKazgzdTNKZ2VNd3AtV3FDaVEybFBwRUk4OWt6ek9zMWVRNmxTYjNMc3NQTHB5Nkxja2U4bVpCbVZQR2thVFJla1A3T2lEYktraWlEYW9fY09NX3c5RDk1RnZMV1JpaFVn?oc=5"
+title: "Мексиканські кораблі з гуманітарним вантажем прибули на Кубу під час блокади"
+pan: "neutral"
+weight: 2
+rubric: 3
+theme: "aid"
+model: "claude-haiku-5-5"
+---
+
+## Суть
+
+Мексиканські кораблі з гуманітарним вантажем прибули на Кубу під час блокади
+
+## Чому на цій шальці
+
+Гуманітарна допомога без зміни паливної блокади, тож шалька стоїть.
+
+## Оригінал
+
+> Mexican ships arrive in Cuba with humanitarian cargo amid US oil blockade
+
+[Джерело](https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUJDdFJ5R3c1czJLUmpDcFpURWJodEc0YzQ1RUJPNkE5UllDdE5BcG9taUFweWd1R2NUcm92cGhndmZNRHpCd28ySUM3TEpxdVhGYkFlMVBLOHJQbUcxc0doOEJPY1NrOEFBRUZGMzhLcTFMb0NXYlRFOHdaNThNT2xzemo2VDlOSGpBVFpsc2xIOHRlWVV2Z2s2UDNrTDYtQ2k4b0FHMEd4MDVrSGdvT0puTTnSAboBQVVfeXFMTmJiaklBaGxURlB4WV93UmdBbHV3ZklKNW5EVjNVRnRPN25aa1NMWWdIQXFiOFpQUU56Q0dQZlM4NUxKd2ZRaE9VRWpvYTRkTlJ3Um9GakpfR1BKazgzdTNKZ2VNd3AtV3FDaVEybFBwRUk4OWt6ek9zMWVRNmxTYjNMc3NQTHB5Nkxja2U4bVpCbVZQR2thVFJla1A3T2lEYktraWlEYW9fY09NX3c5RDk1RnZMV1JpaFVn?oc=5)

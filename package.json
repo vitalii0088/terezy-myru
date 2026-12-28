@@ -12,7 +12,7 @@
     "collect": "node scripts/collect.mjs",
     "analyze": "node scripts/analyze.mjs",
     "forecast": "node scripts/forecast.mjs",
-    "build": "node scripts/build.mjs && node scripts/export.mjs && node bench/score.mjs && node scripts/english.mjs && node scripts/piles.mjs",
+    "build": "node scripts/site.mjs",
     "translate": "node scripts/english.mjs --translate",
     "update": "npm run collect && npm run analyze && npm run forecast && npm run build && npm run translate && npm run report",
     "start": "npm run bundle && node scripts/serve.mjs",
