@@ -161,7 +161,7 @@ const uk = {
       ],
       [
         'Ваші дані',
-        'Сайт не збирає даних про вас і не має лічильників. Відповідь вашої моделі зберігається лише у вашому браузері. Хостинг може вести власні технічні журнали.',
+        'Сайт не збирає даних про вас і не має лічильників. Відповідь вашої моделі й закрита підказка про мову зберігаються лише у вашому браузері. Хостинг може вести власні технічні журнали.',
       ],
     ],
     fix: 'Помітили помилку? Напишіть у проєкті: ',
@@ -373,7 +373,7 @@ const en = {
       ],
       [
         'Your data',
-        'The site collects nothing about you and has no trackers. Your model’s answer is kept only in your browser. The hosting provider may keep its own technical logs.',
+        'The site collects nothing about you and has no trackers. Your model’s answer and a closed language hint are kept only in your browser. The hosting provider may keep its own technical logs.',
       ],
     ],
     fix: 'Found a mistake? Write to the project: ',
@@ -462,6 +462,18 @@ const enCuba = {
     'News is not translated: reports in English and Spanish are shown word for word. Only the analysis was translated, by AI. The downloadable table is in Ukrainian.',
 };
 export const texts = { uk, en, ukCuba, enCuba };
+/**
+ * Whether to offer the other language: never by force, since that would hide a page from search engines
+ * and from people who were sent a link to it.
+ * @param {string} page the language of the page
+ * @param {readonly string[]} reader the languages of the browser, the preferred first
+ */
+export function offersOther(page, reader) {
+  const known = reader.map((l) => l.toLowerCase().split('-')[0]).filter((l) => l === 'uk' || l === 'en');
+  if (page === 'uk' && known.includes('uk')) return false; // many Ukrainians keep the browser in English
+  return (known[0] ?? 'en') !== page;
+}
+
 /** The texts of the page in a language, about a conflict. */
 export const wordsIn = (lang, war) => ({
   ...(lang === 'en' ? en : uk),

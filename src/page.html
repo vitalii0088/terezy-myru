@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{{title}}</title>
     <meta name="description" content="{{description}}" />
+    <link rel="alternate" type="text/plain" href="{{site}}llms.txt" title="llms.txt" />
     <link rel="canonical" href="{{url}}" />
     {{alternates}}
     <meta property="og:type" content="website" />
@@ -129,9 +130,17 @@
         </button>
       </section>
       <a id="lang" href="{{toOther}}" lang="{{other}}" hreflang="{{other}}"
-        ><span class="long" data-en="Українською">English</span
-        ><span class="short" data-en="Укр">Eng</span></a
+        ><span class="long" data-en="Українською">English</span><span class="short" data-en="Укр">Eng</span
+        ><span class="ask" data-en="Читати українською">Read this in English</span></a
       >
+      <button
+        id="stay"
+        type="button"
+        lang="{{other}}"
+        aria-label="Keep Ukrainian"
+        data-en-aria-label="Залишити англійську"
+        hidden
+      ></button>
     </header>
 
     <button class="pan-name" id="name-war" type="button"><b data-en="War">Війна</b><span></span></button>

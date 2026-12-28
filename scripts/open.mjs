@@ -53,7 +53,7 @@ if (strangers.length)
   stop('Цих файлів немає в git. Додайте їх (git add) або впишіть у .gitignore:', strangers);
 const files = [...git('ls-files', '-c'), ...untracked];
 
-const SKIP = new Set(['.git', 'node_modules', 'data', 'site/data', 'site/bench', 'site/app.js', 'site/index.html', 'site/en', 'site/cuba', 'site/sitemap.xml', 'site/robots.txt']); // prettier-ignore
+const SKIP = new Set(['.git', 'node_modules', 'data', 'site/data', 'site/bench', 'site/app.js', 'site/index.html', 'site/en', 'site/cuba', 'site/sitemap.xml', 'site/robots.txt', 'site/llms.txt']); // prettier-ignore
 const walk = (dir, base = '') =>
   fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => {
     const name = base + e.name;

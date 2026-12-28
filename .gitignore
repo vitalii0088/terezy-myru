@@ -10,6 +10,7 @@ site/en/
 site/cuba/
 site/sitemap.xml
 site/robots.txt
+site/llms.txt
 site/data/
 site/bench/
 data/

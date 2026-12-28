@@ -251,6 +251,49 @@ h1 {
   text-decoration-color: #8d9698;
   pointer-events: auto;
 }
+.ask,
+#stay[hidden] {
+  display: none;
+}
+/* The browser speaks the other language: the link says so, and the cross puts it back. */
+.offer #lang {
+  right: 44px;
+  padding: 0.65rem 0.2rem 0.65rem 0.9rem;
+  background: var(--ink);
+  border-radius: 3px 0 0 3px;
+}
+.offer .ask {
+  display: inline;
+}
+.offer #lang .long,
+.offer #lang .short {
+  display: none;
+}
+#stay {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 0 3px 3px 0;
+  background: var(--ink);
+  pointer-events: auto;
+}
+#stay::before,
+#stay::after {
+  content: '';
+  position: absolute;
+  inset: 21px 14px auto;
+  height: 2px;
+  background: currentColor;
+  rotate: 45deg;
+}
+#stay::after {
+  rotate: -45deg;
+}
+.loading #stay,
 .loading #lang,
 .loading #answer {
   visibility: hidden;
@@ -1013,6 +1056,23 @@ body:not(.loading) #loader svg {
     display: none;
   }
   .short {
+    display: inline;
+  }
+}
+/* No room for the whole question beside the name of the site. */
+@media (max-width: 760px) {
+  .offer .ask {
+    display: none;
+  }
+  .offer #lang .long {
+    display: inline;
+  }
+}
+@media (max-width: 370px) {
+  .offer #lang .long {
+    display: none;
+  }
+  .offer #lang .short {
     display: inline;
   }
 }

@@ -1,6 +1,6 @@
 // The pages themselves, from src/page.html: one address for each language and conflict, with the forecast written in the
 // page, so that search engines, previews of links and browsers without JavaScript have something to read.
-// Also sitemap.xml and robots.txt. The address of the site is "site" in sources.json or SITE_URL.
+// Also sitemap.xml, robots.txt and llms.txt, a summary of the site for AI agents (https://llmstxt.org). The address of the site is "site" in sources.json or SITE_URL.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -157,6 +157,61 @@ ${urls.join('')}</urlset>
 `;
 }
 
+/**
+ * What an AI agent needs to find the estimate, quote it correctly and reach the data.
+ * @param {{ war: string, index: object }[]} conflicts with their English index
+ */
+export function forAgents(site, conflicts) {
+  const day = datesIn('en').long;
+  const en = conflicts.map(({ war, index }) => ({
+    war,
+    index,
+    t: wordsIn('en', war),
+    uk: wordsIn('uk', war),
+  }));
+  const estimates = en.map(({ war, index: { forecast: f, stats }, t }) => {
+    const said = f
+      ? `${t.verdict(t.chances(f.probability), day(`${f.until}T12:00:00Z`)).join(' ')} Estimated on ${day(f.created)} by ${f.model}.`
+      : t.noForecast;
+    return `- [${t.title}](${site}${pagePath('en', war)}): ${said} AI has read ${stats.weighed} news items, ${stats.from} to ${stats.to}.`;
+  });
+  const data = en.map(({ war, t }) => {
+    const from = `${site}data/${conflictPath(war)}`;
+    return `- [${t.dataset}, estimates as JSON](${from}en/index.json): the current estimate in "forecast" with its reasons, earlier ones in "history"
+- [${t.dataset}, all items as CSV](${from}news.csv): date, source, pan, weight, summary in Ukrainian, link to the original`;
+  });
+  const repo = en[0]?.index.repo;
+  return `# Scales of Peace (Терези миру)
+
+> An open study in which AI weighs official news about a conflict and estimates the chance of a ceasefire or a deal. Every news item is a grain on the scales, with a link to its source. In Ukrainian and English.
+
+The numbers are estimates by a language model, not facts, not a poll and not a statement by any government. They change when a new estimate is made, so quote one with its date and a link to the page. Estimates for past years were made in hindsight. The study covers a sample of the news and does not verify what the sources say. It is not a source for air raid alerts or safety advice.
+
+## Current estimates
+
+${estimates.join('\n')}
+
+## In Ukrainian
+
+${en.map(({ war, uk }) => `- [${uk.title}](${site}${pagePath('uk', war)})`).join('\n')}
+
+## Data
+
+${data.join('\n')}
+${
+  repo
+    ? `
+## About the study
+
+- [Methodology](${repo}/blob/main/docs/methodology.md): sources, weights, how estimates are made, limits (in Ukrainian, abstract in English)
+- [Disclaimer](${repo}/blob/main/DISCLAIMER.md): what the estimates can and cannot be used for
+- [Licences](${repo}/blob/main/LICENSE-DATA.md): labels, weights, summaries and estimates are CC BY 4.0; headlines and news texts belong to their publishers
+- [Source code and benchmark of language models](${repo})
+`
+    : ''
+}`;
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const site = (process.env.SITE_URL || configOf('ukraine').site).replace(/\/*$/, '/');
   const template = fs.readFileSync(path.join(ROOT, 'src', 'page.html'), 'utf8');
@@ -175,6 +230,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     }
     return { war, changed: read(conflictPath(war), 'index.json').forecast?.created };
   });
+  const english = built.map((war) => ({ war, index: read(conflictPath(war), 'en', 'index.json') }));
+  fs.writeFileSync(path.join(SITE, 'llms.txt'), forAgents(site, english));
   fs.writeFileSync(path.join(SITE, 'sitemap.xml'), sitemap(site, changes));
   fs.writeFileSync(path.join(SITE, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${site}sitemap.xml\n`);
   console.log(`Сторінки: ${built.length * LANGS.length}, карта сайту для ${site}`);

@@ -21,11 +21,11 @@ import {
   toMd,
 } from '../scripts/lib.mjs';
 import { rss, thin } from '../scripts/fetch.mjs';
-import { pagePath, render, sitemap } from '../scripts/pages.mjs';
+import { forAgents, pagePath, render, sitemap } from '../scripts/pages.mjs';
 import { settle } from '../scripts/piles.mjs';
 import { PAN_R, filesOf, newsOf, pourOrder } from '../src/grains.js';
 import { RUBRIC, isTitleOnly, schema, slip, system, usable } from '../scripts/rubric.mjs';
-import { modelName, texts } from '../src/i18n.js';
+import { modelName, offersOther, texts } from '../src/i18n.js';
 import { readAnswer } from '../src/models.js';
 
 const Q = JSON.parse(fs.readFileSync(new URL('../bench/questions.json', import.meta.url), 'utf8'));
@@ -286,6 +286,7 @@ test('every page tells search engines its language, address and forecast', () =>
     forecast: {
       created: '2026-12-28T10:00:00Z',
       until: '2027-12-28',
+      model: 'some-model',
       probability: 17,
       story: '<b>"story"</b> $1',
       reasons: [{ text: 'reason', ids: ['a', 'gone'] }],
@@ -310,9 +311,34 @@ test('every page tells search engines its language, address and forecast', () =>
       ];
       assert.equal(graph[0].url, url);
       seen.add(html.match(/<title>(.*?)<\/title>/)[1]);
-      if (lang === 'en') assert.deepEqual(html.match(/[Ѐ-ӿ]+/g), ['Українською', 'Укр']); // the way to the other language
+      if (lang === 'en')
+        assert.deepEqual(html.match(/[Ѐ-ӿ]+/g), [
+          'Українською',
+          'Укр',
+          'Читати',
+          'українською',
+          'Залишити',
+          'англійську',
+        ]); // the way to the other language
     }
   assert.equal(seen.size, CONFLICTS.length * 2);
   const map = sitemap(site, [{ war: 'ukraine', changed: '2026-12-28' }, { war: 'cuba' }]);
   assert.equal(map.match(/<loc>/g).length, 4);
+  const summary = forAgents(site, [
+    { war: 'ukraine', index },
+    { war: 'cuba', index: { ...index, forecast: null } },
+  ]);
+  assert.match(summary, /^# .+\n\n> /);
+  assert.match(summary, /17 in 100 .*28 December 2027.* Estimated on 28 December 2026/);
+  assert.doesNotMatch(summary, /undefined|null/);
+});
+
+test('the other language is offered only to those who are likely to want it', () => {
+  assert.equal(offersOther('uk', ['en-US', 'en']), true);
+  assert.equal(offersOther('uk', ['de-DE']), true);
+  assert.equal(offersOther('uk', ['uk-UA', 'en-US']), false);
+  assert.equal(offersOther('uk', ['en-US', 'uk']), false);
+  assert.equal(offersOther('en', ['uk-UA', 'en-US']), true);
+  assert.equal(offersOther('en', ['en-GB', 'uk']), false);
+  assert.equal(offersOther('en', ['pl-PL']), false);
 });

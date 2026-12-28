@@ -22,7 +22,7 @@
 
 ## Ваші дані
 
-Сайт не збирає даних про вас і не має лічильників. Відповідь вашої моделі зберігається лише у вашому браузері. Хостинг може вести власні технічні журнали.
+Сайт не збирає даних про вас і не має лічильників. Відповідь вашої моделі й закрита підказка про мову зберігаються лише у вашому браузері. Хостинг може вести власні технічні журнали.
 
 ---
 
@@ -50,4 +50,4 @@ Every news item links to where it was published. We have not verified the report
 
 ## Your data
 
-The site collects nothing about you and has no trackers. Your model’s answer is kept only in your browser. The hosting provider may keep its own technical logs.
+The site collects nothing about you and has no trackers. Your model’s answer and a closed language hint are kept only in your browser. The hosting provider may keep its own technical logs.

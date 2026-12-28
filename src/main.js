@@ -4,7 +4,7 @@ import { addressOf, readAddress } from './address.js';
 import { loadIndex, loadPhotos, loadView } from './data.js';
 import { $, button, el } from './dom.js';
 import { filesOf } from './grains.js';
-import { dates, lang, setWar, t, war } from './i18n.js';
+import { dates, lang, offersOther, setWar, t, war } from './i18n.js';
 import { Labels } from './labels.js';
 import { Panels } from './panels.js';
 import { ARM, DROP, PIVOT_Y, buildScale } from './scale.js';
@@ -130,6 +130,35 @@ function start(data, content, photos) {
       if (pressed) list.scrollLeft = b.offsetLeft - (list.clientWidth - b.offsetWidth) / 2;
     }
     $('lang').href = addressOf({ lang: lang === 'en' ? 'uk' : 'en', war, view: shown }); // keeps the chosen period
+  }
+
+  /** Offers the other language to a reader whose browser prefers it, until they choose once. */
+  function askLanguage() {
+    const CHOSEN = 'terezy-lang-chosen';
+    const ask = (on) => {
+      document.body.classList.toggle('offer', on);
+      $('stay').hidden = !on;
+    };
+    const choose = () => {
+      try {
+        localStorage.setItem(CHOSEN, '1');
+      } catch {
+        // Without storage it asks again next time.
+      }
+    };
+    let chosen = null;
+    try {
+      chosen = localStorage.getItem(CHOSEN);
+    } catch {
+      // The same.
+    }
+    $('lang').addEventListener('click', choose);
+    $('stay').onclick = () => {
+      choose();
+      ask(false);
+      $('lang').focus();
+    };
+    ask(!chosen && offersOther(lang, navigator.languages ?? [navigator.language]));
   }
 
   /** The answer of the page, there from the start: the sand only shows what it rests on. */
@@ -408,6 +437,7 @@ function start(data, content, photos) {
   }
 
   $('about').onclick = () => panels.openAbout();
+  askLanguage();
   $('data').onclick = () => panels.openData();
   $('models').onclick = () => panels.openModels();
   $('why').onclick = () => panels.openForecast();
@@ -451,7 +481,7 @@ function start(data, content, photos) {
       point.set(0, -DROP - 0.72, 0).applyMatrix4(pans[pan].matrixWorld);
       place(names[pan], t.news(sand.landed[pan]));
     }
-    point.set(2.75, 0, 0.6);
+    point.set(3.9, 0, 0.6); // farther out than the pan, so that the two names never meet
     place(names.neutral, t.news(data.neutral[shown] ?? sand.by.neutral.length));
   }
 
