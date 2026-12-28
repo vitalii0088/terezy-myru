@@ -184,7 +184,7 @@ export function forAgents(site, conflicts) {
   const repo = en[0]?.index.repo;
   return `# Scales of Peace (Терези миру)
 
-> An open study in which AI weighs official news about a conflict and estimates the chance of a ceasefire or a deal. Every news item is a grain on the scales, with a link to its source. In Ukrainian and English.
+> A pet research project, open to everyone, in which AI weighs official news about a conflict and estimates the chance of a ceasefire or a deal. Every news item is a grain on the scales, with a link to its source. In Ukrainian and English.
 
 The numbers are estimates by a language model, not facts, not a poll and not a statement by any government. They change when a new estimate is made, so quote one with its date and a link to the page. Estimates for past years were made in hindsight. The study covers a sample of the news and does not verify what the sources say. It is not a source for air raid alerts or safety advice.
 

@@ -2,7 +2,7 @@
 
 ## Хто це робить
 
-Це особисте дослідження ентузіаста. Воно не є рецензованою науковою роботою, новинним виданням чи позицією будь-якої держави, установи або компанії.
+Це пет-проєкт: особисте дослідження ентузіаста. Воно не є рецензованою науковою роботою, новинним виданням чи позицією будь-якої держави, установи або компанії.
 
 ## Аналіз робить AI і може помилятися
 
@@ -30,7 +30,7 @@
 
 ## Who makes it
 
-This is a personal study by an enthusiast. It is not peer-reviewed research, not a news outlet, and not the position of any state, institution or company.
+This is a pet project: a personal study by an enthusiast. It is not peer-reviewed research, not a news outlet, and not the position of any state, institution or company.
 
 ## The analysis is made by AI and may be wrong
 
