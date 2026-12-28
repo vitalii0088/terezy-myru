@@ -300,6 +300,7 @@ test('every page tells search engines its language, address and forecast', () =>
       const url = site + pagePath(lang, war);
       assert.ok(html.includes(`<html lang="${lang}" data-war="${war}">`));
       assert.ok(html.includes(`<link rel="canonical" href="${url}"`));
+      assert.equal(new URL(html.match(/<base href="(.*?)"/)[1], url).href, site); // files are found from any address
       for (const other of ['uk', 'en'])
         assert.ok(html.includes(`hreflang="${other}" href="${site}${pagePath(other, war)}"`));
       assert.doesNotMatch(html, /\{\{|data-en|undefined|<b>"story/);

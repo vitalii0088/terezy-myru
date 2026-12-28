@@ -111,7 +111,8 @@ export function render(template, { lang, war, index, titles, site }) {
   const values = {
     lang,
     war,
-    base: here ? `<base href="${'../'.repeat(here.split('/').length - 1)}" />` : '',
+    // On every page, also the first one: the address changes with the conflict, the place of the files does not.
+    base: `<base href="${'../'.repeat(here.split('/').length - 1) || './'}" />`,
     title: escape(t.title),
     siteName: escape(t.siteName),
     description: escape(description),
