@@ -62,10 +62,25 @@ function addFloor(scene) {
   scene.add(floor);
 }
 
-export function buildStage(canvas) {
-  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-  renderer.shadowMap.enabled = true;
+/** Whether the processor draws instead of a graphics card: in search engines, virtual machines, some old computers. */
+export function drawsWithoutCard() {
+  const gl = document.createElement('canvas').getContext('webgl2');
+  if (!gl) return false; // no scene at all, and the page says so
+  const info = gl.getExtension('WEBGL_debug_renderer_info');
+  const name = gl.getParameter(info ? info.UNMASKED_RENDERER_WEBGL : gl.RENDERER);
+  gl.getExtension('WEBGL_lose_context')?.loseContext();
+  return /swiftshader|llvmpipe|softpipe|software|basic render/i.test(name);
+}
+
+/** @param {{ light: boolean }} options light: the cheapest picture, for a computer without a graphics card */
+export function buildStage(canvas, { light }) {
+  const renderer = new THREE.WebGLRenderer({
+    canvas,
+    antialias: !light,
+    powerPreference: 'high-performance',
+  });
+  renderer.setPixelRatio(light ? 1 : Math.min(devicePixelRatio, 2));
+  renderer.shadowMap.enabled = !light;
   renderer.shadowMap.autoUpdate = false; // redrawn only when something that casts a shadow has moved
   renderer.shadowMap.type = THREE.PCFShadowMap;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;

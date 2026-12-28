@@ -10,7 +10,7 @@ import { Panels } from './panels.js';
 import { ARM, DROP, PIVOT_Y, buildScale } from './scale.js';
 import { MELT_SECONDS, Sand } from './sand.js';
 import { buildSphere } from './sphere.js';
-import { buildStage, keepSmooth } from './stage.js';
+import { buildStage, drawsWithoutCard, keepSmooth } from './stage.js';
 import { Strike } from './strike.js';
 import { View } from './view.js';
 
@@ -18,7 +18,9 @@ const MAX_TILT = THREE.MathUtils.degToRad(15);
 const PANS = ['war', 'peace'];
 const canvas = $('scene');
 const query = new URLSearchParams(location.search);
-const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Without a graphics card one picture takes about a second: nothing moves by itself, and it is drawn only after a change.
+const light = drawsWithoutCard();
+const calm = light || matchMedia('(prefers-reduced-motion: reduce)').matches;
 const still = calm || query.has('still'); // no strike and no pouring: everything is in place at once
 
 let seed = 7;
@@ -31,10 +33,12 @@ function progress(share, stage) {
   if (stage) $('stage').textContent = stage;
 }
 
+/** Without the scene the page still says what matters: the answer and its reasons are written in it from the start. */
 function fail(message, error) {
   console.error(error);
   document.body.classList.add('failed');
-  $('verdict').textContent = message;
+  $('why').before(el('p', 'broken', message));
+  $('panel').hidden = !$('panel').childElementCount;
 }
 
 /** Lets the browser show what has changed; in a hidden tab there are no frames to wait for. */
@@ -77,7 +81,7 @@ async function boot() {
 
 function start(data, content, photos) {
   // ---------- the scene ----------
-  const { renderer, scene, camera } = buildStage(canvas);
+  const { renderer, scene, camera } = buildStage(canvas, { light });
   const sphere = buildSphere({ renderer, camera, calm });
   const { root, beam, pans, robot } = buildScale();
   scene.add(sphere.group, root);
@@ -186,7 +190,11 @@ function start(data, content, photos) {
   function setPouring(on) {
     document.body.classList.toggle('pouring', on);
     document.body.classList.remove('trouble');
+    wake();
   }
+
+  /** Hangs the photographs; in the light mode they need a dozen pictures to come out of the dark. */
+  const hang = (list) => sphere.show(list).then(() => wake(12));
 
   /** Something did not load: these words replace the hint until another period is shown. */
   function complain(words) {
@@ -277,7 +285,7 @@ function start(data, content, photos) {
     if (address) history.pushState(null, '', address);
     sand.fill(content.news, content.pile);
     sand.melt(false, still);
-    sphere.show(list);
+    hang(list);
     nameThings();
     describePeriod();
     weigh();
@@ -519,11 +527,21 @@ function start(data, content, photos) {
     sand.placesStale = true;
   }
 
+  /** In the light mode: a few more pictures, enough for the scene to settle after a change. */
+  let toDraw = 1;
+  const wake = (pictures = 6) => (toDraw = Math.max(toDraw, pictures));
+  if (light) {
+    for (const event of ['pointerdown', 'pointerup', 'wheel', 'click', 'keydown', 'resize', 'popstate'])
+      addEventListener(event, () => wake(), { capture: true, passive: true });
+    addEventListener('pointermove', (e) => e.buttons && wake(), { passive: true });
+  }
+
   function frame(now) {
     requestAnimationFrame(frame);
     const passed = Math.max(0, now - (last ?? now)) / 1000;
-    const dt = Math.min(0.05, passed);
     last = now;
+    if (light && toDraw-- <= 0) return;
+    const dt = light ? 0.25 : Math.min(0.05, passed);
     time += dt;
     smooth(passed);
 
@@ -592,7 +610,7 @@ function start(data, content, photos) {
   frame(performance.now()); // everything is in its place before the loader goes away
   progress(1);
   document.body.classList.remove('loading');
-  sphere.show(photos);
+  hang(photos);
 }
 
 boot();

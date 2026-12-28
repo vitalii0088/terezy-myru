@@ -516,11 +516,17 @@ body:not(.loading) #loader svg {
 .failed #loader {
   display: none;
 }
-.failed #answer {
+.failed :is(#wars, #answer, #lang) {
   visibility: visible;
 }
-.failed :is(#ruler, #why) {
+.failed :is(#ruler, #why, #about) {
   display: none;
+}
+.broken {
+  max-width: 34ch;
+  margin-top: 1rem;
+  font-size: 15px;
+  color: #c3cacc;
 }
 
 #home {
