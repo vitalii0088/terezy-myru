@@ -1,0 +1,29 @@
+---
+id: "politics-ua-bf97361e63"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-23T21:58:00.000Z"
+url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUUcyTndKM3BFMDBtRXNxOUNlZUxVdU5Gb0tCY0Z6TlJXQVNlVGRla2hTOFdmQXFNSl9Qa3c4b3gyVkJWX1NiUVc2N0tzNnZBQThLWHZwUEQ2NXBXcU1DeDV6Q1ptX3ZHNk5veGVPdEZjRG5XQV8zVnJpTEZFdDF2QnJRbGVaWmVWYnl0MnZONElZT1VRbjVVZ3ZPNjRkTEF0RzdkOGFtdUVBRUNtcjByX3ZnRk5pTGpDdzVoNmZFVmJ5aEh2enRvTG44Y2NscnhSUVIyMUxHcDjSAd4BQVVfeXFMTmNMeXZmRFczQlZLZVpwNUN5ZFR3aUhYR3Rudmo0LWMxV2pBaXQ1cGN4LVFMLTlVOXlLam5qb3d3SUdKTG00bS1iek1UVkFDY0NDWnFEaWFKXzhSenlWbk1vRFlkODRMQTZJcUcyUWlnSERnbWdra2d1UG5ydGxuUEJaTjF1SE5hR1VDSGZWa0lsRFRBY0RnVDlneTBzUUNfalh3TWZLWWpOR09Yam94MG5sdWc5RkRUbGNRd25hQnYzOU1nWFhPRkdJTDRxSzBncGtYakVMNVNDSGhWMzJn?oc=5"
+title: "Страхування воєнних ризиків та кредитування: Зеленський зустрівся з представниками бізнесу"
+pan: "neutral"
+weight: 1
+rubric: 3
+theme: "aid"
+model: "claude-haiku-5-5"
+event: "op-e26c51fff7"
+---
+
+## Суть
+
+Страхування воєнних ризиків та кредитування: Зеленський зустрівся з представниками бізнесу
+
+## Чому на цій шальці
+
+Та сама зустріч з бізнесом, що стосується економічних заходів у воєнний час.
+
+## Оригінал
+
+> Страхування воєнних ризиків та кредитування: Зеленський зустрівся з представниками бізнесу
+
+[Джерело](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUUcyTndKM3BFMDBtRXNxOUNlZUxVdU5Gb0tCY0Z6TlJXQVNlVGRla2hTOFdmQXFNSl9Qa3c4b3gyVkJWX1NiUVc2N0tzNnZBQThLWHZwUEQ2NXBXcU1DeDV6Q1ptX3ZHNk5veGVPdEZjRG5XQV8zVnJpTEZFdDF2QnJRbGVaWmVWYnl0MnZONElZT1VRbjVVZ3ZPNjRkTEF0RzdkOGFtdUVBRUNtcjByX3ZnRk5pTGpDdzVoNmZFVmJ5aEh2enRvTG44Y2NscnhSUVIyMUxHcDjSAd4BQVVfeXFMTmNMeXZmRFczQlZLZVpwNUN5ZFR3aUhYR3Rudmo0LWMxV2pBaXQ1cGN4LVFMLTlVOXlLam5qb3d3SUdKTG00bS1iek1UVkFDY0NDWnFEaWFKXzhSenlWbk1vRFlkODRMQTZJcUcyUWlnSERnbWdra2d1UG5ydGxuUEJaTjF1SE5hR1VDSGZWa0lsRFRBY0RnVDlneTBzUUNfalh3TWZLWWpOR09Yam94MG5sdWc5RkRUbGNRd25hQnYzOU1nWFhPRkdJTDRxSzBncGtYakVMNVNDSGhWMzJn?oc=5)

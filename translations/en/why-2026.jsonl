@@ -16,7 +16,6 @@
 {"id":"ukrinform-ac9e90267a","of":"bef851f99c","why":"A daily summary reporting 229 combat clashes over the past day."}
 {"id":"koordshtab-1786386fe1","of":"fea36ec142","why":"An information meeting without concrete agreements on release."}
 {"id":"mfa-ua-e88ef1431b","of":"5ac1a9dc97","why":"Internal foreign ministry personnel matters with no direct effect on the negotiations."}
-{"id":"ap-94208160d9","of":"6286e221f5","why":"This is an unverified claim by a former adviser, so its weight is limited."}
 {"id":"bbc-acca83ceea","of":"08db7daceb","why":"A concrete commitment on guarantees, but it is conditional on an agreement with Russia that does not yet exist."}
 {"id":"bbc-c4a3089bbc","of":"c4fb6ff785","why":"A meeting on security guarantees is a step toward a settlement, but no document has been signed."}
 {"id":"reuters-eb1652df93","of":"41ce5c3866","why":"An illustration of combat that does not change the situation."}
@@ -418,7 +417,6 @@
 {"id":"reuters-feb69f5d3f","of":"81b1799d4d","why":"It concerns a conversation rather than an agreed decision, so the weight is moderate and only on the negotiations side."}
 {"id":"bbc-38bc7de66f","of":"0596d3cfd0","why":"Expanded strikes weigh more, while the short truce proposed by Putin is a pause without a mechanism for peace."}
 {"id":"bbc-bb073e6037","of":"25d8625cf4","why":"An account of a combat episode with no effect on negotiations or escalation."}
-{"id":"iaea-86442ec3d7","of":"31ffa83158","why":"Routine reporting on nuclear safety without a concrete action that changes the course of the war."}
 {"id":"politics-ua-91e432270a","of":"907968de20","why":"A domestic political decision that neither brings an agreement closer nor pushes it away."}
 {"id":"reuters-41ad93af24","of":"71804d8116","why":"A strike on a civilian city with casualties moves peace further away."}
 {"id":"reuters-75a6ba2e79","of":"78674ced85","why":"A strike on a Russian refinery is an escalation in the energy war."}
@@ -816,7 +814,6 @@
 {"id":"ap-45ba68bfc1","of":"d7adb8fae1","why":"A fire at a Russian retailer's warehouse after a Ukrainian drone attack is a long-range strike on Russia's rear and supports an escalatory exchange of strikes."}
 {"id":"politics-en-71513c80d5","of":"8737b63f40","why":"A domestic political struggle in Russia that neither directly brings an agreement closer nor pushes it further away."}
 {"id":"bbc-1c01449d5c","of":"db1d53aae7","why":"A child among three people killed in night strikes near Kyiv moves peace further away, but it is a local event."}
-{"id":"op-5dd399da39","of":"7536df1422","why":"The awards and holiday event have no bearing on negotiations or fighting."}
 {"id":"bbc-ua-7853e744dd","of":"af10d81a97","why":"A descriptive piece on Russian drones hunting medics moves peace further away, but it is not a new event."}
 {"id":"ukrinform-a6bf7dd919","of":"3a220fd28d","why":"A drone exploded near a gas pipeline in Bulgaria, probably a Ukrainian one; the incident widens the war to a NATO country and risks escalation, although attribution is only probable."}
 {"id":"genstaff-f9f3d05ea4","of":"e1c4d52c7f","why":"The daily General Staff report of 142 combat clashes and hundreds of drone and air strikes is routine in weight, but clearly favours the war."}
@@ -888,7 +885,6 @@
 {"id":"mod-ru-aefc92d4fb","of":"cdf70c3fc4","why":"Combat activity reported by the Russian side; a routine event."}
 {"id":"bbc-8480347800","of":"56b3247707","why":"Analytical material without a new action, so it is neutral."}
 {"id":"eu-41994144b3","of":"60c01b064a","why":"Financial assistance for defence is notable, but it does not directly shift negotiations."}
-{"id":"eu-council-f83c0fafb0","of":"d3a3801fa3","why":"The visit is a noticeable show of solidarity, but by itself it does not change the state of the war or the negotiations."}
 {"id":"reuters-63307e5f6e","of":"86f729c864","why":"A death from a strike, but the data so far come only from officials' claims and are unverified."}
 {"id":"zelensky-de90b41e44","of":"40421399b0","why":"A real prisoner exchange, although it was one-off and small in scale."}
 {"id":"bbc-ua-401d0364f8","of":"e7aa5d5b4c","why":"Strikes on rear facilities, but the scale and details from the text are unclear, so the weight is low."}
@@ -1019,7 +1015,6 @@
 {"id":"un-b8ff55f169","of":"4bad31bfec","why":"Consequences of attacks on civilian infrastructure; the news itself is routine."}
 {"id":"bbc-e6b60c4e57","of":"737a4636a7","why":"A death in the war, a separate case that does not change the situation."}
 {"id":"ap-2a99f02bc5","of":"4092b777d0","why":"A strike on a civilian object in Kyiv pushes peace away; the weight is noticeable."}
-{"id":"nato-8be21508ab","of":"acd7c62b4a","why":"A general statement of support without a concrete decision or action."}
 {"id":"reuters-cb93cc55cf","of":"0f9d05175c","why":"The first combat use of a weapon is an escalation, so its weight matters."}
 {"id":"rada-38be28a8bc","of":"ec668a04e1","why":"A request for air defence and sanctions without a concrete decision, so neutral."}
 {"id":"ap-6b29835d34","of":"74b0aa224b","why":"A new tactic of strikes on the rear with consequences for the city pushes peace away."}
@@ -1116,7 +1111,6 @@
 {"id":"kremlin-dafd7b6c5f","of":"8e1ccf193f","why":"A contact at the level of negotiating intermediaries, but the text contains no agreed results, and the only source is the Kremlin."}
 {"id":"ap-9153aa23ec","of":"e61457a3e7","why":"Strikes on infrastructure that widen the scope of the war, but without a specific escalatory step by the authorities."}
 {"id":"un-ae0497b107","of":"9ea25d6135","why":"General information about intensifying strikes; a routine summary."}
-{"id":"op-1b8ee16c7a","of":"df828e8fac","why":"Bilateral defence and economic support that does not shift the balance towards either peace or war."}
 {"id":"reuters-2936af63e8","of":"82758f81d2","why":"Escalation of strikes on the rear that pushes back the prospect of a ceasefire."}
 {"id":"reuters-af0107ba40","of":"687dc66589","why":"The announced trilateral meeting is a real step towards talks, but so far it is only a statement by the Ukrainian side."}
 {"id":"whitehouse-508d46d3fe","of":"16a667143e","why":"A local ceasefire is de-escalation but limited in territory, and it is reported only by a White House source."}
@@ -1277,229 +1271,56 @@
 {"id":"ap-19ea89555b","of":"5d6e981c0d","why":"This is a separate case with no effect on negotiations, so it is neutral and of low weight."}
 {"id":"ap-63a0545428","of":"440b4ac963","why":"Deaths from strikes on cities move peace further away, and the weight is moderate."}
 {"id":"reuters-8c7f2a47e5","of":"4bb336509b","why":"This is a warning without action, so the scale does not tip."}
-{"id":"reuters-c31e218f23","of":"410171f6f5","why":"A strike on the capital moves peace further away; the weight is notable but not decisive."}
 {"id":"reuters-fcac1cf5e0","of":"b69be642c6","why":"Strikes on cities and port infrastructure move peace further away."}
 {"id":"state-1164d3093a","of":"01829b28a6","why":"This is a headline with no content, and no action is visible."}
-{"id":"bbc-ua-97743bef23","of":"186cd2d384","why":"A strike in a crowded place with civilian deaths moves peace further away."}
+{"id":"ukrinform-644ee8c471","of":"86479a2a43","why":"A risky flight near NATO slightly raises tensions."}
 {"id":"ap-10e3241ae3","of":"b5360c68e1","why":"This is a consequence of a strike in Kyiv, without new actions by the parties."}
 {"id":"ap-6d253ee167","of":"7cedc5edb8","why":"A series of strikes on civilian facilities with deaths moves peace further away."}
-{"id":"reuters-ad27af48a2","of":"4b89058c1d","why":"This is an anonymous assessment of stalled negotiations without any action, and it appears to signal scepticism about peace."}
-{"id":"tass-f0b5f901ba","of":"a9b4d3889e","why":"This is a former official's speculation about a possible E3 composition, without any action, so the weight is low."}
+{"id":"reuters-df8a0ac19d","of":"ac96f87762","why":"It concerns talks around mercenaries, with no decisions on a ceasefire."}
 {"id":"nato-b60f8ad528","of":"2209ea1df2","why":"This is a training and analysis event without direct effect on a truce or on combat."}
 {"id":"eu-council-06b6385831","of":"daa633769c","why":"This is a declaratory statement without new actions, so it is neutral and of low weight."}
 {"id":"eu-council-a1d2ffe518","of":"490b2b13d1","why":"This is a joint negotiating consultation, but without a concrete document it remains a limited step."}
 {"id":"interfax-ua-1b56479647","of":"b1d64b5f5e","why":"Strikes on military facilities in the deep rear are an escalation that moves peace further away."}
-{"id":"zelensky-dc4fb8febf","of":"5db944eecf","why":"It reports escalating strikes and a statement about responding to each Russian strike."}
-{"id":"koordshtab-0ae455ee72","of":"92c7fd5ffb","why":"This is humanitarian support for families of released prisoners, but not the exchange itself or an agreement."}
+{"id":"reuters-c9861fcf98","of":"b17515bcbd","why":"Strikes on military targets push the prospect of a ceasefire further away."}
+{"id":"interfax-ua-eb17cdf9b1","of":"33d8c8d44f","why":"A holiday greeting, a routine statement."}
 {"id":"mid-ru-780a8c3abc","of":"c0fe2eca48","why":"This is one side's claim of civilian deaths, an escalatory signal."}
-{"id":"ukrinform-6ccb46e7cf","of":"543945eba4","why":"A strike on a civilian infrastructure target in the centre of the capital, with casualties, so the weight is on the war side."}
 {"id":"ap-ab54407365","of":"d5e5768781","why":"This is an intelligence estimate without verified data; it describes losses but does not change the course of events."}
 {"id":"bbc-c1d2c494fa","of":"f753897a62","why":"These are accusations of Russian hybrid actions against Europe, without any step towards peace."}
-{"id":"reuters-1b00d5042f","of":"bd4c766522","why":"The deaths of people and the strikes on critical infrastructure weigh toward a more prolonged war."}
 {"id":"rada-74f7bf3a88","of":"d63a6240f8","why":"This is an educational event without impact on the course of the war."}
-{"id":"genstaff-a12d14e714","of":"ce2a3480e6","why":"This is a daily combat summary reflecting ongoing fighting."}
 {"id":"ap-a21562ad66","of":"08465d387b","why":"This is a commander's claim without independent confirmation, so the scale does not tip."}
+{"id":"interfax-ua-77125b9918","of":"c17f7b13c1","why":"The consequences of a strike on the city; escalatory side."}
+{"id":"reuters-652da6d52e","of":"ee03ac00e2","why":"A routine strike with casualties, a routine event."}
+{"id":"reuters-fe94a01007","of":"813697645a","why":"A moral statement without action."}
 {"id":"ap-780c140e93","of":"bfe99664ee","why":"This is a humanitarian appeal that does not change the situation on the front or in negotiations."}
 {"id":"politics-ua-c1db3e644f","of":"b20a39e5b4","why":"This is internal politics and an investigation with no link to the course of the war or to negotiations."}
-{"id":"reuters-1dd835c989","of":"5c185e6f7b","why":"A strike on an energy facility that caused a death pushes peace further away."}
-{"id":"reuters-b926e004c7","of":"f9704ea21a","why":"This is a Russian ministry claim of a strike on a mining facility, without independent confirmation."}
-{"id":"mod-ru-972c981b9d","of":"9648523110","why":"This is a Russian ministry claim of artillery strikes at the front, which is part of combat rather than a step towards peace."}
+{"id":"reuters-2127de8964","of":"34f75fe68e","why":"A market forecast linked to the consequences of the war, but not an action by the parties."}
+{"id":"bbc-ua-c28ba66d18","of":"518e1c853e","why":"It concerns ongoing combat and strikes on Russian oil refining, which sustains escalation rather than negotiations."}
+{"id":"gur-207ea7dc63","of":"33da44a3e7","why":"A description of a combat raid with the elimination of the enemy is an escalatory action, although prisoners are also mentioned."}
 {"id":"ap-51cf5a43b5","of":"b471b3aed9","why":"Deaths and injuries among civilians from the strike move peace further away."}
 {"id":"bbc-c0e393b6f9","of":"571fff246d","why":"It concerns preparations to reduce the US presence and aid that would weaken Ukraine, although this is only a contingency plan."}
 {"id":"politics-ua-df93c8f523","of":"407d5b2af4","why":"This is a deputy's opinion with no decision behind it, so the pan stays neutral."}
-{"id":"reuters-2820c54518","of":"f91e241487","why":"Strikes that wound people are routine in war, so the weight is small."}
-{"id":"reuters-51bb32d246","of":"3db08fbc13","why":"Intensified strikes on energy during the winter period increase harm to civilians and push peace further away."}
+{"id":"reuters-2820c54518","of":"f91e241487","why":"Strikes with casualties are routine in the war, so the weight is small."}
+{"id":"reuters-51bb32d246","of":"3db08fbc13","why":"Strikes on energy infrastructure in winter increase harm to civilians and move peace further away."}
 {"id":"reuters-a3cf53d1d9","of":"7c58f4c1ea","why":"A statement with no action; the threat of troop withdrawal weakens deterrence, but on its own does not shift the scale."}
-{"id":"reuters-acec6010a1","of":"224b0b5c5d","why":"It is linked to the war through Russian weapons, but it does not change the course of events."}
 {"id":"un-d70bdb4839","of":"27f575b4b8","why":"Strikes on civilians and the rear move peace further away."}
-{"id":"politics-ua-1317702410","of":"867e248646","why":"The negotiation process is under way, but the headline shows neither its content nor its results."}
-{"id":"ukrinform-c041417c2e","of":"bfb1b1f903","why":"This is the same daily report as the General Staff's, a routine summary."}
-{"id":"sbu-a23c3e3a26","of":"9dcea63774","why":"A strike on energy infrastructure in the rear adds to the escalation; the weight is moderate."}
-{"id":"gur-3fa31818c8","of":"746d316113","why":"A ritual statement with no action, so the pan is neutral."}
-{"id":"mod-ru-06a70b8501","of":"59cb4aa0d8","why":"A reporting event with no new action at the front, so it is neutral."}
-{"id":"kremlin-d635293e5e","of":"37fe790318","why":"A maximalist position with no sign of negotiations, which moves peace further away."}
-{"id":"kremlin-c28f5ad8f0","of":"7e292707b9","why":"An award ceremony that does not, on its own, move the scale."}
-{"id":"mfa-ua-caf031bc99","of":"1cb959d7ed","why":"Support for protecting civilians, but without any effect on negotiations."}
-{"id":"ukrinform-7b22ab6759","of":"2f57d4fd9e","why":"Domestic military financial policy, with no effect on negotiations."}
 {"id":"un-a0d5b4d95c","of":"1e6dc103a7","why":"A report on mass civilian casualties shows an escalation; the weight is moderate."}
-{"id":"rada-38700af8cd","of":"265658b2f1","why":"Parliamentary activity and calls for sanctions, without direct action on a peace settlement."}
 {"id":"zelensky-5cd7933719","of":"c26530edcd","why":"Escalating strikes on the rear and warnings of new attacks move peace further away."}
-{"id":"sbu-11dea8e0d4","of":"ae85406086","why":"A court case about espionage that does not change the course of negotiations."}
-{"id":"bbc-ua-cffc80ffe9","of":"31c799b1a4","why":"A possible advance on a large city, but the claim is unverified, so the weight is moderate."}
-{"id":"genstaff-d511f4f3cd","of":"20c923cdf8","why":"Propaganda rhetoric with no action, so the pan is neutral."}
-{"id":"ukrinform-099af93a1c","of":"f12d835f64","why":"An analytical commentary with no concrete action, so the pan is neutral."}
-{"id":"koordshtab-efce2ae9ab","of":"df28da1791","why":"Work with families with no new step towards an exchange."}
-{"id":"mfa-ua-f0cc24aad4","of":"191441c4ed","why":"Documenting violations, without any action that changes the prospects for peace."}
-{"id":"ukrinform-606d91d1ba","of":"20b038b598","why":"Statistics on successful countermeasures with no change in the negotiating situation, so neutral with low weight."}
-{"id":"zelensky-2448e78d31","of":"22310c739a","why":"Aid and awards with no progress towards negotiations, so neutral; the weight is noticeable because of the scale of funding."}
-{"id":"op-869e95c06b","of":"2c54ad58e9","why":"Wartime domestic policy with no direct effect on negotiations, so neutral."}
-{"id":"zelensky-bf4f5e3645","of":"a178143e8d","why":"A strike on civilians with casualties, including children, pushes peace further away and escalates the conflict, and the number of injured gives it noticeable weight."}
-{"id":"op-75257828e2","of":"e15ead53b8","why":"This is aid that does not lead to negotiations, so the pan is neutral and the weight moderate."}
-{"id":"mid-ru-458ce4c1aa","of":"207bb3cc84","why":"Rhetoric criticising Europe without any action is a weak signal toward war and carries low weight; this is a statement by the Russian side."}
-{"id":"mod-ru-8345af9179","of":"945c52800b","why":"A ritual holiday publication with no effect on negotiations."}
-{"id":"mfa-ua-3c29fab2d0","of":"1f20b3c813","why":"Charitable assistance with no effect on the course of the war or negotiations."}
-{"id":"zelensky-5ecaedc9b3","of":"87657fef8b","why":"An announcement of defence programmes without results, so it is neutral."}
-{"id":"genstaff-01e55986d5","of":"7ced36e900","why":"Daily statistics on active combat carry low weight and are a direct sign that the war continues."}
-{"id":"ukrinform-e9dd174ed3","of":"306ee01dfc","why":"A mixed selection without one clear event, so it is neutral with low weight."}
-{"id":"mid-ru-73f52a00bb","of":"d826201074","why":"A general briefing covering many topics without a specific action on peace, so it is neutral."}
-{"id":"mod-ru-5a5e57a72b","of":"c9bb06a50a","why":"A claim of strikes on positions with no negotiating effect, so it carries low weight."}
-{"id":"genstaff-59ad26951a","of":"e4967c3ab2","why":"Routine statistics that do not, by themselves, move the scales."}
-{"id":"ukrinform-e8e794eb68","of":"bc1e8863ce","why":"A series of strikes on cities and civilians with casualties, so the war is weighted noticeably."}
-{"id":"bbc-ua-828e276fef","of":"119c78fe2f","why":"A defensive success that does not change the negotiating situation, so it is neutral with noticeable weight."}
-{"id":"gur-4448ab51f6","of":"3b66dd01c1","why":"An analytical text with no actions, so it is neutral."}
-{"id":"rada-8a68036567","of":"300e64349f","why":"A ritual statement with no action."}
-{"id":"eu-council-c68c5580a7","of":"3524f45fee","why":"Only a headline with no described action, so it is neutral with low weight."}
-{"id":"nato-96dd3afb17","of":"1343394b99","why":"Only the headline of an analytical piece, so it is neutral with low weight."}
-{"id":"sbu-b62aea85ba","of":"a7add4e7c9","why":"A counterintelligence operation with no effect on negotiations, so it is neutral."}
-{"id":"bbc-ua-944dcbbb0e","of":"9a3500c209","why":"A threat without a confirmed action carries noticeable weight because of its possible effect on aid, so it is neutral."}
-{"id":"genstaff-b0a0126086","of":"058fdb0843","why":"A personnel appointment within the military with no effect on negotiations."}
-{"id":"ukrinform-d7d453b046","of":"526ad2c6dc","why":"A ranking without action, so it is neutral with low weight."}
-{"id":"koordshtab-b293b9e7b6","of":"6081783d1d","why":"A social event for families with no effect on exchanges or negotiations."}
-{"id":"mod-ua-58459bc5fb","of":"e3fc5dcf08","why":"Economic cooperation in defence with no effect on negotiations."}
-{"id":"mid-ru-cf27eab936","of":"093576870b","why":"Only an announcement of a broadcast with no content that moves the scales."}
-{"id":"mod-ru-b65b13c976","of":"6ed4307e76","why":"Nuclear rhetoric raises tension, although it involves no action."}
-{"id":"kremlin-9925dc4fe0","of":"c457c143df","why":"A statement with no content or action, so it does not move the scales."}
-{"id":"ukrinform-241a6e5a07","of":"f67fd983f1","why":"Recording crimes is important for justice but does not change the state of negotiations."}
-{"id":"rada-18adb5fbe9","of":"6711c6301d","why":"An internal political matter with no effect on negotiations."}
+{"id":"bbc-ua-36c50476a3","of":"2106d0ddaa","why":"A strike on a civilian facility with casualties pushes peace further away; the weight is noticeable but not decisive."}
 {"id":"kremlin-1b9ab11cde","of":"70ccdbd275","why":"A statement without action, linked to strikes on refineries."}
-{"id":"osce-5f5b7accca","of":"d9fb37621a","why":"A routine event that does not move the scales."}
-{"id":"rada-a2e3f490ff","of":"f18080b02d","why":"A major financial decision for the war, but it does not move the scales on its own."}
-{"id":"mfa-ua-760dab81dd","of":"e2dd420547","why":"A call for assistance without concrete decisions, so it is neutral."}
-{"id":"kremlin-ac38a53c1e","of":"3bdfa5af8e","why":"An internal matter with no effect on negotiations."}
-{"id":"mod-ua-6163377383","of":"00f5fc6fa7","why":"A logistical regulation that does not affect the course of the war."}
 {"id":"sbu-72e57b1b1c","of":"83cf761be6","why":"A court case that does not move the scales."}
-{"id":"gur-8f26fdf769","of":"a0f5e35fdc","why":"A propaganda video without verified information."}
-{"id":"gur-7d2d2e6ae0","of":"b8a46c5350","why":"A duplicate of the intelligence report; troop buildup pushes peace further away."}
-{"id":"koordshtab-b30700fc57","of":"876c99e82e","why":"An informational meeting with no exchange, so it does not move the scales."}
 {"id":"mid-ru-a1b84c39f0","of":"8ee6a05863","why":"Consultations without a concrete result, resembling a ritual report."}
-{"id":"koordshtab-bf71ade770","of":"44abe4afe9","why":"A social event that has no effect on the negotiations."}
-{"id":"ukrinform-412ab1ad3e","of":"5065159708","why":"Legal accountability without direct impact on the negotiations."}
-{"id":"op-0637ae5283","of":"8ab9474491","why":"A repeat of a visit, with no new decisions."}
-{"id":"zelensky-b8209ef940","of":"1e16b54a6d","why":"A ritual statement about peace without any action."}
-{"id":"ukrinform-5535b58405","of":"0123e7f3f8","why":"Combat continues, which pushes peace further away."}
-{"id":"mod-ua-9b7c21efd9","of":"1c66407178","why":"An administrative rule that does not change the course of the war."}
-{"id":"genstaff-ddd4fd436a","of":"16e7052320","why":"This is a logistical military change that does not affect combat or the negotiations."}
-{"id":"zelensky-20c4591fb4","of":"198c3c5584","why":"This is rhetoric and calls for weapons without concrete action, so it does not tip the scale toward peace or war."}
-{"id":"op-5e140e7169","of":"314b54c214","why":"Internal military personnel and logistics decisions without direct impact on the peace process."}
-{"id":"op-70c987326f","of":"3bba82f561","why":"A diplomatic contact with no known results or concrete decisions."}
-{"id":"ukrinform-7ef8e2f3a1","of":"0d3c2248cb","why":"A strike on a city with limited consequences and no significant scale."}
-{"id":"mfa-ua-56c831448e","of":"ffaec0adbf","why":"A ritual statement with no new action."}
-{"id":"mod-ru-45f2da60d0","of":"b1066857dc","why":"Propaganda without impact on combat or the negotiations."}
-{"id":"mfa-ua-bb293c23ea","of":"a8a940c01a","why":"Aid and sanctions are important, but they do not by themselves tip the scale."}
-{"id":"genstaff-3560802dfe","of":"4b46ac26b9","why":"A daily combat summary, which is routine information."}
-{"id":"zelensky-f595a29607","of":"f40cb09507","why":"Mass strikes on civilian infrastructure push peace further away."}
 {"id":"ukrinform-e598edf93d","of":"5d83a85a37","why":"A digest of mostly war news and escalation; the weight is routine."}
 {"id":"mfa-ua-739932ff48","of":"0ddf0053ae","why":"An overview of topics without concrete agreements."}
-{"id":"mod-ru-ce369e214a","of":"d2aae5fa0a","why":"A combat claim by one side about personnel losses; the weight is low because it is unverified."}
-{"id":"mid-ru-cbb8401479","of":"29c949400f","why":"Rhetoric that rejects negotiations and shifts blame onto others, without action."}
-{"id":"genstaff-733d53b2ff","of":"df71b9aab9","why":"Casualty statistics with routine weight."}
-{"id":"ukrinform-e3b18a0a63","of":"3bccb62980","why":"Deaths of civilians from a strike are a notable event that pushes peace further away."}
-{"id":"rada-564957f7b1","of":"d8098d185b","why":"The agenda has no decisions, so this is routine."}
-{"id":"gur-a8c6c0a5ad","of":"83090755ef","why":"Analytical material without direct effect on the negotiations or combat."}
-{"id":"eu-council-484bc2fa4b","of":"ec89da2b65","why":"Financial aid for recovery and modernisation neither brings a ceasefire closer nor pushes it away."}
-{"id":"politics-ua-302fae2a39","of":"32620e87db","why":"This is Italy's internal politics, which concerns support for Ukraine only indirectly."}
-{"id":"sbu-78a793c152","of":"5944047d74","why":"A counterintelligence operation is important for security but does not by itself shift the negotiations."}
-{"id":"ukrinform-4f454ccf60","of":"6cd8bb49ca","why":"Strikes on Russian ports and chemical plants are an escalation, so the scale tips toward war with moderate weight."}
-{"id":"mod-ua-8abb0d3c7c","of":"8492a80c3b","why":"A technology news item without impact on the negotiations or on escalation, so it is neutral."}
-{"id":"mfa-ua-02e96c632f","of":"a8fb35b37b","why":"Support and diplomatic contacts without a concrete agreement or action on ending the war."}
-{"id":"zelensky-4fe038f79a","of":"bee63c34f5","why":"Mass strikes on civilian infrastructure and people move peace further away; the weight is moderate because the series is routine."}
-{"id":"koordshtab-fe5aae40c4","of":"6debb6c5dd","why":"Informing families without new actions on exchanges, so it is neutral."}
-{"id":"mod-ru-07041254db","of":"fd1707763c","why":"A routine claim by one side about combat, so the weight is minimal."}
-{"id":"op-7134f7e275","of":"f5f34e08e3","why":"A humanitarian project protecting civilians without effect on the course of the war."}
-{"id":"genstaff-c416e70003","of":"50c74d26e5","why":"A strike on a military-industrial facility on Russian territory is an escalation; the weight is moderate."}
-{"id":"mfa-ua-6d6c6489bf","of":"e78c759b8a","why":"Protecting cultural heritage is important but does not change the state of the war or the negotiations."}
-{"id":"bbc-ua-ef00186026","of":"6ae2f0588d","why":"A strike on a minibus that killed civilians is a serious escalation, so the weight is higher than for routine strikes."}
-{"id":"mod-ua-b31e08ed45","of":"4ed9878190","why":"An organisational news item about data security without effect on the course of the war."}
-{"id":"zelensky-bca7f51c69","of":"48046f576a","why":"This is an assessment without concrete actions, so the scale does not shift, although the tone is pessimistic."}
-{"id":"rada-f1cdad0ae2","of":"ed82272bad","why":"Financial aid is notable but by itself does not bring a ceasefire closer."}
-{"id":"koordshtab-055cd2f4ba","of":"9815931e27","why":"A meeting with families with no new exchanges or agreements, so it is neutral."}
-{"id":"genstaff-b747e54b57","of":"e036cd15ba","why":"A strike on a refinery deep inside Russia is an escalation, so the weight is moderate."}
 {"id":"bbc-ua-98bf0712c5","of":"95b4b03c42","why":"Mass civilian deaths from a strike sharply push negotiations further away, so the weight is high."}
-{"id":"gur-d9f20bf601","of":"409c194d10","why":"An ordinary combat episode that confirms fighting continues, so the weight is minimal."}
-{"id":"gur-962e2cff83","of":"ef24c0af05","why":"Promotional material about servicemen with no effect on negotiations or combat."}
-{"id":"mfa-ua-2c279c9b20","of":"a29749db96","why":"A statement with no concrete action; it concerns the war but does not tip the scales."}
-{"id":"koordshtab-a13c90c4d8","of":"df44eac999","why":"Work on return mechanisms, but without a concrete exchange or agreement."}
-{"id":"zelensky-58d584300a","of":"6c8db72610","why":"Sanctions are neutral by definition, but the package is notable."}
 {"id":"kremlin-77793ccea2","of":"45d89ec9cd","why":"A humanitarian gesture, but it is a claim by the Kremlin that is not confirmed by another source."}
-{"id":"op-0560bd8d45","of":"60d6fc0a77","why":"A diplomatic meeting without a change in the state of negotiations."}
-{"id":"ukrinform-a310c600f1","of":"c7933b3dc6","why":"Daily strikes on civilian cities are routine, but they push peace further away."}
-{"id":"mfa-ua-c8c8a120d1","of":"d0375d5948","why":"A declaration of intent without action."}
-{"id":"genstaff-a84557a666","of":"d5c3e3d561","why":"Daily summary statistics, an escalation at the front."}
-{"id":"zelensky-a987125db9","of":"14826e2b9a","why":"An initiative without a confirmed agreement, against the backdrop of massive strikes."}
 {"id":"mid-ru-4a30865061","of":"3b3a94e445","why":"Mutual accusations with no evidence in the text; routine rhetoric."}
 {"id":"ukrinform-ab4f899e7a","of":"5d12b63d06","why":"Several events, including mass casualties in Zaporizhzhia, which push peace further away."}
-{"id":"zelensky-92e3fc3ff7","of":"8d69a88654","why":"A deadly terrorist attack, an escalatory factor."}
-{"id":"op-fc371a6f11","of":"eb3e63d49a","why":"High-level contact, but without concrete agreements."}
-{"id":"op-b3f127f272","of":"655dfd686e","why":"Directions and tasks are set, but no completed actions are reported."}
 {"id":"mod-ru-b11dc7a504","of":"e94798ab43","why":"A routine claim about fighting, with no change in the situation."}
-{"id":"genstaff-06350b8f08","of":"27c5a0c6d8","why":"Statistics with no change in the situation at the front."}
-{"id":"ukrinform-482d46fe15","of":"395ae59e1a","why":"Commemorative material with no effect on negotiations."}
-{"id":"genstaff-be95373265","of":"300e64349f","why":"A ceremonial greeting with no action, so it is neutral."}
-{"id":"gur-978cbe0a4d","of":"5cb29d0358","why":"A ceremonial greeting with no action, so it is neutral and of low weight."}
-{"id":"mod-ua-6538f0e152","of":"40424657e4","why":"A holiday statement with no new action, so the scales do not move."}
-{"id":"koordshtab-211250470d","of":"4682623622","why":"A ceremonial tribute referring to past returns; there is no new agreement."}
-{"id":"bbc-ua-6de785d445","of":"910865c848","why":"A deadly attack in the rear raises tension, but so far it is only a question without confirmed details."}
-{"id":"rada-bbe3d1c90e","of":"d1ac311397","why":"A general holiday statement with no consequences for negotiations or combat."}
-{"id":"sbu-5f890d65dd","of":"3830c56cd8","why":"A holiday greeting with no action, so it is neutral."}
 {"id":"ap-7c6dbbb5ad","of":"c8f1d1882a","why":"Holiday truces are a short pause, and the invitation is a gesture without an agreement, so it is neutral."}
-{"id":"ukrinform-b28a4c4aad","of":"288391ee58","why":"A daily summary of active fighting; routine with a small weight."}
-{"id":"op-8f907526e4","of":"6fc5cda3d4","why":"An award ceremony is neutral news and does not tip the scales."}
-{"id":"mfa-ua-5aa8bfc439","of":"07507f4eb1","why":"The sanctions pressure the financing of the war but are not in themselves a step toward peace, so they are neutral."}
-{"id":"ukrinform-6f1983d512","of":"e071d18c7c","why":"A strike on military production deep inside Russia is an escalation, although this is still an unverified report."}
-{"id":"bbc-ua-2a33c41103","of":"6c312ced2d","why":"A missile strike on energy infrastructure is an escalation with notable consequences."}
-{"id":"osce-dccdbdf30d","of":"0c91a7b9bd","why":"The killing of an official in occupied territory is an escalatory event, but the information has not yet been confirmed."}
-{"id":"sbu-ff5e3f1345","of":"2adc4bbfce","why":"Statistics on enemy losses from one side without independent verification; they show that fighting continues."}
-{"id":"zelensky-2552443fc7","of":"a390a383d9","why":"Mass civilian deaths from strikes on transport are an escalation that sharply pushes peace further away."}
-{"id":"mod-ua-ba62d80581","of":"a7139b054f","why":"A financial and legal news item with no effect on negotiations or combat."}
-{"id":"zelensky-9c7462d138","of":"25222927b1","why":"It consists mainly of statements and assessments without a new action, so it is neutral."}
-{"id":"gur-8820ff7800","of":"0a6940a59a","why":"It describes training without a combat result and without consequences for the negotiations."}
-{"id":"mod-ru-81ccdf150f","of":"b1295f3289","why":"It is an award ceremony by one side without an action that brings peace closer, so it is neutral."}
-{"id":"mfa-ua-25a7aea442","of":"e937176de6","why":"It is a legal procedure on compensation for damage that has no effect on a ceasefire."}
-{"id":"mfa-ua-0354c3c7fc","of":"31e35a7fc1","why":"It is a ritual statement without action, so it is neutral and carries little weight."}
-{"id":"op-53746001d4","of":"a2633d958b","why":"It is a diplomatic contact without a specific agreement, so it is neutral."}
-{"id":"zelensky-01f5aa3e3d","of":"b0dc1bb1c1","why":"It is an assessment and a statement of intentions without a concrete action, so it is neutral."}
-{"id":"zelensky-b84a8e825e","of":"cd7b273532","why":"Support for an unconditional ceasefire along the line of contact is important, but without action by Russia it remains a statement, so it is neutral."}
-{"id":"mod-ua-3a67d82e92","of":"b679b8c5c4","why":"It is economic regulation of the defence industry with no effect on the war or the negotiations."}
-{"id":"ukrinform-dfecc069ee","of":"18f7ffcdb7","why":"The attack on civilian transport with deaths pushes peace away, but this is one passenger's account of an already known episode."}
-{"id":"zelensky-4d8fd40d45","of":"b7946c4ba5","why":"It is a conversation between two leaders without a concrete agreement or action on ending the war, so the scale does not move."}
-{"id":"ukrinform-7252026543","of":"492c9f6b8c","why":"Mass daily attacks on cities and energy infrastructure push peace away."}
 {"id":"mfa-ua-ecbdd3a82e","of":"00d4070363","why":"The rise in civilian casualties and new strikes indicate escalation."}
 {"id":"osce-344fcd16ef","of":"6e5df2a4ec","why":"The start of force disengagement recorded by the OSCE is a concrete de-escalation step on the ground, although its sustainability still has to be seen."}
-{"id":"mod-ru-75f4d1be46","of":"9fae33e3a4","why":"It is a ritual statement without any action, so the scale does not move."}
-{"id":"genstaff-671220a2a5","of":"cad37a218b","why":"It is a daily report on combat operations and is routine in scale."}
-{"id":"ukrinform-e7f984f6c9","of":"119415f36e","why":"It is a digest of several topics, the main one being a strike on a Russian military plant."}
-{"id":"mod-ru-c708378e7d","of":"aac36f840c","why":"It is a combat claim by one side about strikes that pushes negotiations back, and its accuracy has not been confirmed."}
-{"id":"genstaff-5f62bb8d03","of":"2a2dd939db","why":"It is summary statistics without new actions, so the scale does not move."}
-{"id":"genstaff-c273f06652","of":"cad37a218b","why":"A daily General Staff report on combat operations, routine in scale."}
-{"id":"rada-7ad05ce8e1","of":"575f52c737","why":"A ritual statement without any action."}
-{"id":"mid-ru-55eb84a1b1","of":"6cf2387bba","why":"It consists of claims by the Russian side about casualties from strikes that describe escalation, and their accuracy has not been confirmed."}
-{"id":"mod-ua-5c5c4b355f","of":"6aae25b15d","why":"It is internal financial support for the defence industry, which by itself does not shift the negotiations."}
-{"id":"gur-57841f7b30","of":"b43fd3bd39","why":"It is an educational and informational topic related to the war, but it does not change the situation in the negotiations."}
-{"id":"bbc-ua-f4ba43cbed","of":"bdbec9eb5d","why":"It is an important signal of pressure on the negotiations, but without a concrete agreement or action, so the scale does not move."}
 {"id":"zelensky-b35b80e82d","of":"8b4880178b","why":"The summary of a week of mass strikes pushes peace away, although the statement also contains a political message."}
 {"id":"ukrinform-ba419049ec","of":"09fc0adbba","why":"The sabotage in the rear is described by one side without verification, so it carries little weight."}
-{"id":"gur-99a69c0b18","of":"41b94ec34a","why":"It is military activity that does not change the negotiating situation, so the scale does not move."}
-{"id":"mod-ru-9c24704e31","of":"c23db10dc4","why":"The Russian Defence Ministry's weekly review presents an advance and strikes on the rear as successes, which pushes peace away, and the ministry's claims are unverified."}
-{"id":"zelensky-2a2a329187","of":"747b22fa12","why":"It is only a discussion of a proposal without a concluded agreement, so it is neutral."}
-{"id":"zelensky-cbeae1c1ad","of":"c51e25efd1","why":"It is coordination of positions and statements without a concrete action, so it is neutral."}
-{"id":"genstaff-5ccdc4b442","of":"0afc327e08","why":"Strikes on drone, missile and fuel plants in Russia intensify escalation and push peace away."}
-{"id":"mfa-ua-9f50d35585","of":"edc37f2546","why":"It is a statement on a war-related topic without action, so it is neutral."}
-{"id":"ukrinform-b97f20a6df","of":"f2340d6602","why":"The strike on a civilian medical facility with wounded people pushes peace away."}
-{"id":"gur-f7cf13d4a3","of":"7fa1e7d112","why":"It is an internal picture of occupying forces that does not change the negotiating situation, so it is neutral."}
-{"id":"mod-ru-c12b848f9c","of":"c50ce7aec9","why":"It is ritual propaganda material without action, so it is neutral."}
-{"id":"genstaff-9978ae995a","of":"8881916dd0","why":"It is daily statistics on combat operations, routine but of high intensity."}
-{"id":"ukrinform-b30e07cb04","of":"3aacbe242a","why":"Aid and EU accession issues do not shift the balance between peace and war."}
-{"id":"mod-ru-d05c81aa85","of":"0e56752e04","why":"It is a propaganda publication about strike operations and is routine."}
-{"id":"genstaff-4e36654ee7","of":"c4ee25ff21","why":"It is daily statistics on losses and is routine."}
-{"id":"bbc-ua-116333a3a5","of":"82d5a318b8","why":"This is an analytical piece without a news event, so it is neutral."}
-{"id":"ukrinform-8679a245bf","of":"cb7e044674","why":"A strike on civilian infrastructure that killed a person pushes peace further away."}
-{"id":"rada-95511a04d5","of":"575f52c737","why":"A ritual statement without any action."}
-{"id":"gur-93ace64ef5","of":"f874950633","why":"Exposing a financial network that evades sanctions does not change the negotiating situation, so it is neutral."}
-{"id":"genstaff-be4e7d17dd","of":"946fd22fa3","why":"A massive night attack with hits pushes peace further away."}
-{"id":"eu-council-1a2e3dc930","of":"e99d9eb6ee","why":"Sanctions without a negotiating move are neutral."}
-{"id":"reuters-b479a4e923","of":"804f54843b","why":"The trade in Russian diesel concerns sanctions but does not by itself tip the scales."}
-{"id":"sbu-704c606fe8","of":"fecc643863","why":"A counterintelligence operation that does not change the negotiating situation is neutral."}
-{"id":"mod-ua-d382b45acd","of":"91cd21ad7d","why":"A statement about industrial capacity and funding, without any action, is neutral."}
 {"id":"kremlin-3fa65ac17b","of":"0ca0b84391","why":"This is a list of questions and answers without a concrete decision, so the weight is low."}
 {"id":"mfa-ua-36f04756b7","of":"640d2bf731","why":"Support for veterans and cultural events does not tilt the scale toward peace or war."}
 {"id":"ukrinform-ff4ae280e6","of":"84a7483d7d","why":"This is a criminal case with no impact on negotiations or combat."}
@@ -1512,11 +1333,11 @@
 {"id":"zelensky-f010c69fdc","of":"c59857bc16","why":"This is concrete work on security guarantees within a settlement, but the documents are not yet signed, so the weight is moderate."}
 {"id":"bbc-9008fe9d42","of":"d0545f1a6f","why":"This is a disputed accusation and a denial without action, so the scale does not move."}
 {"id":"koordshtab-b9c948746a","of":"bb6d18ee0f","why":"This is information work with families, without results of exchanges or negotiations."}
-{"id":"mod-ru-6bdba681b4","of":"4848f9ced6","why":"This is a short-term pause declared unilaterally, so it only partly tilts the scale."}
 {"id":"genstaff-ab248b9c57","of":"8a4a956422","why":"A strike on military-industrial production widens the war, although the consequences are not yet known."}
 {"id":"mfa-ua-b938ae2ad7","of":"926e74b6c1","why":"This is support for statements and sanctions, without action on negotiations."}
 {"id":"politics-ua-e4118db957","of":"46fa4dfe20","why":"A statistical review without any actions by the parties."}
 {"id":"sbu-75857e568b","of":"bf25b81847","why":"This is a court ruling on a spy, which does not shift negotiations."}
+{"id":"ukrinform-51958193ad","of":"005b8c7a46","why":"This is a unilateral declaration of holiday pauses without control mechanisms, so it only partly shifts the scale."}
 {"id":"koordshtab-dea417a1c7","of":"bb6d18ee0f","why":"This is information work with families of prisoners, without results of exchanges or negotiations."}
 {"id":"zelensky-f8b499579a","of":"1925479d1c","why":"This is a greeting and humanitarian aid, which do not tilt the scale."}
 {"id":"mid-ru-526b7b281f","of":"e31e933496","why":"Attendance at a summit with no announced negotiations does not move the scale."}
@@ -1553,26 +1374,26 @@
 {"id":"gur-6491064830","of":"455a22d5e4","why":"A routine post with no military or political action."}
 {"id":"politics-ua-86a6fa319c","of":"40c4e5fa4c","why":"An internal parliamentary step with no link to negotiations or the front."}
 {"id":"zelensky-8fbc4ace89","of":"01974e7003","why":"The expansion of long-range strike means and new operations points to the continuation of the war rather than to negotiations."}
+{"id":"bbc-ua-1b2bf9785c","of":"95cf9555ae","why":"A real action returning people on a large scale, but not yet a ceasefire."}
 {"id":"mod-ru-668ce0ec51","of":"19c62bd166","why":"A everyday social measure for military personnel with no effect on the war or negotiations."}
 {"id":"mfa-ua-f4fd1c3ee6","of":"90c6ea6e70","why":"Financial assistance that by itself does not move the scales."}
 {"id":"ukrinform-ed3d686174","of":"f75d3d4ec1","why":"A strike on residential buildings pushes peace away, and the weight is moderate given the scale of a single strike."}
-{"id":"koordshtab-c3658c9026","of":"9bce78cb99","why":"A completed exchange based on negotiations is a real step towards a lasting settlement, but it is limited to one stage."}
 {"id":"mfa-ua-3ed9ccae30","of":"1b3751c5bf","why":"A reaction to a report with no actions, so the scales do not shift."}
 {"id":"ukrinform-b31c11186a","of":"3e5dcfdd00","why":"Financial assistance without a shift toward a ceasefire, so it is neutral with a low weight."}
 {"id":"rada-2c1acecf2d","of":"e63ecefbca","why":"Political statements and discussions with no actions that shift negotiations, so it is neutral."}
 {"id":"ukrinform-368fd0e860","of":"8dd47bf9d3","why":"An illustration of the same exchange, routine with a weight of 1."}
 {"id":"nato-38fa1571c1","of":"63190940d0","why":"These are consultations with no recorded decisions, so the scales do not move."}
+{"id":"zelensky-4502ee746f","of":"dcf90aba39","why":"Statements of support and plans without a concrete agreement, so neutral with noticeable weight."}
 {"id":"op-2f648f1072","of":"0e7e61a06d","why":"Expecting the second stage of the exchange without the action itself, so it leans slightly toward peace."}
 {"id":"mfa-ua-51b79dad14","of":"cda7c15831","why":"A diplomatic meeting with no concrete step toward negotiations, so it is neutral."}
 {"id":"mfa-ua-3f6d348ee7","of":"9bbcc6ac1b","why":"Informing partners about the consequences of aggression without any action on peace, so it is neutral."}
 {"id":"op-c05bb269a9","of":"e8fa30a2da","why":"This is a real action in a prisoner exchange, although so far only one stage has taken place."}
 {"id":"tass-45c6d5889e","of":"2bacb13467","why":"Only a claim by the Russian foreign minister with no actions, so it is neutral with a low weight."}
-{"id":"zelensky-f9c17a68f7","of":"95613ed9ce","why":"The English-language version of the same statement, neutral with noticeable weight."}
 {"id":"mod-ru-a1453ba1c5","of":"5b6eebc8ea","why":"A ritual military publication with no action, so it is neutral with a weight of 1."}
 {"id":"genstaff-9a35c67e09","of":"0de09296a2","why":"A daily summary of intense combat, which is routine, with a weight of 1."}
+{"id":"zelensky-c78cf328bf","of":"99547f01a9","why":"A massed strike during diplomatic efforts pushes peace away; the weight is noticeable."}
 {"id":"ukrinform-0d8275faee","of":"3b9d0e7fcb","why":"A combined digest of various events, so it is neutral with a weight of 1."}
 {"id":"politics-en-904f4c3e1f","of":"ce9dd2efcc","why":"A legal conclusion with no action on peace, so it is neutral."}
-{"id":"bbc-ua-df334d049b","of":"e9b12608fd","why":"The same strike on Kyiv as in Zelenskyy's statement, weight 3."}
 {"id":"politics-ua-e02afcc836","of":"2a7a0e9fca","why":"This is a reaction to a political statement without action, so it is neutral."}
 {"id":"mod-ru-442e73db5e","of":"558d66e0c8","why":"This reports a combat strike, but the claim comes from the Russian Defence Ministry without verification, so its weight is 1."}
 {"id":"ap-0376cd0f70","of":"7b425dd8b2","why":"This is only an assessment without action, and it concerns the negotiating positions of both sides."}
@@ -1589,8 +1410,8 @@
 {"id":"koordshtab-f437bce86d","of":"c65f6932f7","why":"This is a social activity for families that does not concern negotiations or combat."}
 {"id":"zelensky-127002363e","of":"40abe3ef99","why":"This is a negotiating position without a decision or action, so the scale does not shift."}
 {"id":"zelensky-3233a53d14","of":"2b9a890c61","why":"This concerns military aid that matters for protection against strikes, but on its own it does not shift the scales."}
-{"id":"bbc-ua-e4da1a1c54","of":"d441109fa2","why":"A prisoner exchange with mediators taking part is a real action that brings a humanitarian settlement closer."}
 {"id":"kremlin-42a3744b5c","of":"3b1a8834ad","why":"This restates Kremlin positions without a new agreement or action, so the scale does not shift."}
+{"id":"politics-ua-3fd0986f6d","of":"5500348f9c","why":"This is the same event as the prisoner exchange with the participation of American envoys."}
 {"id":"nato-f67457eea1","of":"b20a68b4cc","why":"This is a general discussion without decisions."}
 {"id":"mfa-ua-58f52bef4a","of":"0b495c89a1","why":"This is a diplomatic meeting without a specific decision, so the scale does not shift."}
 {"id":"interfax-ua-61364c0bbd","of":"903c0853b1","why":"This is participation in a support coalition without a new decision."}
@@ -1603,6 +1424,7 @@
 {"id":"osce-2e042759ab","of":"8013419b8d","why":"The report records a rising threat to civilians, which pushes peace further away."}
 {"id":"gur-11e55b5907","of":"2ef78fe65b","why":"This is a routine video of an assault, with minimal effect on the scales."}
 {"id":"mod-ua-9ac11cf468","of":"5338bb8c7b","why":"This is defence cooperation without a direct impact on negotiations."}
+{"id":"rada-aee7cd48b5","of":"1526bf2e5e","why":"A real prisoner exchange that shifts the scale toward peace, although this is only a stage."}
 {"id":"mfa-ua-08920acd0a","of":"b19eb6f5c0","why":"This is a discussion without specific agreements."}
 {"id":"mid-ru-ad13bc2cdb","of":"3e994a0065","why":"This statement shifts blame without any action, so it is neutral."}
 {"id":"politics-ua-8ac54e022d","of":"33075d9bf5","why":"This is a hope without a date or agreement; the negotiations topic is important, but there is no action."}
@@ -1611,7 +1433,6 @@
 {"id":"op-6b3b8f5e1f","of":"39d1b580ed","why":"Defensive support, not negotiations."}
 {"id":"ukrinform-8584eee2b0","of":"9901bc2357","why":"The agreements on exchanges and the announced next round of talks move towards a settlement, but for now these are only plans."}
 {"id":"ap-8d89761ed5","of":"8067d07d73","why":"A political dispute without any negotiating action."}
-{"id":"ap-d60f2592d1","of":"1296c0f46b","why":"A repeat of the same exchange."}
 {"id":"op-1c5ac7d262","of":"dc3f1ee4d4","why":"A meeting with no concrete decisions stated in the text."}
 {"id":"bbc-775d341f64","of":"c14dc5f41a","why":"Recruiting foreigners does not directly tip the scale towards peace or war."}
 {"id":"bbc-ua-df7dd46903","of":"725a2a9399","why":"The presence of US envoys shows contact with the negotiating process, but it is not an agreement."}
@@ -1648,10 +1469,10 @@
 {"id":"kremlin-c66bd9c1ab","of":"5a25b76bb4","why":"A truce is mentioned only in a journalists' question without a confirmed decision, so it is neutral."}
 {"id":"eu-council-946a37879d","of":"7144158e3e","why":"A meeting of EU leadership with no visible result for a settlement."}
 {"id":"eu-council-a19ae986e4","of":"6c417a0c65","why":"Sanctions count as neutral steps that pressure Russia, but they do not by themselves move peace talks."}
-{"id":"ukrinform-0d0bd68c99","of":"701974123e","why":"Financial and defence aid is neutral, with no shift toward either peace or war."}
 {"id":"interfax-ua-1630491055","of":"25a05ed96e","why":"Financial aid supports defence, but on its own it neither brings talks closer nor pushes them away."}
 {"id":"ap-186a291f4c","of":"a700ee8ea1","why":"A report on the consequences of the war, with no actions that shift the balance toward peace or war."}
 {"id":"koordshtab-bb2deaf3c9","of":"08aa787699","why":"A prisoner exchange genuinely reduces human losses, but this is only photo material about a stage that has already taken place, so the weight is moderate."}
+{"id":"op-2b7efc75cc","of":"e38c11ee02","why":"Defence and financing cooperation is neutral for negotiations, so the weight is moderate."}
 {"id":"reuters-cb531f89e1","of":"d246204eae","why":"Sanctions are a tool of pressure, but the news itself does not change the path to settlement."}
 {"id":"mod-ua-7a8ff4ed15","of":"a541fe8975","why":"Logistical streamlining in the army does not tip the scales toward peace or war."}
 {"id":"gur-e2ec98fe52","of":"cdf5605451","why":"Strikes on occupiers' logistics are part of combat operations, so the weight is low because this is routine reporting."}
@@ -1659,11 +1480,11 @@
 {"id":"bbc-ua-9af880e432","of":"38f48b157e","why":"These are only plans without concrete steps, so the weight is low."}
 {"id":"sbu-969e0047a6","of":"6b5ec4210c","why":"A ceremonial statement with no action, so it is only neutral."}
 {"id":"genstaff-cd278c929a","of":"016f36cb38","why":"A strike on a key defence-industry plant would have a serious impact on Russian weaponry, but the data come from the Ukrainian side without independent confirmation."}
-{"id":"kremlin-15db6b24d3","of":"ac5d6a0c5a","why":"A statement about continuing the offensive and holding the initiative, with no step toward talks, pushes peace further away."}
 {"id":"ukrinform-3e169882e3","of":"434e7b79ac","why":"A signal of escalatory rhetoric, but the source is unpublished and the information has not been officially confirmed."}
 {"id":"bbc-ua-a3499b5df7","of":"9e8b537bf5","why":"This is a columnist's opinion rather than an action by the parties, so the weight is minimal."}
 {"id":"kremlin-075f2df913","of":"7e9caa23dc","why":"A prisoner exchange is a real step toward settlement, but this is a Russian-sourced report about an event that has already taken place."}
 {"id":"kremlin-ce4704c581","of":"3f8d6739e9","why":"The awards on their own do not change the course of the war."}
+{"id":"mid-ru-54ab22e952","of":"886e6527d5","why":"Claims of advances and a course toward achieving the operation's goals, without steps toward peace, push peace away."}
 {"id":"koordshtab-8a5d240a62","of":"315d35a999","why":"An information meeting with families, with no concrete result from negotiations."}
 {"id":"zelensky-d6895c2542","of":"112bad6b0f","why":"Funding and defence assistance are important, but by their nature they are not a step toward a ceasefire."}
 {"id":"interfax-ua-a44061a384","of":"44398d24ff","why":"A statement on the urgency of talks with no action by the parties, so it is neutral."}
@@ -1701,6 +1522,7 @@
 {"id":"eu-council-cd85f10f36","of":"6369f7a8f7","why":"Advancing accession is important for Ukraine, but it does not directly bring a ceasefire closer."}
 {"id":"reuters-0de52da141","of":"9866108073","why":"A report on recruiting foreigners without a decision or action that shifts the scales; the weight is low."}
 {"id":"eu-council-7215a9b595","of":"68ac726b2b","why":"The EU accession process matters for the future but is not a ceasefire."}
+{"id":"iaea-f2f94690ed","of":"8881bd3b85","why":"A statement by an international organisation on nuclear safety without action, so the scale does not shift."}
 {"id":"mod-ua-247df9bb04","of":"8d3516e479","why":"An internal defence procedure with no effect on negotiations or combat."}
 {"id":"ukrinform-fa41404da3","of":"ee35b0fda6","why":"A routine strike on a city that pushes peace away."}
 {"id":"osce-3c41832054","of":"c46e029962","why":"Regional security cooperation, but not directly linked to ending the war; the weight is low."}
@@ -1739,7 +1561,7 @@
 {"id":"genstaff-0cfb7bace6","of":"f608e16401","why":"Daily summary statistics on combat operations, so the weight is routine."}
 {"id":"ukrinform-0ff5da2639","of":"a5cd3d0b45","why":"A possible meeting has not yet taken place, so the pan is neutral."}
 {"id":"mid-ru-6e86a1d87a","of":"d76b024742","why":"Rhetoric without action, so the weight is low."}
-{"id":"reuters-4e2ed1341c","of":"b2191216e4","why":"An internal political event that does not shift the negotiations."}
+{"id":"tass-07d10a17c7","of":"b2191216e4","why":"A domestic political event that does not shift negotiations."}
 {"id":"un-press-f9ddb1d6fb","of":"44de56f797","why":"A rise in civilian deaths moves peace further away."}
 {"id":"reuters-9d01c1de4a","of":"13396789a3","why":"This is a one-sided accusation without verification, so the pan is neutral."}
 {"id":"interfax-ua-af56d36f93","of":"728a7f97f6","why":"According to media reports, this is an internal diplomatic dispute with no action that brings peace closer or pushes it further away."}
@@ -1760,16 +1582,16 @@
 {"id":"tass-9ea1854997","of":"30cbfbff3b","why":"Strikes on rear transport and energy facilities move peace further away; the claim comes from the Russian side and is unverified."}
 {"id":"gur-ffe9cf9b65","of":"1975b599d2","why":"The award ceremony is a ritual event with no impact on the course of the war."}
 {"id":"ukrinform-612a7825f1","of":"4b0f499f15","why":"Sanctions and tariffs pressure Russia's economy but do not by themselves change the course of negotiations."}
-{"id":"mod-ua-cc2dd0f114","of":"d6bd694956","why":"A strike on a fuel refinery intensifies the war, and the reporting side is a party to the conflict."}
-{"id":"reuters-034e4b2961","of":"390ccb28e1","why":"Strikes on civilian vessels near NATO territory escalate the situation in the region."}
 {"id":"mod-ru-78f1dac4d4","of":"a8106e4641","why":"The description of artillery support for the offensive moves peace further away, but it is a routine propaganda message."}
 {"id":"genstaff-4e643603a7","of":"6a728f0bb6","why":"A strike on a drone base is an escalation, and the claim is one-sided."}
 {"id":"mod-ua-3987ed89d7","of":"4578b70908","why":"A personnel decision within the ministry, with no impact on the negotiations or combat operations."}
+{"id":"reuters-b8d9a4d8ff","of":"0e917f936e","why":"The same event as the strike on Ilsky, an escalation."}
 {"id":"sbu-31cb189204","of":"62e7f1eb30","why":"An internal personnel and criminal case, a road accident with a death, with no effect on the war or on negotiations."}
 {"id":"mfa-ua-6d862767c4","of":"d904bb3af5","why":"Strikes on cultural heritage sites are an escalation, but the statement itself does not change negotiating positions."}
 {"id":"tass-2d5a571a9c","of":"7b0be5a8b4","why":"A strike on an electrical substation moves peace further away; only one headline confirms the event."}
 {"id":"gur-7db4206ee6","of":"578e85a61b","why":"Promotional material with no action affecting the war or negotiations."}
 {"id":"ap-97ccbe5ba6","of":"0b219464ae","why":"Court prosecution does not shift negotiations; the event is linked to the war only indirectly."}
+{"id":"bbc-19d5fb45d9","of":"151c3d9bae","why":"An escalation involving a NATO member; the accusation has not yet been independently confirmed."}
 {"id":"tass-173373e48a","of":"c07fc01ef9","why":"Military aid without changing the negotiating situation."}
 {"id":"ukrinform-570beecb00","of":"824d8201b7","why":"Military cooperation without an effect on a ceasefire."}
 {"id":"mod-ru-bf68a7c2be","of":"3ee790ab12","why":"An ideological statement with no action, so it is neutral and carries very low weight."}
@@ -1813,6 +1635,7 @@
 {"id":"mod-ru-e70655fc67","of":"203e5f79ae","why":"It is a combat claim by one of the sides about a strike on an infrastructure facility."}
 {"id":"interfax-ua-4f1028c985","of":"8b0ae5e1f7","why":"People were injured by strikes, but it is a local and routine piece of news."}
 {"id":"genstaff-5b44fc59ef","of":"5680d399d3","why":"It is the daily combat summary, which is routine."}
+{"id":"ukrinform-ec9f9ad077","of":"5adeb57562","why":"Strikes on the Kerch Bridge escalate the war, and the US assessment of no readiness for a deal does not change the situation in favour of peace."}
 {"id":"genstaff-4db6cf666a","of":"0c63d77093","why":"Daily casualty statistics reflect the continuation of hostilities, so the weight is low."}
 {"id":"bbc-ua-a3e4559d44","of":"c8665314b1","why":"It is a domestic political topic that does not change the prospects for a deal."}
 {"id":"ukrinform-8528974631","of":"792137d114","why":"It is a personal decision and rhetoric with no actions on negotiations, so the pan does not shift."}
@@ -1828,7 +1651,6 @@
 {"id":"reuters-ea11e99a77","of":"e72dd210cf","why":"It is a hostile hybrid action against a NATO country that raises tension, although it is not a combat action."}
 {"id":"interfax-ua-943fc7a7a1","of":"fbe2053d5f","why":"Ratings are domestic politics and neither bring a deal closer nor push it further away."}
 {"id":"ukrinform-83e9e98d6e","of":"c2c693f94f","why":"Strikes on Russian chemical and arms facilities are an escalation, although the source of the information is media reports."}
-{"id":"bbc-daffa6237b","of":"9d0ca5d12f","why":"Strikes on the Crimean Bridge escalate the war, and this is probably the same event as in the item about the Kerch Bridge."}
 {"id":"politics-ua-cbcf2ff629","of":"23087afbd3","why":"The poll on elections is domestic politics without an effect on negotiations."}
 {"id":"bbc-ua-6962bf4c33","of":"ac48d939bb","why":"The initiative is only being discussed and has no confirmed action, so the pan does not clearly move in either direction."}
 {"id":"zelensky-f5821d7a1e","of":"63df603693","why":"The protective measures are a response to strikes, but the reaction itself does not tilt the scales toward peace or war."}
@@ -1858,7 +1680,7 @@
 {"id":"ap-8cdb9ad1a8","of":"2c8c09dd3f","why":"Preparation for strikes on the logistical link with Crimea, but the news itself only describes the preparation."}
 {"id":"op-07f8829ad9","of":"025a60265f","why":"A daily roundup recording escalating strikes, with no decisions on peace."}
 {"id":"interfax-ua-f718f98b62","of":"ef84b7cac9","why":"A local strike with a wounded man, a routine event."}
-{"id":"zelensky-1ee6935a54","of":"fec96708a5","why":"A conversation and coordination without a concrete document or action on the negotiations, so neutral."}
+{"id":"op-ea55743977","of":"b61578b4ef","why":"The same conversation as in item 13, neutral."}
 {"id":"genstaff-c5c5c54ab2","of":"338b0ed5bb","why":"Daily statistics on active fighting, routine with signs of escalation."}
 {"id":"interfax-ua-27bfa8c123","of":"b2e8721d23","why":"A mass strike with casualties in a major city escalates the conflict."}
 {"id":"ukrinform-6a76fb8de3","of":"f750cf8273","why":"The digest is mainly about combat and strikes, and the domestic political item does not change the weight."}
@@ -1875,13 +1697,13 @@
 {"id":"reuters-5865008558","of":"0de1509a74","why":"Strikes on infrastructure; a claim from one side."}
 {"id":"ukrinform-f8b648b859","of":"0e9fe82ae7","why":"Military aid only as a request, without a decision or deliveries."}
 {"id":"bbc-ua-8ca0efd7a8","of":"9514ad1e04","why":"An assessment without a concrete action, from a former official."}
+{"id":"tass-edd83f8ec9","of":"7b88c2903e","why":"A strike on a logistics bridge; a statement from a Russian source."}
 {"id":"mod-ua-be9f00e4ae","of":"11d59b23f2","why":"Strengthening of defence with no effect on negotiations."}
 {"id":"bbc-ua-0965af5dac","of":"eafc801975","why":"Security guarantees matter for a settlement, but without details and actions it is hard to assess their direction."}
 {"id":"koordshtab-daa5552a5e","of":"f5bd54babe","why":"A working meeting and plans without concrete exchanges or results."}
 {"id":"sbu-1b35618302","of":"300e64349f","why":"A ritual congratulatory statement with no action."}
 {"id":"gur-7b50247a00","of":"b80689dac8","why":"An analytical assessment from one side, with no action."}
 {"id":"mfa-ua-3465e0fe1c","of":"7a49003d08","why":"A ritual greeting with no action."}
-{"id":"ukrinform-2f2f9f4188","of":"43787aa881","why":"A drone attack on a logistics route is an escalation, although it is not officially confirmed."}
 {"id":"zelensky-0a980ef1fa","of":"89479b8b80","why":"An escalatory act: a weapon was used against a target, changing the course of combat."}
 {"id":"tass-b6c86c1534","of":"23b51c5d5a","why":"A statement by a former foreign minister, reported by TASS, with no action."}
 {"id":"interfax-ua-39a05dab1b","of":"3deccecb74","why":"A strike on a city that caused casualties."}
@@ -1924,11 +1746,12 @@
 {"id":"bbc-80cd6461c4","of":"c5878eb489","why":"Intensifying strikes on bridges on the eve of the first Christmas truce is escalation, and the pause is not backed by an agreement."}
 {"id":"reuters-c39ca2853d","of":"f1848c7b71","why":"A ballistic strike on the capital that damages infrastructure and homes, with possible casualties, pushes peace further away, although such attacks are routine in this war."}
 {"id":"tass-c0cc957304","of":"3186fa1a71","why":"Rhetoric without actions, which on its own does not shift the scales."}
+{"id":"interfax-ua-4ba378b565","of":"6951f39788","why":"Civilian casualties from a strike on the capital push peace away, but the event is local."}
 {"id":"tass-3e04dc1603","of":"162310519e","why":"An accusation without evidence in the text; the statement itself does not shift the scales."}
 {"id":"mod-ru-8342a9e81e","of":"ee23246e48","why":"A one-sided combat claim by the Russian Ministry of Defence, which indicates prolonged fighting."}
 {"id":"tass-599be2cb0c","of":"5461ee9946","why":"A claim by Russian authorities of a drone attack on Moscow, which is not confirmed in the text."}
 {"id":"genstaff-279de6ade6","of":"1fd8ceaf5d","why":"A daily update of Russian losses, routine."}
-{"id":"ukrinform-c24355f90e","of":"9acf5d2f9b","why":"A series of strikes on civilian cities with casualties."}
+{"id":"ukrinform-f98fbbbe87","of":"2ac2586a63","why":"A missile strike on residential areas with deaths pushes peace away."}
 {"id":"genstaff-34f02187e6","of":"7168c23fd5","why":"A daily operational report."}
 {"id":"tass-d64f36b5a8","of":"012fbe2b4a","why":"A statement by a Russian deputy with no action behind it, so it does not by itself move the scales."}
 {"id":"rada-da71aa6012","of":"f1078f507b","why":"The bills are only under committee consideration, with no decisions yet taken."}
@@ -1940,8 +1763,210 @@
 {"id":"ukrinform-fc42409f7f","of":"52a90b68f3","why":"A strike on city infrastructure affecting thousands of residents; a notable event, but local."}
 {"id":"ukrinform-32cd53a407","of":"092d2cf36f","why":"The death of a civilian and the destruction of residential buildings move peace further away, but this is one episode within a wider attack."}
 {"id":"koordshtab-c639d57cbd","of":"0565544b39","why":"This is information provided to families without a concrete step on an exchange or release, so the scale does not move."}
-{"id":"zelensky-65eb08903c","of":"3a37e3383b","why":"A massive attack on cities and energy infrastructure, taking place against an agreed ceasefire, strongly moves peace further away; the data are according to the president."}
 {"id":"bbc-ua-11a8fd97c6","of":"361ecb0e38","why":"An unconfirmed investigation relying on anonymous sources; if confirmed it would be an escalation, but for now the scale does not move."}
 {"id":"ukrinform-53f563e4df","of":"53b0b73960","why":"A missile strike on a city that damaged a kindergarten territory without casualties; a notable event, but not a turning point."}
+{"id":"bbc-af5ddbcad4","of":"2692a66bd7","why":"Mass casualties on the eve of the agreed ceasefire strongly push peace away."}
 {"id":"ukrinform-c6af109766","of":"0302e36891","why":"A personnel change in a political grouping, without specific decisions on aid or negotiations."}
 {"id":"mod-ru-dafa00ab55","of":"471d584db5","why":"An official claim of strikes across 142 districts of Ukraine, indicating that hostilities continue; the claimed figures have not been verified."}
+{"id":"rada-f7879a429c","of":"e1606f298f","why":"Defence funding matters for the war, but the law itself neither brings closer nor pushes away negotiations."}
+{"id":"sbu-69d5c849a5","of":"dafcfb9505","why":"Legal steps on war crimes do not change the course of the war."}
+{"id":"genstaff-74011b5117","of":"7d2b499cfe","why":"Strikes on the enemy's logistics are an escalation, not a step toward peace."}
+{"id":"kremlin-66f137c6ab","of":"d9f5daf08e","why":"A briefing without decisions; negotiation topics are mentioned but no actions."}
+{"id":"bbc-ua-b270091999","of":"2d47ff18c9","why":"A corruption case in domestic politics that does not directly affect negotiations."}
+{"id":"koordshtab-0771a90441","of":"0930eff2e9","why":"An information meeting without a concrete exchange or decision."}
+{"id":"reuters-ed33534268","of":"903b424ad4","why":"A conditional statement about a truce without action, so neutral."}
+{"id":"sbu-aa7cbfb0ff","of":"ec226e61a3","why":"A court ruling on war crimes that does not change the negotiation situation."}
+{"id":"mod-ua-acb9910d8e","of":"552a6c9e75","why":"An internal military procedure without impact on negotiations."}
+{"id":"zelensky-60dfc2abe5","of":"2b3d5bfc06","why":"Support and solidarity without concrete decisions."}
+{"id":"bbc-568ed86c03","of":"1dca6983d9","why":"Damage to housing and a children's facility from the strike; an escalation."}
+{"id":"interfax-ua-10b717aace","of":"cb2934f0f2","why":"A conversation about defence needs without a concrete decision."}
+{"id":"reuters-afb3720df0","of":"4632eb34dd","why":"Economic pressure on Russia, but by itself it does not shift negotiations."}
+{"id":"koordshtab-709a808c47","of":"b38ff986d1","why":"A jubilee event with no action that changes the course of negotiations."}
+{"id":"bbc-ua-12c7d3c184","of":"d35f2c703e","why":"Analysis without decisions; it signals possible contacts but is not an action."}
+{"id":"kremlin-4a699b4650","of":"0fac644fa4","why":"A ritual event with no impact on negotiations."}
+{"id":"mfa-ua-6a21e08f39","of":"1ece9b5f7b","why":"The European path matters for support, but this is not a negotiation to end the war."}
+{"id":"gur-09aabacfb0","of":"303d50bce2","why":"A strike on the enemy's logistics; the reports of panic are presented as HUR data without independent confirmation."}
+{"id":"reuters-8d17832e3d","of":"d81879b18d","why":"A strike on a foreign diplomatic mission in Kyiv is an escalation."}
+{"id":"eu-b8158a88a5","of":"62d70dcec4","why":"Temporary ceasefires bring a pause in fighting closer, but this is not yet a lasting peace, so the weight is moderate."}
+{"id":"op-4299348447","of":"2cddc74557","why":"A diplomatic contact without a concrete agreement, so the scale does not move."}
+{"id":"mfa-ua-178ef00f7b","of":"17ede950a9","why":"A strike on a humanitarian organisation in the capital pushes peace further away and is a notable event."}
+{"id":"iaea-aab8c50b62","of":"e43c5cf8b6","why":"Only the headline of an IAEA statement; the statement itself does not change the state of negotiations or fighting."}
+{"id":"op-666597b2ae","of":"cac73483a5","why":"A massive attack on energy, bridges and cities on the eve of a pause, with human losses, pushes peace far away."}
+{"id":"reuters-d865ee637a","of":"f655a375c0","why":"A strike on the offices of a humanitarian organisation in Kyiv is an escalation and pushes peace away."}
+{"id":"zelensky-4c6a581969","of":"e617b69a7b","why":"Financial and social support does not tip the scale towards either peace or war."}
+{"id":"genstaff-752805e261","of":"947d266895","why":"A routine daily report of intense combat, but with no change in the situation."}
+{"id":"zelensky-c48bcb546d","of":"09986a0dc3","why":"The agreed truce and prisoner exchange are a step towards de-escalation, but it is a short-term pause and Russia has not yet confirmed it will observe it."}
+{"id":"politics-ua-bf97361e63","of":"df055fd42b","why":"The same business meeting, concerning economic measures in wartime."}
+{"id":"reuters-eb1b2159cd","of":"eed9018a33","why":"A cultural event, but it is tied to the consequences of a strike on a theatre and does not on its own tip the scale."}
+{"id":"reuters-578a922c2e","of":"cdfa21c7f7","why":"A technical detail about the station's safety, with no shift towards peace or war."}
+{"id":"tass-2394b2f182","of":"29e3a5b6ca","why":"An anonymous source without confirmation; it is a trial leak rather than an action, so the scale does not move."}
+{"id":"reuters-3558d3e834","of":"9caa528a28","why":"A statement of readiness without a signed extension; words, not action."}
+{"id":"mod-ru-6979b25293","of":"408c6a7418","why":"A propaganda story about one soldier and a statement by a Russian ministry, which by itself does not move the scale."}
+{"id":"genstaff-1f47fdff67","of":"883c217581","why":"Daily loss statistics, a routine that indicates hostilities are continuing."}
+{"id":"ukrinform-9a9d902854","of":"8aea7ff1c2","why":"A technical and logistical question about providing communications that concerns the war but does not move the scale."}
+{"id":"rada-7fd315bad2","of":"aef2e2d1ff","why":"A commemoration of a soldier's death; the event itself is routine but is linked to losses."}
+{"id":"bbc-ua-a1f128f138","of":"454946e513","why":"Intensified strikes on logistics infrastructure are an escalation, noticeable but not decisive."}
+{"id":"zelensky-f0f2694385","of":"be284e6f82","why":"The ceasefire in force and the agreed exchange are real steps, but strikes continue after a massive attack on the eve of the pause."}
+{"id":"mod-ua-d9118b9b51","of":"a7a3280cb9","why":"Technical and financial assistance that by itself does not move negotiations."}
+{"id":"koordshtab-dd4d6e4a86","of":"b51f1da32c","why":"A social event for families of prisoners, without impact on negotiations."}
+{"id":"mfa-ua-38617fe8cc","of":"156ecdf78e","why":"Accusations and escalatory rhetoric towards Belarus push negotiations away."}
+{"id":"ukrinform-7cb7268fe4","of":"7fcf1b6162","why":"A notable call and readiness for negotiations, but so far only a declaration without action by the parties."}
+{"id":"zelensky-ee69af2565","of":"3390b0ecc3","why":"Diplomatic contacts and a request for air defence, without a change in the course of the war."}
+{"id":"mod-ua-65856e4069","of":"b443527b9c","why":"Offensive operations and human losses push peace away."}
+{"id":"mfa-ua-3c9aa12dbc","of":"09b40e4660","why":"A positive reaction to a statement, but no action has followed yet."}
+{"id":"reuters-f25677076a","of":"0b006438c4","why":"Only a headline without details; the ceasefire topic is mentioned, but no actions are described."}
+{"id":"zelensky-fe20ea994a","of":"974fe21fa0","why":"The exchange of prisoners is a real action, but for the next 700 there are so far only plans."}
+{"id":"un-996529db43","of":"dc320416c3","why":"An emotional story without actions by the parties; minimal weight."}
+{"id":"koordshtab-879c071bf9","of":"e308754dae","why":"A question about negotiations, but without new decisions."}
+{"id":"bbc-92acdd42c6","of":"b21d338380","why":"A ceasefire is in force but temporary; minimal weight."}
+{"id":"zelensky-4b260330b7","of":"b0b27a2d2d","why":"Bilateral cooperation without direct impact on negotiations."}
+{"id":"rada-9ce82fbe5c","of":"0a64328163","why":"Domestic politics and defence funding without a change in negotiations."}
+{"id":"bbc-c585becafe","of":"6ddbb6a1dd","why":"The same event as above; it affects front-line drones, but this is the company's own statement."}
+{"id":"bbc-ua-549cb063aa","of":"812553e32d","why":"Strikes during the Christmas truce show that the ceasefire regime is not holding."}
+{"id":"genstaff-4e1fffcf8d","of":"c1912f3bd1","why":"A humanitarian action agreed between the parties, but not a political step towards peace."}
+{"id":"bbc-0c7dd5443f","of":"cfb166e745","why":"Refusal to extend the silence pushes a lasting ceasefire further away."}
+{"id":"koordshtab-2f40e8b83f","of":"a4aa5a0e2e","why":"Statistics without a specific agreement on an exchange."}
+{"id":"gur-a8b88fda89","of":"21c4449e2c","why":"A ritual greeting without any action."}
+{"id":"tass-262b9d82e3","of":"7af1717658","why":"Threatening rhetoric without action, but it fuels tension with NATO."}
+{"id":"interfax-ua-1d88118b07","of":"8bef448ea6","why":"A critical assessment without action; the motive is not stated in the text, so the weight is minimal."}
+{"id":"zelensky-44f5447037","of":"c91d111901","why":"A holiday address without action on peace or war."}
+{"id":"sbu-177a525a02","of":"7a49003d08","why":"A ritual greeting without action."}
+{"id":"mod-ru-a1f75006c2","of":"cebf272554","why":"Awards without impact on negotiations or combat operations."}
+{"id":"zelensky-96c4f2ee4f","of":"50e45cbe0d","why":"Military aid strengthens defence but does not change the negotiating situation."}
+{"id":"rada-f45eb4baab","of":"d45d7c2ff1","why":"A ritual address without action."}
+{"id":"reuters-683a62eed5","of":"282623167a","why":"An internal corruption case that does not shift negotiations."}
+{"id":"mod-ua-1dc3074232","of":"7a49003d08","why":"A ritual greeting without action."}
+{"id":"kremlin-891a783cb1","of":"01b8af93dc","why":"Rhetoric without action; such statements by themselves do not shift negotiations."}
+{"id":"mfa-ua-958fe24ae1","of":"7a49003d08","why":"A ritual greeting without action."}
+{"id":"bbc-47ac43ffc1","of":"e0767e369b","why":"The truce brought a tense Christmas quiet to Sumy, without signs of a lasting settlement."}
+{"id":"genstaff-8c4d644692","of":"df7106c586","why":"A daily summary showing that the truce is not stopping the fighting."}
+{"id":"tass-2f324f3092","of":"27f243dff1","why":"Rhetoric of mutual accusations without action."}
+{"id":"mid-ru-449010cd03","of":"c41f25cad1","why":"A list of claims and accusations without any action that would bring talks closer or push them further away."}
+{"id":"ukrinform-8c68f5d1e9","of":"aaffda6c69","why":"The return of bodies and US monitoring of the truce are real actions, but against the background of violations the weight is moderate."}
+{"id":"reuters-bc17458946","of":"3864fc236b","why":"A human interest story about the consequences of the war with no actions that shift negotiations or fighting, so the weight is minimal."}
+{"id":"tass-bf0a82551f","of":"03571b641b","why":"An accusation without consequences for negotiations; it does not change the situation at the front."}
+{"id":"mod-ru-d77ce7559f","of":"4770b3d101","why":"A propaganda news item without impact on the course of events."}
+{"id":"genstaff-c367cd8ca7","of":"490f26eed7","why":"Daily statistics on combat losses and continued assaults against the backdrop of a ceasefire regime."}
+{"id":"ukrinform-d647ecca48","of":"69714e6293","why":"A ritual wish for peace without any action, so it is neutral and low in weight."}
+{"id":"koordshtab-6fbce00fe8","of":"38287adea8","why":"An emotional appeal without a specific action on an exchange."}
+{"id":"reuters-3a68ebd79e","of":"4ba9fc48ac","why":"The holiday truce reduces fire, but the soldiers themselves call it temporary, so the pan barely moves."}
+{"id":"rada-63024083ad","of":"fced8ccb86","why":"A ritual statement without impact on negotiations."}
+{"id":"gur-4f6b087f08","of":"a4ffaea21c","why":"A greeting without actions that would shift the scales."}
+{"id":"mod-ua-c45c2d5a92","of":"20ade85819","why":"A ritual address without action."}
+{"id":"reuters-ce567434f3","of":"b937317e9c","why":"A temporary truce with mutual violations gives no grounds for a shift towards peace or war."}
+{"id":"reuters-3f08cf88f9","of":"5d8ab7f582","why":"A Russian statement about logistics without impact on negotiations."}
+{"id":"zelensky-88385656f7","of":"62c0aec0b9","why":"A wish for peace without action that would change the course of negotiations."}
+{"id":"sbu-b9ccdc1c62","of":"22fba1ef1f","why":"A counter-intelligence operation without impact on negotiations or combat operations."}
+{"id":"gur-3ec7ed6802","of":"11f32f1332","why":"A greeting without any action, so the weight is minimal and the scale does not move."}
+{"id":"bbc-ua-2d5266a20b","of":"24c3ca51a8","why":"A promise of aid without stated timelines or deliveries, so the weight is moderate."}
+{"id":"tass-08f36a1815","of":"db3678ce58","why":"A statement on territory and truce without details; its direction depends on content that is not in the news item."}
+{"id":"interfax-ua-9d9f6e002c","of":"7221d1ca43","why":"A reaction to Putin's statement without actions that would bring peace closer."}
+{"id":"ukrinform-53fc04cf1a","of":"40f8416925","why":"A corruption case in wartime without impact on negotiations or combat operations."}
+{"id":"mfa-ua-3da3d8423d","of":"5e11cdc348","why":"A reaction to rhetoric without any action, so the weight is low."}
+{"id":"genstaff-869cf1e546","of":"c0f17a5538","why":"A ritual holiday greeting with no political action."}
+{"id":"mod-ru-87c1d3f61a","of":"1fa2b6cef9","why":"This is an annual conscription decree, but it replenishes an army that is fighting, so it pulls toward war."}
+{"id":"eu-9344e36eb5","of":"ac168f630f","why":"An escalatory incident in the Baltic region pushes peace away, but it does not in itself change the course of the war."}
+{"id":"sbu-53f26181bb","of":"7b49f00ccb","why":"A court case about collaboration that does not tip the negotiation scales."}
+{"id":"koordshtab-42a1f41cf6","of":"1c97786081","why":"This is an exchange proposal, but it has no agreed action from the Russian side."}
+{"id":"mid-ru-22eec011f4","of":"9730eba6d5","why":"Mutual accusations surround the Christmas truce, and the figures have not been verified, so the weight is neutral."}
+{"id":"genstaff-6bc5166df6","of":"1ada99ba10","why":"A ritual post with no action."}
+{"id":"kremlin-a85312f42d","of":"27f8ddea5e","why":"A statement on budget priorities that does not change military action."}
+{"id":"gur-f5a8470932","of":"24a153fbb6","why":"A description of shelling and an advance on the city pushes peace away."}
+{"id":"rada-c8b2b76c51","of":"22932bc427","why":"Internal decisions with no direct effect on negotiations."}
+{"id":"bbc-cb09c09c50","of":"c0de2cac86","why":"A prayer with no political action."}
+{"id":"reuters-04bda9eaa2","of":"774265096e","why":"A short-term truce with no agreement behind it, so the weight is low."}
+{"id":"ukrinform-28e272fc67","of":"df0ace8441","why":"Financial aid that does not in itself tip the scales."}
+{"id":"mod-ru-8409d327ee","of":"67307a859e","why":"A propaganda post that does not change the situation."}
+{"id":"genstaff-8dcdb7104c","of":"34c4e78979","why":"Violations of the ceasefire at the front push peace away."}
+{"id":"reuters-5e2ccaa4f0","of":"9c3aee9f09","why":"A human story about the truce with no agreement or action by either party, so the pan does not move."}
+{"id":"ukrinform-e16523c08b","of":"9da24d3da9","why":"A concrete exchange proposal brings the release of prisoners closer, but it is not yet an agreed action."}
+{"id":"mod-ru-4263af90d1","of":"e8322e2d96","why":"Agitation and propaganda without combat action, so the weight is neutral."}
+{"id":"genstaff-9255529bb3","of":"4f79041092","why":"Mass violations of the truce with casualties destroy trust in the pause and push peace away."}
+{"id":"genstaff-153dafeceb","of":"0500e6a383","why":"A routine daily report on combat operations that does not change the situation."}
+{"id":"rada-7a8b50408f","of":"d19dd48a5a","why":"A ritual statement with no action, so the weight is neutral."}
+{"id":"bbc-ua-fd1b2f9c8f","of":"c14894efdc","why":"Ballistic missile strikes on Kyiv less than an hour after the truce, with casualties, push back the prospect of a ceasefire."}
+{"id":"bbc-ua-1b2868e5e0","of":"2abadaefe3","why":"An analytical text with no new action, so the pan does not move."}
+{"id":"mod-ua-e970ed2455","of":"0770098a1d","why":"Internal defence management with no direct effect on negotiations."}
+{"id":"ukrinform-8cbb9c6e54","of":"b1dd29fe1f","why":"A combat event with heavy losses that escalates the front."}
+{"id":"sbu-3e8ebaf938","of":"161237da2e","why":"A ritual commendation with no effect on the war or on negotiations."}
+{"id":"gur-5c67c04d74","of":"f677ad3ddd","why":"A promotional presentation of combat equipment with no new action, so the weight is neutral."}
+{"id":"genstaff-7415be73b1","of":"c81169fa7a","why":"A ritual assessment by partners with no combat or diplomatic action."}
+{"id":"ukrinform-eb6741cc77","of":"d7fc3a7acc","why":"A series of strikes on cities with casualties and damage to infrastructure."}
+{"id":"mfa-ua-6b74cb89d7","of":"4ad6215177","why":"A reaction to strikes that calls for pressure on Russia; the statement itself has no action, but it records the resumption of attacks."}
+{"id":"ukrinform-f7f09b8ae2","of":"992046c893","why":"A Russian missile entering NATO airspace raises tension, although it involves no direct action against Ukraine."}
+{"id":"mod-ru-0d8d1c5ef8","of":"5317529af2","why":"Propaganda material with no new military or diplomatic action."}
+{"id":"zelensky-aa0d443c4a","of":"2875f90686","why":"A massive strike on the eve of the ceasefire, with 11 ballistic missiles, pushes a truce away; it is the president's statement, but the events confirm the strikes."}
+{"id":"bbc-c89fbb4aa1","of":"03c39ec7cf","why":"A warning of new escalation, with no action by any party toward peace."}
+{"id":"mod-ua-47067a7323","of":"30f4d2f84a","why":"A working visit and equipment review with no change in the situation at the negotiations."}
+{"id":"interfax-ua-eec8587091","of":"c79a4d3a35","why":"A massive strike after a lull causes direct harm to civilians; weight 2."}
+{"id":"interfax-ua-c9154cd36f","of":"7b5baf25c7","why":"A warning of a new massive shelling in the last days of the year, with a tone and preparation that point to escalation."}
+{"id":"bbc-ua-524b42ad12","of":"a255bc354a","why":"A warning of Russia accumulating missiles for a new massive strike pushes peace away, but it is not yet the strike itself."}
+{"id":"zelensky-b74f2f83a5","of":"6e9191ba51","why":"Statements of intent with no measurable action, but a signal of new escalation; weight 2."}
+{"id":"op-355b6fac2e","of":"610e900c78","why":"A real action within the 48-hour ceasefire, though temporary; weight 2."}
+{"id":"op-44848fbea0","of":"fd83050332","why":"Strikes after an agreed pause are an escalation, although Zelenskyy's assessment should be treated as his position."}
+{"id":"ukrinform-e3eeb71bd6","of":"5c44b6dc7b","why":"Mutual strikes after violations of the pause; an escalatory exchange."}
+{"id":"reuters-14f11b5f29","of":"cf7aee66b4","why":"Risk of the conflict spreading beyond Ukraine; not yet confirmed."}
+{"id":"reuters-ab55ee3c6b","of":"7346e0674c","why":"Only a mention of the end of the truce in the review; weight 1."}
+{"id":"mfa-ua-0fe1706c27","of":"fc884ca1bb","why":"A statement about occupation control; it neither brings a deal closer nor pushes it further away."}
+{"id":"ukrinform-a9efafa20b","of":"a1c5b39dce","why":"Routine shelling of front-line territory; low weight."}
+{"id":"zelensky-485190a41f","of":"744fccb471","why":"Strikes immediately after the truce push the pause further away; the President's claim of deliberate disruption of diplomacy is unverified, so the weight is moderate."}
+{"id":"tass-fdcd6b4146","of":"a7b689ecc1","why":"Strikes on energy infrastructure move peace further away and affect civilian infrastructure, but this is a single separate attack without the scale to change the course of the war."}
+{"id":"mod-ua-874f33892c","of":"23cabd2242","why":"Defensive measures that do not in themselves tip the scales; routine."}
+{"id":"ukrinform-60a72521f8","of":"0d2242812b","why":"Daily consequences of strikes; routine."}
+{"id":"mod-ru-f7b793c2cb","of":"0000d294c6","why":"A propaganda statement with no new data."}
+{"id":"genstaff-5e17728a6b","of":"b76980d433","why":"Daily summary statistics."}
+{"id":"ukrinform-b77c46a8a0","of":"b29a5f262a","why":"A news roundup; weight 1 because there are no separate new events."}
+{"id":"reuters-5ae874156d","of":"d016146338","why":"A drone falling on NATO territory; escalation risk."}
+{"id":"interfax-ua-50bc704387","of":"9726202ee7","why":"A statement on the need for dialogue without any action."}
+{"id":"tass-281e6a014b","of":"27c983b575","why":"Financial aid; does not by itself tip the scales."}
+{"id":"mod-ru-e45e36ed41","of":"a10d149382","why":"A one-sided claim of strikes; routine."}
+{"id":"genstaff-c935f57e7e","of":"c3b977cdbb","why":"Daily statistics from the Ukrainian General Staff, without independent verification; weight 1."}
+{"id":"mid-ru-c190c7c9f8","of":"7ad698857c","why":"This is an accusation with no action behind it, so the scale barely moves."}
+{"id":"bbc-ua-f70fca039d","of":"edbf2f83aa","why":"Building up combat weaponry pushes peace further away."}
+{"id":"ukrinform-14fd96bacf","of":"368a7c6556","why":"A strike on civilian energy infrastructure is an escalation."}
+{"id":"rada-4605318eb2","of":"1c323192bf","why":"A ritual statement with no action towards peace."}
+{"id":"genstaff-e989446666","of":"e92edb072b","why":"A congratulatory message with no effect on negotiations or combat."}
+{"id":"reuters-1bbe1205fb","of":"877fd9dc44","why":"Russia's claim of a strike on a cargo vessel is unconfirmed, but it points to escalation at sea."}
+{"id":"koordshtab-64b22f2eed","of":"99e72a13c0","why":"Humanitarian support without an exchange or agreement; the appeal to Russia is so far only words."}
+{"id":"zelensky-2a7f6dcb3d","of":"1f2f8fe800","why":"Mass strikes even during a short pause significantly push peace further away."}
+{"id":"ukrinform-07cdaad1a6","of":"605f3f3939","why":"An economic topic that does not shift the path to peace."}
+{"id":"ukrinform-fe2e28ead5","of":"110bb44129","why":"A series of strikes on civilian objects in various regions pushes peace further away."}
+{"id":"mod-ru-9179a54203","of":"b2a52e1d27","why":"Claims of advances predominate; claims of observing the truce are unconfirmed and do not change the overall picture of strikes."}
+{"id":"tass-257efc32f8","of":"735aa0ca9c","why":"A claim of advances, unverified, followed by a continuation of combat."}
+{"id":"gur-5d2a5e6152","of":"39059c3bf5","why":"A humanitarian text without any action affecting negotiations."}
+{"id":"ukrinform-411a7e27ca","of":"9c52a70136","why":"An assessment without new action; it lowers the risk of escalation from the north but is not a step towards peace."}
+{"id":"bbc-ua-60c8016cf9","of":"4c36ddb970","why":"The same strike as in the previous item, with an escalatory effect."}
+{"id":"interfax-ua-9bfd070d60","of":"9b69275742","why":"The same meeting as in the previous item, with no change in the direction of negotiations."}
+{"id":"gur-f49562d0e6","of":"299138eb53","why":"Military preparation with no effect on talks, so neutral and of low weight."}
+{"id":"reuters-c94e602d01","of":"2a4ffd337f","why":"A bilateral visit, unconfirmed and unconnected to a peace settlement; it looks like a political gesture rather than a step towards peace."}
+{"id":"tass-b6d75106bf","of":"d2548eb2bb","why":"A general political statement with no action."}
+{"id":"rada-58df694643","of":"a491a4800c","why":"A review of past decisions; domestic legislation and support for the military with no effect on negotiations."}
+{"id":"tass-dd74eea78b","of":"01e2a71214","why":"A strike and injured people, according to the Russian side; the scale is small."}
+{"id":"ukrinform-09b2fa130f","of":"62a5b85d84","why":"An attack on Russian energy infrastructure, which widens the war's damage for both sides."}
+{"id":"mfa-ua-9365c0c351","of":"f4fe4ccbdf","why":"A statement with data on the threat, without new action; it does not by itself tip the scales."}
+{"id":"ukrinform-55c0f14063","of":"145b0a62c8","why":"Massive attack with strikes on cities and the rear."}
+{"id":"genstaff-029c169f21","of":"7b48edd06a","why":"Daily statistics on combat operations, routine."}
+{"id":"mid-ru-83f3b69415","of":"12a6f7b5ae","why":"A statement about the absence of prospects for dialogue, in effect a rejection of rapprochement without any steps."}
+{"id":"mod-ru-a420a1d8d4","of":"823c1814cd","why":"Annual routine conscription procedure; no direct shift towards peace or war."}
+{"id":"bbc-4228a7be44","of":"754a47f2e5","why":"Same event as the strike with domestic missiles; weight the same as the main entry."}
+{"id":"mod-ru-3448481964","of":"79c97d0691","why":"Routine combat report from one side, unverified; low weight."}
+{"id":"reuters-5897654ca3","of":"4cd0df85ec","why":"Deaths caused by strikes; the scale is routine for this period."}
+{"id":"tass-cd989a4e4e","of":"0f58305fc3","why":"Words about negotiations only as a means, with no action; an ambiguous position."}
+{"id":"mid-ru-e9bc08fc1e","of":"40ba9c7c3f","why":"A declaration of conditions for dialogue without concrete steps."}
+{"id":"genstaff-af0c6f0696","of":"f4850e5ff0","why":"Daily enemy losses, routine statistics."}
+{"id":"ukrinform-0c3fd01bea","of":"6b35160b1b","why":"A strike on the city with no fatalities; small scale."}
+{"id":"genstaff-9d01d3ffe5","of":"7b48edd06a","why":"Daily statistics on combat operations, routine."}
+{"id":"reuters-4a0aa9d364","of":"ffb31bcccb","why":"A direct refusal to agree to an open-ended ceasefire, though without any actions; significant for negotiations."}
+{"id":"ukrinform-8baa180b99","of":"488bcfc46e","why":"Death of a serviceman from a strike; a retrospective commemoration, not a new event."}
+{"id":"gur-ea7557ffaa","of":"064e1d9e1b","why":"A sanctions list with no direct impact on negotiations."}
+{"id":"mod-ru-30b9e66e28","of":"c7fa97e104","why":"Awarding and propaganda presentation of heroism with no action on peace, so the scale does not tilt."}
+{"id":"rada-23863faccc","of":"31d2874036","why":"An internal procedure for defence financing, which in itself neither brings peace closer nor pushes it away."}
+{"id":"sbu-68ce4a97c6","of":"420f378da4","why":"Internal wartime reform with no effect on negotiations or combat operations."}
+{"id":"koordshtab-c693c1f455","of":"6492e5875f","why":"An informational meeting without exchange or other concrete action, so neutral."}
+{"id":"ukrinform-b63599d795","of":"6b5bcb6942","why":"A strike on a military-industrial facility on Russian territory is an escalation, although the author of the attack is not named in the text."}
+{"id":"ukrinform-97a73d566b","of":"8f472a3c94","why":"A daily summary of intense combat, so this is a routine signal of war."}
+{"id":"ukrinform-99b5063165","of":"1e2e884a2d","why":"A strike on civilian housing with injured people pushes peace further away, but this is a separate local event."}
+{"id":"mod-ua-77f303911c","of":"5b7a9e2a63","why":"Internal personnel plans in the army with no effect on negotiations or combat operations."}
+{"id":"koordshtab-747b223286","of":"a28b84fdab","why":"Meetings with families of prisoners and missing persons without a concrete exchange or decision, so neutral."}
+{"id":"zelensky-939ef8d953","of":"72fabbba66","why":"Diplomatic coordination with a European partner without concrete steps towards peace, so neutral."}
+{"id":"mod-ru-62e7ebd4c5","of":"7b68c3e1eb","why":"A claim of hitting enemy personnel and equipment in combat, meaning the war continues, but of a routine nature."}

@@ -18,3 +18,8 @@
 {"task":"translate","started":"2026-12-23T09:47:58.020Z","models":{"claude-sonnet-5-6":1,"claude-haiku-5-5":2},"calls":3,"tokens_in":9096,"tokens_out":6543,"seconds":23}
 {"task":"forecast","started":"2026-12-23T09:52:07.791Z","models":{"claude-opus-5-6":1},"calls":1,"tokens_in":35827,"tokens_out":1472,"seconds":16}
 {"task":"translate","started":"2026-12-23T09:52:30.673Z","models":{"claude-sonnet-5-6":1},"calls":1,"tokens_in":2293,"tokens_out":916,"seconds":7}
+{"task":"weigh","started":"2026-12-28T10:00:54.296Z","models":{"claude-haiku-5-5":15},"calls":15,"tokens_in":150117,"tokens_out":110609,"items":312,"seconds":81}
+{"task":"forecast","started":"2026-12-28T10:02:15.709Z","models":{"claude-opus-5-6":1},"calls":1,"tokens_in":39192,"tokens_out":1645,"seconds":17}
+{"task":"translate","started":"2026-12-28T10:02:39.844Z","models":{"claude-sonnet-5-6":1,"claude-haiku-5-5":6},"calls":7,"tokens_in":27592,"tokens_out":21331,"seconds":25}
+{"task":"weigh","started":"2026-12-28T10:04:09.281Z","models":{"claude-haiku-5-5":1},"calls":1,"tokens_in":2765,"tokens_out":841,"items":3,"seconds":6}
+{"task":"translate","started":"2026-12-28T10:04:49.384Z","models":{"claude-haiku-5-5":1},"calls":1,"tokens_in":2396,"tokens_out":1811,"seconds":9}

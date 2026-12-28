@@ -1,0 +1,20 @@
+---
+id: "politics-ua-f7b87f2ef7"
+source: "politics-ua"
+source_name: "Укрінформ"
+group: "agency"
+published: "2026-12-17T13:20:00.000Z"
+url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxPekNkTEFhcXYweUVwaVJVTjVwYWhYTjJwUGZJOXltcGQ4eTdHYXVhdU1iQm8yc0sxV1hNRVQ1NER3ZGlVLXpRS2ZfdEt0N1JVeE1OSGxCV1BnU1VUYXZ1cHJMTkEyZlloblFja0o3Wl9yRHZJNzZFalRlSVRjeVgtVHZwUkVKWHJtQzliOTk5UC1vdk1qWHd0RV9EV1lEUXc2cW5VUTltcERUU1lnNTJ4akxCeXbSAboBQVVfeXFMUDdMUWNJdE9SSHhkNWVQMEg4NVM3MmpqTFR6eWt5U0NoWU5vS0xjV0F2YXNmUGtnaVhxQnNoOHg0VXlhQmNDTDVkbG53OGZtcVR1ZEtlbTBmVVZBV3NpWmxvUDFXREVqZUhpaUgyOGdWZjdQUnJJMS12QUZjRFNWWFZHeC1jTXBieXNSMW9zTzVEQkpUdDNEdW5NRnA2RU5hOUZVOUIyc29mOUVZOGF3N1ZlZ1pHRlk4RFVR?oc=5"
+title: "Обвинуваченому у вбивстві Парубія продовжили запобіжний захід"
+pan: "skip"
+weight: 1
+rubric: 3
+theme: "other"
+model: "claude-haiku-5-5"
+---
+
+## Оригінал
+
+> Обвинуваченому у вбивстві Парубія продовжили запобіжний захід
+
+[Джерело](https://news.google.com/rss/articles/CBMitAFBVV95cUxPekNkTEFhcXYweUVwaVJVTjVwYWhYTjJwUGZJOXltcGQ4eTdHYXVhdU1iQm8yc0sxV1hNRVQ1NER3ZGlVLXpRS2ZfdEt0N1JVeE1OSGxCV1BnU1VUYXZ1cHJMTkEyZlloblFja0o3Wl9yRHZJNzZFalRlSVRjeVgtVHZwUkVKWHJtQzliOTk5UC1vdk1qWHd0RV9EV1lEUXc2cW5VUTltcERUU1lnNTJ4akxCeXbSAboBQVVfeXFMUDdMUWNJdE9SSHhkNWVQMEg4NVM3MmpqTFR6eWt5U0NoWU5vS0xjV0F2YXNmUGtnaVhxQnNoOHg0VXlhQmNDTDVkbG53OGZtcVR1ZEtlbTBmVVZBV3NpWmxvUDFXREVqZUhpaUgyOGdWZjdQUnJJMS12QUZjRFNWWFZHeC1jTXBieXNSMW9zTzVEQkpUdDNEdW5NRnA2RU5hOUZVOUIyc29mOUVZOGF3N1ZlZ1pHRlk4RFVR?oc=5)
