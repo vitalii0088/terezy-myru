@@ -8,7 +8,10 @@ const DEG = Math.PI / 180,
   GAP = 0.4,
   ROWS = [-19.4, -11.2, -3],
   CENTRE = 2.6,
-  TOP = ROWS.at(-1) + TILE_H / 2;
+  TOP = ROWS.at(-1) + TILE_H / 2,
+  TURN_SECONDS = 0.9, // a tile turns over like a card
+  WAVE_SECONDS = 1.6, // from the middle of the screen to the far side of the sphere
+  REST_SECONDS = 5; // between two tiles that change on their own
 
 function patch(az, el, w, h) {
   const nx = 10,
@@ -73,25 +76,26 @@ function paintClouds(renderer) {
   return rt.texture;
 }
 
-/** A photograph on the sphere: cropped to its tile, half drained of colour, dark until it has arrived. */
+/** A photograph on the sphere: cropped to its tile, half drained of colour, dark until it has arrived. "face" is how much of it is seen while the tile turns: 1 is flat, 0 is edge-on. */
 function tileMaterial(light) {
   return new THREE.ShaderMaterial({
     depthWrite: false,
     depthTest: false,
     blending: THREE.CustomBlending, // blends, yet is drawn before the figure
-    uniforms: { map: { value: null }, light, on: { value: 0 }, aspect: { value: 1.5 } },
+    uniforms: { map: { value: null }, light, on: { value: 0 }, aspect: { value: 1.5 }, face: { value: 1 } },
     vertexShader:
       'varying vec2 vUv; varying float el; void main(){ vUv = uv; el = degrees(asin(position.y / length(position))); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
     // Crop to the tile, drain most of the colour, darken, and let the edges sink into black.
-    fragmentShader: `uniform sampler2D map; uniform float light, on, aspect; varying vec2 vUv; varying float el; const float top = ${TOP.toFixed(2)}, low = ${(ROWS[0] - TILE_H / 2).toFixed(2)}, mid = ${((ROWS.at(-2) + ROWS.at(-1)) / 2).toFixed(2)};
+    fragmentShader: `uniform sampler2D map; uniform float light, on, aspect, face; varying vec2 vUv; varying float el; const float top = ${TOP.toFixed(2)}, low = ${(ROWS[0] - TILE_H / 2).toFixed(2)}, mid = ${((ROWS.at(-2) + ROWS.at(-1)) / 2).toFixed(2)};
         void main(){
           float t = ${(TILE_W / TILE_H).toFixed(3)}; vec2 k = aspect > t ? vec2(t / aspect, 1.) : vec2(1., aspect / t);
-          vec3 c = texture2D(map, (vUv - .5) * k + .5).rgb;
+          vec2 card = vec2((vUv.x - .5) / max(face, .001) + .5, vUv.y); float inside = step(abs(card.x - .5), .5);
+          vec3 c = texture2D(map, (clamp(card, 0., 1.) - .5) * k + .5).rgb * mix(.3, 1., face);
           c = mix(vec3(dot(c, vec3(.3, .59, .11))), c, .5); c = c * c * .6 + c * .4;
-          vec2 e = smoothstep(vec2(0.), vec2(.05, .075), vUv) * smoothstep(vec2(0.), vec2(.05, .075), 1. - vUv);
+          vec2 e = smoothstep(vec2(0.), vec2(.05, .075), card) * smoothstep(vec2(0.), vec2(.05, .075), 1. - card);
           // The upper row dissolves into the sky, the lower one into the black ground.
           float melt = 1. - smoothstep(top - 3.6, top - .2, el), sink = smoothstep(low, low + 5.5, el);
-          gl_FragColor = vec4(c * light * on * mix(.12, 1., e.x * mix(1., e.y, step(vUv.y, .5) + step(el, mid))) * sink, melt * mix(1., e.x, smoothstep(top - 4.5, top - 1., el)));
+          gl_FragColor = vec4(c * light * on * mix(.12, 1., e.x * mix(1., e.y, step(card.y, .5) + step(el, mid))) * sink, inside * melt * mix(1., e.x, smoothstep(top - 4.5, top - 1., el)));
           #include <colorspace_fragment>
         }`,
   });
@@ -107,30 +111,10 @@ async function download(url) {
 /** AVIF is less than half the size; browsers that cannot read it get the JPEG. */
 const photograph = (file) => download(file.replace(/\.jpg$/, '.avif')).catch(() => download(file));
 
-/** Tells which photograph hangs at a place: the one whose other copies are farthest away. */
-function hanger(count) {
-  const hung = [];
-  const gap = (photo, az, el) => {
-    const copies = hung.filter((h) => h.photo === photo);
-    return Math.min(999, ...copies.map((h) => Math.hypot(((az - h.az + 540) % 360) - 180, (el - h.el) * 2)));
-  };
-  return (az, el) => {
-    let best = 0;
-    let widest = -1;
-    for (let i = 0; i < count; i++) {
-      const photo = (i + hung.length * 7) % count;
-      const g = gap(photo, az, el);
-      if (g > widest) {
-        widest = g;
-        best = photo;
-      }
-    }
-    hung.push({ photo: best, az, el });
-    return best;
-  };
-}
+const wrapAngle = (a) => ((((a + 180) % 360) + 360) % 360) - 180;
 
-export function buildSphere(photos, renderer) {
+/** @param {{ renderer, camera, calm: boolean }} options calm: photographs change without turning */
+export function buildSphere({ renderer, camera, calm }) {
   const group = new THREE.Group();
   group.position.y = CENTRE;
   const light = { value: 0 };
@@ -162,55 +146,151 @@ export function buildSphere(photos, renderer) {
   dome.frustumCulled = false;
   group.add(dome);
 
-  const materials = photos.map(() => tileMaterial(light));
-  const fromFront = photos.map(() => 360); // degrees between the first view and the nearest copy
-  const choose = hanger(photos.length);
-  for (const [row, el] of photos.length ? ROWS.entries() : []) {
+  // One photograph hangs in several places. Each tile knows which one it shows or waits for.
+  const tiles = [];
+  for (const [row, el] of ROWS.entries()) {
     const narrowing = Math.cos(el * DEG);
     const columns = Math.round((360 / (TILE_W + GAP)) * narrowing);
     const step = 360 / columns;
     for (let c = 0; c < columns; c++) {
       const az = (c + (row % 2) * 0.5) * step;
-      const photo = choose(az, el);
-      fromFront[photo] = Math.min(fromFront[photo], az, 360 - az);
-      const tile = new THREE.Mesh(patch(az, el, step - GAP / narrowing, TILE_H), materials[photo]);
-      tile.renderOrder = -10;
-      group.add(tile);
+      const material = tileMaterial(light);
+      const mesh = new THREE.Mesh(patch(az, el, step - GAP / narrowing, TILE_H), material);
+      mesh.renderOrder = -10;
+      group.add(mesh);
+      tiles.push({ az, el, uniforms: material.uniforms, photo: null, due: null, turn: null, next: null });
     }
   }
 
-  async function hang(photo) {
-    const image = await photograph(photos[photo].file);
+  let photos = [];
+  let textures = []; // of these photographs: undefined until it arrives, null when it cannot be had
+  const outdated = []; // of the conflict that was here before; freed once no tile shows them
+  let clock = 0;
+  let rest = REST_SECONDS;
+  const gaze = new THREE.Vector3();
+
+  /** The angle between a tile and the middle of the screen. */
+  function aside(tile) {
+    camera.getWorldDirection(gaze);
+    const middle = Math.atan2(gaze.x, -gaze.z) / DEG + group.rotation.y / DEG;
+    return Math.abs(wrapAngle(tile.az - middle));
+  }
+
+  /** The photograph for a tile: the one whose other copies are farthest away. "first" settles a draw. */
+  function choose(tile, first) {
+    let best = null;
+    let widest = -1;
+    for (let i = 0; i < photos.length; i++) {
+      const photo = (i + first) % photos.length;
+      if (photo === tile.photo) continue;
+      const copies = tiles.filter((x) => x.photo === photo && x !== tile);
+      const gap = Math.min(
+        999,
+        ...copies.map((x) => Math.hypot(wrapAngle(tile.az - x.az), (tile.el - x.el) * 2)),
+      );
+      if (gap > widest) {
+        widest = gap;
+        best = photo;
+      }
+    }
+    return best;
+  }
+
+  async function load(file) {
+    const image = await photograph(file);
     const texture = new THREE.Texture(image);
     texture.flipY = false; // the bitmap is already turned
     texture.colorSpace = THREE.SRGBColorSpace;
     texture.anisotropy = renderer.capabilities.getMaxAnisotropy();
     texture.needsUpdate = true;
     renderer.initTexture(texture);
-    materials[photo].uniforms.map.value = texture;
-    materials[photo].uniforms.aspect.value = image.width / image.height;
+    return texture;
+  }
+
+  function put({ uniforms }, texture) {
+    uniforms.map.value = texture;
+    if (texture) uniforms.aspect.value = texture.image.width / texture.image.height;
+    else uniforms.on.value = 0;
+  }
+
+  function move(tile, dt) {
+    const { uniforms } = tile;
+    if (tile.due !== null && tile.turn === null && clock >= tile.due && textures[tile.photo] !== undefined) {
+      tile.due = null;
+      tile.next = textures[tile.photo];
+      if (calm || !uniforms.map.value) put(tile, tile.next);
+      else tile.turn = 0;
+    }
+    if (tile.turn !== null) {
+      const before = tile.turn;
+      tile.turn = Math.min(1, before + dt / TURN_SECONDS);
+      if (before < 0.5 && tile.turn >= 0.5) put(tile, tile.next);
+      uniforms.face.value = Math.abs(Math.cos(tile.turn * Math.PI));
+      if (tile.turn === 1) tile.turn = null;
+    }
+    if (uniforms.map.value) uniforms.on.value = Math.min(1, uniforms.on.value + dt * 0.8);
   }
 
   return {
     group,
 
-    /** Downloads the photographs, those in front of the visitor first, a few at a time. */
-    async loadPhotos() {
-      const queue = photos.map((_, i) => i).sort((a, b) => fromFront[a] - fromFront[b]);
+    /**
+     * Hangs these photographs instead of the ones that are here: tiles turn over in a wave that starts in the
+     * middle of the screen. Downloads those in front of the visitor first, a few at a time.
+     */
+    async show(list) {
+      outdated.push(...textures.filter(Boolean));
+      photos = list;
+      const own = (textures = Array(list.length));
+      for (const tile of tiles) tile.photo = null;
+      const nearest = list.map(() => 360);
+      tiles.forEach((tile, i) => {
+        const far = aside(tile);
+        tile.photo = choose(tile, i * 7);
+        tile.due = clock + (far / 180) * WAVE_SECONDS;
+        if (tile.photo !== null) nearest[tile.photo] = Math.min(nearest[tile.photo], far);
+      });
+      if (!list.length)
+        for (const tile of tiles) {
+          Object.assign(tile, { due: null, turn: null });
+          tile.uniforms.face.value = 1;
+          put(tile, null);
+        }
+      const queue = list.map((_, i) => i).sort((a, b) => nearest[a] - nearest[b]);
       const work = async () => {
-        while (queue.length) await hang(queue.shift()).catch((e) => console.warn(e.message));
+        while (queue.length && own === textures) {
+          const i = queue.shift();
+          const texture = await load(list[i].file).catch((e) => (console.warn(e.message), null));
+          own[i] = texture;
+          if (own !== textures && texture) outdated.push(texture); // another conflict was chosen meanwhile
+        }
       };
       await Promise.all(Array.from({ length: 4 }, work));
     },
 
-    /** Moves the brightness of the photographs (light) and of the sky (day) towards the wanted values. */
-    update({ light: wanted, day, spin, dt }) {
+    /**
+     * Moves the brightness of the photographs (light) and of the sky (day) towards the wanted values.
+     * With "change", now and then one photograph in sight gives its place to another.
+     */
+    update({ light: wanted, day, spin, change, dt }) {
+      clock += dt;
       group.rotation.y += spin * dt;
       light.value += (wanted - light.value) * Math.min(1, dt * 2.5);
       sky.value += (day - sky.value) * Math.min(1, dt * 1.6);
       if (spin) dome.material.uniforms.drift.value += dt * 0.0006;
-      for (const { uniforms } of materials)
-        if (uniforms.map.value) uniforms.on.value = Math.min(1, uniforms.on.value + dt * 0.8);
+      for (const tile of tiles) move(tile, dt);
+
+      if (tiles.some((tile) => tile.due !== null || tile.turn !== null)) return;
+      for (const texture of outdated.splice(0)) {
+        texture.dispose();
+        texture.image.close();
+      }
+      if (!change || (rest -= dt) > 0) return;
+      rest = REST_SECONDS;
+      const seen = tiles.filter((tile) => aside(tile) < 50);
+      const tile = seen[Math.floor(Math.random() * seen.length)];
+      const photo = tile && choose(tile, Math.floor(Math.random() * photos.length));
+      if (photo != null && textures[photo]) Object.assign(tile, { photo, due: clock });
     },
   };
 }

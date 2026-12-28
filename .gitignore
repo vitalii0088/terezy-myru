@@ -5,6 +5,11 @@ node_modules/
 
 # Generated: npm run bundle, npm run build
 site/app.js
+site/index.html
+site/en/
+site/cuba/
+site/sitemap.xml
+site/robots.txt
 site/data/
 site/bench/
 data/

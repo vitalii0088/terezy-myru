@@ -6,6 +6,7 @@ import { massOf, pourOrder, unitRadius } from './grains.js';
 const POUR_SECONDS = 8;
 const FALL_SECONDS = 0.55;
 const HOP_SECONDS = 0.22;
+export const MELT_SECONDS = 0.45;
 const PANS = ['war', 'peace'];
 const TONES = {
   war: [0x8c2114, 0x6f190f, 0xa8301b],
@@ -45,6 +46,8 @@ export class Sand {
   constructor({ holders, groups, random }) {
     Object.assign(this, { holders, groups, random });
     this.geometry = pebble(random);
+    this.shape = this.geometry.attributes.position.array.slice();
+    this.size = this.wantedSize = 1; // of all grains at once, see melt()
     this.material = new THREE.MeshStandardMaterial({
       roughness: 0.5,
       metalness: 0.02,
@@ -125,6 +128,27 @@ export class Sand {
     this.meshes[pan] = mesh;
   }
 
+  /** All grains shrink to nothing, and those of the next fill() grow back; "at once" is for no motion. */
+  melt(away, atOnce = false) {
+    this.wantedSize = away ? 0 : 1;
+    if (atOnce) this.resize(Infinity);
+  }
+
+  get melting() {
+    return this.size !== this.wantedSize;
+  }
+
+  /** Every grain is the same pebble, so resizing that one resizes them all. */
+  resize(dt) {
+    const step = Math.min(dt / MELT_SECONDS, 1);
+    const left = this.wantedSize - this.size;
+    this.size = Math.abs(left) <= step ? this.wantedSize : this.size + Math.sign(left) * step;
+    const points = this.geometry.attributes.position;
+    const k = Math.max(0.0001, this.size * this.size * (3 - 2 * this.size));
+    for (let i = 0; i < points.array.length; i++) points.array[i] = this.shape[i] * k;
+    points.needsUpdate = true;
+  }
+
   /** Clears the pans; the grains wait for pour(). */
   empty() {
     this.next = this.order.length; // nothing falls until pour()
@@ -164,6 +188,7 @@ export class Sand {
 
   /** @returns {boolean} true in the frame in which the last grain has come to rest */
   update(dt) {
+    if (this.melting) this.resize(dt);
     if (!this.pouring) return false;
     this.clock += dt;
     const due = Math.min(this.order.length, Math.floor((this.clock / POUR_SECONDS) * this.order.length));

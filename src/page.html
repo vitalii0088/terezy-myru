@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="{{lang}}" data-war="{{war}}">
+  <head>
+    <meta charset="utf-8" />
+    {{base}}
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{{title}}</title>
+    <meta name="description" content="{{description}}" />
+    <link rel="canonical" href="{{url}}" />
+    {{alternates}}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="{{siteName}}" />
+    <meta property="og:title" content="{{title}}" />
+    <meta property="og:description" content="{{description}}" />
+    <meta property="og:url" content="{{url}}" />
+    <meta property="og:locale" content="{{locale}}" />
+    <meta property="og:locale:alternate" content="{{otherLocale}}" />
+    <meta property="og:image" content="{{site}}share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#000000" />
+    <script type="application/ld+json">
+      {{structured}}
+    </script>
+    <script>
+      (() => {
+        const page = document.documentElement;
+        window.LANG = page.lang;
+        window.WAR = page.dataset.war;
+        // Addresses used to be ?lang=en&war=cuba.
+        const query = new URLSearchParams(location.search);
+        if (query.has('lang') || query.has('war')) {
+          const lang = query.get('lang') ?? LANG;
+          const war = query.get('war') ?? WAR;
+          const to = new URL(
+            (lang === 'en' ? 'en/' : '') + (war === 'cuba' ? 'cuba/' : ''),
+            new URL('.', document.baseURI),
+          );
+          query.delete('lang');
+          query.delete('war');
+          to.search = query;
+          location.replace(to);
+          return;
+        }
+        // Asked for before the code arrives: it names every other file.
+        window.earlyIndex = fetch(
+          `data/${WAR === 'cuba' ? 'cuba/' : ''}${LANG === 'en' ? 'en/' : ''}index.json`,
+        );
+      })();
+    </script>
+    <noscript>
+      <style>
+        #loader {
+          display: none !important;
+        }
+        #panel[hidden] {
+          display: flex !important;
+        }
+        .loading #answer {
+          visibility: visible !important;
+        }
+        #why,
+        #about,
+        #ruler {
+          display: none !important;
+        }
+      </style>
+    </noscript>
+    <link rel="preload" href="fonts/forum-{{font}}.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%2310211c'/%3E%3Cg fill='none' stroke='%23e2ab3a' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M16 7v18M10 25h12M6 12l20-4M2.500 19a3.500 3.500 0 0 0 7 0zM22.500 15a3.500 3.500 0 0 0 7 0z'/%3E%3C/g%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="modulepreload" href="app.js" />
+  </head>
+  <body class="loading">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div id="shade" aria-hidden="true"></div>
+    <div id="labels" aria-hidden="true"></div>
+    <div id="tip" aria-hidden="true"></div>
+
+    <div
+      id="loader"
+      role="progressbar"
+      aria-label="Завантаження"
+      data-en-aria-label="Loading"
+      aria-valuemin="0"
+      aria-valuemax="100"
+      aria-valuenow="0"
+    >
+      <svg viewBox="0 0 120 420" aria-hidden="true">
+        <defs>
+          <clipPath id="edge"><path d="M51 96h18l-1.500 270L60 414l-7.500-48z" /></clipPath>
+        </defs>
+        <path d="M51 96h18l-1.500 270L60 414l-7.500-48z" fill="#15191b" stroke="#59636a" />
+        <g clip-path="url(#edge)">
+          <g id="blade">
+            <path d="M50 94h10v322H50z" fill="#eef2f4" />
+            <path d="M60 94h10v322H60z" fill="#a9b4bb" />
+          </g>
+        </g>
+        <g fill="#c98f35">
+          <circle cx="60" cy="14" r="10" />
+          <rect x="16" y="84" width="88" height="10" rx="5" />
+          <circle cx="16" cy="89" r="8" />
+          <circle cx="104" cy="89" r="8" />
+        </g>
+        <rect x="54.500" y="24" width="11" height="60" fill="#30383a" />
+      </svg>
+      <p id="stage" data-en="Loading the scales…">Завантажуємо терези…</p>
+    </div>
+
+    <header>
+      <div id="top">
+        <h1 data-en="Scales of Peace">Терези миру</h1>
+        <div id="wars" role="navigation" aria-label="Конфлікт" data-en-aria-label="Conflict">
+          <a href="{{toUkraine}}" data-war="ukraine" {{ukraineHere}} data-en="Ukraine">Україна</a>
+          <a href="{{toCuba}}" data-war="cuba" {{cubaHere}} data-en="US and Cuba">США й Куба</a>
+        </div>
+      </div>
+      <section id="answer">
+        <p id="verdict" aria-live="polite">{{verdict}}</p>
+        <div id="ruler" aria-hidden="true"><i></i><span>0</span><span>100</span></div>
+        <button id="why" class="solid" type="button" data-en="Why this forecast">Чому такий прогноз</button>
+        <button id="about" type="button" data-en="Made by AI, may be wrong. About&nbsp;this&nbsp;study">
+          Аналіз робить AI і може помилятися. Про&nbsp;дослідження
+        </button>
+      </section>
+      <a id="lang" href="{{toOther}}" lang="{{other}}" hreflang="{{other}}"
+        ><span class="long" data-en="Українською">English</span
+        ><span class="short" data-en="Укр">Eng</span></a
+      >
+    </header>
+
+    <button class="pan-name" id="name-war" type="button"><b data-en="War">Війна</b><span></span></button>
+    <button class="pan-name" id="name-peace" type="button"><b data-en="Peace">Мир</b><span></span></button>
+    <button class="pan-name" id="name-neutral" type="button">
+      <b data-en="Neutral">Нейтральні</b><span></span>
+    </button>
+
+    <main>
+      <div id="words">
+        <p id="lead">{{lead}}</p>
+        <p id="moment" aria-hidden="true"></p>
+      </div>
+      <section id="chances" aria-label="Новини за період" data-en-aria-label="News of a period">
+        <div id="years"></div>
+      </section>
+      <nav aria-label="Дії" data-en-aria-label="Actions">
+        <button id="models" type="button">
+          <span class="long" data-en="Compare models">Порівняти моделі</span
+          ><span class="short" data-en="Models">Моделі</span>
+        </button>
+        <button id="data" type="button">
+          <span class="long" data-en="Data and photos">Дані й фото</span
+          ><span class="short" data-en="Data">Дані</span>
+        </button>
+        <button id="replay" type="button">
+          <span class="long" data-en="Weigh again">Зважити ще раз</span
+          ><span class="short" data-en="Again">Ще раз</span>
+        </button>
+      </nav>
+    </main>
+
+    <button id="home" type="button" data-en="Back to the scales">Назад до терезів</button>
+    <aside id="panel" tabindex="-1" aria-live="polite" hidden>{{forecast}}</aside>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

@@ -1,5 +1,5 @@
 // The panel at the side (on a phone, at the bottom): a grain, the forecast, the models, the data, the policy.
-import { DATA, loadBenchmark, loadGrainText } from './data.js';
+import { dataFolder, loadBenchmark, loadGrainText } from './data.js';
 import { $, button, el, inOwnWords, link, section, table, wrap } from './dom.js';
 import { dates, modelName, t, war } from './i18n.js';
 import { modelsPanel } from './models.js';
@@ -30,16 +30,14 @@ export class Panels {
     return !this.node.hidden;
   }
 
-  open(nodes, { wide = false, buttons = [] } = {}) {
+  open(nodes, { wide = false, buttons = [], back = null } = {}) {
     if (!this.isOpen) this.returnFocus = document.activeElement;
-    const foot = wrap(
-      'div',
-      'row foot',
-      ...buttons,
-      button(t.close, () => this.close()),
-    );
+    const shut = button('', () => this.close(), 'shut');
+    shut.setAttribute('aria-label', t.close);
+    const head = wrap('div', 'head', back && button(back.label, back.open, 'back'), shut);
+    const foot = buttons.length ? wrap('div', 'row foot', ...buttons) : null;
     this.node.classList.toggle('wide', wide);
-    this.node.replaceChildren(...nodes.filter(Boolean), foot);
+    this.node.replaceChildren(...[head, ...nodes, foot].filter(Boolean));
     this.node.hidden = false;
     this.node.scrollTop = 0;
     document.body.classList.add('reading');
@@ -64,8 +62,40 @@ export class Panels {
     return ++this.request;
   }
 
+  // ---------- the news of one pan ----------
+  /** The newest first; "count" of them, more on request. "scroll" is where the reader was. */
+  openPan(pan, { count = 30, scroll = 0 } = {}) {
+    if (this.grain) this.onLeaveGrain();
+    this.leaveGrain();
+    const pile = [...this.sand.by[pan]].sort((a, b) => b.at.localeCompare(a.at));
+    const total = pan === 'neutral' ? (this.data.neutral[this.now().view] ?? pile.length) : pile.length;
+    const back = {
+      label: t.toList,
+      open: () => this.openPan(pan, { count, scroll: back.scroll }),
+    };
+    const rows = pile.slice(0, count).map((g) => {
+      const b = button('', () => {
+        back.scroll = this.node.scrollTop;
+        this.openGrain(g, back);
+      });
+      b.className = `ref ${pan}`;
+      b.append(inOwnWords('span', g.title), el('small', '', `${dates.long(g.at)}, ${g.source}`));
+      return b;
+    });
+    const more = button(t.more, () => this.openPan(pan, { count: count + 60, scroll: this.node.scrollTop }));
+    this.open([
+      el('h2', '', `${$(`name-${pan}`).firstElementChild.textContent}: ${t.news(total)}`),
+      text(t.pan[pan]),
+      total > pile.length && dim(t.partOf(pile.length, total)),
+      wrap('div', '', ...rows),
+      pile.length > count && more,
+    ]);
+    this.node.scrollTop = scroll;
+  }
+
   // ---------- one news item ----------
-  async openGrain(g) {
+  /** @param {{ label: string, open: () => void }} [back] where the reader came from */
+  async openGrain(g, back = null) {
     const request = ++this.request;
     this.grain = g;
     this.onGrain(g);
@@ -75,7 +105,7 @@ export class Panels {
     const place = g.pan === 'neutral' ? t.place.neutral : `${t.place[g.pan]}, ${t.weight(g.w)}`;
     const step = (label, by) => {
       const other = this.neighbour(by);
-      const b = button(label, () => this.openGrain(other));
+      const b = button(label, () => this.openGrain(other, back));
       b.disabled = !other;
       return b;
     };
@@ -94,7 +124,7 @@ export class Panels {
           ...also.map((x) => link(t.also(x.source), x.url, 'out plain')),
         ),
       ],
-      { buttons: [step(t.prev, -1), step(t.next, 1)] },
+      { buttons: [step(t.prev, -1), step(t.next, 1)], back },
     );
   }
 
@@ -104,7 +134,8 @@ export class Panels {
   }
 
   // ---------- the forecast ----------
-  openForecast() {
+  openForecast(scroll = 0) {
+    if (this.grain) this.onLeaveGrain();
     this.leaveGrain();
     const { view, forecast: f } = this.now();
     const until = day(f.until);
@@ -127,13 +158,18 @@ export class Panels {
       ),
       dim(`${note} ${t.by(modelName(f.model))}`),
     ]);
+    this.node.scrollTop = scroll;
   }
 
   /** Reasons, each with the news it rests on. */
   points(list, tag) {
     const rows = list.map((point) => {
       const grains = point.ids.map((id) => this.sand.byId.get(id)).filter(Boolean);
-      const news = grains.map((g) => button(g.title, () => this.openGrain(g), `ref ${g.pan}`));
+      const read = (g) => {
+        const scroll = this.node.scrollTop;
+        this.openGrain(g, { label: t.toForecast, open: () => this.openForecast(scroll) });
+      };
+      const news = grains.map((g) => button(g.title, () => read(g), `ref ${g.pan}`));
       return wrap(tag === 'ol' ? 'li' : 'div', '', text(point.text), ...news);
     });
     return wrap(tag, 'points', ...rows);
@@ -171,7 +207,7 @@ export class Panels {
     this.leaveGrain();
     const { stats: s, made } = this.data;
     const download = el('a', 'out', t.download);
-    download.href = `${DATA}news.csv`;
+    download.href = `${dataFolder()}news.csv`;
     download.download = `terezy-news${war === 'ukraine' ? '' : `-${war}`}.csv`;
     const total = (counts) => Object.values(counts).reduce((a, b) => a + b, 0);
     const names = (counts) =>

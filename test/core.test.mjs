@@ -21,6 +21,7 @@ import {
   toMd,
 } from '../scripts/lib.mjs';
 import { rss, thin } from '../scripts/fetch.mjs';
+import { pagePath, render, sitemap } from '../scripts/pages.mjs';
 import { settle } from '../scripts/piles.mjs';
 import { PAN_R, filesOf, newsOf, pourOrder } from '../src/grains.js';
 import { RUBRIC, isTitleOnly, schema, slip, system, usable } from '../scripts/rubric.mjs';
@@ -273,4 +274,45 @@ test('every photograph is there, openly licensed and has an English caption', ()
       assert.ok(english[p.title], p.title);
     }
   }
+});
+
+test('every page tells search engines its language, address and forecast', () => {
+  const template = fs.readFileSync('src/page.html', 'utf8');
+  const site = 'https://example.org/';
+  const index = {
+    windowDays: 14,
+    repo: 'https://github.com/someone/scales',
+    stats: { weighed: 5, sources: [{}], from: '2022-02-24', to: '2026-12-28' },
+    forecast: {
+      created: '2026-12-28T10:00:00Z',
+      until: '2027-12-28',
+      probability: 17,
+      story: '<b>"story"</b> $1',
+      reasons: [{ text: 'reason', ids: ['a', 'gone'] }],
+    },
+  };
+  const titles = new Map([['a', 'headline </script>']]);
+  const seen = new Set();
+  for (const war of CONFLICTS)
+    for (const lang of ['uk', 'en']) {
+      const html = render(template, { lang, war, index, titles, site });
+      const url = site + pagePath(lang, war);
+      assert.ok(html.includes(`<html lang="${lang}" data-war="${war}">`));
+      assert.ok(html.includes(`<link rel="canonical" href="${url}"`));
+      for (const other of ['uk', 'en'])
+        assert.ok(html.includes(`hreflang="${other}" href="${site}${pagePath(other, war)}"`));
+      assert.doesNotMatch(html, /\{\{|data-en|undefined|<b>"story/);
+      assert.ok(
+        html.includes('&lt;b&gt;&quot;story&quot;&lt;/b&gt; $1') && html.includes('headline &lt;/script&gt;'),
+      );
+      const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([^]*?)<\/script>/)[1])[
+        '@graph'
+      ];
+      assert.equal(graph[0].url, url);
+      seen.add(html.match(/<title>(.*?)<\/title>/)[1]);
+      if (lang === 'en') assert.deepEqual(html.match(/[Ѐ-ӿ]+/g), ['Українською', 'Укр']); // the way to the other language
+    }
+  assert.equal(seen.size, CONFLICTS.length * 2);
+  const map = sitemap(site, [{ war: 'ukraine', changed: '2026-12-28' }, { war: 'cuba' }]);
+  assert.equal(map.match(/<loc>/g).length, 4);
 });

@@ -13,6 +13,7 @@ export const siteSteps = (conflict, { translate = false } = {}) => [
   ...(conflict === 'ukraine' ? ['bench/score.mjs'] : []), // the benchmark is about Ukraine
   `scripts/english.mjs${translate ? ' --translate' : ''}`,
   'scripts/piles.mjs',
+  'scripts/pages.mjs',
 ];
 
 /** Runs one script on one conflict. @returns {boolean} whether it succeeded */

@@ -1,13 +1,14 @@
 // The page: loads the data, puts the scene together and moves it.
 import * as THREE from 'three';
+import { addressOf, readAddress } from './address.js';
 import { loadIndex, loadPhotos, loadView } from './data.js';
 import { $, button, el } from './dom.js';
 import { filesOf } from './grains.js';
-import { dates, lang, t, war } from './i18n.js';
+import { dates, lang, setWar, t, war } from './i18n.js';
 import { Labels } from './labels.js';
 import { Panels } from './panels.js';
 import { ARM, DROP, PIVOT_Y, buildScale } from './scale.js';
-import { Sand } from './sand.js';
+import { MELT_SECONDS, Sand } from './sand.js';
 import { buildSphere } from './sphere.js';
 import { buildStage, keepSmooth } from './stage.js';
 import { Strike } from './strike.js';
@@ -33,7 +34,7 @@ function progress(share, stage) {
 function fail(message, error) {
   console.error(error);
   document.body.classList.add('failed');
-  $('lead').textContent = message;
+  $('verdict').textContent = message;
 }
 
 /** Lets the browser show what has changed; in a hidden tab there are no frames to wait for. */
@@ -54,9 +55,11 @@ async function boot() {
     const files = filesOf(view, data.years).length;
     let arrived = 0;
     progress(0.25);
-    content = await loadView(view, data.years, (year) => {
-      arrived++;
-      progress(0.25 + (0.6 * arrived) / files, t.yearLoaded(year));
+    content = await loadView(view, data.years, {
+      onFile(year) {
+        arrived++;
+        progress(0.25 + (0.6 * arrived) / files, t.yearLoaded(year));
+      },
     });
     if (!content.news.length) throw new Error('No news in this view');
   } catch (e) {
@@ -75,7 +78,7 @@ async function boot() {
 function start(data, content, photos) {
   // ---------- the scene ----------
   const { renderer, scene, camera } = buildStage(canvas);
-  const sphere = buildSphere(photos, renderer);
+  const sphere = buildSphere({ renderer, camera, calm });
   const { root, beam, pans, robot } = buildScale();
   scene.add(sphere.group, root);
   const holders = { war: pans.war.userData.dish, peace: pans.peace.userData.dish, neutral: scene };
@@ -105,15 +108,19 @@ function start(data, content, photos) {
 
   // ---------- the period and its words ----------
   const verdict = $('verdict');
-  const currentYear = data.years.at(-1);
+  const moment = $('moment'); // the date of the news that is falling
+  let currentYear = data.years.at(-1);
   let shown = content.view;
   let wanted = shown;
+  let wantedWar = war;
+  let request = 0; // the number of the last period or conflict asked for
   let forecast = null;
 
   function describePeriod() {
     const isCurrent = ['now', 'all', currentYear].includes(shown);
     forecast = data.past[shown] ?? (isCurrent ? data.forecast : null);
     $('lead').textContent = t.lead(shown, data.windowDays);
+    sayVerdict();
     $('why').hidden = !forecast;
     $('why').textContent = forecast?.retro ? t.whyPast : t.whyNow;
     const list = $('years');
@@ -122,29 +129,40 @@ function start(data, content, photos) {
       b.setAttribute('aria-pressed', pressed);
       if (pressed) list.scrollLeft = b.offsetLeft - (list.clientWidth - b.offsetWidth) / 2;
     }
-    const other = new URL(location.href); // the other language keeps the chosen period
-    other.searchParams.set('lang', lang === 'en' ? 'uk' : 'en');
-    $('lang').href = other.search;
+    $('lang').href = addressOf({ lang: lang === 'en' ? 'uk' : 'en', war, view: shown }); // keeps the chosen period
   }
 
+  /** The answer of the page, there from the start: the sand only shows what it rests on. */
   function sayVerdict() {
-    const chances = forecast && t.chances(forecast.probability);
-    if (!forecast) verdict.textContent = t.noForecast;
-    else if (forecast.retro) verdict.textContent = t.verdictPast(shown, chances, forecast.happened === false);
-    else verdict.textContent = t.verdict(chances, dates.long(`${forecast.until}T12:00:00Z`));
-    measureVerdict();
+    $('ruler').hidden = !forecast;
+    if (!forecast) {
+      verdict.textContent = t.noForecast;
+      return;
+    }
+    const chances = t.chances(forecast.probability);
+    const [before, number, after] = forecast.retro
+      ? t.verdictPast(shown, chances, forecast.happened === false)
+      : t.verdict(chances, dates.long(`${forecast.until}T12:00:00Z`));
+    verdict.replaceChildren(before, ' ', el('strong', '', number), ' ', after);
+    $('ruler').style.setProperty('--at', forecast.probability / 100);
   }
 
   function sayDate() {
     if (!sand.current) return;
     const date = (shown === 'now' ? dates.long : dates.month)(sand.current.at);
     const words = date[0].toUpperCase() + date.slice(1);
-    if (verdict.textContent !== words) verdict.textContent = words;
+    if (moment.textContent !== words) moment.textContent = words;
   }
 
   function setPouring(on) {
     document.body.classList.toggle('pouring', on);
-    if (!on) sayVerdict();
+    document.body.classList.remove('trouble');
+  }
+
+  /** Something did not load: these words replace the hint until another period is shown. */
+  function complain(words) {
+    $('lead').textContent = words;
+    document.body.classList.add('trouble');
   }
 
   function weigh() {
@@ -157,24 +175,25 @@ function start(data, content, photos) {
     }
     sand.empty();
     setPouring(true);
-    verdict.textContent = t.begins;
+    moment.textContent = t.begins;
     strike.begin();
   }
 
   async function showPeriod(period) {
-    if (period === shown && wanted === shown) return;
+    if (period === wanted) return;
     wanted = period;
+    const mine = ++request;
     let next;
     try {
       next = await loadView(period, data.years);
     } catch (e) {
       console.error(e);
-      if (wanted !== period) return;
+      if (request !== mine) return;
       wanted = shown;
-      verdict.textContent = t.noPeriod;
+      complain(t.noPeriod);
       return;
     }
-    if (wanted !== period) return; // another period was chosen while this one was loading
+    if (request !== mine) return; // something else was chosen while this was loading
     shown = period;
     panels.close();
     hover = null;
@@ -187,29 +206,117 @@ function start(data, content, photos) {
     weigh();
   }
 
+  /** The other conflict takes the scales: the old sand melts, the photographs turn over, the new sand pours. */
+  async function showWar(next, { period = 'all', address } = {}) {
+    if (next === wantedWar) return;
+    wantedWar = next;
+    const mine = ++request;
+    markWar(next);
+    panels.close();
+    takeOver();
+    document.body.classList.add('switching');
+    sand.melt(true, still);
+    let index, list, content;
+    try {
+      const melted = new Promise((done) => setTimeout(done, still ? 0 : MELT_SECONDS * 1000 + 50));
+      const pictures = loadPhotos(next);
+      index = await loadIndex(next);
+      if (period !== 'now' && !index.years.includes(period)) period = 'all';
+      content = await loadView(period, index.years, { conflict: next });
+      if (!content.news.length) throw new Error('No news in this view');
+      list = await pictures;
+      await melted;
+    } catch (e) {
+      console.error(e);
+      if (request !== mine) return;
+      wantedWar = war;
+      wanted = shown;
+      markWar(war);
+      sand.melt(false, still);
+      document.body.classList.remove('switching');
+      complain(t.noPeriod);
+      return;
+    }
+    if (request !== mine) return;
+    setWar(next);
+    data = index;
+    currentYear = data.years.at(-1);
+    shown = wanted = content.view;
+    Object.assign(panels, { data, photos: list });
+    sand.groups = data.groups;
+    hover = null;
+    if (address) history.pushState(null, '', address);
+    sand.fill(content.news, content.pile);
+    sand.melt(false, still);
+    sphere.show(list);
+    nameThings();
+    describePeriod();
+    weigh();
+    view.resize(true);
+    view.flyHome();
+    document.body.classList.remove('switching');
+  }
+
+  function markWar(name) {
+    const wars = $('wars');
+    for (const a of wars.children) {
+      if (a.dataset.war !== name) {
+        a.removeAttribute('aria-current');
+        continue;
+      }
+      a.setAttribute('aria-current', 'page');
+      wars.style.setProperty('--left', `${a.offsetLeft}px`);
+      wars.style.setProperty('--wide', `${a.offsetWidth}px`);
+    }
+    wars.classList.add('slides');
+  }
+
+  for (const a of $('wars').children)
+    a.addEventListener('click', (e) => {
+      if (e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; // a new tab, as with any link
+      e.preventDefault();
+      const address = addressOf({ lang, war: a.dataset.war });
+      showWar(a.dataset.war, { address });
+    });
+  addEventListener('popstate', () => {
+    const { war: next, view: period } = readAddress();
+    if (next !== wantedWar) showWar(next, { period });
+    else showPeriod(period);
+  });
+
+  // A conflict within one year needs no list of years: the whole of it and that year are the same.
+  const oneYear = () => data.years.length === 1;
+
   function addPeriod(period, name) {
     const b = button('', () => showPeriod(period));
     b.dataset.view = period;
     b.append(el('span', '', name));
-    const estimate = data.past[period] ?? (period === (oneYear ? 'all' : currentYear) ? data.forecast : null);
-    if (estimate) {
-      b.append(el('span', 'chance', String(estimate.probability)));
-      b.setAttribute('aria-label', `${name}, ${t.chances(estimate.probability)}`);
-    }
+    const estimate =
+      data.past[period] ?? (period === (oneYear() ? 'all' : currentYear) ? data.forecast : null);
+    const note = estimate ? t.score(estimate.probability) : period === 'now' ? t.latest : t.allNews;
+    b.append(' ', el('span', 'note', note));
     $('years').append(b);
   }
-  // A conflict within one year needs no list of years: the whole of it and that year are the same.
-  const oneYear = data.years.length === 1;
-  addPeriod('all', t.all);
-  if (!oneYear) for (const year of data.years) addPeriod(year, year);
-  addPeriod('now', t.days(data.windowDays));
+
+  /** Everything on the page that depends on the conflict but not on the period. */
+  function nameThings() {
+    $('years').replaceChildren();
+    addPeriod('all', t.all);
+    if (!oneYear()) for (const year of data.years) addPeriod(year, year);
+    addPeriod('now', t.days(data.windowDays));
+    for (const [i, e] of [...$('data').children].entries()) e.textContent = t.dataName[i];
+    $('models').hidden = war !== 'ukraine'; // the benchmark is about Ukraine
+    document.title = t.title;
+  }
 
   // ---------- pointer and keys ----------
+  const names = { war: $('name-war'), peace: $('name-peace'), neutral: $('name-neutral') };
   const tip = $('tip');
   const caster = new THREE.Raycaster();
   const onScreen = new THREE.Vector2();
   const gaze = new THREE.Vector3();
   const HEAD = new THREE.Vector3(0, 3.7, -0.45);
+  const dish = new THREE.Sphere(new THREE.Vector3(), 1.12);
   const pointer = { x: 0, y: 0, here: false };
   let hover = null;
   let pressed = null;
@@ -223,6 +330,23 @@ function start(data, content, photos) {
   function grainAt(x, y) {
     const { origin, direction } = aim(x, y);
     return sand.hit(origin, direction, { slack: 1.1 });
+  }
+  /** The pan under the pointer: from afar grains are too small to aim at. */
+  function panAt(x, y) {
+    if (view.isNear) return null;
+    const ray = aim(x, y);
+    const isHit = (pan) => {
+      dish.center.set(0, -DROP - 0.1, 0).applyMatrix4(pans[pan].matrixWorld);
+      return ray.intersectsSphere(dish);
+    };
+    return PANS.find(isHit) ?? null;
+  }
+  function openAt(x, y, byFinger) {
+    const g = grainAt(x, y);
+    const tiny = g && view.pixels(g.r, camera.position.distanceTo(g.world)) < 10;
+    const pan = panAt(x, y) ?? (tiny ? g.pan : null);
+    if (g && !(byFinger && tiny)) panels.openGrain(g);
+    else if (pan) panels.openPan(pan);
   }
   function hideTip() {
     tip.className = '';
@@ -251,8 +375,7 @@ function start(data, content, photos) {
     const tapped = pressed && Math.hypot(e.clientX - pressed.x, e.clientY - pressed.y) < 6;
     pressed = null;
     if (!tapped || e.target !== canvas || sand.pouring || strike.active) return;
-    const g = grainAt(e.clientX, e.clientY);
-    if (g) panels.openGrain(g);
+    openAt(e.clientX, e.clientY, e.pointerType !== 'mouse');
   });
   addEventListener('pointercancel', () => {
     fingers = 0;
@@ -263,7 +386,9 @@ function start(data, content, photos) {
   canvas.addEventListener('pointermove', (e) => {
     if (e.pointerType === 'touch' || e.buttons || view.flight) return;
     hover = grainAt(e.clientX, e.clientY);
-    canvas.className = hover ? 'hit' : '';
+    const pan = panAt(e.clientX, e.clientY);
+    canvas.className = hover || pan ? 'hit' : '';
+    for (const name of PANS) names[name].classList.toggle('over', name === pan);
     if (hover && !labels.has(hover) && hover !== panels.grain) showTip(hover, e.clientX, e.clientY);
     else hideTip();
   });
@@ -282,15 +407,10 @@ function start(data, content, photos) {
     return gaze.copy(origin).addScaledVector(direction, camera.position.distanceTo(HEAD) * 0.72);
   }
 
-  $('chances').firstElementChild.textContent = t.chanceOf;
-  for (const [i, e] of [...$('data').children].entries()) e.textContent = t.dataName[i];
-  $('models').hidden = war !== 'ukraine'; // the benchmark is about Ukraine
-
   $('about').onclick = () => panels.openAbout();
   $('data').onclick = () => panels.openData();
   $('models').onclick = () => panels.openModels();
   $('why').onclick = () => panels.openForecast();
-  $('read').onclick = () => panels.openGrain(sand.order.at(-1) ?? sand.grains.at(-1));
   $('replay').onclick = () => {
     panels.close();
     weigh();
@@ -313,33 +433,26 @@ function start(data, content, photos) {
   });
 
   // ---------- the names of the pans ----------
-  const names = { war: $('name-war'), peace: $('name-peace') };
   const point = new THREE.Vector3();
-  let verdictBox = { right: 0, top: 0 };
   let nameHeight = 0;
+  for (const [pan, name] of Object.entries(names)) name.onclick = () => panels.openPan(pan);
 
-  /** The names stay above the words. The forecast is the widest text, so it is measured when it appears. */
-  function measureVerdict() {
-    const range = document.createRange();
-    range.selectNodeContents(verdict);
-    verdictBox = range.getBoundingClientRect();
-    nameHeight = names.war.offsetHeight;
+  /** Puts a name where the point is on the screen, but never over the words at the bottom. */
+  function place(name, words) {
+    point.project(camera);
+    const x = ((point.x + 1) / 2) * view.width;
+    const y = Math.min(((1 - point.y) / 2) * view.height, view.wordsTop - nameHeight - 6);
+    name.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px) translateX(-50%)`;
+    if (name.lastElementChild.textContent !== words) name.lastElementChild.textContent = words;
   }
 
   function drawNames() {
     for (const pan of PANS) {
-      point
-        .set(0, -DROP - 0.72, 0)
-        .applyMatrix4(pans[pan].matrixWorld)
-        .project(camera);
-      const x = ((point.x + 1) / 2) * view.width;
-      const y = ((1 - point.y) / 2) * view.height;
-      const floor = x < verdictBox.right + 40 ? Math.min(view.wordsTop, verdictBox.top) : view.wordsTop;
-      const top = Math.min(y, floor - nameHeight - 6);
-      names[pan].style.transform = `translate(${x.toFixed(1)}px,${top.toFixed(1)}px) translateX(-50%)`;
-      const count = t.news(sand.landed[pan]);
-      if (names[pan].lastChild.textContent !== count) names[pan].lastChild.textContent = count;
+      point.set(0, -DROP - 0.72, 0).applyMatrix4(pans[pan].matrixWorld);
+      place(names[pan], t.news(sand.landed[pan]));
     }
+    point.set(2.75, 0, 0.6);
+    place(names.neutral, t.news(data.neutral[shown] ?? sand.by.neutral.length));
   }
 
   // ---------- motion ----------
@@ -412,6 +525,7 @@ function start(data, content, photos) {
       light: near ? 0.13 : turning ? 0.85 : 0.38,
       day: near ? 0.3 : 0.8,
       spin: calm || near || turning ? 0 : 0.012,
+      change: !(still || near || turning || panels.isOpen || sand.pouring || strike.active),
       dt,
     });
 
@@ -422,7 +536,7 @@ function start(data, content, photos) {
     drawNames();
 
     const turned = Math.abs(swing.tilt - shadow.tilt) > 0.0008 || Math.abs(facing - shadow.face) > 0.03;
-    if (sand.pouring || strike.active || hiding || turned) {
+    if (sand.pouring || sand.melting || strike.active || hiding || turned) {
       renderer.shadowMap.needsUpdate = true;
       shadow = { tilt: swing.tilt, face: facing };
     }
@@ -433,11 +547,13 @@ function start(data, content, photos) {
   // ---------- begin ----------
   const refit = () => {
     view.resize(panels.grain || document.body.classList.contains('near'));
-    measureVerdict();
+    nameHeight = names.war.offsetHeight;
+    markWar(wantedWar);
   };
   addEventListener('resize', refit);
   robot.update(0, 0, MAX_TILT, 0, 1);
   sand.fill(content.news, content.pile);
+  nameThings();
   describePeriod();
   refit();
   document.fonts.ready.then(refit);
@@ -446,7 +562,7 @@ function start(data, content, photos) {
   frame(performance.now()); // everything is in its place before the loader goes away
   progress(1);
   document.body.classList.remove('loading');
-  sphere.loadPhotos();
+  sphere.show(photos);
 }
 
 boot();

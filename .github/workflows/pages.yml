@@ -20,13 +20,12 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run bundle
-      - run: npm run build
-      # Social networks want the full address of the picture, and it is known only here.
+      # The sitemap and the previews of links need the full address of the site, also after it moves to its own domain.
       - id: address
         uses: actions/configure-pages@v6
-      - run: sed -i "s|content=\"share.jpg\"|content=\"$ADDRESS/share.jpg\"|" site/index.html
+      - run: npm run build
         env:
-          ADDRESS: ${{ steps.address.outputs.base_url }}
+          SITE_URL: ${{ steps.address.outputs.base_url }}
       - uses: actions/upload-pages-artifact@v5
         with: { path: site }
       - id: page

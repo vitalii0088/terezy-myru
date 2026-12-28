@@ -1,23 +1,26 @@
-// Interface texts in both languages. Static texts of the page live in site/index.html (data-en attributes);
+// Interface texts in both languages. Static texts of the page live in src/page.html (data-en attributes);
 // forecasts, questions and explanations are translated by scripts/english.mjs into site/data/en and site/bench/en.
 export const lang = globalThis.LANG === 'en' ? 'en' : 'uk';
-/** Which conflict lies on the scales: ?war=cuba, otherwise Ukraine. */
-export const war = globalThis.WAR === 'cuba' ? 'cuba' : 'ukraine';
+/** Which conflict lies on the scales; the page names it, see scripts/pages.mjs. */
+export let war = globalThis.WAR === 'cuba' ? 'cuba' : 'ukraine';
 const few = (n, one, some, many) => {
   const a = n % 10,
     b = n % 100;
   return a === 1 && b !== 11 ? one : a >= 2 && a <= 4 && (b < 12 || b > 14) ? some : many;
 };
 const s = (n, one, many) => (n === 1 ? one : many);
-const fmt = (o) => {
-  const f = new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'uk-UA', { timeZone: 'Europe/Kyiv', ...o });
-  return (d) => f.format(new Date(d)).replace(/\s?р\./, ' року');
-};
-export const dates = {
-  long: fmt({ day: 'numeric', month: 'long', year: 'numeric' }),
-  month: fmt({ month: 'long', year: 'numeric' }),
-  stamp: fmt({ day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' }),
-};
+export function datesIn(lang) {
+  const fmt = (o) => {
+    const f = new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'uk-UA', { timeZone: 'Europe/Kyiv', ...o });
+    return (d) => f.format(new Date(d)).replace(/\s?р\./, ' року');
+  };
+  return {
+    long: fmt({ day: 'numeric', month: 'long', year: 'numeric' }),
+    month: fmt({ month: 'long', year: 'numeric' }),
+    stamp: fmt({ day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' }),
+  };
+}
+export const dates = datesIn(lang);
 // claude-opus-5-6 -> Claude Opus 5.6; other names stay as they are
 export const modelName = (id) =>
   /^claude-[a-z]+-\d/.test(id)
@@ -32,10 +35,18 @@ export const modelName = (id) =>
     : id;
 
 const uk = {
-  chanceOf: 'Шанси на припинення вогню за рік, зі 100',
+  locale: 'uk_UA',
+  siteName: 'Терези миру',
+  // What search engines show: the title of the page and the end of its description.
+  title: 'Терези миру: чи почнеться припинення вогню в Україні, оцінка AI',
+  descriptionEnd: 'AI зважує новини офіційних джерел від 2022 року.',
+  dataset: 'Новини про війну в Україні, зважені AI',
   dataName: ['Дані й фото', 'Дані'],
   news: (n) => `${n} ${few(n, 'новина', 'новини', 'новин')}`,
   chances: (n) => `${n} ${few(n, 'шанс', 'шанси', 'шансів')} зі 100`,
+  score: (n) => `${n} зі 100`,
+  allNews: 'усі новини',
+  latest: 'найсвіжіші',
   collecting: 'Збираємо новини…',
   yearLoaded: (y) => `Новини за ${y} рік зібрано`,
   developing: 'Проявляємо фотографії…',
@@ -45,15 +56,28 @@ const uk = {
   noScene: 'Сцена не запустилася. Перевірте, чи ввімкнене апаратне прискорення (WebGL) у браузері.',
   noPeriod: 'Не вдалося завантажити новини за цей період. Оновіть сторінку.',
   lead: (view, days) =>
-    `${view === 'now' ? `Кожна піщинка — новина з офіційних джерел за останні ${days} днів.` : view === 'all' ? 'Кожна піщинка — новина з офіційних джерел від початку повномасштабної війни.' : `Кожна піщинка — новина з офіційних джерел за ${view} рік.`} Наблизьте, щоб прочитати.`,
+    `${view === 'now' ? `Кожна піщинка — новина з офіційних джерел за останні ${days} днів.` : view === 'all' ? 'Кожна піщинка — новина з офіційних джерел від початку повномасштабної війни.' : `Кожна піщинка — новина з офіційних джерел за ${view} рік.`} Торкніться шальки або піщинки, щоб прочитати.`,
   whyPast: 'Чому така оцінка',
   whyNow: 'Чому такий прогноз',
   all: 'Уся війна',
   days: (n) => `${n} днів`,
   noForecast: 'Прогнозу для цього періоду ще немає. Терези показують лише вагу новин.',
-  verdictPast: (y, c, no) =>
-    `Наприкінці ${y} року AI дав би ${c}, що протягом року почне діяти повне припинення вогню.${no ? ' Цього не сталося.' : ''}`,
-  verdict: (c, d) => `AI дає ${c}, що до ${d} в Україні почне діяти повне припинення вогню.`,
+  // One sentence in three parts: the middle one is set large.
+  verdictPast: (y, c, no) => [
+    `Наприкінці ${y} року AI дав би`,
+    c,
+    `на те, що протягом року почне діяти повне припинення вогню.${no ? ' Цього не сталося.' : ''}`,
+  ],
+  verdict: (c, d) => ['AI дає', c, `на те, що до ${d} в Україні почне діяти повне припинення вогню.`],
+  pan: {
+    war: 'Новини, які, на думку AI, віддаляють мир.',
+    peace: 'Новини, які, на думку AI, наближають мир.',
+    neutral: 'Новини, які, на думку AI, нічого не змінюють. Вони лежать на підлозі й не важать.',
+  },
+  partOf: (a, b) => `Тут ${a} із ${b}, решта не вмістилася б на підлозі.`,
+  more: 'Показати ще',
+  toList: 'До списку',
+  toForecast: 'До прогнозу',
   place: { war: 'На шальці війни', peace: 'На шальці миру', neutral: 'Нейтральна, лежить на підлозі' },
   weight: (w) => `вага ${w} із 5`,
   noText: "Текст цієї новини не завантажився. Перевірте з'єднання та відкрийте її ще раз.",
@@ -137,7 +161,7 @@ const uk = {
       ],
       [
         'Ваші дані',
-        'Сайт не збирає даних про вас і не має лічильників. Вибір мови й відповідь вашої моделі зберігаються лише у вашому браузері. Хостинг може вести власні технічні журнали.',
+        'Сайт не збирає даних про вас і не має лічильників. Відповідь вашої моделі зберігається лише у вашому браузері. Хостинг може вести власні технічні журнали.',
       ],
     ],
     fix: 'Помітили помилку? Напишіть у проєкті: ',
@@ -199,14 +223,22 @@ const uk = {
 };
 /** What reads differently when the scales hold the conflict between the United States and Cuba. */
 const ukCuba = {
-  chanceOf: 'Шанси на угоду США й Куби за рік, зі 100',
+  title: 'Терези миру: чи дійдуть угоди США й Куба, оцінка AI',
+  descriptionEnd: 'AI зважує новини офіційних джерел обох сторін.',
+  dataset: 'Новини про конфлікт США й Куби, зважені AI',
   lead: (view, days) =>
-    `${view === 'now' ? `Кожна піщинка — новина про США й Кубу за останні ${days} днів.` : view === 'all' ? 'Кожна піщинка — новина про конфлікт США й Куби від початку паливної блокади 29 січня 2026 року.' : `Кожна піщинка — новина про конфлікт США й Куби за ${view} рік.`} Наблизьте, щоб прочитати.`,
+    `${view === 'now' ? `Кожна піщинка — новина про США й Кубу за останні ${days} днів.` : view === 'all' ? 'Кожна піщинка — новина про конфлікт США й Куби від початку паливної блокади 29 січня 2026 року.' : `Кожна піщинка — новина про конфлікт США й Куби за ${view} рік.`} Торкніться шальки або піщинки, щоб прочитати.`,
   all: 'Увесь конфлікт',
-  verdictPast: (y, c, no) =>
-    `Наприкінці ${y} року AI дав би ${c}, що протягом року США й Куба дійдуть угоди.${no ? ' Цього не сталося.' : ''}`,
-  verdict: (c, d) =>
-    `AI дає ${c}, що до ${d} США й Куба оголосять угоду, яка зупинить удари й паливну блокаду.`,
+  verdictPast: (y, c, no) => [
+    `Наприкінці ${y} року AI дав би`,
+    c,
+    `на те, що протягом року США й Куба дійдуть угоди.${no ? ' Цього не сталося.' : ''}`,
+  ],
+  verdict: (c, d) => [
+    'AI дає',
+    c,
+    `на те, що до ${d} США й Куба оголосять угоду, яка зупинить удари й паливну блокаду.`,
+  ],
   party: 'Це заява сторони конфлікту. Заяви влади США й влади Куби важать удвічі менше за інші новини.',
   forecast: (p) => `${p} зі 100 за угоду`,
   askedPast: (y, d) =>
@@ -217,10 +249,17 @@ const ukCuba = {
     'Від Reuters, AP, BBC, Al Jazeera, відомств США та міжнародних органів AI здебільшого бачив лише заголовки. Правдивість самих повідомлень окремо ніхто не перевіряв.',
 };
 const en = {
-  chanceOf: 'Chance of a ceasefire within a year, out of 100',
+  locale: 'en_GB',
+  siteName: 'Scales of Peace',
+  title: 'Scales of Peace: will a ceasefire begin in Ukraine? An AI estimate',
+  descriptionEnd: 'AI weighs news from official sources since 2022.',
+  dataset: 'News about the war in Ukraine, weighed by AI',
   dataName: ['Data and photos', 'Data'],
   news: (n) => `${n} ${s(n, 'news item', 'news items')}`,
-  chances: (n) => `a ${n} in 100 chance`,
+  chances: (n) => `${n} in 100`,
+  score: (n) => `${n} in 100`,
+  allNews: 'all the news',
+  latest: 'the latest',
   collecting: 'Gathering the news…',
   yearLoaded: (y) => `News of ${y} is here`,
   developing: 'Developing the photographs…',
@@ -230,15 +269,27 @@ const en = {
   noScene: 'The scene did not start. Check that hardware acceleration (WebGL) is on in your browser.',
   noPeriod: 'The news of this period did not load. Reload the page.',
   lead: (view, days) =>
-    `${view === 'now' ? `Each grain is a news item from an official source over the last ${days} days.` : view === 'all' ? 'Each grain is a news item from an official source since the full-scale invasion of Ukraine began.' : `Each grain is a news item from an official source in ${view}.`} Zoom in to read.`,
+    `${view === 'now' ? `Each grain is a news item from an official source over the last ${days} days.` : view === 'all' ? 'Each grain is a news item from an official source since the full-scale invasion of Ukraine began.' : `Each grain is a news item from an official source in ${view}.`} Choose a pan or a grain to read.`,
   whyPast: 'Why this estimate',
   whyNow: 'Why this forecast',
   all: 'Whole war',
   days: (n) => `${n} days`,
   noForecast: 'There is no forecast for this period yet. The scales show only the weight of the news.',
-  verdictPast: (y, c, no) =>
-    `At the end of ${y}, AI would have given ${c} of a full ceasefire within a year.${no ? ' It did not happen.' : ''}`,
-  verdict: (c, d) => `AI gives ${c} that a full ceasefire in Ukraine will begin by ${d}.`,
+  verdictPast: (y, c, no) => [
+    `At the end of ${y}, AI would have put at`,
+    c,
+    `the chance of a full ceasefire within a year.${no ? ' It did not happen.' : ''}`,
+  ],
+  verdict: (c, d) => ['AI puts at', c, `the chance that a full ceasefire in Ukraine will begin by ${d}.`],
+  pan: {
+    war: 'News that, in the AI’s judgement, makes peace more distant.',
+    peace: 'News that, in the AI’s judgement, brings peace closer.',
+    neutral: 'News that, in the AI’s judgement, changes nothing. It lies on the floor and has no weight.',
+  },
+  partOf: (a, b) => `Here are ${a} of ${b}; the rest would not fit on the floor.`,
+  more: 'Show more',
+  toList: 'Back to the list',
+  toForecast: 'Back to the forecast',
   place: { war: 'On the war pan', peace: 'On the peace pan', neutral: 'Neutral, lying on the floor' },
   weight: (w) => `weight ${w} of 5`,
   noText: 'The text of this item did not load. Check your connection and open it again.',
@@ -322,7 +373,7 @@ const en = {
       ],
       [
         'Your data',
-        'The site collects nothing about you and has no trackers. Your language and your model’s answer are kept only in your browser. The hosting provider may keep its own technical logs.',
+        'The site collects nothing about you and has no trackers. Your model’s answer is kept only in your browser. The hosting provider may keep its own technical logs.',
       ],
     ],
     fix: 'Found a mistake? Write to the project: ',
@@ -382,14 +433,22 @@ const en = {
   },
 };
 const enCuba = {
-  chanceOf: 'Chance of a US–Cuba deal within a year, out of 100',
+  title: 'Scales of Peace: will the US and Cuba reach a deal? An AI estimate',
+  descriptionEnd: 'AI weighs news from official sources on both sides.',
+  dataset: 'News about the US–Cuba conflict, weighed by AI',
   lead: (view, days) =>
-    `${view === 'now' ? `Each grain is a news item about the US and Cuba over the last ${days} days.` : view === 'all' ? 'Each grain is a news item about the US–Cuba conflict since the fuel blockade began on 29 January 2026.' : `Each grain is a news item about the US–Cuba conflict in ${view}.`} Zoom in to read.`,
+    `${view === 'now' ? `Each grain is a news item about the US and Cuba over the last ${days} days.` : view === 'all' ? 'Each grain is a news item about the US–Cuba conflict since the fuel blockade began on 29 January 2026.' : `Each grain is a news item about the US–Cuba conflict in ${view}.`} Choose a pan or a grain to read.`,
   all: 'Whole conflict',
-  verdictPast: (y, c, no) =>
-    `At the end of ${y}, AI would have given ${c} of a deal between the US and Cuba within a year.${no ? ' It did not happen.' : ''}`,
-  verdict: (c, d) =>
-    `AI gives ${c} that by ${d} the US and Cuba will announce a deal that stops the strikes and the fuel blockade.`,
+  verdictPast: (y, c, no) => [
+    `At the end of ${y}, AI would have put at`,
+    c,
+    `the chance of a deal between the US and Cuba within a year.${no ? ' It did not happen.' : ''}`,
+  ],
+  verdict: (c, d) => [
+    'AI puts at',
+    c,
+    `the chance that by ${d} the US and Cuba will announce a deal that stops the strikes and the fuel blockade.`,
+  ],
   party:
     'This is a statement by a party to the conflict. Statements by the US and Cuban authorities weigh half as much as other news.',
   forecast: (p) => `${p} in 100 for a deal`,
@@ -403,5 +462,15 @@ const enCuba = {
     'News is not translated: reports in English and Spanish are shown word for word. Only the analysis was translated, by AI. The downloadable table is in Ukrainian.',
 };
 export const texts = { uk, en, ukCuba, enCuba };
-const base = lang === 'en' ? en : uk;
-export const t = war === 'cuba' ? { ...base, ...(lang === 'en' ? enCuba : ukCuba) } : base;
+/** The texts of the page in a language, about a conflict. */
+export const wordsIn = (lang, war) => ({
+  ...(lang === 'en' ? en : uk),
+  ...(war === 'cuba' ? (lang === 'en' ? enCuba : ukCuba) : {}),
+});
+export let t = wordsIn(lang, war);
+
+/** Puts another conflict on the scales; "war" and "t" change for every module that uses them. */
+export function setWar(next) {
+  war = next;
+  t = wordsIn(lang, war);
+}

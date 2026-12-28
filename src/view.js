@@ -9,8 +9,10 @@ const TILT = 0.13; // the home view looks slightly down
 const FAR = 54; // never outside the sphere of photographs
 const shift = new THREE.Vector3();
 
-export const isNarrow = () => innerWidth <= 760;
-const isLow = () => innerHeight <= 520; // a phone on its side
+// The same conditions as in style.css: words above and below the figure, and a phone on its side.
+const stacked = matchMedia('(max-width: 760px) and (min-height: 521px), (max-aspect-ratio: 1/1)');
+export const isNarrow = () => stacked.matches;
+const isLow = () => innerHeight <= 520;
 
 export class View {
   constructor({ camera, renderer, canvas, calm }) {
@@ -29,6 +31,7 @@ export class View {
     this.home = { position: new THREE.Vector3(), target: new THREE.Vector3(), distance: 1 };
     this.flight = null;
     this.offset = { x: 0, y: 0 };
+    this.aside = 0; // how far to the right of the middle the figure stands
     this.width = this.height = 1;
     this.wordsTop = 1; // where the texts at the bottom begin
   }
@@ -43,22 +46,29 @@ export class View {
 
     let top = isLow() ? 14 : 26;
     let bottom = Math.max(118, this.height * 0.17);
-    this.wordsTop = this.height;
+    this.wordsTop = document.querySelector('main').getBoundingClientRect().top;
     if (isNarrow() || isLow()) {
-      this.wordsTop = document.querySelector('main').getBoundingClientRect().top;
       bottom = this.height - this.wordsTop + (isLow() ? 22 : 34); // the names of the pans hang below them
     }
     if (isNarrow()) top = document.querySelector('header').getBoundingClientRect().bottom + 8;
     const free = Math.max(120, this.height - top - bottom);
     const byHeight = (FIGURE.height * this.height) / (2 * HALF * free);
-    const byWidth = FIGURE.width / (2 * HALF * camera.aspect);
+    // Beside the figure stands the answer, unless it is stacked above.
+    const beside = isNarrow() ? 0 : document.querySelector('#answer').getBoundingClientRect().right;
+    const byWidth = (FIGURE.width * this.height) / (2 * HALF * (this.width - beside));
     home.distance = Math.max(byHeight, byWidth) + 1.2;
     const metresPerPixel = (2 * HALF * home.distance) / this.height;
     const spare = Math.max(0, free - FIGURE.height / metresPerPixel); // on tall screens most of it goes above
     home.target.set(0, FIGURE.middle - ((bottom - top) / 2 - spare * 0.3) * metresPerPixel, 0);
     home.position.set(0, Math.sin(TILT), Math.cos(TILT)).multiplyScalar(home.distance).add(home.target);
+    // The answer stands on the left: the scales move aside as far as the screen allows.
+    const pixel = 1 / metresPerPixel;
+    const wants = beside + 12 - (this.width / 2 - 2.9 * pixel);
+    const allows = this.width / 2 - 3.6 * pixel;
+    this.aside = isNarrow() ? 0 : Math.max(0, Math.min(wants, allows));
     this.controls.maxDistance = Math.min(FAR, home.distance * 1.15);
     if (stay) return;
+    this.offset.x = -this.aside;
     this.flight = null;
     this.controls.enabled = true;
     camera.position.copy(home.position);
@@ -140,10 +150,11 @@ export class View {
   makeRoom(panel, dt) {
     const open = !panel.hidden;
     const k = this.calm ? 1 : Math.min(1, dt * 6);
-    this.offset.x += ((open && !isNarrow() ? panel.offsetWidth / 2 : 0) - this.offset.x) * k;
+    this.offset.x += ((open && !isNarrow() ? panel.offsetWidth / 2 : -this.aside) - this.offset.x) * k;
     this.offset.y += ((open && isNarrow() ? panel.offsetHeight / 2 : 0) - this.offset.y) * k;
     const { width, height, offset, camera } = this;
-    if (offset.x + offset.y > 0.5) camera.setViewOffset(width, height, offset.x, offset.y, width, height);
+    if (Math.abs(offset.x) + offset.y > 0.5)
+      camera.setViewOffset(width, height, offset.x, offset.y, width, height);
     else if (camera.view?.enabled) camera.clearViewOffset();
     camera.updateProjectionMatrix();
   }

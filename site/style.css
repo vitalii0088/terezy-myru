@@ -46,6 +46,7 @@
   --chalk: #e9ecec;
   --wheat: #f0d48a;
   --rust: #7a2f22;
+  --brass: #c98f35;
   --edge: clamp(18px, 3vw, 44px);
 }
 * {
@@ -88,8 +89,8 @@ body {
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(60vmax 40vmax at 0 0, rgb(0 0 0 / 0.85), transparent),
-    radial-gradient(38vmax 42vmax at 100% 0, rgb(0 0 0 / 0.85), transparent),
+    radial-gradient(52vmax 62vmax at 0 12%, rgb(0 0 0 / 0.9), transparent),
+    linear-gradient(rgb(0 0 0 / 0.65), transparent 14%),
     linear-gradient(to top, rgb(0 0 0 / 0.92) 6%, rgb(0 0 0 / 0.55) 15%, transparent 24%);
   transition: opacity 0.4s;
 }
@@ -101,26 +102,35 @@ header {
   position: fixed;
   top: calc(var(--edge) * 0.75);
   left: var(--edge);
-  max-width: 19rem;
+  right: var(--edge);
   pointer-events: none;
   transition: opacity 0.4s;
 }
+#top {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.8rem;
+}
 h1,
 h2,
-#verdict,
+#verdict strong,
+#moment,
 .pan-name b {
   font-family: Forum, Georgia, serif;
   font-weight: 400;
 }
 h1 {
-  font-size: clamp(38px, 4.3vw, 64px);
-  line-height: 0.95;
+  font-size: clamp(34px, 3.2vw, 50px);
+  line-height: 1;
+  white-space: nowrap;
   letter-spacing: -0.01em;
 }
 #wars {
+  position: relative;
+  isolation: isolate;
   display: flex;
   gap: 0.3rem;
-  margin: 0.7rem 0 0.5rem -0.6rem;
   pointer-events: auto;
 }
 #wars a {
@@ -136,28 +146,118 @@ h1 {
   background: var(--chalk);
   color: #000;
 }
+/* The mark slides from one conflict to the other. */
+#wars.slides::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0 auto 0 0;
+  width: var(--wide);
+  border-radius: 3px;
+  background: var(--chalk);
+  transform: translateX(var(--left));
+  transition:
+    transform 0.45s cubic-bezier(0.3, 0, 0.1, 1),
+    width 0.45s cubic-bezier(0.3, 0, 0.1, 1);
+}
+#wars.slides a[aria-current] {
+  background: none;
+}
+#wars a {
+  transition: color 0.3s;
+}
 .loading #wars {
   visibility: hidden;
 }
-#lead {
-  margin-top: 0.6rem;
+/* While the other conflict takes the scales, the words about the first one fade out. */
+#answer {
+  transition: opacity 0.4s;
+}
+.switching :is(#answer, main, .pan-name) {
+  opacity: 0;
+}
+
+/* The answer is one sentence; its number is also a weight on the beam of a steelyard. */
+#answer {
+  width: min(18.5rem, 100%);
+  margin-top: clamp(1rem, 4vh, 2.6rem);
+}
+#verdict {
+  font-size: 16px;
+  line-height: 1.4;
+  text-wrap: pretty;
+}
+#verdict strong {
+  display: block;
+  font-size: clamp(30px, 2.6vw, 40px);
+  line-height: 1.1;
+  margin: 0.1em 0 0.15em;
+}
+#ruler {
+  --at: 0;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  height: 40px;
+  margin: 1rem 7px 0.9rem;
+  padding-top: 21px;
+  font-size: 13px;
+  line-height: 1;
+  color: #b9c0c2;
+}
+#ruler[hidden] {
+  display: none;
+}
+#ruler::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 12px;
+  border-bottom: 3px solid var(--brass);
+  border-right: 1px solid var(--brass);
+  background: repeating-linear-gradient(to right, var(--brass) 0 1px, transparent 1px 10%);
+}
+#ruler span {
+  transform: translateX(-50%);
+}
+#ruler span:last-child {
+  transform: translateX(50%);
+}
+#ruler i {
+  position: absolute;
+  top: -4px;
+  left: calc(var(--at) * 100%);
+  width: 15px;
+  height: 25px;
+  margin-left: -7px;
+  background: var(--wheat);
+  clip-path: polygon(40% 0, 60% 0, 60% 34%, 78% 40%, 100% 100%, 0 100%, 22% 40%, 40% 34%);
+  transition: left 0.9s cubic-bezier(0.3, 1.3, 0.5, 1);
+}
+#why {
+  display: block;
+  pointer-events: auto;
+}
+#why[hidden] {
+  display: none;
 }
 #lang {
-  display: inline-block;
-  margin-top: 0.5rem;
-  padding: 0.3rem 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+  padding: 0.65rem 0;
   color: inherit;
   text-underline-offset: 0.25em;
   text-decoration-color: #8d9698;
   pointer-events: auto;
 }
 .loading #lang,
-.loading #about {
+.loading #answer {
   visibility: hidden;
 }
 #about {
   display: block;
-  margin-top: 0.3rem;
+  margin-top: 0.6rem;
   padding: 0.3rem 0;
   border: 0;
   border-radius: 0;
@@ -179,18 +279,25 @@ h1 {
 }
 
 .pan-name {
-  padding: 0.15em 0.7em 0.3em;
-  border-radius: 4px;
-  background: rgb(0 0 0 / 0.72);
   position: fixed;
   top: 0;
   left: 0;
+  padding: 0.3rem 0.7rem 0.4rem;
+  border: 0;
+  border-radius: 4px;
+  background: rgb(0 0 0 / 0.72);
+  color: var(--chalk);
   text-align: center;
   white-space: nowrap;
-  pointer-events: none;
-  transition: opacity 0.4s;
+  transition:
+    opacity 0.4s,
+    background 0.2s;
   will-change: transform;
   font-variant-numeric: tabular-nums;
+}
+.pan-name:hover,
+.pan-name.over {
+  background: #34383a;
 }
 .pan-name b {
   display: block;
@@ -199,6 +306,12 @@ h1 {
 }
 .pan-name span {
   font-size: 15px;
+  text-decoration: underline;
+  text-decoration-color: #8d9698;
+  text-underline-offset: 0.25em;
+}
+#name-neutral b {
+  font-size: clamp(18px, 1.5vw, 22px);
 }
 
 main {
@@ -206,33 +319,47 @@ main {
   left: var(--edge);
   right: var(--edge);
   bottom: calc(var(--edge) * 0.75 + env(safe-area-inset-bottom));
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 2rem;
+  display: grid;
+  grid-template: 'words words' auto 'years actions' auto / minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 0.7rem 1.5rem;
   color: var(--chalk);
   pointer-events: none;
   transition: opacity 0.4s;
 }
-#verdict {
-  flex: 1;
-  font-size: clamp(24px, 2.2vw, 33px);
-  line-height: 1.12;
-  max-width: 23em;
-  text-wrap: balance;
+/* The date of the falling news takes the place of the hint, so nothing jumps. */
+#words {
+  grid-area: words;
+  display: grid;
+  align-items: end;
+}
+#words > * {
+  grid-area: 1 / 1;
+}
+#lead {
+  max-width: 44em;
+}
+#moment {
+  font-size: 27px;
+  line-height: 1;
+}
+body:not(.pouring) #moment,
+.trouble #moment,
+.pouring:not(.trouble) #lead {
+  visibility: hidden;
 }
 nav {
+  grid-area: actions;
   display: flex;
-  flex-wrap: wrap;
   justify-content: flex-end;
   gap: 0.5rem;
-  flex: none;
   pointer-events: auto;
 }
+nav button {
+  border-color: #6d7274;
+}
 .reading nav,
-.loading nav,
-.pouring #why,
-.pouring #read {
+.loading main {
   visibility: hidden;
 }
 .loading .pan-name {
@@ -276,50 +403,38 @@ button:disabled {
 }
 
 #chances {
+  grid-area: years;
   pointer-events: auto;
-  position: fixed;
-  top: calc(var(--edge) * 0.75);
-  right: var(--edge);
-  width: 11.5rem;
-  transition: opacity 0.4s;
-  isolation: isolate;
+  margin-left: -0.75rem;
+  min-width: 0;
 }
-#chances::before {
-  content: '';
-  position: absolute;
-  z-index: -1;
-  inset: -1rem -1.4rem;
-  background: rgb(0 0 0 / 0.62);
-  border-radius: 0.5rem;
-}
-#chances p {
-  font-size: 15px;
-  line-height: 1.25;
-  margin-bottom: 0.5rem;
-  color: #b9c0c2;
+#years {
+  display: flex;
+  gap: 0.15rem;
+  overflow-x: auto;
+  scrollbar-width: none;
 }
 #years button {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  width: 100%;
+  flex: none;
+  display: grid;
+  gap: 0.15rem;
   border: 0;
-  border-radius: 3px;
-  padding: 0.3em 0.6em;
-  margin: 0 -0.6em;
-  width: calc(100% + 1.2em);
+  padding: 0.4rem 0.75rem;
+  text-align: left;
   font-size: 18px;
   font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+#years .note {
+  font-size: 14px;
+  color: #b9c0c2;
 }
 #years button[aria-pressed='true'] {
   background: var(--chalk);
   color: #000;
 }
-#years .chance {
-  font-weight: 600;
-}
-.loading #chances {
-  visibility: hidden;
+#years [aria-pressed='true'] .note {
+  color: #34383a;
 }
 
 /* Loader: the sword that is about to strike. */
@@ -358,6 +473,12 @@ body:not(.loading) #loader svg {
 .failed #loader {
   display: none;
 }
+.failed #answer {
+  visibility: visible;
+}
+.failed :is(#ruler, #why) {
+  display: none;
+}
 
 #home {
   position: fixed;
@@ -378,7 +499,6 @@ body:not(.loading) #loader svg {
 }
 .near header,
 .near main,
-.near #chances,
 .near .pan-name,
 .reading header,
 .reading main {
@@ -461,6 +581,42 @@ body:not(.loading) #loader svg {
     opacity: 0;
   }
 }
+#panel .head {
+  position: sticky;
+  z-index: 1;
+  top: calc(var(--edge) * -1);
+  display: flex;
+  align-items: center;
+  margin: calc(var(--edge) * -1) -10px -0.6rem 0;
+  padding-top: 0.6rem;
+  background: var(--ink);
+}
+#panel .shut {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  margin-left: auto;
+  border: 0;
+}
+#panel .shut::before,
+#panel .shut::after {
+  content: '';
+  position: absolute;
+  inset: 21px 10px auto;
+  height: 2px;
+  background: currentColor;
+  rotate: 45deg;
+}
+#panel .shut::after {
+  rotate: -45deg;
+}
+#panel .back {
+  border: 0;
+  padding-inline: 0;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  text-decoration-color: #8d9698;
+}
 #panel h2 {
   font-size: 32px;
   line-height: 1.08;
@@ -519,6 +675,15 @@ body:not(.loading) #loader svg {
   margin-top: 0.4rem;
   font-size: 15px;
   color: #d3d9da;
+}
+#panel .ref span,
+#panel .ref small {
+  display: block;
+}
+#panel .ref small {
+  font-size: 13px;
+  color: #aab2b4;
+  margin-top: 0.15rem;
 }
 #panel table + .dim {
   margin-top: 0.7rem;
@@ -747,89 +912,72 @@ body:not(.loading) #loader svg {
   background: var(--ink);
 }
 
-@media (max-width: 760px) {
-  header {
-    right: var(--edge);
-    max-width: none;
+@media (max-width: 760px) and (min-height: 521px), (max-aspect-ratio: 1/1) {
+  #top {
+    gap: 0.55rem 1.4rem;
   }
-  #lang {
-    position: absolute;
-    right: 0;
-    top: 0;
-    margin: 0;
-    padding: 0.65rem 0;
-    line-height: 1.2;
+  h1 {
+    font-size: 36px;
   }
-  #lead {
-    margin-top: 0.3rem;
-    max-width: 24em;
+  #answer {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    gap: 0 0.9rem;
+    width: auto;
+    margin-top: 0.8rem;
+  }
+  #verdict,
+  #ruler {
+    grid-column: 1 / -1;
+    max-width: 34rem;
+  }
+  #verdict {
+    font-size: 15px;
+    line-height: 1.35;
+  }
+  #verdict strong {
+    font-size: 30px;
+  }
+  #ruler {
+    margin-block: 0.6rem 0.4rem;
   }
   #about {
-    margin-top: 0;
+    margin: 0;
     font-size: 14px;
   }
   main {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0.9rem;
+    grid-template: 'words' auto 'years' auto 'actions' auto / minmax(0, 1fr);
+    gap: 0.6rem;
   }
-  nav {
-    justify-content: stretch;
-  }
-  nav button {
-    padding: 0.4em;
+  #lead {
     font-size: 15px;
-    min-height: 44px;
-    flex: 1 1 auto;
-  }
-  nav button:nth-child(-n + 2) {
-    flex-basis: 45%;
-  }
-  .long {
-    display: none;
-  }
-  .short {
-    display: inline;
-  }
-  #verdict {
-    min-height: 3.4em;
-  }
-  .pan-name span {
-    font-size: 14px;
+    line-height: 1.35;
   }
   #chances {
-    position: static;
-    width: auto;
     margin: 0 calc(var(--edge) * -1);
   }
-  #chances::before {
-    content: none;
-  }
-  #shade {
-    background:
-      linear-gradient(rgb(0 0 0 / 0.82) 21%, transparent 33%),
-      linear-gradient(to top, rgb(0 0 0 / 0.9) 22%, rgb(0 0 0 / 0.72) 32%, transparent 42%);
-  }
-  #chances p {
-    padding: 0 var(--edge);
-    margin-bottom: 0.25rem;
-  }
   #years {
-    display: flex;
-    gap: 0.25rem;
     overflow-x: auto;
-    padding: 0 var(--edge);
+    padding: 0 calc(var(--edge) - 0.75rem);
     scrollbar-width: none;
   }
   #years button {
-    flex: none;
-    width: auto;
-    margin: 0;
-    gap: 0.5em;
     font-size: 16px;
-    padding: 0.4em 0.6em;
-    min-height: 40px;
-    align-items: center;
+  }
+  nav button {
+    flex: 1 1 auto;
+    padding: 0.4em;
+    font-size: 15px;
+    min-height: 44px;
+  }
+  #shade {
+    background:
+      linear-gradient(rgb(0 0 0 / 0.9) 28%, transparent 46%),
+      linear-gradient(to top, rgb(0 0 0 / 0.9) 14%, rgb(0 0 0 / 0.72) 22%, transparent 32%);
+  }
+  #name-neutral {
+    display: none;
   }
   #panel {
     top: auto;
@@ -860,16 +1008,31 @@ body:not(.loading) #loader svg {
     }
   }
 }
-/* A short phone: the introduction gives its place to the figure. */
-@media (max-width: 760px) and (max-height: 700px) {
-  #lead {
+@media (max-width: 1180px) {
+  .long {
     display: none;
   }
-  main {
-    gap: 0.6rem;
+  .short {
+    display: inline;
   }
-  #verdict {
-    font-size: 21px;
+}
+/* A short phone: the hint gives its place to the figure. */
+@media (max-width: 760px) and (max-height: 720px) {
+  h1 {
+    font-size: 30px;
+  }
+  #lead,
+  #ruler {
+    display: none;
+  }
+  .trouble #lead {
+    display: block;
+  }
+  #answer {
+    row-gap: 0.5rem;
+  }
+  #verdict strong {
+    font-size: 26px;
   }
   .pan-name b {
     font-size: 20px;
@@ -879,55 +1042,59 @@ body:not(.loading) #loader svg {
   }
 }
 /* A phone on its side: little height, so the words shrink and the figure keeps the middle. */
-@media (max-height: 520px) and (min-width: 761px) {
+@media (max-height: 520px) and (min-aspect-ratio: 1/1) {
   h1 {
-    font-size: 32px;
+    font-size: 28px;
   }
-  #lead {
-    display: none;
+  #wars a {
+    font-size: 15px;
   }
-  #about {
-    max-width: 12rem;
-    font-size: 13px;
-  }
-  #lang {
-    margin-top: 0.2rem;
-  }
-  main {
-    gap: 1rem;
-    bottom: calc(12px + env(safe-area-inset-bottom));
+  #answer {
+    width: 13rem;
+    margin-top: 0.6rem;
   }
   #verdict {
-    font-size: 18px;
-    max-width: 17em;
+    font-size: 13px;
+    line-height: 1.3;
   }
-  nav {
-    flex-wrap: nowrap;
-    gap: 0.4rem;
+  #verdict strong {
+    font-size: 23px;
+  }
+  #ruler,
+  #lead,
+  #name-neutral {
+    display: none;
+  }
+  .trouble #lead {
+    display: block;
+  }
+  #why {
+    margin-top: 0.5rem;
+    padding: 0.5em 0.7em;
+    font-size: 14px;
+  }
+  #about {
+    margin-top: 0.3rem;
+    font-size: 13px;
+  }
+  main {
+    bottom: calc(10px + env(safe-area-inset-bottom));
+    gap: 0.4rem 1rem;
+  }
+  #moment {
+    font-size: 20px;
+  }
+  #years button {
+    font-size: 15px;
+    padding: 0.25rem 0.5rem;
+  }
+  #years .note {
+    font-size: 12px;
   }
   nav button {
     font-size: 14px;
     padding: 0.5em 0.7em;
     min-height: 40px;
-  }
-  nav .long {
-    display: none;
-  }
-  nav .short {
-    display: inline;
-  }
-  #chances {
-    width: 8.5rem;
-  }
-  #chances p {
-    display: none;
-  }
-  #chances::before {
-    inset: -0.5rem -1rem;
-  }
-  #years button {
-    font-size: 15px;
-    padding: 0.22em 0.6em;
   }
   .pan-name b {
     font-size: 18px;

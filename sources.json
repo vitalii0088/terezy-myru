@@ -1,6 +1,7 @@
 {
   "open": true,
   "repo": "https://github.com/vitalii0088/terezy-myru",
+  "site": "https://vitalii0088.github.io/terezy-myru/",
   "windowDays": 14,
   "groups": {"ukraine": {"name": "Українська влада", "trust": 1}, "intl": {"name": "Міжнародні органи", "trust": 1}, "agency": {"name": "Інформагентства", "trust": 1, "openText": 300}, "russia": {"name": "Російська влада", "trust": 0.5}},
   "sources": [

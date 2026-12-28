@@ -9,6 +9,9 @@ archive/
 data/
 bench/runs/
 site/app.js
+site/index.html
+site/en/
+site/cuba/
 site/data/
 site/bench/
 !package.json

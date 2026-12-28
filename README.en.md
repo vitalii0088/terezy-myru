@@ -8,7 +8,7 @@
 
 <img src="docs/screenshot-en.jpg" alt="A robot Themis holds scales: many red grains of war on the left pan, a few golden grains of peace on the right" width="100%">
 
-### [Open the site](https://vitalii0088.github.io/terezy-myru/?lang=en)
+### [Open the site](https://vitalii0088.github.io/terezy-myru/en/)
 
 [Method](docs/methodology.md) · [Model comparison](reports/models.md) · [Data](reports/data.md) · [Contributing](CONTRIBUTING.md)
 
@@ -52,7 +52,7 @@ VAGA_AGENT="ollama run llama3.1" npm run bench -- --name llama3.1
 npm run score
 ```
 
-Any command works if it reads a prompt from standard input and prints JSON. Without installing anything, open "Compare models" on [the site](https://vitalii0088.github.io/terezy-myru/?lang=en), copy the prompt into any chat and paste the answer back.
+Any command works if it reads a prompt from standard input and prints JSON. Without installing anything, open "Compare models" on [the site](https://vitalii0088.github.io/terezy-myru/en/), copy the prompt into any chat and paste the answer back.
 
 ## Run it yourself
 
@@ -64,7 +64,7 @@ npm run build
 npm start
 ```
 
-The site opens at http://localhost:4173, add `?lang=en` for English. `npm run update` collects and weighs fresh news; it calls `claude` (Claude Code) under your own subscription. All commands: [docs/development.md](docs/development.md) (in Ukrainian).
+The site opens at http://localhost:4173, English is at http://localhost:4173/en/. `npm run update` collects and weighs fresh news; it calls `claude` (Claude Code) under your own subscription. All commands: [docs/development.md](docs/development.md) (in Ukrainian).
 
 ## Limits
 
